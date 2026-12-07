@@ -2,6 +2,7 @@
 
 import json
 import os
+import shutil
 import time
 from collections import Counter
 from contextlib import closing
@@ -24,6 +25,9 @@ from .data import TermInputs, segment_rows, selected_rows, train_schedule, trans
 from .scores import translation_scores
 
 ADAPTER_FILES = ("adapter_config.json", "adapter_model.safetensors")
+RECOVERY_EVERY = 16
+TRAIN_PROGRESS_EVERY = 8
+VALIDATION_PROGRESS_EVERY = 512
 
 
 def experiment_root(config, work, corpus):
@@ -47,8 +51,21 @@ def train_identity(config, corpus, condition, lexicon, links_path, device, smoke
 
 
 def _latest_checkpoint(directory):
-    checkpoints = sorted(directory.glob("checkpoint-*"), key=lambda path: int(path.name.split("-")[-1]))
-    return checkpoints[-1] if checkpoints else None
+    candidates = []
+    for path in directory.iterdir():
+        kind, _, suffix = path.name.partition("-")
+        if path.is_dir() and kind in {"checkpoint", "recovery"} and suffix.isdigit():
+            candidates.append((int(suffix), kind == "checkpoint", path))
+    for step, validated, path in sorted(candidates, reverse=True):
+        required = (*ADAPTER_FILES, "optimizer-rng.pt", "state.json")
+        if validated:
+            required += ("validation-predictions.jsonl",)
+        try:
+            if all((path / name).stat().st_size > 0 for name in required) and read_json(path / "state.json")["step"] == step:
+                return path
+        except (OSError, ValueError, KeyError, TypeError):
+            continue
+    return None
 
 
 def load_adapter(config, work, device, adapter=None, *, trainable=False):
@@ -71,18 +88,20 @@ def load_adapter(config, work, device, adapter=None, *, trainable=False):
     return model
 
 
-def predict(config, model, tokenizer, rows):
+def predict(config, model, tokenizer, rows, *, progress=None):
     """Generate one English hypothesis per pinned ID with treatment diagnostics."""
     model.eval()
     model.generation_config.use_cache = True
+    predictions = []
     with torch.autocast(model.device.type, dtype=torch.float16, enabled=model.device.type == "cuda"):
-        return [
-            {
+        for count, (row, hypotheses, lengths) in enumerate(generate(config, model, tokenizer, iter(rows)), start=1):
+            predictions.append({
                 "id": row["id"], "prediction": hypotheses[0]["prediction"], **row["features"],
                 "source_truncated": lengths > config["decode"]["max_source_tokens"],
-            }
-            for row, hypotheses, lengths in generate(config, model, tokenizer, iter(rows))
-        ]
+            })
+            if progress and (count % VALIDATION_PROGRESS_EVERY == 0 or count == len(rows)):
+                progress(count, len(rows))
+    return predictions
 
 
 def _update(config, model, tokenizer, optimizer, scaler, rows):
@@ -123,12 +142,14 @@ def _update(config, model, tokenizer, optimizer, scaler, rows):
     raise RuntimeError("AMP skipped eight attempts on the same batch")
 
 
-def _save_checkpoint(directory, step, model, optimizer, scaler, state, predictions):
-    target = directory / f"checkpoint-{step:04d}"
+def _save_checkpoint(directory, model, optimizer, scaler, state, predictions=None):
+    kind = "recovery" if predictions is None else "checkpoint"
+    target = directory / f"{kind}-{state['step']:04d}"
     with TemporaryDirectory(dir=directory) as path:
         temporary = Path(path) / "checkpoint"
         model.save_pretrained(temporary, safe_serialization=True)
-        write_jsonl(temporary / "validation-predictions.jsonl", predictions)
+        if predictions is not None:
+            write_jsonl(temporary / "validation-predictions.jsonl", predictions)
         write_json(temporary / "state.json", state)
         torch.save({
             "optimizer": optimizer.state_dict(), "scaler": scaler.state_dict(),
@@ -137,6 +158,15 @@ def _save_checkpoint(directory, step, model, optimizer, scaler, state, predictio
         }, temporary / "optimizer-rng.pt")
         temporary.rename(target)
     return target
+
+
+def _report_checkpoint(checkpoint, note, state, validation=None):
+    progress = {"step": state["step"], "best_step": state["best_step"], "checkpoint": checkpoint.name}
+    if validation is not None:
+        progress["validation"] = validation
+    mlflow.log_dict(progress, "checkpoint-progress.json")
+    if destination := os.environ.get("SANSKRIT_MT_CHECKPOINT_BUNDLE"):
+        export_runs(Path(destination), [note.stem], include_active=True)
 
 
 def _verified_checkpoint(directory, manifest):
@@ -213,6 +243,7 @@ def train_experiment(config, work: Path, condition: str, *, resume, smoke, exten
         raise ValueError("effective_batch must be divisible by the positive micro_batch")
     if (condition in {"e4", "e5"}) != (lexicon is not None):
         raise ValueError("Pass a manually verified --lexicon for E4 and E5 only")
+    print(f"{condition} · подготавливаем корпус и метаданные", flush=True)
     corpus, _ = prepare_corpus(config, work)
     root = experiment_root(config, work, corpus)
     if not smoke and (root / "freeze.json").exists():
@@ -249,6 +280,8 @@ def train_experiment(config, work: Path, condition: str, *, resume, smoke, exten
     )
     if state["step"] > ends_at:
         raise ValueError("A later phase was started before finalizing this manifest")
+    if previous:
+        print(f"{condition} · возобновление со шага {state['step']}/{ends_at} · {previous.name}", flush=True)
     batch = 2 if smoke else recipe["effective_batch"]
     training_recipe = {**recipe, "effective_batch": batch, "micro_batch": 1 if smoke else recipe["micro_batch"]}
     scheduled, sampling = train_schedule(
@@ -262,7 +295,10 @@ def train_experiment(config, work: Path, condition: str, *, resume, smoke, exten
     terms = TermInputs(lexicon, corpus, condition == "e5") if lexicon else None
     with tracked_run(
         f"LoRA {condition.upper()} · {phase}", stage=f"lora-{condition}-{phase}",
-        config={**identity, "target_steps": ends_at, "resume_from": str(previous) if previous else None},
+        config={
+            **identity, "target_steps": ends_at, "resume_from": str(previous) if previous else None,
+            "recovery_every": RECOVERY_EVERY, "train_progress_every": TRAIN_PROGRESS_EVERY,
+        },
         rationale="Обучаем один LoRA-адаптер. Выбираем чекпойнт по corpus chrF2 на фиксированном validation.",
         log_system_metrics=device.type == "cuda",
     ) as note:
@@ -298,6 +334,35 @@ def train_experiment(config, work: Path, condition: str, *, resume, smoke, exten
         mlflow.log_dict(generation_kwargs(config, tokenizer), "generation.json")
         timings = state["step_seconds"]
         features = Counter(state["feature_counts"])
+
+        def validate():
+            step = state["step"]
+            print(f"{condition} · step {step}/{ends_at} · начинаем validation ({len(evaluation)} сегментов)", flush=True)
+
+            def progress(count, total):
+                print(f"{condition} · step {step}/{ends_at} · validation {count}/{total} сегментов", flush=True)
+
+            predictions = predict(config, model, tokenizer, evaluation, progress=progress)
+            result = translation_scores(validation, predictions, corpus, links, config["benchmark"])
+            main_score = result["corpus"]["chrf"]
+            if main_score > state["best_chrf"]:
+                state.update(best_step=step, best_chrf=main_score, best_validation=result)
+            checkpoint = _save_checkpoint(directory, model, optimizer, scaler, state, predictions)
+            mlflow.log_metrics({
+                "validation_chrf": main_score, "peak_cuda_bytes": state["peak_cuda_bytes"],
+                **{f"validation_chrf_{name}": score["chrf"] for name, score in result["slices"].items()},
+            }, step=step)
+            with note.open("a", encoding="utf-8") as file:
+                file.write(f"\nШаг {step}. Validation chrF2 {main_score:.4f}.\n")
+            print(f"{condition} · step {step}/{ends_at} · validation chrF2 {main_score:.4f}", flush=True)
+            _report_checkpoint(checkpoint, note, state, result)
+
+        if previous and previous.name.startswith("recovery-") and (
+            state["step"] % recipe["checkpoint_steps"] == 0 or state["step"] == ends_at
+        ):
+            validate()
+        if training:
+            print(f"{condition} · обучение · шаг {state['step']}/{ends_at}", flush=True)
         for step, rows in enumerate(batched(training, batch), state["step"] + 1):
             model.train()
             for group in optimizer.param_groups:
@@ -317,33 +382,30 @@ def train_experiment(config, work: Path, condition: str, *, resume, smoke, exten
                 "grad_norm": grad_norm, "examples_seen": step * batch, "optimizer_updates": step,
                 "source_tokens": state["source_tokens"], "target_tokens": state["target_tokens"], "amp_retries": state["amp_retries"],
             }, step=step)
-            if step % recipe["checkpoint_steps"] == 0 or step == ends_at:
-                predictions = predict(config, model, tokenizer, evaluation)
-                result = translation_scores(validation, predictions, corpus, links, config["benchmark"])
-                main_score = result["corpus"]["chrf"]
-                if main_score > state["best_chrf"]:
-                    state.update(best_step=step, best_chrf=main_score, best_validation=result)
+            if step % TRAIN_PROGRESS_EVERY == 0 or step in {1, ends_at}:
+                print(f"{condition} · step {step}/{ends_at} · loss {loss:.4f}", flush=True)
+            validation_due = step % recipe["checkpoint_steps"] == 0 or step == ends_at
+            if validation_due or step % RECOVERY_EVERY == 0:
                 state["feature_counts"] = dict(features)
                 if device.type == "cuda":
                     state["peak_cuda_bytes"] = max(state["peak_cuda_bytes"], torch.cuda.max_memory_allocated(device))
-                _save_checkpoint(directory, step, model, optimizer, scaler, state, predictions)
-                mlflow.log_metrics({
-                    "validation_chrf": main_score, "peak_cuda_bytes": state["peak_cuda_bytes"],
-                    **{f"validation_chrf_{name}": score["chrf"] for name, score in result["slices"].items()},
-                }, step=step)
-                mlflow.log_dict({"step": step, "best_step": state["best_step"], "validation": result}, "checkpoint-progress.json")
-                with note.open("a", encoding="utf-8") as file:
-                    file.write(f"\nШаг {step}. Validation chrF2 {main_score:.4f}.\n")
-                print(f"{condition} · step {step}/{ends_at} · validation chrF2 {main_score:.4f}", flush=True)
-                if destination := os.environ.get("SANSKRIT_MT_CHECKPOINT_BUNDLE"):
-                    export_runs(Path(destination), [note.stem], include_active=True)
+                checkpoint = _save_checkpoint(directory, model, optimizer, scaler, state)
+                print(f"{condition} · step {step}/{ends_at} · сохранён {checkpoint.name}", flush=True)
+                _report_checkpoint(checkpoint, note, state)
+                for obsolete in sorted(directory.glob("recovery-[0-9][0-9][0-9][0-9]"))[:-2]:
+                    shutil.rmtree(obsolete)
+            if validation_due:
+                validate()
         best = directory / f"checkpoint-{state['best_step']:04d}"
         if best != previous or training:
+            print(f"{condition} · повторная загрузка {best.name} и проверка validation", flush=True)
             del optimizer, model
             if device.type == "cuda":
                 torch.cuda.empty_cache()
             best_model = load_adapter(config, work, device, best)
-            reloaded = predict(config, best_model, tokenizer, evaluation)
+            reloaded = predict(config, best_model, tokenizer, evaluation, progress=lambda count, total: print(
+                f"{condition} · проверка {best.name} · validation {count}/{total} сегментов", flush=True,
+            ))
             saved_predictions = list(read_jsonl(best / "validation-predictions.jsonl"))
             if reloaded != saved_predictions:
                 raise RuntimeError(f"Reloaded adapter changed validation predictions: {best}")
