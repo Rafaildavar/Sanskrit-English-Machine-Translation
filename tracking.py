@@ -1,4 +1,5 @@
 import argparse
+import hashlib
 import os
 import platform
 import shlex
@@ -19,12 +20,16 @@ from mlflow.exceptions import MlflowException
 
 
 PROJECT_DIR = Path(__file__).resolve().parent
-HISTORY_DIR = PROJECT_DIR / "history"
+HISTORY_DIR = Path(os.environ.get("SANSKRIT_MT_HISTORY_DIR", PROJECT_DIR / "history")).expanduser().resolve()
 NOTES_DIR = HISTORY_DIR / "runs"
 TRACKING_DIR = HISTORY_DIR / "mlflow"
 ARTIFACT_DIR = TRACKING_DIR / "artifacts"
 TRACKING_URI = f"sqlite:///{(TRACKING_DIR / 'tracking.db').as_posix()}"
 EXPERIMENT_NAME = "sanskrit-english-mt"
+
+
+def note_location(note: Path) -> str:
+    return note.relative_to(PROJECT_DIR).as_posix() if note.is_relative_to(PROJECT_DIR) else str(note)
 
 
 def _experiment_id() -> str:
@@ -69,6 +74,11 @@ def _git_output(*args: str) -> str | None:
 def _environment() -> dict[str, Any]:
     commit = _git_output("rev-parse", "HEAD")
     status = _git_output("status", "--porcelain") if commit else None
+    source_files = [
+        PROJECT_DIR / "tracking.py", PROJECT_DIR / "pyproject.toml",
+        *(PROJECT_DIR / "sanskrit_mt").rglob("*.py"),
+        *(PROJECT_DIR / "configs").glob("*.toml"),
+    ]
     return {
         "command": shlex.join(sys.orig_argv),
         "cwd": str(Path.cwd()),
@@ -76,6 +86,10 @@ def _environment() -> dict[str, Any]:
         "platform": platform.platform(),
         "git_commit": commit,
         "git_dirty": bool(status) if status is not None else None,
+        "sources_sha256": {
+            path.relative_to(PROJECT_DIR).as_posix(): hashlib.sha256(path.read_bytes()).hexdigest()
+            for path in sorted(source_files) if path.is_file()
+        },
         "packages": {
             package.name: package.version
             for package in distributions()
@@ -116,7 +130,7 @@ def tracked_run(
             f"{rationale.strip()}\n",
             encoding="utf-8",
         )
-        mlflow.set_tag("history.note", note.relative_to(PROJECT_DIR).as_posix())
+        mlflow.set_tag("history.note", note_location(note))
         try:
             mlflow.log_dict(config, "config.json")
             mlflow.log_params(dict(_config_params(config)))
@@ -146,7 +160,7 @@ def _smoke() -> None:
                 "Запуск относится к инфраструктуре трекинга.\n"
             )
     print(f"Run ID {note.stem}")
-    print(note.relative_to(PROJECT_DIR))
+    print(note_location(note))
 
 
 def main() -> None:

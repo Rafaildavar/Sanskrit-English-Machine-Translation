@@ -1,0 +1,12 @@
+[train]
+name = "smoke"
+train_limit = 128
+validation_limit = 32
+optimizer_steps = 4
+micro_batch = 1
+grad_accumulation = 32
+world_size = 1
+warmup_steps = 1
+eval_steps = 2
+eval_batch = 1
+precision = "fp32"
