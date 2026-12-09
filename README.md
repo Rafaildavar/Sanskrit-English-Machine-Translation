@@ -44,3 +44,13 @@ uv run ruff check .
 ```
 
 Ruff проверяет Python и ноутбуки. Для docstring используется конвенция Google.
+
+### Серия LoRA в Kaggle
+
+Открой [Experiments-Kaggle.ipynb](notebooks/Experiments-Kaggle.ipynb). Собери ZIP исходников из нужной ревизии и прикрепи его через **Add Input** как приватный датасет.
+
+```bash
+git archive --format=zip -o sanskrit-experiments-source.zip HEAD
+```
+
+Включи **Internet**, выбери **GPU T4 x2** и укажи нужный `CONDITION`. Для фонового запуска используй **Save Version → Save & Run All**. После завершения скачай ZIP журнала в **Output → sanskrit-experiments → journals**. Сохрани `work/` для возобновления и повторной оценки. [Код обучения](sanskrit_mt/experiments/training.py) · [Конфигурация](configs/experiments.toml) · [Результаты](history/results.md#первый-lora-контроль-на-kaggle)
