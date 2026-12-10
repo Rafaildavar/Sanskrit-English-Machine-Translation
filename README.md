@@ -36,6 +36,10 @@ uv sync
 
 [Протокол эксперимента Рафаила](sanskrit_mt/terminology/README.md) содержит команды настройки и схему экспертной проверки.
 
+### Код обучения LoRA
+
+Ноутбуки запускают команду `python -m sanskrit_mt experiment-train`. В `sanskrit_mt/experiments/training.py` находятся цикл дообучения, валидация и сохранение чекпойнтов. В `data.py` реализованы отбор пар для E1 и E2 и обработка исходного текста для E3–E5. [Код обучения](sanskrit_mt/experiments/training.py) · [Подготовка данных](sanskrit_mt/experiments/data.py) · [Конфигурация](configs/experiments.toml)
+
 ### Серия LoRA в Colab
 
 Открой [Experiments.ipynb](notebooks/Experiments.ipynb) в Colab. По умолчанию ноутбук клонирует ветку `Experiments/R` из GitHub. Для приватного репозитория добавь в Colab Secrets токен `GITHUB_TOKEN` с правом чтения репозитория и включи доступ для ноутбука. Для запуска с ZIP в My Drive выбери `SOURCE_MODE = "zip"`. Первый запуск — `control` с `ACTION = "smoke"`. Затем переключись на `train` и запускай контроль и E1–E5 по одному. ZIP журнала и чекпойнты сохраняются на Google Drive. Методика, порядок фиксации результатов и сравнение с публикацией описаны в [плане обучения](history/decisions/0004-colab-experiments.md) и [плане оценки по произведениям](history/decisions/0005-paper-work-slices.md).
@@ -51,10 +55,14 @@ Ruff проверяет Python и ноутбуки. Для docstring испол�
 
 ### Серия LoRA в Kaggle
 
-Открой [Experiments-Kaggle.ipynb](notebooks/Experiments-Kaggle.ipynb). Собери ZIP исходников из нужной ревизии и прикрепи его через **Add Input** как приватный датасет.
+Открой ноутбук и прикрепи ZIP исходников через **Add Input** как приватный датасет. Версия `sanskrit-experiments-source.zip` с чекпойнтами каждые 16 шагов собрана из коммита `828f2f2`. [Ноутбук Kaggle](notebooks/Experiments-Kaggle.ipynb) · [Ревизия архива](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/828f2f2b95759782629bcad6d6b13b4aac5717df)
+
+Чтобы пересобрать этот архив, выполни команду из корня репозитория.
 
 ```bash
-git archive --format=zip -o sanskrit-experiments-source.zip HEAD
+git archive --format=zip -o sanskrit-experiments-source.zip 828f2f2b95759782629bcad6d6b13b4aac5717df
 ```
 
-Включи **Internet**, выбери **GPU T4 x2** и укажи нужный `CONDITION`. Для фонового запуска используй **Save Version → Save & Run All**. После завершения скачай ZIP журнала в **Output → sanskrit-experiments → journals**. Сохрани `work/` для возобновления и повторной оценки. [Код обучения](sanskrit_mt/experiments/training.py) · [Конфигурация](configs/experiments.toml)
+Для сборки архива из текущей ревизии подставь `HEAD`.
+
+Включи **Internet**, выбери **GPU T4 x2** и укажи нужный `CONDITION`. Для фонового запуска используй **Save Version → Save & Run All**. После завершения скачай ZIP журнала в **Output → sanskrit-experiments → journals**. Сохрани `work/` для возобновления и повторной оценки.
