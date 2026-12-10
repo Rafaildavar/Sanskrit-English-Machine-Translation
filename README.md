@@ -1,7 +1,11 @@
 # Sanskrit-English-Machine-Translation
 Our study focuses on preserving the intended meaning of Sanskrit texts, rather than producing fluent English alone. An incorrect interpretation of an ambiguous word, technical term, or expression can distort the source passage and make a machine-generated translation less useful for researchers and translators.
 
-The [experiment history](history/README.md) explains how to open the local MLflow journal and record methodological decisions and run notes.
+## Как устроены эксперименты
+
+Берём готовую модель NLLB-200 Distilled 600M и дообучаем её переводить с санскрита на английский на парах из Mitrasaṃgraha. LoRA позволяет обучить небольшой набор дополнительных параметров и сохранить исходные веса. `control` показывает, как модель переводит после обычного дообучения. В E1–E5 проверяем, помогают ли отбор пар, баланс жанров, разбиение слов и подсказки для многозначных терминов. [План пяти экспериментов](history/decisions/0004-colab-experiments.md)
+
+В результатах можно посмотреть, что уже измерили и какие выводы позволяют сделать прогоны. В истории описано, где найти графики, параметры и сохранённые переводы. [Результаты и графики](history/results.md#серия-lora-в-colab-и-kaggle) · [История запусков](history/README.md)
 
 ## Запуск
 
@@ -53,4 +57,4 @@ Ruff проверяет Python и ноутбуки. Для docstring испол�
 git archive --format=zip -o sanskrit-experiments-source.zip HEAD
 ```
 
-Включи **Internet**, выбери **GPU T4 x2** и укажи нужный `CONDITION`. Для фонового запуска используй **Save Version → Save & Run All**. После завершения скачай ZIP журнала в **Output → sanskrit-experiments → journals**. Сохрани `work/` для возобновления и повторной оценки. [Код обучения](sanskrit_mt/experiments/training.py) · [Конфигурация](configs/experiments.toml) · [Результаты](history/results.md#первый-lora-контроль-на-kaggle)
+Включи **Internet**, выбери **GPU T4 x2** и укажи нужный `CONDITION`. Для фонового запуска используй **Save Version → Save & Run All**. После завершения скачай ZIP журнала в **Output → sanskrit-experiments → journals**. Сохрани `work/` для возобновления и повторной оценки. [Код обучения](sanskrit_mt/experiments/training.py) · [Конфигурация](configs/experiments.toml)
