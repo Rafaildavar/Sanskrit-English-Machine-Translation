@@ -2,11 +2,15 @@
 
 import argparse
 from contextlib import closing
+from functools import cache
+import hashlib
 from pathlib import Path
 import re
 import sqlite3
+import subprocess
 
 from ..config import PROJECT, file_sha256, read_json, write_json
+from .__main__ import STUDIES
 from .common import SOURCES, VALIDATION_IDS
 
 PACKAGES = {
@@ -52,6 +56,7 @@ def run_data(root, run_id):
     if metrics != {**data["metrics"], "elapsed_seconds": data["elapsed_seconds"]}:
         raise ValueError(f"Metrics differ for {name}")
     summary = path / "study" / "summary.json"
+    module = f"sanskrit_mt/cpu/{STUDIES[name][0]}.py"
     manifest = {
         "run_id": run_id,
         "summary_sha256": file_sha256(summary),
@@ -59,13 +64,46 @@ def run_data(root, run_id):
         "note_sha256": file_sha256(note),
         "params": data["params"],
         "inputs": data["inputs"],
+        "implementation": {
+            "git_commit": env["git_commit"],
+            "git_dirty": env["git_dirty"],
+            "module": module,
+            "module_sha256": env["sources_sha256"][module],
+            "common_sha256": env["sources_sha256"]["sanskrit_mt/cpu/common.py"],
+        },
         "python": env["python"],
         "packages": {k: v for k, v in sorted(env["packages"].items()) if k.lower() in PACKAGES},
     }
     return name, manifest, summary
 
 
-def verify(root, snapshot, local=False):
+@cache
+def shared_versions():
+    """Some runs used a change to the shared reader before that change was committed."""
+    module = "sanskrit_mt/cpu/common.py"
+    revs = subprocess.check_output(["git", "rev-list", "HEAD", "--", module], cwd=PROJECT, text=True)
+    return {
+        hashlib.sha256(
+            subprocess.check_output(["git", "cat-file", "blob", f"{rev}:{module}"], cwd=PROJECT)
+        ).hexdigest()
+        for rev in revs.splitlines()
+    }
+
+
+def check_revision(name, code):
+    """Verify the actual study module at the recorded HEAD, even for a dirty checkout."""
+    sha = code["git_commit"]
+    module = f"sanskrit_mt/cpu/{STUDIES[name][0]}.py"
+    if not sha or not re.fullmatch("[0-9a-f]{40}", sha) or code["module"] != module:
+        raise ValueError(f"Missing Git provenance for {name}")
+    raw = subprocess.check_output(["git", "show", f"{sha}:{module}"], cwd=PROJECT)
+    if hashlib.sha256(raw).hexdigest() != code["module_sha256"]:
+        raise ValueError(f"Recorded module differs from {sha} for {name}")
+    if code["common_sha256"] not in shared_versions():
+        raise ValueError(f"Shared reader version missing from Git history for {name}")
+
+
+def verify(root, snapshot, local=False, git=False):
     """Verify aggregate hashes and IDs. Git-only verification needs no data cache."""
     folder = root / "cpu"
     for name, item in snapshot.items():
@@ -81,6 +119,8 @@ def verify(root, snapshot, local=False):
             raise ValueError(f"Wrong device or version of inputs for {name}")
         if item["inputs"].get("validation_ids", VALIDATION_IDS) != VALIDATION_IDS:
             raise ValueError(f"Unexpected validation set for {name}")
+        if git:
+            check_revision(name, item["implementation"])
         if local:
             key, manifest, _ = run_data(root, run_id)
             if key != name or item != manifest:
@@ -93,6 +133,7 @@ def main():
     parser.add_argument("--history", type=Path, default=PROJECT / "history")
     parser.add_argument("--add", nargs="+", help="Copy summaries by explicit local MLflow run ID")
     parser.add_argument("--local", action="store_true", help="Compare the snapshot to local MLflow as well")
+    parser.add_argument("--git", action="store_true", help="Check the study modules at the recorded commits")
     args = parser.parse_args()
     root = args.history
     path = root / "cpu" / "manifest.json"
@@ -112,7 +153,7 @@ def main():
                 dest.write_bytes(summary.read_bytes())
             snapshot[name] = manifest
         write_json(path, dict(sorted(snapshot.items())))
-    verify(root, snapshot, args.local)
+    verify(root, snapshot, args.local, args.git)
 
 
 if __name__ == "__main__":

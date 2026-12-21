@@ -34,6 +34,13 @@
       "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8"
     },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/routing.py",
+      "module_sha256": "69fcef4ad1d321f9fd5ae71542d4bf8e504eabeeb237e53693af926e0883bdcf",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
     "python": "3.12.9",
     "packages": {
       "matplotlib": "3.11.2",
@@ -116,6 +123,13 @@
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e",
       "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
       "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/ensemble.py",
+      "module_sha256": "d5368d153a2feeb6a3973a7424d1fcdaeb1f79b49e7d275650dec83c23cceb7e",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
     },
     "python": "3.12.9",
     "packages": {
@@ -208,6 +222,13 @@
       "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e"
     },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/cascade.py",
+      "module_sha256": "e3947d7fa58d090c6b56c384b89e8e38a6c223db16c226c4b6f2f5889d013332",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
     "python": "3.12.9",
     "packages": {
       "matplotlib": "3.11.2",
@@ -259,6 +280,13 @@
       "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203"
     },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/references.py",
+      "module_sha256": "f30631ccfc0d94a76b261ecd2903298386146f78b5a95b58e43d6a30183f6d48",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
     "python": "3.12.9",
     "packages": {
       "matplotlib": "3.11.2",
@@ -308,6 +336,13 @@
       "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
       "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
     },
+    "implementation": {
+      "git_commit": "da55fb4fd8ad2b174bafab3bfc325987f8b53244",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/duplicate_refs.py",
+      "module_sha256": "a3291d9740e48c4e7618cf0efc580b3b5d8caa44376c1d47fc2fcbb45c577759",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
     "python": "3.12.9",
     "packages": {
       "matplotlib": "3.11.2",
@@ -356,6 +391,13 @@
       "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
       "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
       "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review.py",
+      "module_sha256": "3698bd96b90e419f49db2e2b4ef8a5f7f5efd2fbb7cc27a97b734132d1907b04",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
     },
     "python": "3.12.9",
     "packages": {
@@ -415,6 +457,13 @@
       "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203"
     },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/entities.py",
+      "module_sha256": "89ac4e3cd7ce5d43af8f1da2a9c4847a5eddf525eed36296080ef25c12d8388c",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
     "python": "3.12.9",
     "packages": {
       "matplotlib": "3.11.2",
@@ -473,6 +522,13 @@
       "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
       "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
     },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/genres.py",
+      "module_sha256": "164190de76ffdadb3741cd9d8f648e5d4961f9adefed0cc8250ae901413dad59",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
     "python": "3.12.9",
     "packages": {
       "matplotlib": "3.11.2",
@@ -516,6 +572,13 @@
       "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
       "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
       "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
+    },
+    "implementation": {
+      "git_commit": "4062d8b7ea51b6b4b27ff3384d0ded16986d239f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/layout.py",
+      "module_sha256": "23020f4aca97fc4d0353974383baa684620a78085bc865f35a912db89c41e0aa",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
     },
     "python": "3.12.9",
     "packages": {
@@ -569,6 +632,13 @@
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
       "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
       "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e"
+    },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/audit.py",
+      "module_sha256": "b836c89df4a22aa6e5a171691c5814173116d83e7c8b2536a3a1b773d67fc2a2",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
     },
     "python": "3.12.9",
     "packages": {
