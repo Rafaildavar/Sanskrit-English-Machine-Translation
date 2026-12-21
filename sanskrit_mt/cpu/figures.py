@@ -504,9 +504,65 @@ def orders():
     return fig
 
 
+def boundaries():
+    d = data("c1b")
+    fig = page(
+        "C1b · Как меняется chrF2 от одних пробелов",
+        "143 стиха   ·   250 переносимых границ   ·   Фиксированное написание   ·   Парные 95%-е интервалы по стихам и главам",
+        5.5,
+    )
+    ax = fig.add_axes([0.32, 0.155, 0.593, 0.532])
+    grid(ax, "x")
+    ax.axvline(0, color=SECONDARY, lw=1)
+    y = np.arange(4)[::-1]
+    keys = (
+        "insert_minus_joined",
+        "insert_minus_insert_random",
+        "remove_minus_split",
+        "remove_minus_remove_random",
+    )
+    for dy, unit, color, name, mark in (
+        (0.13, "verse", BLUE, "По стихам", "o"),
+        (-0.13, "chapter", RUST, "По главам", "D"),
+    ):
+        rows = [d["comparisons"][k][unit] for k in keys]
+        v = np.array([r["delta"] for r in rows])
+        low, high = np.array([r["ci95"] for r in rows]).T
+        ax.hlines(y + dy, low, high, color=color, lw=2)
+        ax.scatter(v, y + dy, s=37, marker=mark, color=color, label=name, zorder=3)
+    ax.set(
+        yticks=y,
+        yticklabels=[
+            "Вставка против исходника",
+            "Против случайной вставки",
+            "Удаление против исходника",
+            "Против случайного удаления",
+        ],
+        ylim=(-0.6, 3.6),
+    )
+    ax.set_xlabel("Изменение corpus chrF2 в пунктах")
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0, pad=8)
+    ax.legend(loc="lower left", bbox_to_anchor=(0, 1.02), ncol=2)
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
-    for fn in (routing, budget, references, review, books, noise, voice, script, matching, roles, orders)
+    for fn in (
+        routing,
+        budget,
+        references,
+        review,
+        books,
+        noise,
+        voice,
+        script,
+        matching,
+        roles,
+        orders,
+        boundaries,
+    )
 }
 
 

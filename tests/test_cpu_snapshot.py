@@ -34,6 +34,21 @@ class PublicResultsTests(unittest.TestCase):
         self.assertEqual(sum(p["n"] for p in precision.values()), 24)
         self.assertTrue(all(p["finite_logits"] for p in precision.values()))
 
+    def test_paired_boundary_changes(self):
+        d = study("c1b")
+        self.assertEqual(d["total"], study("c1")["gita"]["n"])
+        self.assertEqual(d["total"], d["n"] + sum(d["excluded"].values()))
+        self.assertEqual(d["n"], sum(d["by_chapter"].values()))
+        self.assertEqual(d["unique_inputs"], d["n"] * len(d["systems"]))
+        for key, result in d["comparisons"].items():
+            a, b = key.split("_minus_")
+            delta = d["systems"][a]["chrf"] - d["systems"][b]["chrf"]
+            for unit in ("verse", "chapter"):
+                self.assertAlmostEqual(result[unit]["delta"], delta)
+                self.assertEqual(result[unit]["n"], d["n"])
+            self.assertEqual(set(result["by_chapter"]), set(d["by_chapter"]))
+            self.assertEqual(result["chapter"]["works"], len(d["by_chapter"]))
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
