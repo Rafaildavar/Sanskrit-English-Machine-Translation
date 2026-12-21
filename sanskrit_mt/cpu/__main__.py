@@ -17,6 +17,7 @@ STUDIES = {
     "c1": ("scripts", "Письменность и разбиение слов"),
     "c1b": ("boundaries", "Только пробелы в двух санскритских чтениях"),
     "c1c": ("unknown", "Пустые переводы на латинице"),
+    "c1d": ("interaction", "Влияние декодирования на разрыв между письменностями"),
     "c2": ("matching", "Токенизация и сопоставление предложений"),
     "c3": ("routing", "Трудные строки и повторяющиеся переводы"),
     "c3b": ("ensemble", "Чувствительность к числу переводов"),
@@ -114,6 +115,8 @@ def main():
         plan = "0011-cpu-voice"
     elif args.study == "c3e":
         plan = "0012-cpu-order"
+    elif args.study == "c1d":
+        plan = "0013-cpu-interaction"
     else:
         plan = "0006-cpu"
     with tracked_run(
