@@ -59,6 +59,85 @@
       "transformers": "5.17.0"
     }
   },
+  "c2": {
+    "run_id": "e5bdb11e754c40299231fbe0182388cf",
+    "summary_sha256": "5a13ebe6d7f6ef5c77e56ee63a16b24e5121e0cf84dff1b50bf90e247502102d",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ba44f108e27d37f677544040649fc5dd3b19ece5cbbc908a47f6f62aa825303a",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "encoders": {
+        "nllb": {
+          "weights": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+          "pool": "masked mean",
+          "dtype": "float16",
+          "prefix": "language",
+          "batch": 16,
+          "limit": 512
+        },
+        "e5": {
+          "weights": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+          "pool": "masked mean",
+          "dtype": "float32",
+          "prefix": "query: ",
+          "batch": 16,
+          "limit": 512
+        }
+      },
+      "centering": [
+        "none",
+        "pool",
+        "other_works_deva"
+      ],
+      "missing_pair_alarm_budget": 39,
+      "draws": 2000,
+      "median_train_length_ratio": 0.5508982035928144,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "e5/config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "e5/model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "e5/sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "e5/special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+      "e5/tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "e5/tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    },
+    "implementation": {
+      "git_commit": "fb46b9007ac253e269990a299cfa605ad63f61c7",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/matching.py",
+      "module_sha256": "4a9d49108ff890aef65e2a15ebbff5d5a3a7bd0e02dd69cd986ce8be2b70080d",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c3": {
     "run_id": "d7c6fe36c29a413ab7c2595e9416f11a",
     "summary_sha256": "ed62be10c3744abad35af95265998e081ed51d319e48d6676956029af4fc6229",

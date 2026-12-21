@@ -60,6 +60,24 @@ class PublicResultsTests(unittest.TestCase):
                 self.assertEqual(policy["changed_selections"], 0)
                 self.assertAlmostEqual(policy["chrf"], c["static"][str(policy["max_calls"])])
 
+    def test_alignment_and_top_choice_counts(self):
+        data = study("c2")
+        n = study("c3b")["n"]
+        for result in data["matches"].values():
+            basic = result["global"]
+            self.assertEqual(basic["n"], n)
+            self.assertEqual(result["single_gold"]["n"] + data["multi_gold"], n)
+            self.assertEqual(sum(r["top1"] for r in result["books"].values()), basic["top1"])
+            self.assertLessEqual(basic["top1"], result["local"]["top1"])
+            self.assertAlmostEqual(basic["top1"] / n, basic["recall1"])
+        for key, observed in data["paired_recall"].items():
+            a, b = key.split("_minus_")
+            delta = data["matches"][a]["global"]["top1"] - data["matches"][b]["global"]["top1"]
+            self.assertEqual(observed["gained"] - observed["lost"], delta)
+            self.assertAlmostEqual(observed["delta"], delta / n)
+        for entry in data["tokens"].values():
+            self.assertEqual(sum(r["tokens"] for r in entry["books"].values()), entry["all"]["tokens"])
+
     def test_reference_denominators(self):
         a, b = study("c4"), study("c4b")
         self.assertEqual(a["chrf"]["all"], b["original"])

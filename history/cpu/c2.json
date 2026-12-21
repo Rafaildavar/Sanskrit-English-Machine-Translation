@@ -1,0 +1,5936 @@
+{
+  "tokens": {
+    "e5_deva": {
+      "all": {
+        "n": 5587,
+        "tokens": 223252,
+        "words": 74211,
+        "pieces_per_word": 3.008341081510827,
+        "mean_length": 39.959190979058526,
+        "p95": 85.69999999999982,
+        "unknown": 1,
+        "over_254": 1
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "tokens": 7751,
+          "words": 3697,
+          "pieces_per_word": 2.096564782255883,
+          "mean_length": 35.39269406392694,
+          "p95": 50.099999999999994,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "tokens": 12968,
+          "words": 3473,
+          "pieces_per_word": 3.7339475957385546,
+          "mean_length": 37.69767441860465,
+          "p95": 50.0,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "tokens": 27805,
+          "words": 8033,
+          "pieces_per_word": 3.4613469438565914,
+          "mean_length": 55.61,
+          "p95": 121.19999999999982,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "tokens": 18362,
+          "words": 7890,
+          "pieces_per_word": 2.3272496831432194,
+          "mean_length": 36.724,
+          "p95": 56.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP12skp": {
+          "n": 500,
+          "tokens": 22686,
+          "words": 6438,
+          "pieces_per_word": 3.5237651444547997,
+          "mean_length": 45.372,
+          "p95": 100.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "tokens": 18186,
+          "words": 6176,
+          "pieces_per_word": 2.9446243523316062,
+          "mean_length": 36.44488977955912,
+          "p95": 46.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "tokens": 17145,
+          "words": 4479,
+          "pieces_per_word": 3.827863362357669,
+          "mean_length": 32.65714285714286,
+          "p95": 40.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "tokens": 15769,
+          "words": 6856,
+          "pieces_per_word": 2.300029171528588,
+          "mean_length": 31.538,
+          "p95": 51.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV03sb": {
+          "n": 500,
+          "tokens": 28039,
+          "words": 7640,
+          "pieces_per_word": 3.6700261780104713,
+          "mean_length": 56.078,
+          "p95": 136.04999999999995,
+          "unknown": 0,
+          "over_254": 1
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "tokens": 14890,
+          "words": 4160,
+          "pieces_per_word": 3.579326923076923,
+          "mean_length": 29.78,
+          "p95": 72.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "T04tat": {
+          "n": 500,
+          "tokens": 20266,
+          "words": 9729,
+          "pieces_per_word": 2.0830506732449376,
+          "mean_length": 40.532,
+          "p95": 75.14999999999986,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "itihasa": {
+          "n": 500,
+          "tokens": 19385,
+          "words": 5640,
+          "pieces_per_word": 3.4370567375886525,
+          "mean_length": 38.77,
+          "p95": 67.0,
+          "unknown": 0,
+          "over_254": 0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "tokens": 223125,
+        "words": 74186,
+        "pieces_per_word": 3.007642951500283,
+        "mean_length": 39.95791547277937,
+        "p95": 85.84999999999945,
+        "unknown": 1,
+        "over_254": 1
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "tokens": 60097,
+            "words": 20646,
+            "pieces_per_word": 2.9108301850237335,
+            "mean_length": 39.40786885245902,
+            "p95": 75.79999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Epic": {
+            "n": 499,
+            "tokens": 18186,
+            "words": 6176,
+            "pieces_per_word": 2.9446243523316062,
+            "mean_length": 36.44488977955912,
+            "p95": 46.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Medieval": {
+            "n": 500,
+            "tokens": 27805,
+            "words": 8033,
+            "pieces_per_word": 3.4613469438565914,
+            "mean_length": 55.61,
+            "p95": 121.19999999999982,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Vedic": {
+            "n": 1000,
+            "tokens": 43808,
+            "words": 14496,
+            "pieces_per_word": 3.022075055187638,
+            "mean_length": 43.808,
+            "p95": 117.0,
+            "unknown": 0,
+            "over_254": 1
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 73356,
+            "words": 24860,
+            "pieces_per_word": 2.95076427996782,
+            "mean_length": 35.55792535142996,
+            "p95": 62.0,
+            "unknown": 1,
+            "over_254": 0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "tokens": 27805,
+            "words": 8033,
+            "pieces_per_word": 3.4613469438565914,
+            "mean_length": 55.61,
+            "p95": 121.19999999999982,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "purana": {
+            "n": 500,
+            "tokens": 22686,
+            "words": 6438,
+            "pieces_per_word": 3.5237651444547997,
+            "mean_length": 45.372,
+            "p95": 100.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "rel_script": {
+            "n": 1024,
+            "tokens": 35331,
+            "words": 10655,
+            "pieces_per_word": 3.3159080244016894,
+            "mean_length": 34.5029296875,
+            "p95": 42.84999999999991,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "treatises": {
+            "n": 500,
+            "tokens": 20266,
+            "words": 9729,
+            "pieces_per_word": 2.0830506732449376,
+            "mean_length": 40.532,
+            "p95": 75.14999999999986,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 73356,
+            "words": 24860,
+            "pieces_per_word": 2.95076427996782,
+            "mean_length": 35.55792535142996,
+            "p95": 62.0,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "vedic": {
+            "n": 1000,
+            "tokens": 43808,
+            "words": 14496,
+            "pieces_per_word": 3.022075055187638,
+            "mean_length": 43.808,
+            "p95": 117.0,
+            "unknown": 0,
+            "over_254": 1
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "tokens": 18186,
+            "words": 6176,
+            "pieces_per_word": 2.9446243523316062,
+            "mean_length": 36.44488977955912,
+            "p95": 46.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "tokens": 27805,
+            "words": 8033,
+            "pieces_per_word": 3.4613469438565914,
+            "mean_length": 55.61,
+            "p95": 121.19999999999982,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Eggeling": {
+            "n": 500,
+            "tokens": 28039,
+            "words": 7640,
+            "pieces_per_word": 3.6700261780104713,
+            "mean_length": 56.078,
+            "p95": 136.04999999999995,
+            "unknown": 0,
+            "over_254": 1
+          },
+          "Jha": {
+            "n": 500,
+            "tokens": 20266,
+            "words": 9729,
+            "pieces_per_word": 2.0830506732449376,
+            "mean_length": 40.532,
+            "p95": 75.14999999999986,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Mitra": {
+            "n": 525,
+            "tokens": 17145,
+            "words": 4479,
+            "pieces_per_word": 3.827863362357669,
+            "mean_length": 32.65714285714286,
+            "p95": 40.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "tokens": 15769,
+            "words": 6856,
+            "pieces_per_word": 2.300029171528588,
+            "mean_length": 31.538,
+            "p95": 51.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Tagare": {
+            "n": 500,
+            "tokens": 22686,
+            "words": 6438,
+            "pieces_per_word": 3.5237651444547997,
+            "mean_length": 45.372,
+            "p95": 100.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 73356,
+            "words": 24860,
+            "pieces_per_word": 2.95076427996782,
+            "mean_length": 35.55792535142996,
+            "p95": 62.0,
+            "unknown": 1,
+            "over_254": 0
+          }
+        }
+      }
+    },
+    "e5_iast": {
+      "all": {
+        "n": 5587,
+        "tokens": 274375,
+        "words": 74214,
+        "pieces_per_word": 3.697078718301129,
+        "mean_length": 49.10954000357974,
+        "p95": 104.69999999999982,
+        "unknown": 27,
+        "over_254": 2
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "tokens": 9666,
+          "words": 3697,
+          "pieces_per_word": 2.6145523397349204,
+          "mean_length": 44.136986301369866,
+          "p95": 65.1,
+          "unknown": 2,
+          "over_254": 0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "tokens": 16562,
+          "words": 3473,
+          "pieces_per_word": 4.768787791534696,
+          "mean_length": 48.145348837209305,
+          "p95": 60.0,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "tokens": 32371,
+          "words": 8033,
+          "pieces_per_word": 4.029752271878501,
+          "mean_length": 64.742,
+          "p95": 140.34999999999968,
+          "unknown": 2,
+          "over_254": 0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "tokens": 22725,
+          "words": 7890,
+          "pieces_per_word": 2.8802281368821294,
+          "mean_length": 45.45,
+          "p95": 64.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP12skp": {
+          "n": 500,
+          "tokens": 30888,
+          "words": 6438,
+          "pieces_per_word": 4.7977632805219015,
+          "mean_length": 61.776,
+          "p95": 137.04999999999995,
+          "unknown": 3,
+          "over_254": 0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "tokens": 21531,
+          "words": 6176,
+          "pieces_per_word": 3.4862370466321244,
+          "mean_length": 43.14829659318637,
+          "p95": 52.0,
+          "unknown": 16,
+          "over_254": 0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "tokens": 20687,
+          "words": 4479,
+          "pieces_per_word": 4.618664880553695,
+          "mean_length": 39.40380952380952,
+          "p95": 48.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "tokens": 17849,
+          "words": 6856,
+          "pieces_per_word": 2.6034130688448074,
+          "mean_length": 35.698,
+          "p95": 58.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV03sb": {
+          "n": 500,
+          "tokens": 31122,
+          "words": 7640,
+          "pieces_per_word": 4.073560209424084,
+          "mean_length": 62.244,
+          "p95": 148.04999999999995,
+          "unknown": 3,
+          "over_254": 1
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "tokens": 18179,
+          "words": 4163,
+          "pieces_per_word": 4.3668027864520775,
+          "mean_length": 36.358,
+          "p95": 86.14999999999986,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "T04tat": {
+          "n": 500,
+          "tokens": 28510,
+          "words": 9729,
+          "pieces_per_word": 2.930414225511358,
+          "mean_length": 57.02,
+          "p95": 100.19999999999982,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "itihasa": {
+          "n": 500,
+          "tokens": 24285,
+          "words": 5640,
+          "pieces_per_word": 4.305851063829787,
+          "mean_length": 48.57,
+          "p95": 83.04999999999995,
+          "unknown": 0,
+          "over_254": 1
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "tokens": 274248,
+        "words": 74189,
+        "pieces_per_word": 3.696612705387591,
+        "mean_length": 49.11318051575931,
+        "p95": 104.84999999999945,
+        "unknown": 27,
+        "over_254": 2
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "tokens": 80085,
+            "words": 20646,
+            "pieces_per_word": 3.8789596047660564,
+            "mean_length": 52.514754098360655,
+            "p95": 103.0,
+            "unknown": 3,
+            "over_254": 0
+          },
+          "Epic": {
+            "n": 499,
+            "tokens": 21531,
+            "words": 6176,
+            "pieces_per_word": 3.4862370466321244,
+            "mean_length": 43.14829659318637,
+            "p95": 52.0,
+            "unknown": 16,
+            "over_254": 0
+          },
+          "Medieval": {
+            "n": 500,
+            "tokens": 32371,
+            "words": 8033,
+            "pieces_per_word": 4.029752271878501,
+            "mean_length": 64.742,
+            "p95": 140.34999999999968,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "Vedic": {
+            "n": 1000,
+            "tokens": 48971,
+            "words": 14496,
+            "pieces_per_word": 3.3782422737306845,
+            "mean_length": 48.971,
+            "p95": 126.04999999999995,
+            "unknown": 3,
+            "over_254": 1
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 91417,
+            "words": 24863,
+            "pieces_per_word": 3.676829023046294,
+            "mean_length": 44.31265147842947,
+            "p95": 78.89999999999986,
+            "unknown": 3,
+            "over_254": 1
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "tokens": 32371,
+            "words": 8033,
+            "pieces_per_word": 4.029752271878501,
+            "mean_length": 64.742,
+            "p95": 140.34999999999968,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "purana": {
+            "n": 500,
+            "tokens": 30888,
+            "words": 6438,
+            "pieces_per_word": 4.7977632805219015,
+            "mean_length": 61.776,
+            "p95": 137.04999999999995,
+            "unknown": 3,
+            "over_254": 0
+          },
+          "rel_script": {
+            "n": 1024,
+            "tokens": 42218,
+            "words": 10655,
+            "pieces_per_word": 3.962271234162365,
+            "mean_length": 41.228515625,
+            "p95": 50.0,
+            "unknown": 16,
+            "over_254": 0
+          },
+          "treatises": {
+            "n": 500,
+            "tokens": 28510,
+            "words": 9729,
+            "pieces_per_word": 2.930414225511358,
+            "mean_length": 57.02,
+            "p95": 100.19999999999982,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 91417,
+            "words": 24863,
+            "pieces_per_word": 3.676829023046294,
+            "mean_length": 44.31265147842947,
+            "p95": 78.89999999999986,
+            "unknown": 3,
+            "over_254": 1
+          },
+          "vedic": {
+            "n": 1000,
+            "tokens": 48971,
+            "words": 14496,
+            "pieces_per_word": 3.3782422737306845,
+            "mean_length": 48.971,
+            "p95": 126.04999999999995,
+            "unknown": 3,
+            "over_254": 1
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "tokens": 21531,
+            "words": 6176,
+            "pieces_per_word": 3.4862370466321244,
+            "mean_length": 43.14829659318637,
+            "p95": 52.0,
+            "unknown": 16,
+            "over_254": 0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "tokens": 32371,
+            "words": 8033,
+            "pieces_per_word": 4.029752271878501,
+            "mean_length": 64.742,
+            "p95": 140.34999999999968,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "Eggeling": {
+            "n": 500,
+            "tokens": 31122,
+            "words": 7640,
+            "pieces_per_word": 4.073560209424084,
+            "mean_length": 62.244,
+            "p95": 148.04999999999995,
+            "unknown": 3,
+            "over_254": 1
+          },
+          "Jha": {
+            "n": 500,
+            "tokens": 28510,
+            "words": 9729,
+            "pieces_per_word": 2.930414225511358,
+            "mean_length": 57.02,
+            "p95": 100.19999999999982,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Mitra": {
+            "n": 525,
+            "tokens": 20687,
+            "words": 4479,
+            "pieces_per_word": 4.618664880553695,
+            "mean_length": 39.40380952380952,
+            "p95": 48.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "tokens": 17849,
+            "words": 6856,
+            "pieces_per_word": 2.6034130688448074,
+            "mean_length": 35.698,
+            "p95": 58.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Tagare": {
+            "n": 500,
+            "tokens": 30888,
+            "words": 6438,
+            "pieces_per_word": 4.7977632805219015,
+            "mean_length": 61.776,
+            "p95": 137.04999999999995,
+            "unknown": 3,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 91417,
+            "words": 24863,
+            "pieces_per_word": 3.676829023046294,
+            "mean_length": 44.31265147842947,
+            "p95": 78.89999999999986,
+            "unknown": 3,
+            "over_254": 1
+          }
+        }
+      }
+    },
+    "e5_ascii": {
+      "all": {
+        "n": 5587,
+        "tokens": 217474,
+        "words": 74214,
+        "pieces_per_word": 2.930363543266769,
+        "mean_length": 38.92500447467335,
+        "p95": 84.0,
+        "unknown": 1,
+        "over_254": 0
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "tokens": 7690,
+          "words": 3697,
+          "pieces_per_word": 2.080064917500676,
+          "mean_length": 35.114155251141554,
+          "p95": 48.19999999999999,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "tokens": 13256,
+          "words": 3473,
+          "pieces_per_word": 3.8168730204434205,
+          "mean_length": 38.53488372093023,
+          "p95": 48.0,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "tokens": 25312,
+          "words": 8033,
+          "pieces_per_word": 3.1510021162703845,
+          "mean_length": 50.624,
+          "p95": 113.09999999999991,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "tokens": 17578,
+          "words": 7890,
+          "pieces_per_word": 2.2278833967046894,
+          "mean_length": 35.156,
+          "p95": 51.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP12skp": {
+          "n": 500,
+          "tokens": 24970,
+          "words": 6438,
+          "pieces_per_word": 3.878533706119913,
+          "mean_length": 49.94,
+          "p95": 110.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "tokens": 16859,
+          "words": 6176,
+          "pieces_per_word": 2.7297603626943006,
+          "mean_length": 33.78557114228457,
+          "p95": 39.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "tokens": 16146,
+          "words": 4479,
+          "pieces_per_word": 3.6048225050234426,
+          "mean_length": 30.754285714285714,
+          "p95": 38.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "tokens": 13852,
+          "words": 6856,
+          "pieces_per_word": 2.0204200700116686,
+          "mean_length": 27.704,
+          "p95": 45.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV03sb": {
+          "n": 500,
+          "tokens": 24869,
+          "words": 7640,
+          "pieces_per_word": 3.255104712041885,
+          "mean_length": 49.738,
+          "p95": 119.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "tokens": 14514,
+          "words": 4163,
+          "pieces_per_word": 3.486428056689887,
+          "mean_length": 29.028,
+          "p95": 68.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "T04tat": {
+          "n": 500,
+          "tokens": 23488,
+          "words": 9729,
+          "pieces_per_word": 2.414225511357796,
+          "mean_length": 46.976,
+          "p95": 84.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "itihasa": {
+          "n": 500,
+          "tokens": 18940,
+          "words": 5640,
+          "pieces_per_word": 3.358156028368794,
+          "mean_length": 37.88,
+          "p95": 64.0,
+          "unknown": 0,
+          "over_254": 0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "tokens": 217374,
+        "words": 74189,
+        "pieces_per_word": 2.930003100190055,
+        "mean_length": 38.92800859598854,
+        "p95": 84.0,
+        "unknown": 1,
+        "over_254": 0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "tokens": 64604,
+            "words": 20646,
+            "pieces_per_word": 3.129129129129129,
+            "mean_length": 42.36327868852459,
+            "p95": 82.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Epic": {
+            "n": 499,
+            "tokens": 16859,
+            "words": 6176,
+            "pieces_per_word": 2.7297603626943006,
+            "mean_length": 33.78557114228457,
+            "p95": 39.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Medieval": {
+            "n": 500,
+            "tokens": 25312,
+            "words": 8033,
+            "pieces_per_word": 3.1510021162703845,
+            "mean_length": 50.624,
+            "p95": 113.09999999999991,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Vedic": {
+            "n": 1000,
+            "tokens": 38721,
+            "words": 14496,
+            "pieces_per_word": 2.6711506622516556,
+            "mean_length": 38.721,
+            "p95": 101.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 71978,
+            "words": 24863,
+            "pieces_per_word": 2.8949845151429834,
+            "mean_length": 34.8899660688318,
+            "p95": 60.899999999999864,
+            "unknown": 1,
+            "over_254": 0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "tokens": 25312,
+            "words": 8033,
+            "pieces_per_word": 3.1510021162703845,
+            "mean_length": 50.624,
+            "p95": 113.09999999999991,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "purana": {
+            "n": 500,
+            "tokens": 24970,
+            "words": 6438,
+            "pieces_per_word": 3.878533706119913,
+            "mean_length": 49.94,
+            "p95": 110.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "rel_script": {
+            "n": 1024,
+            "tokens": 33005,
+            "words": 10655,
+            "pieces_per_word": 3.097606757390896,
+            "mean_length": 32.2314453125,
+            "p95": 38.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "treatises": {
+            "n": 500,
+            "tokens": 23488,
+            "words": 9729,
+            "pieces_per_word": 2.414225511357796,
+            "mean_length": 46.976,
+            "p95": 84.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 71978,
+            "words": 24863,
+            "pieces_per_word": 2.8949845151429834,
+            "mean_length": 34.8899660688318,
+            "p95": 60.899999999999864,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "vedic": {
+            "n": 1000,
+            "tokens": 38721,
+            "words": 14496,
+            "pieces_per_word": 2.6711506622516556,
+            "mean_length": 38.721,
+            "p95": 101.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "tokens": 16859,
+            "words": 6176,
+            "pieces_per_word": 2.7297603626943006,
+            "mean_length": 33.78557114228457,
+            "p95": 39.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "tokens": 25312,
+            "words": 8033,
+            "pieces_per_word": 3.1510021162703845,
+            "mean_length": 50.624,
+            "p95": 113.09999999999991,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Eggeling": {
+            "n": 500,
+            "tokens": 24869,
+            "words": 7640,
+            "pieces_per_word": 3.255104712041885,
+            "mean_length": 49.738,
+            "p95": 119.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Jha": {
+            "n": 500,
+            "tokens": 23488,
+            "words": 9729,
+            "pieces_per_word": 2.414225511357796,
+            "mean_length": 46.976,
+            "p95": 84.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Mitra": {
+            "n": 525,
+            "tokens": 16146,
+            "words": 4479,
+            "pieces_per_word": 3.6048225050234426,
+            "mean_length": 30.754285714285714,
+            "p95": 38.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "tokens": 13852,
+            "words": 6856,
+            "pieces_per_word": 2.0204200700116686,
+            "mean_length": 27.704,
+            "p95": 45.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Tagare": {
+            "n": 500,
+            "tokens": 24970,
+            "words": 6438,
+            "pieces_per_word": 3.878533706119913,
+            "mean_length": 49.94,
+            "p95": 110.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 71978,
+            "words": 24863,
+            "pieces_per_word": 2.8949845151429834,
+            "mean_length": 34.8899660688318,
+            "p95": 60.899999999999864,
+            "unknown": 1,
+            "over_254": 0
+          }
+        }
+      }
+    },
+    "nllb_deva": {
+      "all": {
+        "n": 5587,
+        "tokens": 221226,
+        "words": 74211,
+        "pieces_per_word": 2.981040546549703,
+        "mean_length": 39.59656345086809,
+        "p95": 85.0,
+        "unknown": 32,
+        "over_254": 0
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "tokens": 7570,
+          "words": 3697,
+          "pieces_per_word": 2.0476061671625643,
+          "mean_length": 34.5662100456621,
+          "p95": 49.099999999999994,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "tokens": 12780,
+          "words": 3473,
+          "pieces_per_word": 3.6798157212784335,
+          "mean_length": 37.151162790697676,
+          "p95": 48.849999999999966,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "tokens": 27242,
+          "words": 8033,
+          "pieces_per_word": 3.391261048176273,
+          "mean_length": 54.484,
+          "p95": 117.34999999999968,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "tokens": 18051,
+          "words": 7890,
+          "pieces_per_word": 2.2878326996197718,
+          "mean_length": 36.102,
+          "p95": 53.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP12skp": {
+          "n": 500,
+          "tokens": 22875,
+          "words": 6438,
+          "pieces_per_word": 3.553122087604846,
+          "mean_length": 45.75,
+          "p95": 101.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "tokens": 18164,
+          "words": 6176,
+          "pieces_per_word": 2.941062176165803,
+          "mean_length": 36.40080160320641,
+          "p95": 43.099999999999966,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "tokens": 17395,
+          "words": 4479,
+          "pieces_per_word": 3.88367939272159,
+          "mean_length": 33.13333333333333,
+          "p95": 41.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "tokens": 15287,
+          "words": 6856,
+          "pieces_per_word": 2.229725787631272,
+          "mean_length": 30.574,
+          "p95": 50.0,
+          "unknown": 28,
+          "over_254": 0
+        },
+        "GV03sb": {
+          "n": 500,
+          "tokens": 27423,
+          "words": 7640,
+          "pieces_per_word": 3.5893979057591623,
+          "mean_length": 54.846,
+          "p95": 131.0999999999999,
+          "unknown": 2,
+          "over_254": 0
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "tokens": 15009,
+          "words": 4160,
+          "pieces_per_word": 3.6079326923076924,
+          "mean_length": 30.018,
+          "p95": 73.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "T04tat": {
+          "n": 500,
+          "tokens": 20087,
+          "words": 9729,
+          "pieces_per_word": 2.064652071127557,
+          "mean_length": 40.174,
+          "p95": 70.24999999999977,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "itihasa": {
+          "n": 500,
+          "tokens": 19343,
+          "words": 5640,
+          "pieces_per_word": 3.429609929078014,
+          "mean_length": 38.686,
+          "p95": 66.0,
+          "unknown": 0,
+          "over_254": 0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "tokens": 221094,
+        "words": 74186,
+        "pieces_per_word": 2.9802658183484754,
+        "mean_length": 39.59419770773639,
+        "p95": 85.0,
+        "unknown": 32,
+        "over_254": 0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "tokens": 60357,
+            "words": 20646,
+            "pieces_per_word": 2.9234234234234235,
+            "mean_length": 39.578360655737704,
+            "p95": 75.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Epic": {
+            "n": 499,
+            "tokens": 18164,
+            "words": 6176,
+            "pieces_per_word": 2.941062176165803,
+            "mean_length": 36.40080160320641,
+            "p95": 43.099999999999966,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "Medieval": {
+            "n": 500,
+            "tokens": 27242,
+            "words": 8033,
+            "pieces_per_word": 3.391261048176273,
+            "mean_length": 54.484,
+            "p95": 117.34999999999968,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Vedic": {
+            "n": 1000,
+            "tokens": 42710,
+            "words": 14496,
+            "pieces_per_word": 2.9463300220750552,
+            "mean_length": 42.71,
+            "p95": 115.0,
+            "unknown": 30,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 72753,
+            "words": 24860,
+            "pieces_per_word": 2.9265084473049074,
+            "mean_length": 35.26563257392147,
+            "p95": 62.0,
+            "unknown": 1,
+            "over_254": 0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "tokens": 27242,
+            "words": 8033,
+            "pieces_per_word": 3.391261048176273,
+            "mean_length": 54.484,
+            "p95": 117.34999999999968,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "purana": {
+            "n": 500,
+            "tokens": 22875,
+            "words": 6438,
+            "pieces_per_word": 3.553122087604846,
+            "mean_length": 45.75,
+            "p95": 101.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "rel_script": {
+            "n": 1024,
+            "tokens": 35559,
+            "words": 10655,
+            "pieces_per_word": 3.3373064289066168,
+            "mean_length": 34.7255859375,
+            "p95": 42.0,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "treatises": {
+            "n": 500,
+            "tokens": 20087,
+            "words": 9729,
+            "pieces_per_word": 2.064652071127557,
+            "mean_length": 40.174,
+            "p95": 70.24999999999977,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 72753,
+            "words": 24860,
+            "pieces_per_word": 2.9265084473049074,
+            "mean_length": 35.26563257392147,
+            "p95": 62.0,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "vedic": {
+            "n": 1000,
+            "tokens": 42710,
+            "words": 14496,
+            "pieces_per_word": 2.9463300220750552,
+            "mean_length": 42.71,
+            "p95": 115.0,
+            "unknown": 30,
+            "over_254": 0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "tokens": 18164,
+            "words": 6176,
+            "pieces_per_word": 2.941062176165803,
+            "mean_length": 36.40080160320641,
+            "p95": 43.099999999999966,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "tokens": 27242,
+            "words": 8033,
+            "pieces_per_word": 3.391261048176273,
+            "mean_length": 54.484,
+            "p95": 117.34999999999968,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Eggeling": {
+            "n": 500,
+            "tokens": 27423,
+            "words": 7640,
+            "pieces_per_word": 3.5893979057591623,
+            "mean_length": 54.846,
+            "p95": 131.0999999999999,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "Jha": {
+            "n": 500,
+            "tokens": 20087,
+            "words": 9729,
+            "pieces_per_word": 2.064652071127557,
+            "mean_length": 40.174,
+            "p95": 70.24999999999977,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Mitra": {
+            "n": 525,
+            "tokens": 17395,
+            "words": 4479,
+            "pieces_per_word": 3.88367939272159,
+            "mean_length": 33.13333333333333,
+            "p95": 41.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "tokens": 15287,
+            "words": 6856,
+            "pieces_per_word": 2.229725787631272,
+            "mean_length": 30.574,
+            "p95": 50.0,
+            "unknown": 28,
+            "over_254": 0
+          },
+          "Tagare": {
+            "n": 500,
+            "tokens": 22875,
+            "words": 6438,
+            "pieces_per_word": 3.553122087604846,
+            "mean_length": 45.75,
+            "p95": 101.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 72753,
+            "words": 24860,
+            "pieces_per_word": 2.9265084473049074,
+            "mean_length": 35.26563257392147,
+            "p95": 62.0,
+            "unknown": 1,
+            "over_254": 0
+          }
+        }
+      }
+    },
+    "nllb_iast": {
+      "all": {
+        "n": 5587,
+        "tokens": 269191,
+        "words": 74214,
+        "pieces_per_word": 3.627226668822594,
+        "mean_length": 48.18167173796313,
+        "p95": 104.0,
+        "unknown": 433,
+        "over_254": 2
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "tokens": 9362,
+          "words": 3697,
+          "pieces_per_word": 2.5323235055450364,
+          "mean_length": 42.74885844748859,
+          "p95": 61.099999999999994,
+          "unknown": 2,
+          "over_254": 0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "tokens": 15839,
+          "words": 3473,
+          "pieces_per_word": 4.560610423265189,
+          "mean_length": 46.04360465116279,
+          "p95": 59.0,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "tokens": 33243,
+          "words": 8033,
+          "pieces_per_word": 4.138304493962405,
+          "mean_length": 66.486,
+          "p95": 148.04999999999995,
+          "unknown": 2,
+          "over_254": 0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "tokens": 21951,
+          "words": 7890,
+          "pieces_per_word": 2.78212927756654,
+          "mean_length": 43.902,
+          "p95": 62.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP12skp": {
+          "n": 500,
+          "tokens": 28483,
+          "words": 6438,
+          "pieces_per_word": 4.424200062131097,
+          "mean_length": 56.966,
+          "p95": 126.0,
+          "unknown": 3,
+          "over_254": 0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "tokens": 21504,
+          "words": 6176,
+          "pieces_per_word": 3.481865284974093,
+          "mean_length": 43.09418837675351,
+          "p95": 52.099999999999966,
+          "unknown": 16,
+          "over_254": 0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "tokens": 21105,
+          "words": 4479,
+          "pieces_per_word": 4.71198928332217,
+          "mean_length": 40.2,
+          "p95": 49.799999999999955,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "tokens": 16969,
+          "words": 6856,
+          "pieces_per_word": 2.475058343057176,
+          "mean_length": 33.938,
+          "p95": 55.0,
+          "unknown": 404,
+          "over_254": 0
+        },
+        "GV03sb": {
+          "n": 500,
+          "tokens": 31342,
+          "words": 7640,
+          "pieces_per_word": 4.102356020942408,
+          "mean_length": 62.684,
+          "p95": 150.14999999999986,
+          "unknown": 3,
+          "over_254": 1
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "tokens": 18631,
+          "words": 4163,
+          "pieces_per_word": 4.475378332932981,
+          "mean_length": 37.262,
+          "p95": 90.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "T04tat": {
+          "n": 500,
+          "tokens": 26095,
+          "words": 9729,
+          "pieces_per_word": 2.682187275156748,
+          "mean_length": 52.19,
+          "p95": 93.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "itihasa": {
+          "n": 500,
+          "tokens": 24667,
+          "words": 5640,
+          "pieces_per_word": 4.373581560283688,
+          "mean_length": 49.334,
+          "p95": 86.0,
+          "unknown": 2,
+          "over_254": 1
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "tokens": 269059,
+        "words": 74189,
+        "pieces_per_word": 3.6266697219264312,
+        "mean_length": 48.18391833810888,
+        "p95": 104.0,
+        "unknown": 433,
+        "over_254": 2
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "tokens": 75683,
+            "words": 20646,
+            "pieces_per_word": 3.665746391552843,
+            "mean_length": 49.628196721311475,
+            "p95": 94.0,
+            "unknown": 3,
+            "over_254": 0
+          },
+          "Epic": {
+            "n": 499,
+            "tokens": 21504,
+            "words": 6176,
+            "pieces_per_word": 3.481865284974093,
+            "mean_length": 43.09418837675351,
+            "p95": 52.099999999999966,
+            "unknown": 16,
+            "over_254": 0
+          },
+          "Medieval": {
+            "n": 500,
+            "tokens": 33243,
+            "words": 8033,
+            "pieces_per_word": 4.138304493962405,
+            "mean_length": 66.486,
+            "p95": 148.04999999999995,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "Vedic": {
+            "n": 1000,
+            "tokens": 48311,
+            "words": 14496,
+            "pieces_per_word": 3.332712472406181,
+            "mean_length": 48.311,
+            "p95": 128.0,
+            "unknown": 407,
+            "over_254": 1
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 90450,
+            "words": 24863,
+            "pieces_per_word": 3.637935888669911,
+            "mean_length": 43.84391662627242,
+            "p95": 78.0,
+            "unknown": 5,
+            "over_254": 1
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "tokens": 33243,
+            "words": 8033,
+            "pieces_per_word": 4.138304493962405,
+            "mean_length": 66.486,
+            "p95": 148.04999999999995,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "purana": {
+            "n": 500,
+            "tokens": 28483,
+            "words": 6438,
+            "pieces_per_word": 4.424200062131097,
+            "mean_length": 56.966,
+            "p95": 126.0,
+            "unknown": 3,
+            "over_254": 0
+          },
+          "rel_script": {
+            "n": 1024,
+            "tokens": 42609,
+            "words": 10655,
+            "pieces_per_word": 3.9989676208352885,
+            "mean_length": 41.6103515625,
+            "p95": 51.0,
+            "unknown": 16,
+            "over_254": 0
+          },
+          "treatises": {
+            "n": 500,
+            "tokens": 26095,
+            "words": 9729,
+            "pieces_per_word": 2.682187275156748,
+            "mean_length": 52.19,
+            "p95": 93.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 90450,
+            "words": 24863,
+            "pieces_per_word": 3.637935888669911,
+            "mean_length": 43.84391662627242,
+            "p95": 78.0,
+            "unknown": 5,
+            "over_254": 1
+          },
+          "vedic": {
+            "n": 1000,
+            "tokens": 48311,
+            "words": 14496,
+            "pieces_per_word": 3.332712472406181,
+            "mean_length": 48.311,
+            "p95": 128.0,
+            "unknown": 407,
+            "over_254": 1
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "tokens": 21504,
+            "words": 6176,
+            "pieces_per_word": 3.481865284974093,
+            "mean_length": 43.09418837675351,
+            "p95": 52.099999999999966,
+            "unknown": 16,
+            "over_254": 0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "tokens": 33243,
+            "words": 8033,
+            "pieces_per_word": 4.138304493962405,
+            "mean_length": 66.486,
+            "p95": 148.04999999999995,
+            "unknown": 2,
+            "over_254": 0
+          },
+          "Eggeling": {
+            "n": 500,
+            "tokens": 31342,
+            "words": 7640,
+            "pieces_per_word": 4.102356020942408,
+            "mean_length": 62.684,
+            "p95": 150.14999999999986,
+            "unknown": 3,
+            "over_254": 1
+          },
+          "Jha": {
+            "n": 500,
+            "tokens": 26095,
+            "words": 9729,
+            "pieces_per_word": 2.682187275156748,
+            "mean_length": 52.19,
+            "p95": 93.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Mitra": {
+            "n": 525,
+            "tokens": 21105,
+            "words": 4479,
+            "pieces_per_word": 4.71198928332217,
+            "mean_length": 40.2,
+            "p95": 49.799999999999955,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "tokens": 16969,
+            "words": 6856,
+            "pieces_per_word": 2.475058343057176,
+            "mean_length": 33.938,
+            "p95": 55.0,
+            "unknown": 404,
+            "over_254": 0
+          },
+          "Tagare": {
+            "n": 500,
+            "tokens": 28483,
+            "words": 6438,
+            "pieces_per_word": 4.424200062131097,
+            "mean_length": 56.966,
+            "p95": 126.0,
+            "unknown": 3,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 90450,
+            "words": 24863,
+            "pieces_per_word": 3.637935888669911,
+            "mean_length": 43.84391662627242,
+            "p95": 78.0,
+            "unknown": 5,
+            "over_254": 1
+          }
+        }
+      }
+    },
+    "nllb_ascii": {
+      "all": {
+        "n": 5587,
+        "tokens": 208102,
+        "words": 74214,
+        "pieces_per_word": 2.8040800927048806,
+        "mean_length": 37.247538929658134,
+        "p95": 81.0,
+        "unknown": 1,
+        "over_254": 0
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "tokens": 7357,
+          "words": 3697,
+          "pieces_per_word": 1.9899918853124154,
+          "mean_length": 33.593607305936075,
+          "p95": 46.29999999999998,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "tokens": 12139,
+          "words": 3473,
+          "pieces_per_word": 3.495249064209617,
+          "mean_length": 35.28779069767442,
+          "p95": 44.0,
+          "unknown": 1,
+          "over_254": 0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "tokens": 25499,
+          "words": 8033,
+          "pieces_per_word": 3.1742810905016805,
+          "mean_length": 50.998,
+          "p95": 113.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "tokens": 16793,
+          "words": 7890,
+          "pieces_per_word": 2.1283903675538656,
+          "mean_length": 33.586,
+          "p95": 49.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GP12skp": {
+          "n": 500,
+          "tokens": 21687,
+          "words": 6438,
+          "pieces_per_word": 3.368592730661696,
+          "mean_length": 43.374,
+          "p95": 94.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "tokens": 16575,
+          "words": 6176,
+          "pieces_per_word": 2.683775906735751,
+          "mean_length": 33.21643286573146,
+          "p95": 38.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "tokens": 16227,
+          "words": 4479,
+          "pieces_per_word": 3.622906898861353,
+          "mean_length": 30.908571428571427,
+          "p95": 38.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "tokens": 13013,
+          "words": 6856,
+          "pieces_per_word": 1.8980455075845974,
+          "mean_length": 26.026,
+          "p95": 42.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "GV03sb": {
+          "n": 500,
+          "tokens": 24625,
+          "words": 7640,
+          "pieces_per_word": 3.2231675392670156,
+          "mean_length": 49.25,
+          "p95": 115.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "tokens": 14692,
+          "words": 4163,
+          "pieces_per_word": 3.5291856834013933,
+          "mean_length": 29.384,
+          "p95": 71.04999999999995,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "T04tat": {
+          "n": 500,
+          "tokens": 20758,
+          "words": 9729,
+          "pieces_per_word": 2.1336211326960632,
+          "mean_length": 41.516,
+          "p95": 71.0,
+          "unknown": 0,
+          "over_254": 0
+        },
+        "itihasa": {
+          "n": 500,
+          "tokens": 18737,
+          "words": 5640,
+          "pieces_per_word": 3.322163120567376,
+          "mean_length": 37.474,
+          "p95": 65.0,
+          "unknown": 0,
+          "over_254": 0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "tokens": 207997,
+        "words": 74189,
+        "pieces_per_word": 2.8036096995511466,
+        "mean_length": 37.24874641833811,
+        "p95": 81.0,
+        "unknown": 1,
+        "over_254": 0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "tokens": 58672,
+            "words": 20646,
+            "pieces_per_word": 2.841809551486971,
+            "mean_length": 38.47344262295082,
+            "p95": 72.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Epic": {
+            "n": 499,
+            "tokens": 16575,
+            "words": 6176,
+            "pieces_per_word": 2.683775906735751,
+            "mean_length": 33.21643286573146,
+            "p95": 38.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Medieval": {
+            "n": 500,
+            "tokens": 25499,
+            "words": 8033,
+            "pieces_per_word": 3.1742810905016805,
+            "mean_length": 50.998,
+            "p95": 113.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Vedic": {
+            "n": 1000,
+            "tokens": 37638,
+            "words": 14496,
+            "pieces_per_word": 2.5964403973509933,
+            "mean_length": 37.638,
+            "p95": 101.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 69718,
+            "words": 24863,
+            "pieces_per_word": 2.8040863934360294,
+            "mean_length": 33.794474066892874,
+            "p95": 60.0,
+            "unknown": 1,
+            "over_254": 0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "tokens": 25499,
+            "words": 8033,
+            "pieces_per_word": 3.1742810905016805,
+            "mean_length": 50.998,
+            "p95": 113.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "purana": {
+            "n": 500,
+            "tokens": 21687,
+            "words": 6438,
+            "pieces_per_word": 3.368592730661696,
+            "mean_length": 43.374,
+            "p95": 94.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "rel_script": {
+            "n": 1024,
+            "tokens": 32802,
+            "words": 10655,
+            "pieces_per_word": 3.078554669169404,
+            "mean_length": 32.033203125,
+            "p95": 38.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "treatises": {
+            "n": 500,
+            "tokens": 20758,
+            "words": 9729,
+            "pieces_per_word": 2.1336211326960632,
+            "mean_length": 41.516,
+            "p95": 71.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 69718,
+            "words": 24863,
+            "pieces_per_word": 2.8040863934360294,
+            "mean_length": 33.794474066892874,
+            "p95": 60.0,
+            "unknown": 1,
+            "over_254": 0
+          },
+          "vedic": {
+            "n": 1000,
+            "tokens": 37638,
+            "words": 14496,
+            "pieces_per_word": 2.5964403973509933,
+            "mean_length": 37.638,
+            "p95": 101.0,
+            "unknown": 0,
+            "over_254": 0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "tokens": 16575,
+            "words": 6176,
+            "pieces_per_word": 2.683775906735751,
+            "mean_length": 33.21643286573146,
+            "p95": 38.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "tokens": 25499,
+            "words": 8033,
+            "pieces_per_word": 3.1742810905016805,
+            "mean_length": 50.998,
+            "p95": 113.04999999999995,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Eggeling": {
+            "n": 500,
+            "tokens": 24625,
+            "words": 7640,
+            "pieces_per_word": 3.2231675392670156,
+            "mean_length": 49.25,
+            "p95": 115.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Jha": {
+            "n": 500,
+            "tokens": 20758,
+            "words": 9729,
+            "pieces_per_word": 2.1336211326960632,
+            "mean_length": 41.516,
+            "p95": 71.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Mitra": {
+            "n": 525,
+            "tokens": 16227,
+            "words": 4479,
+            "pieces_per_word": 3.622906898861353,
+            "mean_length": 30.908571428571427,
+            "p95": 38.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "tokens": 13013,
+            "words": 6856,
+            "pieces_per_word": 1.8980455075845974,
+            "mean_length": 26.026,
+            "p95": 42.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "Tagare": {
+            "n": 500,
+            "tokens": 21687,
+            "words": 6438,
+            "pieces_per_word": 3.368592730661696,
+            "mean_length": 43.374,
+            "p95": 94.0,
+            "unknown": 0,
+            "over_254": 0
+          },
+          "unknown": {
+            "n": 2063,
+            "tokens": 69718,
+            "words": 24863,
+            "pieces_per_word": 2.8040863934360294,
+            "mean_length": 33.794474066892874,
+            "p95": 60.0,
+            "unknown": 1,
+            "over_254": 0
+          }
+        }
+      }
+    }
+  },
+  "matches": {
+    "length": {
+      "global": {
+        "n": 5587,
+        "top1": 3,
+        "recall1": 0.0005369608018614641,
+        "recall5": 0.0051906210846608195,
+        "mrr": 0.005914799503205897,
+        "median_rank": 1150.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 38,
+        "recall1": 0.006801503490245212,
+        "recall5": 0.03006980490424199,
+        "mrr": 0.031268240428999436,
+        "median_rank": 124.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 3,
+        "recall1": 0.0005438723712835388,
+        "recall5": 0.005257432922407542,
+        "mrr": 0.005873288403561369,
+        "median_rank": 1153.5
+      },
+      "concentration": {
+        "distinct_targets": 328,
+        "most_popular": 172,
+        "ten_most_popular": 1559,
+        "other_work": 4707
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.0136986301369863,
+          "mrr": 0.0073696184142310606,
+          "median_rank": 1571.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.002958362576695642,
+          "median_rank": 1196.5
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 1,
+          "recall1": 0.002,
+          "recall5": 0.008,
+          "mrr": 0.009278499036519713,
+          "median_rank": 830.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.002,
+          "mrr": 0.0026488055908299862,
+          "median_rank": 2391.5
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.002,
+          "mrr": 0.004530489254722288,
+          "median_rank": 1232.5
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.002004008016032064,
+          "mrr": 0.0028302987632740084,
+          "median_rank": 1541.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.005714285714285714,
+          "mrr": 0.004482531876393044,
+          "median_rank": 1394.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.004,
+          "mrr": 0.005011977374512002,
+          "median_rank": 919.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 1,
+          "recall1": 0.002,
+          "recall5": 0.014,
+          "mrr": 0.014855349218424685,
+          "median_rank": 322.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.002,
+          "mrr": 0.006247426837852006,
+          "median_rank": 759.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 1,
+          "recall1": 0.002,
+          "recall5": 0.008,
+          "mrr": 0.0070210265987446065,
+          "median_rank": 1570.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.004,
+          "mrr": 0.00370385278305745,
+          "median_rank": 1338.5
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 3,
+        "recall1": 0.0005372492836676218,
+        "recall5": 0.005193409742120344,
+        "mrr": 0.005904828779560048,
+        "median_rank": 1150.5
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 1,
+            "recall1": 0.0006557377049180328,
+            "recall5": 0.005245901639344262,
+            "mrr": 0.005330548958583472,
+            "median_rank": 1364.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.002004008016032064,
+            "mrr": 0.0028302987632740084,
+            "median_rank": 1541.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.009278499036519713,
+            "median_rank": 830.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 1,
+            "recall1": 0.001,
+            "recall5": 0.009,
+            "mrr": 0.009933663296468342,
+            "median_rank": 652.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0033931168201648087,
+            "mrr": 0.004329455048458374,
+            "median_rank": 1327.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.009278499036519713,
+            "median_rank": 830.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.002,
+            "mrr": 0.004530489254722288,
+            "median_rank": 1232.5
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.00390625,
+            "mrr": 0.0036773909355274203,
+            "median_rank": 1462.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.0070210265987446065,
+            "median_rank": 1570.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0033931168201648087,
+            "mrr": 0.004329455048458374,
+            "median_rank": 1327.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 1,
+            "recall1": 0.001,
+            "recall5": 0.009,
+            "mrr": 0.009933663296468342,
+            "median_rank": 652.5
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.002004008016032064,
+            "mrr": 0.0028302987632740084,
+            "median_rank": 1541.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.009278499036519713,
+            "median_rank": 830.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.014,
+            "mrr": 0.014855349218424685,
+            "median_rank": 322.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.0070210265987446065,
+            "median_rank": 1570.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.005714285714285714,
+            "mrr": 0.004482531876393044,
+            "median_rank": 1394.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.004,
+            "mrr": 0.005011977374512002,
+            "median_rank": 919.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.002,
+            "mrr": 0.004530489254722288,
+            "median_rank": 1232.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0033931168201648087,
+            "mrr": 0.004329455048458374,
+            "median_rank": 1327.0
+          }
+        }
+      }
+    },
+    "letters": {
+      "global": {
+        "n": 5587,
+        "top1": 456,
+        "recall1": 0.08161804188294254,
+        "recall5": 0.17970288168963666,
+        "mrr": 0.13017859910027005,
+        "median_rank": 566.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 736,
+        "recall1": 0.13173438339001253,
+        "recall5": 0.26436370144979415,
+        "mrr": 0.19896097775659197,
+        "median_rank": 60.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 456,
+        "recall1": 0.0826686004350979,
+        "recall5": 0.18165337200870196,
+        "mrr": 0.13165178094686802,
+        "median_rank": 550.5
+      },
+      "concentration": {
+        "distinct_targets": 805,
+        "most_popular": 1213,
+        "ten_most_popular": 2792,
+        "other_work": 4071
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 14,
+          "recall1": 0.0639269406392694,
+          "recall5": 0.1141552511415525,
+          "mrr": 0.08950311394696912,
+          "median_rank": 910.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 14,
+          "recall1": 0.040697674418604654,
+          "recall5": 0.09011627906976744,
+          "mrr": 0.06341841902440548,
+          "median_rank": 2603.5
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 65,
+          "recall1": 0.13,
+          "recall5": 0.298,
+          "mrr": 0.21110956765447605,
+          "median_rank": 45.5
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 41,
+          "recall1": 0.082,
+          "recall5": 0.162,
+          "mrr": 0.12521895363476887,
+          "median_rank": 655.5
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 83,
+          "recall1": 0.166,
+          "recall5": 0.388,
+          "mrr": 0.26859059333434937,
+          "median_rank": 14.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 34,
+          "recall1": 0.06813627254509018,
+          "recall5": 0.1342685370741483,
+          "mrr": 0.10257428931445553,
+          "median_rank": 765.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 26,
+          "recall1": 0.049523809523809526,
+          "recall5": 0.10285714285714286,
+          "mrr": 0.07856756677005478,
+          "median_rank": 1374.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 25,
+          "recall1": 0.05,
+          "recall5": 0.15,
+          "mrr": 0.10202647244286076,
+          "median_rank": 228.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 41,
+          "recall1": 0.082,
+          "recall5": 0.17,
+          "mrr": 0.1258909434297872,
+          "median_rank": 712.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 35,
+          "recall1": 0.07,
+          "recall5": 0.162,
+          "mrr": 0.11868912962673032,
+          "median_rank": 487.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 3,
+          "recall1": 0.006,
+          "recall5": 0.022,
+          "mrr": 0.01440757504859324,
+          "median_rank": 2617.5
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 75,
+          "recall1": 0.15,
+          "recall5": 0.302,
+          "mrr": 0.22098310913290425,
+          "median_rank": 42.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 454,
+        "recall1": 0.08130372492836677,
+        "recall5": 0.17944126074498568,
+        "mrr": 0.12988963430280648,
+        "median_rank": 567.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 112,
+            "recall1": 0.07344262295081967,
+            "recall5": 0.16983606557377048,
+            "mrr": 0.11983413557098364,
+            "median_rank": 985.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 34,
+            "recall1": 0.06813627254509018,
+            "recall5": 0.1342685370741483,
+            "mrr": 0.10257428931445553,
+            "median_rank": 765.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 65,
+            "recall1": 0.13,
+            "recall5": 0.298,
+            "mrr": 0.21110956765447605,
+            "median_rank": 45.5
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 66,
+            "recall1": 0.066,
+            "recall5": 0.16,
+            "mrr": 0.11395870793632398,
+            "median_rank": 375.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 179,
+            "recall1": 0.08676684440135725,
+            "recall5": 0.17886572952011634,
+            "mrr": 0.13274974032767012,
+            "median_rank": 692.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 65,
+            "recall1": 0.13,
+            "recall5": 0.298,
+            "mrr": 0.21110956765447605,
+            "median_rank": 45.5
+          },
+          "purana": {
+            "n": 500,
+            "top1": 83,
+            "recall1": 0.166,
+            "recall5": 0.388,
+            "mrr": 0.26859059333434937,
+            "median_rank": 14.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 60,
+            "recall1": 0.05859375,
+            "recall5": 0.1181640625,
+            "mrr": 0.0902661551974532,
+            "median_rank": 1019.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 3,
+            "recall1": 0.006,
+            "recall5": 0.022,
+            "mrr": 0.01440757504859324,
+            "median_rank": 2617.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 179,
+            "recall1": 0.08676684440135725,
+            "recall5": 0.17886572952011634,
+            "mrr": 0.13274974032767012,
+            "median_rank": 692.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 66,
+            "recall1": 0.066,
+            "recall5": 0.16,
+            "mrr": 0.11395870793632398,
+            "median_rank": 375.0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 34,
+            "recall1": 0.06813627254509018,
+            "recall5": 0.1342685370741483,
+            "mrr": 0.10257428931445553,
+            "median_rank": 765.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 65,
+            "recall1": 0.13,
+            "recall5": 0.298,
+            "mrr": 0.21110956765447605,
+            "median_rank": 45.5
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 41,
+            "recall1": 0.082,
+            "recall5": 0.17,
+            "mrr": 0.1258909434297872,
+            "median_rank": 712.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 3,
+            "recall1": 0.006,
+            "recall5": 0.022,
+            "mrr": 0.01440757504859324,
+            "median_rank": 2617.5
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 26,
+            "recall1": 0.049523809523809526,
+            "recall5": 0.10285714285714286,
+            "mrr": 0.07856756677005478,
+            "median_rank": 1374.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 25,
+            "recall1": 0.05,
+            "recall5": 0.15,
+            "mrr": 0.10202647244286076,
+            "median_rank": 228.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 83,
+            "recall1": 0.166,
+            "recall5": 0.388,
+            "mrr": 0.26859059333434937,
+            "median_rank": 14.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 179,
+            "recall1": 0.08676684440135725,
+            "recall5": 0.17886572952011634,
+            "mrr": 0.13274974032767012,
+            "median_rank": 692.0
+          }
+        }
+      }
+    },
+    "e5_deva": {
+      "global": {
+        "n": 5587,
+        "top1": 1112,
+        "recall1": 0.19903347055664936,
+        "recall5": 0.3182387685698944,
+        "mrr": 0.2597076442575893,
+        "median_rank": 39.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 1759,
+        "recall1": 0.3148380168247718,
+        "recall5": 0.4907821729013782,
+        "mrr": 0.4039903696903164,
+        "median_rank": 6.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 1102,
+        "recall1": 0.1997824510514866,
+        "recall5": 0.3197969543147208,
+        "mrr": 0.26071619797315954,
+        "median_rank": 39.0
+      },
+      "concentration": {
+        "distinct_targets": 1775,
+        "most_popular": 102,
+        "ten_most_popular": 581,
+        "other_work": 3435
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 80,
+          "recall1": 0.365296803652968,
+          "recall5": 0.593607305936073,
+          "mrr": 0.4696589849853061,
+          "median_rank": 3.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 43,
+          "recall1": 0.125,
+          "recall5": 0.18604651162790697,
+          "mrr": 0.16597248522070424,
+          "median_rank": 105.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 122,
+          "recall1": 0.244,
+          "recall5": 0.382,
+          "mrr": 0.31581917305748175,
+          "median_rank": 17.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 69,
+          "recall1": 0.138,
+          "recall5": 0.266,
+          "mrr": 0.20038785683047394,
+          "median_rank": 59.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 242,
+          "recall1": 0.484,
+          "recall5": 0.676,
+          "mrr": 0.5670753279546661,
+          "median_rank": 2.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 119,
+          "recall1": 0.23847695390781562,
+          "recall5": 0.3967935871743487,
+          "mrr": 0.31723851915873336,
+          "median_rank": 14.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 87,
+          "recall1": 0.1657142857142857,
+          "recall5": 0.26666666666666666,
+          "mrr": 0.21765529980344342,
+          "median_rank": 78.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 51,
+          "recall1": 0.102,
+          "recall5": 0.202,
+          "mrr": 0.15368007578837295,
+          "median_rank": 169.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 66,
+          "recall1": 0.132,
+          "recall5": 0.244,
+          "mrr": 0.19412029540971618,
+          "median_rank": 51.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 65,
+          "recall1": 0.13,
+          "recall5": 0.202,
+          "mrr": 0.17053417863323828,
+          "median_rank": 142.5
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 34,
+          "recall1": 0.068,
+          "recall5": 0.128,
+          "mrr": 0.10319324982620116,
+          "median_rank": 143.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 134,
+          "recall1": 0.268,
+          "recall5": 0.392,
+          "mrr": 0.3321212472647125,
+          "median_rank": 15.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 1111,
+        "recall1": 0.19896131805157594,
+        "recall5": 0.31823065902578795,
+        "mrr": 0.2596679360709134,
+        "median_rank": 39.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 363,
+            "recall1": 0.2380327868852459,
+            "recall5": 0.35540983606557375,
+            "mrr": 0.294690702483437,
+            "median_rank": 32.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 119,
+            "recall1": 0.23847695390781562,
+            "recall5": 0.3967935871743487,
+            "mrr": 0.31723851915873336,
+            "median_rank": 14.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 122,
+            "recall1": 0.244,
+            "recall5": 0.382,
+            "mrr": 0.31581917305748175,
+            "median_rank": 17.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 117,
+            "recall1": 0.117,
+            "recall5": 0.223,
+            "mrr": 0.17390018559904455,
+            "median_rank": 94.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 391,
+            "recall1": 0.18952981095492002,
+            "recall5": 0.3024721279689772,
+            "mrr": 0.24792607561411373,
+            "median_rank": 45.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 122,
+            "recall1": 0.244,
+            "recall5": 0.382,
+            "mrr": 0.31581917305748175,
+            "median_rank": 17.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 242,
+            "recall1": 0.484,
+            "recall5": 0.676,
+            "mrr": 0.5670753279546661,
+            "median_rank": 2.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 206,
+            "recall1": 0.201171875,
+            "recall5": 0.330078125,
+            "mrr": 0.26618266939161694,
+            "median_rank": 29.0
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 34,
+            "recall1": 0.068,
+            "recall5": 0.128,
+            "mrr": 0.10319324982620116,
+            "median_rank": 143.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 391,
+            "recall1": 0.18952981095492002,
+            "recall5": 0.3024721279689772,
+            "mrr": 0.24792607561411373,
+            "median_rank": 45.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 117,
+            "recall1": 0.117,
+            "recall5": 0.223,
+            "mrr": 0.17390018559904455,
+            "median_rank": 94.5
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 119,
+            "recall1": 0.23847695390781562,
+            "recall5": 0.3967935871743487,
+            "mrr": 0.31723851915873336,
+            "median_rank": 14.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 122,
+            "recall1": 0.244,
+            "recall5": 0.382,
+            "mrr": 0.31581917305748175,
+            "median_rank": 17.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 66,
+            "recall1": 0.132,
+            "recall5": 0.244,
+            "mrr": 0.19412029540971618,
+            "median_rank": 51.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 34,
+            "recall1": 0.068,
+            "recall5": 0.128,
+            "mrr": 0.10319324982620116,
+            "median_rank": 143.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 87,
+            "recall1": 0.1657142857142857,
+            "recall5": 0.26666666666666666,
+            "mrr": 0.21765529980344342,
+            "median_rank": 78.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 51,
+            "recall1": 0.102,
+            "recall5": 0.202,
+            "mrr": 0.15368007578837295,
+            "median_rank": 169.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 242,
+            "recall1": 0.484,
+            "recall5": 0.676,
+            "mrr": 0.5670753279546661,
+            "median_rank": 2.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 391,
+            "recall1": 0.18952981095492002,
+            "recall5": 0.3024721279689772,
+            "mrr": 0.24792607561411373,
+            "median_rank": 45.0
+          }
+        }
+      }
+    },
+    "e5_deva_center": {
+      "global": {
+        "n": 5587,
+        "top1": 1735,
+        "recall1": 0.31054233040988005,
+        "recall5": 0.47879004832647215,
+        "mrr": 0.39101040978791074,
+        "median_rank": 7.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 2359,
+        "recall1": 0.4222301771970646,
+        "recall5": 0.6320028637909433,
+        "mrr": 0.523155710470893,
+        "median_rank": 2.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 1723,
+        "recall1": 0.3123640319071791,
+        "recall5": 0.4804205946337926,
+        "mrr": 0.39272000416092756,
+        "median_rank": 7.0
+      },
+      "concentration": {
+        "distinct_targets": 3038,
+        "most_popular": 17,
+        "ten_most_popular": 133,
+        "other_work": 2628
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 94,
+          "recall1": 0.4292237442922374,
+          "recall5": 0.6575342465753424,
+          "mrr": 0.5291615446404013,
+          "median_rank": 2.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 75,
+          "recall1": 0.2180232558139535,
+          "recall5": 0.3691860465116279,
+          "mrr": 0.2948367979608546,
+          "median_rank": 18.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 211,
+          "recall1": 0.422,
+          "recall5": 0.582,
+          "mrr": 0.5001896735749237,
+          "median_rank": 3.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 91,
+          "recall1": 0.182,
+          "recall5": 0.33,
+          "mrr": 0.2542922492487997,
+          "median_rank": 23.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 371,
+          "recall1": 0.742,
+          "recall5": 0.874,
+          "mrr": 0.8008034982286465,
+          "median_rank": 1.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 203,
+          "recall1": 0.40681362725450904,
+          "recall5": 0.6212424849699398,
+          "mrr": 0.5036140215455194,
+          "median_rank": 3.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 150,
+          "recall1": 0.2857142857142857,
+          "recall5": 0.4857142857142857,
+          "mrr": 0.3747514805670044,
+          "median_rank": 7.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 64,
+          "recall1": 0.128,
+          "recall5": 0.27,
+          "mrr": 0.20281656585128516,
+          "median_rank": 41.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 68,
+          "recall1": 0.136,
+          "recall5": 0.266,
+          "mrr": 0.19686750965364422,
+          "median_rank": 45.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 104,
+          "recall1": 0.208,
+          "recall5": 0.354,
+          "mrr": 0.2840099873058338,
+          "median_rank": 20.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 122,
+          "recall1": 0.244,
+          "recall5": 0.44,
+          "mrr": 0.3393293051603182,
+          "median_rank": 8.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 182,
+          "recall1": 0.364,
+          "recall5": 0.562,
+          "mrr": 0.46012520829931636,
+          "median_rank": 3.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 1734,
+        "recall1": 0.3105300859598854,
+        "recall5": 0.4788681948424069,
+        "mrr": 0.3910407147908831,
+        "median_rank": 7.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 643,
+            "recall1": 0.4216393442622951,
+            "recall5": 0.5980327868852459,
+            "mrr": 0.5028268386833834,
+            "median_rank": 3.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 203,
+            "recall1": 0.40681362725450904,
+            "recall5": 0.6212424849699398,
+            "mrr": 0.5036140215455194,
+            "median_rank": 3.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 211,
+            "recall1": 0.422,
+            "recall5": 0.582,
+            "mrr": 0.5001896735749237,
+            "median_rank": 3.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 132,
+            "recall1": 0.132,
+            "recall5": 0.268,
+            "mrr": 0.1998420377524647,
+            "median_rank": 45.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 546,
+            "recall1": 0.2646631119728551,
+            "recall5": 0.433349491032477,
+            "mrr": 0.34732135685979487,
+            "median_rank": 10.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 211,
+            "recall1": 0.422,
+            "recall5": 0.582,
+            "mrr": 0.5001896735749237,
+            "median_rank": 3.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 371,
+            "recall1": 0.742,
+            "recall5": 0.874,
+            "mrr": 0.8008034982286465,
+            "median_rank": 1.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 353,
+            "recall1": 0.3447265625,
+            "recall5": 0.5517578125,
+            "mrr": 0.43754680082899555,
+            "median_rank": 4.0
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 122,
+            "recall1": 0.244,
+            "recall5": 0.44,
+            "mrr": 0.3393293051603182,
+            "median_rank": 8.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 546,
+            "recall1": 0.2646631119728551,
+            "recall5": 0.433349491032477,
+            "mrr": 0.34732135685979487,
+            "median_rank": 10.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 132,
+            "recall1": 0.132,
+            "recall5": 0.268,
+            "mrr": 0.1998420377524647,
+            "median_rank": 45.0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 203,
+            "recall1": 0.40681362725450904,
+            "recall5": 0.6212424849699398,
+            "mrr": 0.5036140215455194,
+            "median_rank": 3.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 211,
+            "recall1": 0.422,
+            "recall5": 0.582,
+            "mrr": 0.5001896735749237,
+            "median_rank": 3.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 68,
+            "recall1": 0.136,
+            "recall5": 0.266,
+            "mrr": 0.19686750965364422,
+            "median_rank": 45.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 122,
+            "recall1": 0.244,
+            "recall5": 0.44,
+            "mrr": 0.3393293051603182,
+            "median_rank": 8.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 150,
+            "recall1": 0.2857142857142857,
+            "recall5": 0.4857142857142857,
+            "mrr": 0.3747514805670044,
+            "median_rank": 7.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 64,
+            "recall1": 0.128,
+            "recall5": 0.27,
+            "mrr": 0.20281656585128516,
+            "median_rank": 41.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 371,
+            "recall1": 0.742,
+            "recall5": 0.874,
+            "mrr": 0.8008034982286465,
+            "median_rank": 1.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 546,
+            "recall1": 0.2646631119728551,
+            "recall5": 0.433349491032477,
+            "mrr": 0.34732135685979487,
+            "median_rank": 10.0
+          }
+        }
+      }
+    },
+    "e5_deva_other_works": {
+      "global": {
+        "n": 5587,
+        "top1": 1713,
+        "recall1": 0.306604617862896,
+        "recall5": 0.47449436191158045,
+        "mrr": 0.3872821814902381,
+        "median_rank": 7.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 2335,
+        "recall1": 0.4179344907821729,
+        "recall5": 0.62717021657419,
+        "mrr": 0.5185876674045774,
+        "median_rank": 2.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 1701,
+        "recall1": 0.3083756345177665,
+        "recall5": 0.4760696156635243,
+        "mrr": 0.38888737801788203,
+        "median_rank": 7.0
+      },
+      "concentration": {
+        "distinct_targets": 3010,
+        "most_popular": 17,
+        "ten_most_popular": 134,
+        "other_work": 2637
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 94,
+          "recall1": 0.4292237442922374,
+          "recall5": 0.6621004566210046,
+          "mrr": 0.5298604847917813,
+          "median_rank": 2.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 74,
+          "recall1": 0.21511627906976744,
+          "recall5": 0.3633720930232558,
+          "mrr": 0.29084491116914657,
+          "median_rank": 20.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 210,
+          "recall1": 0.42,
+          "recall5": 0.58,
+          "mrr": 0.498149501774996,
+          "median_rank": 3.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 88,
+          "recall1": 0.176,
+          "recall5": 0.326,
+          "mrr": 0.24953211232529135,
+          "median_rank": 24.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 368,
+          "recall1": 0.736,
+          "recall5": 0.868,
+          "mrr": 0.7957217149996371,
+          "median_rank": 1.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 200,
+          "recall1": 0.40080160320641284,
+          "recall5": 0.6172344689378757,
+          "mrr": 0.4958396905101789,
+          "median_rank": 3.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 150,
+          "recall1": 0.2857142857142857,
+          "recall5": 0.4780952380952381,
+          "mrr": 0.3742127292034379,
+          "median_rank": 7.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 62,
+          "recall1": 0.124,
+          "recall5": 0.27,
+          "mrr": 0.1990069927198482,
+          "median_rank": 41.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 68,
+          "recall1": 0.136,
+          "recall5": 0.264,
+          "mrr": 0.19701609242203255,
+          "median_rank": 46.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 102,
+          "recall1": 0.204,
+          "recall5": 0.352,
+          "mrr": 0.28279628008879126,
+          "median_rank": 18.5
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 118,
+          "recall1": 0.236,
+          "recall5": 0.426,
+          "mrr": 0.3335399889135141,
+          "median_rank": 8.5
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 179,
+          "recall1": 0.358,
+          "recall5": 0.558,
+          "mrr": 0.4517768447118683,
+          "median_rank": 3.5
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 1712,
+        "recall1": 0.30659025787965616,
+        "recall5": 0.4745702005730659,
+        "mrr": 0.38731047458619544,
+        "median_rank": 7.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 636,
+            "recall1": 0.41704918032786886,
+            "recall5": 0.5888524590163935,
+            "mrr": 0.49907707199238066,
+            "median_rank": 3.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 200,
+            "recall1": 0.40080160320641284,
+            "recall5": 0.6172344689378757,
+            "mrr": 0.4958396905101789,
+            "median_rank": 3.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 210,
+            "recall1": 0.42,
+            "recall5": 0.58,
+            "mrr": 0.498149501774996,
+            "median_rank": 3.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 130,
+            "recall1": 0.13,
+            "recall5": 0.267,
+            "mrr": 0.1980115425709404,
+            "median_rank": 45.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 537,
+            "recall1": 0.26030053320407176,
+            "recall5": 0.43044110518662143,
+            "mrr": 0.3432587077918381,
+            "median_rank": 10.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 210,
+            "recall1": 0.42,
+            "recall5": 0.58,
+            "mrr": 0.498149501774996,
+            "median_rank": 3.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 368,
+            "recall1": 0.736,
+            "recall5": 0.868,
+            "mrr": 0.7957217149996371,
+            "median_rank": 1.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 350,
+            "recall1": 0.341796875,
+            "recall5": 0.5458984375,
+            "mrr": 0.4334821175745939,
+            "median_rank": 4.0
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 118,
+            "recall1": 0.236,
+            "recall5": 0.426,
+            "mrr": 0.3335399889135141,
+            "median_rank": 8.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 537,
+            "recall1": 0.26030053320407176,
+            "recall5": 0.43044110518662143,
+            "mrr": 0.3432587077918381,
+            "median_rank": 10.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 130,
+            "recall1": 0.13,
+            "recall5": 0.267,
+            "mrr": 0.1980115425709404,
+            "median_rank": 45.5
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 200,
+            "recall1": 0.40080160320641284,
+            "recall5": 0.6172344689378757,
+            "mrr": 0.4958396905101789,
+            "median_rank": 3.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 210,
+            "recall1": 0.42,
+            "recall5": 0.58,
+            "mrr": 0.498149501774996,
+            "median_rank": 3.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 68,
+            "recall1": 0.136,
+            "recall5": 0.264,
+            "mrr": 0.19701609242203255,
+            "median_rank": 46.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 118,
+            "recall1": 0.236,
+            "recall5": 0.426,
+            "mrr": 0.3335399889135141,
+            "median_rank": 8.5
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 150,
+            "recall1": 0.2857142857142857,
+            "recall5": 0.4780952380952381,
+            "mrr": 0.3742127292034379,
+            "median_rank": 7.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 62,
+            "recall1": 0.124,
+            "recall5": 0.27,
+            "mrr": 0.1990069927198482,
+            "median_rank": 41.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 368,
+            "recall1": 0.736,
+            "recall5": 0.868,
+            "mrr": 0.7957217149996371,
+            "median_rank": 1.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 537,
+            "recall1": 0.26030053320407176,
+            "recall5": 0.43044110518662143,
+            "mrr": 0.3432587077918381,
+            "median_rank": 10.0
+          }
+        }
+      }
+    },
+    "e5_iast": {
+      "global": {
+        "n": 5587,
+        "top1": 55,
+        "recall1": 0.009844281367460175,
+        "recall5": 0.03955611240379452,
+        "mrr": 0.027109064527444715,
+        "median_rank": 1671.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 240,
+        "recall1": 0.042956864148917126,
+        "recall5": 0.10596026490066225,
+        "mrr": 0.08110561588601513,
+        "median_rank": 139.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 55,
+        "recall1": 0.009970993473531545,
+        "recall5": 0.03970268310369833,
+        "mrr": 0.02736081451317214,
+        "median_rank": 1650.0
+      },
+      "concentration": {
+        "distinct_targets": 393,
+        "most_popular": 1927,
+        "ten_most_popular": 3845,
+        "other_work": 4960
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 4,
+          "recall1": 0.0182648401826484,
+          "recall5": 0.0502283105022831,
+          "mrr": 0.03653289206850111,
+          "median_rank": 1025.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 1,
+          "recall1": 0.0029069767441860465,
+          "recall5": 0.0029069767441860465,
+          "mrr": 0.0044004078696448625,
+          "median_rank": 2563.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.012,
+          "mrr": 0.009424994128370067,
+          "median_rank": 1322.5
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 2,
+          "recall1": 0.004,
+          "recall5": 0.014,
+          "mrr": 0.01114305459949652,
+          "median_rank": 1267.5
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 35,
+          "recall1": 0.07,
+          "recall5": 0.262,
+          "mrr": 0.1665375589557064,
+          "median_rank": 45.5
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 1,
+          "recall1": 0.002004008016032064,
+          "recall5": 0.014028056112224449,
+          "mrr": 0.009708098843629432,
+          "median_rank": 2493.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.005714285714285714,
+          "mrr": 0.003627067993785783,
+          "median_rank": 2922.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 4,
+          "recall1": 0.008,
+          "recall5": 0.042,
+          "mrr": 0.027685257877448258,
+          "median_rank": 1020.5
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 4,
+          "recall1": 0.008,
+          "recall5": 0.046,
+          "mrr": 0.03275022258156222,
+          "median_rank": 541.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 3,
+          "recall1": 0.006,
+          "recall5": 0.008,
+          "mrr": 0.010269703810167214,
+          "median_rank": 2600.5
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.00040243620729115017,
+          "median_rank": 3789.5
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 1,
+          "recall1": 0.002,
+          "recall5": 0.014,
+          "mrr": 0.012177467489889019,
+          "median_rank": 1726.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 54,
+        "recall1": 0.009670487106017192,
+        "recall5": 0.03939828080229226,
+        "mrr": 0.026944392920426642,
+        "median_rank": 1670.5
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 35,
+            "recall1": 0.022950819672131147,
+            "recall5": 0.08786885245901639,
+            "mrr": 0.05598308739556479,
+            "median_rank": 2025.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 1,
+            "recall1": 0.002004008016032064,
+            "recall5": 0.014028056112224449,
+            "mrr": 0.009708098843629432,
+            "median_rank": 2493.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.012,
+            "mrr": 0.009424994128370067,
+            "median_rank": 1322.5
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 8,
+            "recall1": 0.008,
+            "recall5": 0.044,
+            "mrr": 0.030217740229505238,
+            "median_rank": 785.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 11,
+            "recall1": 0.005332040717401842,
+            "recall5": 0.014541929229277752,
+            "mrr": 0.012753057014026153,
+            "median_rank": 1850.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.012,
+            "mrr": 0.009424994128370067,
+            "median_rank": 1322.5
+          },
+          "purana": {
+            "n": 500,
+            "top1": 35,
+            "recall1": 0.07,
+            "recall5": 0.262,
+            "mrr": 0.1665375589557064,
+            "median_rank": 45.5
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 1,
+            "recall1": 0.0009765625,
+            "recall5": 0.009765625,
+            "mrr": 0.006590382831746701,
+            "median_rank": 2745.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0,
+            "mrr": 0.00040243620729115017,
+            "median_rank": 3789.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 11,
+            "recall1": 0.005332040717401842,
+            "recall5": 0.014541929229277752,
+            "mrr": 0.012753057014026153,
+            "median_rank": 1850.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 8,
+            "recall1": 0.008,
+            "recall5": 0.044,
+            "mrr": 0.030217740229505238,
+            "median_rank": 785.0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 1,
+            "recall1": 0.002004008016032064,
+            "recall5": 0.014028056112224449,
+            "mrr": 0.009708098843629432,
+            "median_rank": 2493.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.012,
+            "mrr": 0.009424994128370067,
+            "median_rank": 1322.5
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 4,
+            "recall1": 0.008,
+            "recall5": 0.046,
+            "mrr": 0.03275022258156222,
+            "median_rank": 541.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0,
+            "mrr": 0.00040243620729115017,
+            "median_rank": 3789.5
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.005714285714285714,
+            "mrr": 0.003627067993785783,
+            "median_rank": 2922.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 4,
+            "recall1": 0.008,
+            "recall5": 0.042,
+            "mrr": 0.027685257877448258,
+            "median_rank": 1020.5
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 35,
+            "recall1": 0.07,
+            "recall5": 0.262,
+            "mrr": 0.1665375589557064,
+            "median_rank": 45.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 11,
+            "recall1": 0.005332040717401842,
+            "recall5": 0.014541929229277752,
+            "mrr": 0.012753057014026153,
+            "median_rank": 1850.0
+          }
+        }
+      }
+    },
+    "e5_iast_center": {
+      "global": {
+        "n": 5587,
+        "top1": 378,
+        "recall1": 0.06765706103454448,
+        "recall5": 0.11777340254161446,
+        "mrr": 0.09467719920102317,
+        "median_rank": 706.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 560,
+        "recall1": 0.10023268301413997,
+        "recall5": 0.19062108466081976,
+        "mrr": 0.15300792695358545,
+        "median_rank": 72.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 378,
+        "recall1": 0.06852791878172589,
+        "recall5": 0.11892675852066716,
+        "mrr": 0.09568016983386125,
+        "median_rank": 698.5
+      },
+      "concentration": {
+        "distinct_targets": 2485,
+        "most_popular": 93,
+        "ten_most_popular": 399,
+        "other_work": 4152
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 7,
+          "recall1": 0.0319634703196347,
+          "recall5": 0.0684931506849315,
+          "mrr": 0.05514951712673897,
+          "median_rank": 729.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 3,
+          "recall1": 0.00872093023255814,
+          "recall5": 0.014534883720930232,
+          "mrr": 0.014138676303459942,
+          "median_rank": 1934.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 13,
+          "recall1": 0.026,
+          "recall5": 0.06,
+          "mrr": 0.04557865612084166,
+          "median_rank": 877.5
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 10,
+          "recall1": 0.02,
+          "recall5": 0.042,
+          "mrr": 0.03489248838014436,
+          "median_rank": 1166.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 226,
+          "recall1": 0.452,
+          "recall5": 0.66,
+          "mrr": 0.5448219021575983,
+          "median_rank": 2.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 15,
+          "recall1": 0.03006012024048096,
+          "recall5": 0.052104208416833664,
+          "mrr": 0.04552279200836102,
+          "median_rank": 1046.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 14,
+          "recall1": 0.02666666666666667,
+          "recall5": 0.05523809523809524,
+          "mrr": 0.04421926669320584,
+          "median_rank": 1180.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 24,
+          "recall1": 0.048,
+          "recall5": 0.114,
+          "mrr": 0.08324783073698015,
+          "median_rank": 385.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 11,
+          "recall1": 0.022,
+          "recall5": 0.052,
+          "mrr": 0.04367763902731454,
+          "median_rank": 524.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 18,
+          "recall1": 0.036,
+          "recall5": 0.086,
+          "mrr": 0.0639295901850289,
+          "median_rank": 469.5
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 1,
+          "recall1": 0.002,
+          "recall5": 0.006,
+          "mrr": 0.005429858153075983,
+          "median_rank": 2176.5
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 36,
+          "recall1": 0.072,
+          "recall5": 0.146,
+          "mrr": 0.11060018486074653,
+          "median_rank": 431.5
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 377,
+        "recall1": 0.06751432664756447,
+        "recall5": 0.1174785100286533,
+        "mrr": 0.09450417382511869,
+        "median_rank": 706.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 241,
+            "recall1": 0.1580327868852459,
+            "recall5": 0.23737704918032787,
+            "mrr": 0.19563343945525913,
+            "median_rank": 594.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 15,
+            "recall1": 0.03006012024048096,
+            "recall5": 0.052104208416833664,
+            "mrr": 0.04552279200836102,
+            "median_rank": 1046.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 13,
+            "recall1": 0.026,
+            "recall5": 0.06,
+            "mrr": 0.04557865612084166,
+            "median_rank": 877.5
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 35,
+            "recall1": 0.035,
+            "recall5": 0.083,
+            "mrr": 0.06346273488214735,
+            "median_rank": 457.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 74,
+            "recall1": 0.03587009209888512,
+            "recall5": 0.07610276296655356,
+            "mrr": 0.05896877392734171,
+            "median_rank": 876.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 13,
+            "recall1": 0.026,
+            "recall5": 0.06,
+            "mrr": 0.04557865612084166,
+            "median_rank": 877.5
+          },
+          "purana": {
+            "n": 500,
+            "top1": 226,
+            "recall1": 0.452,
+            "recall5": 0.66,
+            "mrr": 0.5448219021575983,
+            "median_rank": 2.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 29,
+            "recall1": 0.0283203125,
+            "recall5": 0.0537109375,
+            "mrr": 0.04485448068955587,
+            "median_rank": 1149.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.006,
+            "mrr": 0.005429858153075983,
+            "median_rank": 2176.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 74,
+            "recall1": 0.03587009209888512,
+            "recall5": 0.07610276296655356,
+            "mrr": 0.05896877392734171,
+            "median_rank": 876.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 35,
+            "recall1": 0.035,
+            "recall5": 0.083,
+            "mrr": 0.06346273488214735,
+            "median_rank": 457.0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 15,
+            "recall1": 0.03006012024048096,
+            "recall5": 0.052104208416833664,
+            "mrr": 0.04552279200836102,
+            "median_rank": 1046.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 13,
+            "recall1": 0.026,
+            "recall5": 0.06,
+            "mrr": 0.04557865612084166,
+            "median_rank": 877.5
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 11,
+            "recall1": 0.022,
+            "recall5": 0.052,
+            "mrr": 0.04367763902731454,
+            "median_rank": 524.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.006,
+            "mrr": 0.005429858153075983,
+            "median_rank": 2176.5
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 14,
+            "recall1": 0.02666666666666667,
+            "recall5": 0.05523809523809524,
+            "mrr": 0.04421926669320584,
+            "median_rank": 1180.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 24,
+            "recall1": 0.048,
+            "recall5": 0.114,
+            "mrr": 0.08324783073698015,
+            "median_rank": 385.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 226,
+            "recall1": 0.452,
+            "recall5": 0.66,
+            "mrr": 0.5448219021575983,
+            "median_rank": 2.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 74,
+            "recall1": 0.03587009209888512,
+            "recall5": 0.07610276296655356,
+            "mrr": 0.05896877392734171,
+            "median_rank": 876.0
+          }
+        }
+      }
+    },
+    "e5_ascii": {
+      "global": {
+        "n": 5587,
+        "top1": 85,
+        "recall1": 0.015213889386074816,
+        "recall5": 0.0443887596205477,
+        "mrr": 0.032637877930182115,
+        "median_rank": 1543.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 266,
+        "recall1": 0.04761052443171648,
+        "recall5": 0.1097189905136925,
+        "mrr": 0.08567727748602029,
+        "median_rank": 130.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 85,
+        "recall1": 0.015409717186366932,
+        "recall5": 0.044960116026105876,
+        "mrr": 0.03298823779814974,
+        "median_rank": 1529.0
+      },
+      "concentration": {
+        "distinct_targets": 615,
+        "most_popular": 1176,
+        "ten_most_popular": 3111,
+        "other_work": 4793
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 4,
+          "recall1": 0.0182648401826484,
+          "recall5": 0.045662100456621,
+          "mrr": 0.03798177419841058,
+          "median_rank": 840.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 2,
+          "recall1": 0.005813953488372093,
+          "recall5": 0.00872093023255814,
+          "mrr": 0.007730663769384353,
+          "median_rank": 2155.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 1,
+          "recall1": 0.002,
+          "recall5": 0.008,
+          "mrr": 0.009413180019233117,
+          "median_rank": 1400.5
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.004,
+          "mrr": 0.00577323769159218,
+          "median_rank": 1276.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 49,
+          "recall1": 0.098,
+          "recall5": 0.274,
+          "mrr": 0.18935092464909467,
+          "median_rank": 34.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 5,
+          "recall1": 0.01002004008016032,
+          "recall5": 0.02004008016032064,
+          "mrr": 0.01681722404077514,
+          "median_rank": 2372.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 3,
+          "recall1": 0.005714285714285714,
+          "recall5": 0.017142857142857144,
+          "mrr": 0.011066652025548525,
+          "median_rank": 2527.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 11,
+          "recall1": 0.022,
+          "recall5": 0.042,
+          "mrr": 0.0387472012200997,
+          "median_rank": 841.5
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 4,
+          "recall1": 0.008,
+          "recall5": 0.06,
+          "mrr": 0.036739082221201584,
+          "median_rank": 450.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 2,
+          "recall1": 0.004,
+          "recall5": 0.018,
+          "mrr": 0.012295461963015996,
+          "median_rank": 2539.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.0,
+          "mrr": 0.00046902400693988146,
+          "median_rank": 3897.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 4,
+          "recall1": 0.008,
+          "recall5": 0.026,
+          "mrr": 0.021549248228918037,
+          "median_rank": 1443.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 84,
+        "recall1": 0.01504297994269341,
+        "recall5": 0.04423352435530086,
+        "mrr": 0.03247619915844107,
+        "median_rank": 1542.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 52,
+            "recall1": 0.03409836065573771,
+            "recall5": 0.09573770491803278,
+            "mrr": 0.06604587976487229,
+            "median_rank": 1991.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 5,
+            "recall1": 0.01002004008016032,
+            "recall5": 0.02004008016032064,
+            "mrr": 0.01681722404077514,
+            "median_rank": 2372.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.009413180019233117,
+            "median_rank": 1400.5
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 15,
+            "recall1": 0.015,
+            "recall5": 0.051,
+            "mrr": 0.037743141720650644,
+            "median_rank": 667.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 12,
+            "recall1": 0.0058167716917111,
+            "recall5": 0.01793504604944256,
+            "mrr": 0.014923088137607001,
+            "median_rank": 1654.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.009413180019233117,
+            "median_rank": 1400.5
+          },
+          "purana": {
+            "n": 500,
+            "top1": 49,
+            "recall1": 0.098,
+            "recall5": 0.274,
+            "mrr": 0.18935092464909467,
+            "median_rank": 34.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 8,
+            "recall1": 0.0078125,
+            "recall5": 0.0185546875,
+            "mrr": 0.013868932724374776,
+            "median_rank": 2474.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0,
+            "mrr": 0.00046902400693988146,
+            "median_rank": 3897.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 12,
+            "recall1": 0.0058167716917111,
+            "recall5": 0.01793504604944256,
+            "mrr": 0.014923088137607001,
+            "median_rank": 1654.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 15,
+            "recall1": 0.015,
+            "recall5": 0.051,
+            "mrr": 0.037743141720650644,
+            "median_rank": 667.0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 5,
+            "recall1": 0.01002004008016032,
+            "recall5": 0.02004008016032064,
+            "mrr": 0.01681722404077514,
+            "median_rank": 2372.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 1,
+            "recall1": 0.002,
+            "recall5": 0.008,
+            "mrr": 0.009413180019233117,
+            "median_rank": 1400.5
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 4,
+            "recall1": 0.008,
+            "recall5": 0.06,
+            "mrr": 0.036739082221201584,
+            "median_rank": 450.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.0,
+            "mrr": 0.00046902400693988146,
+            "median_rank": 3897.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 3,
+            "recall1": 0.005714285714285714,
+            "recall5": 0.017142857142857144,
+            "mrr": 0.011066652025548525,
+            "median_rank": 2527.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 11,
+            "recall1": 0.022,
+            "recall5": 0.042,
+            "mrr": 0.0387472012200997,
+            "median_rank": 841.5
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 49,
+            "recall1": 0.098,
+            "recall5": 0.274,
+            "mrr": 0.18935092464909467,
+            "median_rank": 34.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 12,
+            "recall1": 0.0058167716917111,
+            "recall5": 0.01793504604944256,
+            "mrr": 0.014923088137607001,
+            "median_rank": 1654.0
+          }
+        }
+      }
+    },
+    "e5_ascii_center": {
+      "global": {
+        "n": 5587,
+        "top1": 279,
+        "recall1": 0.04993735457311616,
+        "recall5": 0.09432611419366387,
+        "mrr": 0.07550964120293735,
+        "median_rank": 743.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 485,
+        "recall1": 0.08680866296760337,
+        "recall5": 0.16842670485054592,
+        "mrr": 0.1363943134434575,
+        "median_rank": 74.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 279,
+        "recall1": 0.050580130529369105,
+        "recall5": 0.09554024655547498,
+        "mrr": 0.07637260825467712,
+        "median_rank": 738.5
+      },
+      "concentration": {
+        "distinct_targets": 2531,
+        "most_popular": 109,
+        "ten_most_popular": 385,
+        "other_work": 4192
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 7,
+          "recall1": 0.0319634703196347,
+          "recall5": 0.0593607305936073,
+          "mrr": 0.05090640813676551,
+          "median_rank": 701.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 3,
+          "recall1": 0.00872093023255814,
+          "recall5": 0.011627906976744186,
+          "mrr": 0.013836251658012931,
+          "median_rank": 1647.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 7,
+          "recall1": 0.014,
+          "recall5": 0.036,
+          "mrr": 0.030417874282226597,
+          "median_rank": 671.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 5,
+          "recall1": 0.01,
+          "recall5": 0.024,
+          "mrr": 0.020964523808018595,
+          "median_rank": 1045.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 184,
+          "recall1": 0.368,
+          "recall5": 0.582,
+          "mrr": 0.4747916649316919,
+          "median_rank": 3.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 11,
+          "recall1": 0.022044088176352707,
+          "recall5": 0.04008016032064128,
+          "mrr": 0.03658034670293045,
+          "median_rank": 920.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 8,
+          "recall1": 0.015238095238095238,
+          "recall5": 0.02666666666666667,
+          "mrr": 0.026507080528931727,
+          "median_rank": 1128.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 10,
+          "recall1": 0.02,
+          "recall5": 0.072,
+          "mrr": 0.0482627451517881,
+          "median_rank": 619.5
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 9,
+          "recall1": 0.018,
+          "recall5": 0.058,
+          "mrr": 0.04243355442806556,
+          "median_rank": 503.0
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 13,
+          "recall1": 0.026,
+          "recall5": 0.076,
+          "mrr": 0.05165671518439609,
+          "median_rank": 723.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 0,
+          "recall1": 0.0,
+          "recall5": 0.01,
+          "mrr": 0.005477400349636705,
+          "median_rank": 2126.5
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 22,
+          "recall1": 0.044,
+          "recall5": 0.094,
+          "mrr": 0.0735842841962793,
+          "median_rank": 585.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 278,
+        "recall1": 0.04978510028653295,
+        "recall5": 0.09419770773638969,
+        "mrr": 0.07536954588006681,
+        "median_rank": 743.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 192,
+            "recall1": 0.1259016393442623,
+            "recall5": 0.20327868852459016,
+            "mrr": 0.16659065568416617,
+            "median_rank": 620.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 11,
+            "recall1": 0.022044088176352707,
+            "recall5": 0.04008016032064128,
+            "mrr": 0.03658034670293045,
+            "median_rank": 920.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 7,
+            "recall1": 0.014,
+            "recall5": 0.036,
+            "mrr": 0.030417874282226597,
+            "median_rank": 671.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 19,
+            "recall1": 0.019,
+            "recall5": 0.065,
+            "mrr": 0.04534814978992682,
+            "median_rank": 557.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 50,
+            "recall1": 0.024236548715462918,
+            "recall5": 0.055259331071255455,
+            "mrr": 0.04314635751170871,
+            "median_rank": 896.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 7,
+            "recall1": 0.014,
+            "recall5": 0.036,
+            "mrr": 0.030417874282226597,
+            "median_rank": 671.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 184,
+            "recall1": 0.368,
+            "recall5": 0.582,
+            "mrr": 0.4747916649316919,
+            "median_rank": 3.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 19,
+            "recall1": 0.0185546875,
+            "recall5": 0.033203125,
+            "mrr": 0.031415830353956495,
+            "median_rank": 1008.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.01,
+            "mrr": 0.005477400349636705,
+            "median_rank": 2126.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 50,
+            "recall1": 0.024236548715462918,
+            "recall5": 0.055259331071255455,
+            "mrr": 0.04314635751170871,
+            "median_rank": 896.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 19,
+            "recall1": 0.019,
+            "recall5": 0.065,
+            "mrr": 0.04534814978992682,
+            "median_rank": 557.5
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 11,
+            "recall1": 0.022044088176352707,
+            "recall5": 0.04008016032064128,
+            "mrr": 0.03658034670293045,
+            "median_rank": 920.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 7,
+            "recall1": 0.014,
+            "recall5": 0.036,
+            "mrr": 0.030417874282226597,
+            "median_rank": 671.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 9,
+            "recall1": 0.018,
+            "recall5": 0.058,
+            "mrr": 0.04243355442806556,
+            "median_rank": 503.0
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 0,
+            "recall1": 0.0,
+            "recall5": 0.01,
+            "mrr": 0.005477400349636705,
+            "median_rank": 2126.5
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 8,
+            "recall1": 0.015238095238095238,
+            "recall5": 0.02666666666666667,
+            "mrr": 0.026507080528931727,
+            "median_rank": 1128.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 10,
+            "recall1": 0.02,
+            "recall5": 0.072,
+            "mrr": 0.0482627451517881,
+            "median_rank": 619.5
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 184,
+            "recall1": 0.368,
+            "recall5": 0.582,
+            "mrr": 0.4747916649316919,
+            "median_rank": 3.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 50,
+            "recall1": 0.024236548715462918,
+            "recall5": 0.055259331071255455,
+            "mrr": 0.04314635751170871,
+            "median_rank": 896.0
+          }
+        }
+      }
+    },
+    "nllb_deva": {
+      "global": {
+        "n": 5587,
+        "top1": 626,
+        "recall1": 0.11204582065509218,
+        "recall5": 0.22964023626275282,
+        "mrr": 0.175652424796551,
+        "median_rank": 51.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 1272,
+        "recall1": 0.2276713799892608,
+        "recall5": 0.44173975299803114,
+        "mrr": 0.33302315008321565,
+        "median_rank": 8.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 624,
+        "recall1": 0.11312545322697606,
+        "recall5": 0.23096446700507614,
+        "mrr": 0.17678987510010852,
+        "median_rank": 51.0
+      },
+      "concentration": {
+        "distinct_targets": 1169,
+        "most_popular": 311,
+        "ten_most_popular": 1054,
+        "other_work": 3910
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 50,
+          "recall1": 0.228310502283105,
+          "recall5": 0.4429223744292237,
+          "mrr": 0.3240636010434799,
+          "median_rank": 11.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 34,
+          "recall1": 0.09883720930232558,
+          "recall5": 0.2180232558139535,
+          "mrr": 0.1670479689577955,
+          "median_rank": 35.5
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 70,
+          "recall1": 0.14,
+          "recall5": 0.29,
+          "mrr": 0.22049149922462347,
+          "median_rank": 23.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 20,
+          "recall1": 0.04,
+          "recall5": 0.116,
+          "mrr": 0.08517474839217234,
+          "median_rank": 145.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 66,
+          "recall1": 0.132,
+          "recall5": 0.244,
+          "mrr": 0.1914735528313938,
+          "median_rank": 52.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 103,
+          "recall1": 0.20641282565130262,
+          "recall5": 0.3667334669338677,
+          "mrr": 0.2893333938235077,
+          "median_rank": 15.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 66,
+          "recall1": 0.12571428571428572,
+          "recall5": 0.25142857142857145,
+          "mrr": 0.1905458461712081,
+          "median_rank": 49.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 29,
+          "recall1": 0.058,
+          "recall5": 0.14,
+          "mrr": 0.10404132098513619,
+          "median_rank": 141.5
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 65,
+          "recall1": 0.13,
+          "recall5": 0.272,
+          "mrr": 0.2029635141314467,
+          "median_rank": 38.5
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 42,
+          "recall1": 0.084,
+          "recall5": 0.17,
+          "mrr": 0.13398781230507542,
+          "median_rank": 106.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 25,
+          "recall1": 0.05,
+          "recall5": 0.11,
+          "mrr": 0.09334575705975595,
+          "median_rank": 79.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 56,
+          "recall1": 0.112,
+          "recall5": 0.25,
+          "mrr": 0.18556526433142026,
+          "median_rank": 41.5
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 625,
+        "recall1": 0.1119269340974212,
+        "recall5": 0.22958452722063039,
+        "mrr": 0.17556724794327552,
+        "median_rank": 51.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 157,
+            "recall1": 0.10295081967213114,
+            "recall5": 0.20262295081967213,
+            "mrr": 0.15898113061341582,
+            "median_rank": 60.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 103,
+            "recall1": 0.20641282565130262,
+            "recall5": 0.3667334669338677,
+            "mrr": 0.2893333938235077,
+            "median_rank": 15.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 70,
+            "recall1": 0.14,
+            "recall5": 0.29,
+            "mrr": 0.22049149922462347,
+            "median_rank": 23.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 94,
+            "recall1": 0.094,
+            "recall5": 0.206,
+            "mrr": 0.15350241755829144,
+            "median_rank": 74.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 202,
+            "recall1": 0.0979156568104702,
+            "recall5": 0.21328162869607367,
+            "mrr": 0.16034820284262616,
+            "median_rank": 60.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 70,
+            "recall1": 0.14,
+            "recall5": 0.29,
+            "mrr": 0.22049149922462347,
+            "median_rank": 23.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 66,
+            "recall1": 0.132,
+            "recall5": 0.244,
+            "mrr": 0.1914735528313938,
+            "median_rank": 52.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 169,
+            "recall1": 0.1650390625,
+            "recall5": 0.3076171875,
+            "mrr": 0.2386854812088033,
+            "median_rank": 29.5
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 25,
+            "recall1": 0.05,
+            "recall5": 0.11,
+            "mrr": 0.09334575705975595,
+            "median_rank": 79.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 202,
+            "recall1": 0.0979156568104702,
+            "recall5": 0.21328162869607367,
+            "mrr": 0.16034820284262616,
+            "median_rank": 60.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 94,
+            "recall1": 0.094,
+            "recall5": 0.206,
+            "mrr": 0.15350241755829144,
+            "median_rank": 74.0
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 103,
+            "recall1": 0.20641282565130262,
+            "recall5": 0.3667334669338677,
+            "mrr": 0.2893333938235077,
+            "median_rank": 15.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 70,
+            "recall1": 0.14,
+            "recall5": 0.29,
+            "mrr": 0.22049149922462347,
+            "median_rank": 23.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 65,
+            "recall1": 0.13,
+            "recall5": 0.272,
+            "mrr": 0.2029635141314467,
+            "median_rank": 38.5
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 25,
+            "recall1": 0.05,
+            "recall5": 0.11,
+            "mrr": 0.09334575705975595,
+            "median_rank": 79.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 66,
+            "recall1": 0.12571428571428572,
+            "recall5": 0.25142857142857145,
+            "mrr": 0.1905458461712081,
+            "median_rank": 49.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 29,
+            "recall1": 0.058,
+            "recall5": 0.14,
+            "mrr": 0.10404132098513619,
+            "median_rank": 141.5
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 66,
+            "recall1": 0.132,
+            "recall5": 0.244,
+            "mrr": 0.1914735528313938,
+            "median_rank": 52.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 202,
+            "recall1": 0.0979156568104702,
+            "recall5": 0.21328162869607367,
+            "mrr": 0.16034820284262616,
+            "median_rank": 60.0
+          }
+        }
+      }
+    },
+    "nllb_deva_center": {
+      "global": {
+        "n": 5587,
+        "top1": 1300,
+        "recall1": 0.23268301413996778,
+        "recall5": 0.4122069088956506,
+        "mrr": 0.32078395390863634,
+        "median_rank": 11.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 2050,
+        "recall1": 0.36692321460533384,
+        "recall5": 0.6139251834616073,
+        "mrr": 0.4817422021775834,
+        "median_rank": 3.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 1293,
+        "recall1": 0.23440899202320523,
+        "recall5": 0.41443074691805654,
+        "mrr": 0.3225203321230137,
+        "median_rank": 11.0
+      },
+      "concentration": {
+        "distinct_targets": 2434,
+        "most_popular": 49,
+        "ten_most_popular": 295,
+        "other_work": 3133
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 90,
+          "recall1": 0.410958904109589,
+          "recall5": 0.6301369863013698,
+          "mrr": 0.5099282252231214,
+          "median_rank": 2.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 69,
+          "recall1": 0.2005813953488372,
+          "recall5": 0.3866279069767442,
+          "mrr": 0.288251225391345,
+          "median_rank": 12.5
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 196,
+          "recall1": 0.392,
+          "recall5": 0.592,
+          "mrr": 0.48500957298206177,
+          "median_rank": 3.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 66,
+          "recall1": 0.132,
+          "recall5": 0.296,
+          "mrr": 0.21507075028035808,
+          "median_rank": 27.0
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 157,
+          "recall1": 0.314,
+          "recall5": 0.488,
+          "mrr": 0.3973342528309986,
+          "median_rank": 6.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 145,
+          "recall1": 0.2905811623246493,
+          "recall5": 0.5370741482965932,
+          "mrr": 0.40305810176725376,
+          "median_rank": 4.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 138,
+          "recall1": 0.26285714285714284,
+          "recall5": 0.41333333333333333,
+          "mrr": 0.34129682454606824,
+          "median_rank": 10.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 39,
+          "recall1": 0.078,
+          "recall5": 0.194,
+          "mrr": 0.14075842891253323,
+          "median_rank": 79.0
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 97,
+          "recall1": 0.194,
+          "recall5": 0.36,
+          "mrr": 0.2762567442552031,
+          "median_rank": 19.0
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 100,
+          "recall1": 0.2,
+          "recall5": 0.406,
+          "mrr": 0.29948307735373986,
+          "median_rank": 11.0
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 82,
+          "recall1": 0.164,
+          "recall5": 0.342,
+          "mrr": 0.25493073571000374,
+          "median_rank": 16.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 121,
+          "recall1": 0.242,
+          "recall5": 0.416,
+          "mrr": 0.3333172815961411,
+          "median_rank": 11.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 1299,
+        "recall1": 0.23262893982808022,
+        "recall5": 0.41224928366762176,
+        "mrr": 0.3207767879268476,
+        "median_rank": 11.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 377,
+            "recall1": 0.24721311475409835,
+            "recall5": 0.41442622950819674,
+            "mrr": 0.3313530014145489,
+            "median_rank": 10.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 145,
+            "recall1": 0.2905811623246493,
+            "recall5": 0.5370741482965932,
+            "mrr": 0.40305810176725376,
+            "median_rank": 4.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 196,
+            "recall1": 0.392,
+            "recall5": 0.592,
+            "mrr": 0.48500957298206177,
+            "median_rank": 3.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 136,
+            "recall1": 0.136,
+            "recall5": 0.277,
+            "mrr": 0.20850758658386814,
+            "median_rank": 41.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 446,
+            "recall1": 0.21619001454192924,
+            "recall5": 0.40232670867668446,
+            "mrr": 0.3076918359057711,
+            "median_rank": 12.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 196,
+            "recall1": 0.392,
+            "recall5": 0.592,
+            "mrr": 0.48500957298206177,
+            "median_rank": 3.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 157,
+            "recall1": 0.314,
+            "recall5": 0.488,
+            "mrr": 0.3973342528309986,
+            "median_rank": 6.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 283,
+            "recall1": 0.2763671875,
+            "recall5": 0.4736328125,
+            "mrr": 0.3713933844419389,
+            "median_rank": 7.0
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 82,
+            "recall1": 0.164,
+            "recall5": 0.342,
+            "mrr": 0.25493073571000374,
+            "median_rank": 16.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 446,
+            "recall1": 0.21619001454192924,
+            "recall5": 0.40232670867668446,
+            "mrr": 0.3076918359057711,
+            "median_rank": 12.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 136,
+            "recall1": 0.136,
+            "recall5": 0.277,
+            "mrr": 0.20850758658386814,
+            "median_rank": 41.5
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 145,
+            "recall1": 0.2905811623246493,
+            "recall5": 0.5370741482965932,
+            "mrr": 0.40305810176725376,
+            "median_rank": 4.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 196,
+            "recall1": 0.392,
+            "recall5": 0.592,
+            "mrr": 0.48500957298206177,
+            "median_rank": 3.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 97,
+            "recall1": 0.194,
+            "recall5": 0.36,
+            "mrr": 0.2762567442552031,
+            "median_rank": 19.0
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 82,
+            "recall1": 0.164,
+            "recall5": 0.342,
+            "mrr": 0.25493073571000374,
+            "median_rank": 16.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 138,
+            "recall1": 0.26285714285714284,
+            "recall5": 0.41333333333333333,
+            "mrr": 0.34129682454606824,
+            "median_rank": 10.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 39,
+            "recall1": 0.078,
+            "recall5": 0.194,
+            "mrr": 0.14075842891253323,
+            "median_rank": 79.0
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 157,
+            "recall1": 0.314,
+            "recall5": 0.488,
+            "mrr": 0.3973342528309986,
+            "median_rank": 6.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 446,
+            "recall1": 0.21619001454192924,
+            "recall5": 0.40232670867668446,
+            "mrr": 0.3076918359057711,
+            "median_rank": 12.0
+          }
+        }
+      }
+    },
+    "nllb_deva_other_works": {
+      "global": {
+        "n": 5587,
+        "top1": 1283,
+        "recall1": 0.22964023626275282,
+        "recall5": 0.40540540540540543,
+        "mrr": 0.3172067730718069,
+        "median_rank": 11.0
+      },
+      "local": {
+        "n": 5587,
+        "top1": 2027,
+        "recall1": 0.36280651512439593,
+        "recall5": 0.6094505101127617,
+        "mrr": 0.4776621901926437,
+        "median_rank": 3.0
+      },
+      "single_gold": {
+        "n": 5516,
+        "top1": 1276,
+        "recall1": 0.23132704858593184,
+        "recall5": 0.4079042784626541,
+        "mrr": 0.318943714141607,
+        "median_rank": 11.0
+      },
+      "concentration": {
+        "distinct_targets": 2422,
+        "most_popular": 49,
+        "ten_most_popular": 296,
+        "other_work": 3145
+      },
+      "books": {
+        "GE07bhg": {
+          "n": 219,
+          "top1": 89,
+          "recall1": 0.4063926940639269,
+          "recall5": 0.6255707762557078,
+          "mrr": 0.508631202907528,
+          "median_rank": 2.0
+        },
+        "GK19asvbc": {
+          "n": 344,
+          "top1": 67,
+          "recall1": 0.19476744186046513,
+          "recall5": 0.3691860465116279,
+          "mrr": 0.2821373920569548,
+          "median_rank": 13.0
+        },
+        "GK21sokss": {
+          "n": 500,
+          "top1": 194,
+          "recall1": 0.388,
+          "recall5": 0.59,
+          "mrr": 0.4815549328991565,
+          "median_rank": 3.0
+        },
+        "GP10bhp": {
+          "n": 500,
+          "top1": 65,
+          "recall1": 0.13,
+          "recall5": 0.288,
+          "mrr": 0.2121341525571967,
+          "median_rank": 26.5
+        },
+        "GP12skp": {
+          "n": 500,
+          "top1": 154,
+          "recall1": 0.308,
+          "recall5": 0.474,
+          "mrr": 0.3907252137054618,
+          "median_rank": 6.0
+        },
+        "GSD36manu": {
+          "n": 499,
+          "top1": 146,
+          "recall1": 0.2925851703406814,
+          "recall5": 0.533066132264529,
+          "mrr": 0.4044051907298264,
+          "median_rank": 4.0
+        },
+        "GSP27yogva": {
+          "n": 525,
+          "top1": 139,
+          "recall1": 0.26476190476190475,
+          "recall5": 0.41523809523809524,
+          "mrr": 0.3414897355133971,
+          "median_rank": 11.0
+        },
+        "GV01rvh": {
+          "n": 500,
+          "top1": 36,
+          "recall1": 0.072,
+          "recall5": 0.186,
+          "mrr": 0.13448717270727525,
+          "median_rank": 80.5
+        },
+        "GV03sb": {
+          "n": 500,
+          "top1": 96,
+          "recall1": 0.192,
+          "recall5": 0.358,
+          "mrr": 0.2740273596370015,
+          "median_rank": 19.0
+        },
+        "K10vimkn_u": {
+          "n": 500,
+          "top1": 99,
+          "recall1": 0.198,
+          "recall5": 0.4,
+          "mrr": 0.2967387722699533,
+          "median_rank": 10.5
+        },
+        "T04tat": {
+          "n": 500,
+          "top1": 78,
+          "recall1": 0.156,
+          "recall5": 0.326,
+          "mrr": 0.24544837831564606,
+          "median_rank": 18.0
+        },
+        "itihasa": {
+          "n": 500,
+          "top1": 120,
+          "recall1": 0.24,
+          "recall5": 0.412,
+          "mrr": 0.33030090496656306,
+          "median_rank": 11.0
+        }
+      },
+      "strict_iast": {
+        "n": 5584,
+        "top1": 1282,
+        "recall1": 0.22958452722063039,
+        "recall5": 0.4054441260744986,
+        "mrr": 0.31719768626314926,
+        "median_rank": 11.0
+      },
+      "strata": {
+        "period": {
+          "Classical": {
+            "n": 1525,
+            "top1": 371,
+            "recall1": 0.24327868852459017,
+            "recall5": 0.40524590163934426,
+            "mrr": 0.32614354567546716,
+            "median_rank": 11.0
+          },
+          "Epic": {
+            "n": 499,
+            "top1": 146,
+            "recall1": 0.2925851703406814,
+            "recall5": 0.533066132264529,
+            "mrr": 0.4044051907298264,
+            "median_rank": 4.0
+          },
+          "Medieval": {
+            "n": 500,
+            "top1": 194,
+            "recall1": 0.388,
+            "recall5": 0.59,
+            "mrr": 0.4815549328991565,
+            "median_rank": 3.0
+          },
+          "Vedic": {
+            "n": 1000,
+            "top1": 132,
+            "recall1": 0.132,
+            "recall5": 0.272,
+            "mrr": 0.20425726617213838,
+            "median_rank": 42.5
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 440,
+            "recall1": 0.21328162869607367,
+            "recall5": 0.3945710130877363,
+            "mrr": 0.3044267625793493,
+            "median_rank": 12.0
+          }
+        },
+        "genre": {
+          "poetry": {
+            "n": 500,
+            "top1": 194,
+            "recall1": 0.388,
+            "recall5": 0.59,
+            "mrr": 0.4815549328991565,
+            "median_rank": 3.0
+          },
+          "purana": {
+            "n": 500,
+            "top1": 154,
+            "recall1": 0.308,
+            "recall5": 0.474,
+            "mrr": 0.3907252137054618,
+            "median_rank": 6.0
+          },
+          "rel_script": {
+            "n": 1024,
+            "top1": 285,
+            "recall1": 0.2783203125,
+            "recall5": 0.47265625,
+            "mrr": 0.3721487317565594,
+            "median_rank": 7.0
+          },
+          "treatises": {
+            "n": 500,
+            "top1": 78,
+            "recall1": 0.156,
+            "recall5": 0.326,
+            "mrr": 0.24544837831564606,
+            "median_rank": 18.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 440,
+            "recall1": 0.21328162869607367,
+            "recall5": 0.3945710130877363,
+            "mrr": 0.3044267625793493,
+            "median_rank": 12.0
+          },
+          "vedic": {
+            "n": 1000,
+            "top1": 132,
+            "recall1": 0.132,
+            "recall5": 0.272,
+            "mrr": 0.20425726617213838,
+            "median_rank": 42.5
+          }
+        },
+        "translator": {
+          "Bühler": {
+            "n": 499,
+            "top1": 146,
+            "recall1": 0.2925851703406814,
+            "recall5": 0.533066132264529,
+            "mrr": 0.4044051907298264,
+            "median_rank": 4.0
+          },
+          "C. H. Tawney": {
+            "n": 500,
+            "top1": 194,
+            "recall1": 0.388,
+            "recall5": 0.59,
+            "mrr": 0.4815549328991565,
+            "median_rank": 3.0
+          },
+          "Eggeling": {
+            "n": 500,
+            "top1": 96,
+            "recall1": 0.192,
+            "recall5": 0.358,
+            "mrr": 0.2740273596370015,
+            "median_rank": 19.0
+          },
+          "Jha": {
+            "n": 500,
+            "top1": 78,
+            "recall1": 0.156,
+            "recall5": 0.326,
+            "mrr": 0.24544837831564606,
+            "median_rank": 18.0
+          },
+          "Mitra": {
+            "n": 525,
+            "top1": 139,
+            "recall1": 0.26476190476190475,
+            "recall5": 0.41523809523809524,
+            "mrr": 0.3414897355133971,
+            "median_rank": 11.0
+          },
+          "Oldenberg": {
+            "n": 500,
+            "top1": 36,
+            "recall1": 0.072,
+            "recall5": 0.186,
+            "mrr": 0.13448717270727525,
+            "median_rank": 80.5
+          },
+          "Tagare": {
+            "n": 500,
+            "top1": 154,
+            "recall1": 0.308,
+            "recall5": 0.474,
+            "mrr": 0.3907252137054618,
+            "median_rank": 6.0
+          },
+          "unknown": {
+            "n": 2063,
+            "top1": 440,
+            "recall1": 0.21328162869607367,
+            "recall5": 0.3945710130877363,
+            "mrr": 0.3044267625793493,
+            "median_rank": 12.0
+          }
+        }
+      }
+    }
+  },
+  "multi_gold": 71,
+  "expected_random_r1": 0.00018161391240096892,
+  "truncated": {
+    "e5_en": 0,
+    "e5_deva": 0,
+    "e5_iast": 0,
+    "e5_ascii": 0,
+    "nllb_en": 0,
+    "nllb_deva": 0
+  },
+  "mismatch_detection": {
+    "e5_deva": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.04331483801682477,
+        "auc": 0.8785319765267303,
+        "paired_correct": 0.9019151601933059,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.04367281188473241,
+        "auc": 0.8620439064848211,
+        "paired_correct": 0.9049579380705208,
+        "ties": 0
+      }
+    },
+    "e5_deva_center": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.2799355647037766,
+        "auc": 0.9367944180167921,
+        "paired_correct": 0.9513155539645606,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.23841059602649006,
+        "auc": 0.924377139405641,
+        "paired_correct": 0.9475568283515303,
+        "ties": 0
+      }
+    },
+    "e5_iast": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.0076964381600143185,
+        "auc": 0.6154035476190621,
+        "paired_correct": 0.6431000536960801,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.008949346697691068,
+        "auc": 0.6028806452525423,
+        "paired_correct": 0.6416681582244497,
+        "ties": 0
+      }
+    },
+    "e5_iast_center": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.03150170037587256,
+        "auc": 0.7251509062963516,
+        "paired_correct": 0.735457311616252,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.021299445140504743,
+        "auc": 0.7044686409093138,
+        "paired_correct": 0.7209593699659925,
+        "ties": 0
+      }
+    },
+    "e5_ascii": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.007159477358152855,
+        "auc": 0.6244094063896894,
+        "paired_correct": 0.643279040630034,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.010023268301413996,
+        "auc": 0.6090260608756123,
+        "paired_correct": 0.6506175049221407,
+        "ties": 0
+      }
+    },
+    "e5_ascii_center": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.033112582781456956,
+        "auc": 0.7252396789460716,
+        "paired_correct": 0.7426167889744049,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.028279935564703776,
+        "auc": 0.6991099092221968,
+        "paired_correct": 0.7161267227492393,
+        "ties": 0
+      }
+    },
+    "nllb_deva": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.03615536065867192,
+        "auc": 0.8027501356818351,
+        "paired_correct": 0.9096115983533202,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.03150170037587256,
+        "auc": 0.7706521432347825,
+        "paired_correct": 0.9060318596742438,
+        "ties": 0
+      }
+    },
+    "nllb_deva_center": {
+      "same_work": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.3030248791838196,
+        "auc": 0.9307807197337885,
+        "paired_correct": 0.9527474494361912,
+        "ties": 0
+      },
+      "close_length": {
+        "n": 5587,
+        "unchanged_budget": 39,
+        "recall": 0.22534454984786112,
+        "auc": 0.8952396235232336,
+        "paired_correct": 0.9452299982101307,
+        "ties": 0
+      }
+    }
+  },
+  "paired_recall": {
+    "e5_deva_minus_e5_iast": {
+      "delta": 0.1891891891891892,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.14011692284958202,
+        0.251570735442939
+      ],
+      "draws": 2000,
+      "gained": 1075,
+      "lost": 18
+    },
+    "e5_deva_minus_e5_ascii": {
+      "delta": 0.18381958117057454,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.13670500478672482,
+        0.24185449139013868
+      ],
+      "draws": 2000,
+      "gained": 1055,
+      "lost": 28
+    },
+    "e5_deva_minus_letters": {
+      "delta": 0.11741542867370681,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.07958703794627489,
+        0.16980126467012277
+      ],
+      "draws": 2000,
+      "gained": 958,
+      "lost": 302
+    },
+    "e5_deva_center_minus_e5_deva": {
+      "delta": 0.11150885985323071,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.06981377707908151,
+        0.1548379553592225
+      ],
+      "draws": 2000,
+      "gained": 805,
+      "lost": 182
+    },
+    "e5_deva_other_works_minus_e5_deva": {
+      "delta": 0.10757114730624665,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.06635149509930541,
+        0.1502329343636474
+      ],
+      "draws": 2000,
+      "gained": 788,
+      "lost": 187
+    },
+    "e5_deva_other_works_minus_e5_deva_center": {
+      "delta": -0.00393771254698407,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        -0.005336786012847252,
+        -0.0022758738635712057
+      ],
+      "draws": 2000,
+      "gained": 5,
+      "lost": 27
+    },
+    "nllb_deva_minus_e5_deva": {
+      "delta": -0.08698764990155719,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        -0.15011002579793165,
+        -0.042103363263646644
+      ],
+      "draws": 2000,
+      "gained": 391,
+      "lost": 877
+    },
+    "nllb_deva_center_minus_nllb_deva": {
+      "delta": 0.1206371934848756,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.08841057575343736,
+        0.15573826365840848
+      ],
+      "draws": 2000,
+      "gained": 764,
+      "lost": 90
+    },
+    "nllb_deva_other_works_minus_nllb_deva": {
+      "delta": 0.11759441560766064,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.08573232799408868,
+        0.15218053826454622
+      ],
+      "draws": 2000,
+      "gained": 748,
+      "lost": 91
+    },
+    "e5_deva_center_minus_nllb_deva_center": {
+      "delta": 0.0778593162699123,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.020957171131789368,
+        0.1560485014018643
+      ],
+      "draws": 2000,
+      "gained": 1060,
+      "lost": 625
+    },
+    "e5_deva_other_works_minus_nllb_deva_other_works": {
+      "delta": 0.07696438160014318,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.020968758710168532,
+        0.15529761836350447
+      ],
+      "draws": 2000,
+      "gained": 1054,
+      "lost": 624
+    },
+    "e5_iast_center_minus_e5_ascii_center": {
+      "delta": 0.017719706461428317,
+      "n": 5587,
+      "clusters": 12,
+      "ci95": [
+        0.007182122254338785,
+        0.03287438979368001
+      ],
+      "draws": 2000,
+      "gained": 154,
+      "lost": 55
+    }
+  }
+}

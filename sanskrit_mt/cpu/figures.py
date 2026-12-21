@@ -400,7 +400,37 @@ def script():
     return fig
 
 
-CHARTS = {fn.__name__: fn for fn in (routing, budget, references, review, books, noise, voice, script)}
+def matching():
+    d = data("c2")["matches"]
+    fig = page(
+        "C2 · Поиск английского соответствия",
+        "5 587 строк validation   ·   Деванагари   ·   Для центрирования по другим книгам исключено произведение запроса",
+        5.6,
+    )
+    keys = ["length", "letters", "nllb_deva", "nllb_deva_other_works", "e5_deva", "e5_deva_other_works"]
+    labels = ["Длина", "Сочетания букв", "NLLB", "NLLB с центрированием", "E5", "E5 с центрированием"]
+    ax = fig.add_axes([0.245, 0.15, 0.678, 0.57])
+    grid(ax, "x")
+    y = np.arange(len(keys))[::-1]
+    xmax = max(d[k][scope]["recall1"] * 100 for k in keys for scope in ("global", "local"))
+    for scope, color, label, dy in (
+        ("global", BLUE, "Все произведения", 0.17),
+        ("local", TEAL, "Одна книга", -0.17),
+    ):
+        values = [d[k][scope]["recall1"] * 100 for k in keys]
+        bars = ax.barh(y + dy, values, color=color, label=label, height=0.31)
+        ax.bar_label(bars, labels=[fmt(v, 2) for v in values], padding=5, color=color, fontsize=9)
+    ax.set(yticks=y, yticklabels=labels, xlim=(0, xmax * 1.14), ylim=(-0.62, 5.62))
+    ax.set_xlabel("Верная строка на первом месте, %")
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0, pad=8)
+    ax.legend(loc="lower left", bbox_to_anchor=(0, 1.005), ncol=2)
+    return fig
+
+
+CHARTS = {
+    fn.__name__: fn for fn in (routing, budget, references, review, books, noise, voice, script, matching)
+}
 
 
 def main():
