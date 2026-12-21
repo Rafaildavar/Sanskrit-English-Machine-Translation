@@ -9,7 +9,7 @@ from sanskrit_mt.cpu.common import paired_mean
 from sanskrit_mt.cpu.postprocess import choose, collapse, repetition, select
 from sanskrit_mt.cpu.references import pairs, summarize
 from sanskrit_mt.cpu.review import expected, parse_tags
-from sanskrit_mt.cpu.roles import name_status, templates
+from sanskrit_mt.cpu.roles import accuracy, free_sample, name_status, templates
 from sanskrit_mt.cpu.routing import options, score, statistics
 from sanskrit_mt.metrics import corpus_chrf
 
@@ -89,3 +89,30 @@ class DesignTests(unittest.TestCase):
         self.assertEqual(name_status("Nala saw Rama.", "Rama", "Nala"), "reversed")
         self.assertEqual(name_status("Nala met Ramayana.", "Rama", "Nala"), "missing")
         self.assertEqual(name_status("Nala saw Rama and Nala.", "Rama", "Nala"), "repeated")
+        self.assertEqual(name_status("Śiva saw Kṛṣṇa.", "Shiva", "Krishna"), "missing")
+        self.assertEqual(name_status("Śiva saw Kṛṣṇa.", "Shiva", "Krishna", aliases=True), "in_order")
+
+    def test_crossed_noun_and_verb_groups(self):
+        events = list(templates()) + list(templates(cross=True))
+        self.assertEqual(len(set(r["id"] for r in events)), 720)
+        pairs = set(r["pair"] for r in events)
+        self.assertEqual(len(pairs), 60)
+        for pair in pairs:
+            self.assertEqual(len(set(r["verb"] for r in events if r["pair"] == pair)), 6)
+        sample = list(free_sample(events))
+        self.assertEqual(len(sample), 192)
+        self.assertEqual({(r["id"], o) for r, o in sample}, {(r["id"], o) for r, o in free_sample(events)})
+        for r, order in sample:
+            self.assertTrue(any(x["wrong"] == r["right"] and o == order for x, o in sample))
+
+    def test_stem_controls_reverse_together(self):
+        events = list(templates())[:2]
+        for r in events:
+            r["margin"] = {"sov": 1.0, "osv": 1.0, "average": 1.0, "bare": 2.0, "bare_osv": -2.0}
+            r["per_token"] = r["margin"]
+        stats = accuracy(events)["names"]
+        self.assertEqual(stats["both_directions_both_orders"], 1)
+        self.assertEqual(stats["osv_minus_bare_osv"]["delta"], 1.0)
+        events[0]["margin"]["bare"] = 1.0
+        with self.assertRaises(ValueError):
+            accuracy(events)

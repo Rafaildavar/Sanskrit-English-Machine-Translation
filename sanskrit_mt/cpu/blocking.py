@@ -20,10 +20,11 @@ NEGATIVE = re.compile(
 
 def paired_outputs(study, rows, model, tok, archive):
     texts = [r["deva"] for r in rows]
+    batch = study.params["batch"]
     print(f"Greedy on {len(rows)} rows", flush=True)
-    a = generate(study, "e1", texts, model, tok)
+    a = generate(study, "e1", texts, model, tok, batch_size=batch)
     print(f"Trigram blocking on {len(rows)} rows", flush=True)
-    b = generate(study, "e1", texts, model, tok, block=3)
+    b = generate(study, "e1", texts, model, tok, block=3, batch_size=batch)
     records = []
     for row, left, right in zip(rows, a, b, strict=True):
         if left["input_tokens"] != right["input_tokens"] or not all(
@@ -108,7 +109,7 @@ def run(study):
     study.params.update(
         {
             "checkpoint": "e1-0384",
-            "batch": 8,
+            "batch": 24,
             "max_new_tokens": 256,
             "no_repeat_ngram_size": 3,
             "draws": 2000,

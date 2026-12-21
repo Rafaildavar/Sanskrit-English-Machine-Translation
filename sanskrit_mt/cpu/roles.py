@@ -3,6 +3,7 @@
 from collections import Counter
 import csv
 import gc
+from importlib.metadata import version
 from itertools import batched, combinations
 import random
 import re
@@ -73,15 +74,16 @@ def event(identifier, kind, pair, agent, patient, verb, a, b, v, **extra):
     }
 
 
-def templates():
+def templates(*, cross=False):
     for kind, nouns in NOUNS.items():
+        verbs = HELD if kind.startswith("new") != cross else VERBS
         for (x, a), (y, b) in combinations(nouns, 2):
             pair = f"{kind}:{x}-{y}"
-            for verb, v in HELD if kind.startswith("new") else VERBS:
+            for verb, v in verbs:
                 for i, (s, o, first, last) in enumerate([(x, y, a, b), (y, x, b, a)]):
                     yield event(
                         f"{pair}:{verb}:{i}",
-                        kind,
+                        "cross_" + kind if cross else kind,
                         pair,
                         s + "ḥ",
                         o + "m",
@@ -110,13 +112,15 @@ def natural(study):
                 record["patient_en"],
                 record["verb_en"],
                 original=row["sa"],
+                original_ref=row["en"],
+                verb_only=record["verb"],
                 work=row["work"],
                 first=record["first"],
             )
 
 
 def test_set(study):
-    rows = list(templates()) + list(natural(study))
+    rows = list(templates()) + list(templates(cross=True)) + list(natural(study))
     if len(set(r["id"] for r in rows)) != len(rows):
         raise ValueError("Duplicate event")
     return rows
@@ -155,28 +159,32 @@ def log_probabilities(model, tok, pairs, batch_size=8):
 
 
 def likelihoods(rows, model, tok, study, system):
-    """Evaluate every orientation. The stem-only control retains the original S–O order."""
+    """Score each distinct source/alternative once, including symmetric stem controls."""
     queries = []
+    orders = ("sov", "osv", "bare", "bare_osv", "original", "verb_only")
     for r in rows:
-        for order in ("sov", "osv", "bare", "bare_osv", "original"):
+        for order in orders:
             if order in r:
                 src = model_source(r[order])[0]
                 queries.extend((src, r[k]) for k in ("right", "wrong"))
-    identity = [2, system, queries, study.params, study.inputs]
+    unique = list(dict.fromkeys(queries))
+    packages = {k: version(k) for k in ("torch", "transformers", "peft")}
+    identity = [3, system, unique, study.params, study.inputs, packages]
     root = study.base / "role-scores"
     root.mkdir(exist_ok=True)
     path = root / (fingerprint(identity) + ".json")
     if not path.exists():
         values = []
-        for batch in batched(queries, 320):
-            values.extend(log_probabilities(model, tok, batch))
-            print(f"{system} scores {len(values)}/{len(queries)}", flush=True)
+        for batch in batched(unique, 320):
+            values.extend(log_probabilities(model, tok, batch, batch_size=study.params["batch"]))
+            print(f"{system} scores {len(values)}/{len(unique)}", flush=True)
         write_json(path, values)
-    seq = iter(read_json(path))
+    cache = dict(zip(unique, read_json(path), strict=True))
+    seq = iter(cache[q] for q in queries)
     scored = []
     for row in rows:
         margins, normalized, details = {}, {}, {}
-        for order in ("sov", "osv", "bare", "bare_osv", "original"):
+        for order in orders:
             if order not in row:
                 continue
             (a, m), (b, n) = next(seq), next(seq)
@@ -185,6 +193,8 @@ def likelihoods(rows, model, tok, study, system):
             details[order] = [a, m, b, n]
         for table in (margins, normalized):
             table["average"] = (table["sov"] + table["osv"]) / 2
+            if "verb_only" in table:
+                table["relative_to_verb"] = table["original"] - table["verb_only"]
         scored.append({**row, "margin": margins, "per_token": normalized, "log_probs": details})
     return scored
 
@@ -203,7 +213,7 @@ def accuracy(rows):
                 "median_margin": float(np.median(margins)),
                 "per_token_correct": sum(r["per_token"][order] > 0 for r in sample),
             }
-        labels = [r["pair"] for r in sample]
+        labels = [r.get("work", r["pair"]) for r in sample]
 
         def hits(r, k):
             return int(r["margin"][k] > 0)
@@ -214,13 +224,17 @@ def accuracy(rows):
         )
         stats["sov_minus_osv"] = paired_mean([hits(r, "sov") - hits(r, "osv") for r in sample], labels)
         if kind == "natural":
+            stats["original_minus_verb"] = paired_mean(
+                [hits(r, "original") - hits(r, "verb_only") for r in sample], labels
+            )
             for key, sub in {
                 "without_k10": [r for r in sample if r["work"] != "K10vimkn_u"],
                 "object_first": [r for r in sample if r["first"] == "O"],
+                "subject_first": [r for r in sample if r["first"] == "S"],
             }.items():
                 stats[key] = {
                     "n": len(sub),
-                    **{k: sum(hits(r, k) for r in sub) for k in ("original", "sov", "osv")},
+                    **{k: sum(hits(r, k) for r in sub) for k in sample[0]["margin"]},
                 }
         else:
             # Holding the same noun sequence fixed, change the cases and thus reverse the event.
@@ -229,29 +243,46 @@ def accuracy(rows):
                 all(hits(sample[i], k) for i in idx for k in ("sov", "osv")) for idx in pairs.values()
             )
             stats["pairs_with_verb"] = len(pairs)
+            stats["osv_minus_bare_osv"] = paired_mean(
+                [hits(r, "osv") - hits(r, "bare_osv") for r in sample], labels
+            )
+            # Reversing the event and swapping order leaves the bare inputs identical.
+            if any(
+                len(idx) != 2 or sample[idx[0]]["margin"]["bare"] != -sample[idx[1]]["margin"]["bare_osv"]
+                for idx in pairs.values()
+            ):
+                raise ValueError("Asymmetric stem-only control")
         data[kind] = stats
     return data
 
 
 def free_sample(rows):
-    """Preselect both orders of 12 events per template stratum, plus all natural originals."""
+    """Select two noun pairs per verb and vocabulary, both directions, both word orders."""
     rng = random.Random(SEED)
-    for kind in NOUNS:
-        for row in rng.sample([r for r in rows if r["kind"] == kind], 12):
-            for order in ("sov", "osv"):
-                yield row, order
+    synthetic = [r for r in rows if r["kind"] != "natural"]
+    for indices in groups([(r["kind"], r["verb"]) for r in synthetic]).values():
+        pairs = rng.sample(sorted({synthetic[i]["pair"] for i in indices}), 2)
+        for i in indices:
+            row = synthetic[i]
+            if row["pair"] in pairs:
+                for order in ("sov", "osv"):
+                    yield row, order
     for row in rows:
         if row["kind"] == "natural":
             yield row, "original"
 
 
-def name_status(text, a, b):
+def name_status(text, a, b, *, aliases=False):
     """Conservative surface-order proxy. Repeated mentions cannot establish direction."""
     text = ascii_text(text.casefold())
 
     def find(name):
         anchor = ascii_text(name.casefold()).removeprefix("the ")
-        return list(re.finditer(r"\b" + re.escape(anchor) + r"\b", text))
+        variants = [anchor]
+        if aliases:
+            variants.extend({"krishna": ["krsna"], "shiva": ["siva"]}.get(anchor, []))
+        pattern = "|".join(map(re.escape, variants))
+        return list(re.finditer(r"\b(?:" + pattern + r")\b", text))
 
     first, last = find(a), find(b)
     if not first or not last:
@@ -264,7 +295,15 @@ def name_status(text, a, b):
 def free_generation(study, system, model, tok, scored):
     tasks = list(free_sample(scored))
     texts = [model_source(r[k])[0] for r, k in tasks]
-    predictions = generate(study, system, texts, model, tok, limit=64)
+    predictions = generate(
+        study,
+        system,
+        texts,
+        model,
+        tok,
+        limit=study.params["free_limit"],
+        batch_size=study.params["free_batch"],
+    )
     results, details = {}, []
     for (r, k), pred in zip(tasks, predictions, strict=True):
         text = pred["prediction"]
@@ -276,8 +315,10 @@ def free_generation(study, system, model, tok, scored):
                 "order": k,
                 "source": r[k],
                 "right": r["right"],
+                "reference": r.get("original_ref", r["right"]),
                 "contrast_ok": r["margin"][k] > 0,
                 "proxy": name_status(text, r["a"], r["b"]),
+                "proxy_alias": name_status(text, r["a"], r["b"], aliases=True),
                 **pred,
             }
         )
@@ -286,12 +327,14 @@ def free_generation(study, system, model, tok, scored):
         results[key] = {
             "n": len(indices),
             **dict(Counter(d["proxy"] for d in sample)),
+            "with_aliases": dict(Counter(d["proxy_alias"] for d in sample)),
             "capped": sum(d["capped"] for d in sample),
+            "empty": sum(not d["prediction"].strip() for d in sample),
             "contrast_correct": sum(d["contrast_ok"] for d in sample),
             "correct_but_missing": sum(d["contrast_ok"] and d["proxy"] == "missing" for d in sample),
+            "contrast_and_in_order": sum(d["contrast_ok"] and d["proxy"] == "in_order" for d in sample),
+            "chrf": chrf([d["prediction"] for d in sample], [d["reference"] for d in sample]),
         }
-        if key != "original":
-            results[key]["chrf"] = chrf([d["prediction"] for d in sample], [d["right"] for d in sample])
     return results, details
 
 
@@ -322,7 +365,10 @@ def run(study):
         {
             "systems": SYSTEMS,
             "batch": 8,
+            "free_batch": 24,
             "free_limit": 64,
+            "sample_pairs_per_verb_and_vocabulary": 2,
+            "control": "crossed lexicons and verbs, bare stems both orders, natural verb only",
             "score": "sum log p excluding language tag, including EOS",
             "checkpoint": 384,
         }
@@ -339,9 +385,20 @@ def run(study):
         generations.extend(details)
         summary[system] = {"forced": acc, "free": free}
         synthetic = [r for r in scored if r["kind"] != "natural"]
-        comparison[system] = np.array([int(r["margin"]["osv"] > 0) for r in synthetic])
+
+        def hits(order, data=synthetic):
+            return np.array([int(r["margin"][order] > 0) for r in data])
+
+        comparison[system] = {
+            "osv": hits("osv"),
+            "order_gap": hits("sov") - hits("osv"),
+            "original": hits("original", [r for r in scored if r["kind"] == "natural"]),
+        }
         for kind, stats in acc.items():
             study.metrics[f"{system}_{kind}_osv"] = stats["osv"]["correct"] / stats["n"]
+        study.metrics[f"{system}_original"] = acc["natural"]["original"]["correct"] / acc["natural"]["n"]
+        for k, res in free.items():
+            study.metrics[f"{system}_free_{k}_chrf"] = res["chrf"]
         study.notes.append(
             f"{system.upper()} при объекте в начале. Имена — {acc['names']['osv']['correct']}/120, "
             f"нарицательные — {acc['common']['osv']['correct']}/120. "
@@ -350,10 +407,14 @@ def run(study):
         del model, tok
         gc.collect()
     labels = [r["pair"] for r in rows if r["kind"] != "natural"]
-    summary["paired_osv"] = {
-        a + "_minus_" + b: paired_mean(comparison[a] - comparison[b], labels)
-        for a, b in (("e1", "b0"), ("e2", "b0"), ("e2", "e1"))
-    }
+    work = [r["work"] for r in rows if r["kind"] == "natural"]
+    for outcome in ("osv", "order_gap", "original"):
+        summary["paired_" + outcome] = {
+            a + "_minus_" + b: paired_mean(
+                comparison[a][outcome] - comparison[b][outcome], work if outcome == "original" else labels
+            )
+            for a, b in (("e1", "b0"), ("e2", "b0"), ("e2", "e1"))
+        }
     study.rows("translations", generations)
     summary["blind_tasks"] = blinded(study, generations)
     return summary
