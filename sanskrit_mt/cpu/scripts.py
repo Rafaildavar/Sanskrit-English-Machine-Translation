@@ -4,6 +4,10 @@ from collections import Counter, defaultdict
 import random
 import gc
 
+import numpy as np
+from sacrebleu.metrics import CHRF
+from scipy.stats import spearmanr
+
 from ..corpus import model_source, normalize
 from ..experiments.scores import paired_chrf
 from ..config import fingerprint, read_json, write_json
@@ -83,6 +87,7 @@ def precision_check(study, model, tokenizer, records):
         ),
     )
     output = {}
+    specials = set(tokenizer.all_special_ids) - {tokenizer.pad_token_id}
     for k, texts in samples.items():
         fp16, fp32 = ([x["prediction"] for x in answers[k][prec]] for prec in ("float16", "float32"))
         output[k] = {
@@ -94,7 +99,50 @@ def precision_check(study, model, tokenizer, records):
             "empty_fp32": sum(not x.strip() for x in fp32),
             "finite_logits": True,
         }
+        if k == "empty":
+            # Only publish special-token names, never pieces of translations.
+            for precision, rows in answers[k].items():
+                output[k][precision + "_special_loops"] = dict(
+                    Counter(
+                        tokenizer.convert_ids_to_tokens(token)
+                        for item in rows
+                        for token, count in item["top_ids"]
+                        if token in specials and count >= 128 and not item["prediction"].strip()
+                    )
+                )
     return output
+
+
+def length_effect(rows, before, after):
+    """Relate paired changes in source token counts to changes in sentence chrF2."""
+    metric = CHRF()
+    pairs = [(r["outputs"][before], r["outputs"][after]) for r in rows]
+    tokens = np.array([b["input_tokens"] - a["input_tokens"] for a, b in pairs])
+    delta = np.array(
+        [
+            metric.sentence_score(b["prediction"], [r["en"]]).score
+            - metric.sentence_score(a["prediction"], [r["en"]]).score
+            for r, (a, b) in zip(rows, pairs, strict=True)
+        ]
+    )
+
+    def correlation(a, b):
+        return float(spearmanr(a, b).statistic) if np.ptp(a) > 0 and np.ptp(b) > 0 else None
+
+    result = {
+        "shorter": int((tokens < 0).sum()),
+        "longer": int((tokens > 0).sum()),
+        "same_length": int((tokens == 0).sum()),
+        "mean_token_delta": float(tokens.mean()),
+        "spearman": correlation(tokens, delta),
+    }
+    if len(set(r["work"] for r in rows)) > 1:
+        centered = tokens.astype(float)
+        for indices in groups([r["work"] for r in rows]).values():
+            centered[indices] -= centered[indices].mean()
+            delta[indices] -= delta[indices].mean()
+        result["spearman_after_work_demeaning"] = correlation(centered, delta)
+    return result
 
 
 def run(study):
@@ -160,6 +208,7 @@ def run(study):
                 system["paired_work"] = paired_work_chrf(
                     statistics(baseline, refs), statistics(hyps, refs), labels
                 )
+                system["length_effect"] = length_effect(rows, first, key)
                 system["changed"] = sum(a != b for a, b in zip(baseline, hyps, strict=True))
                 changed = [
                     i
@@ -178,9 +227,19 @@ def run(study):
                     stats["kaggle_control"] = {
                         "same_sentences": sum(x == y for x, y in zip(archived, hyps, strict=True)),
                         "paired": paired_chrf(archived, hyps, refs),
+                        "paired_work": paired_work_chrf(
+                            statistics(archived, refs), statistics(hyps, refs), labels
+                        ),
                     }
             stats["systems"][key] = system
             study.metrics[f"{name}_{key}_chrf"] = system["chrf"]
+        if name == "script":
+            roman, plain = ([r["outputs"][k]["prediction"] for r in rows] for k in ("iast", "ascii"))
+            stats["ascii_minus_iast"] = {
+                "paired": paired_chrf(roman, plain, refs),
+                "paired_work": paired_work_chrf(statistics(roman, refs), statistics(plain, refs), labels),
+                "length_effect": length_effect(rows, "iast", "ascii"),
+            }
         out[name] = stats
         line = ", ".join(f"{key} {s['chrf']:.4f}" for key, s in stats["systems"].items())
         study.notes.append(f"{name}, {len(rows)} строк. Corpus chrF2 — {line}.")

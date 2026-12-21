@@ -10,7 +10,7 @@ from sanskrit_mt.cpu.inference import checked_decode
 from sanskrit_mt.cpu.layout import ablations
 from sanskrit_mt.cpu.matching import held_out_means
 from sanskrit_mt.cpu.roles import log_probabilities
-from sanskrit_mt.cpu.scripts import script_sample
+from sanskrit_mt.cpu.scripts import length_effect, script_sample
 
 
 class SmallTokenizer:
@@ -101,6 +101,26 @@ class InferenceTests(unittest.TestCase):
 
 
 class TextControlTests(unittest.TestCase):
+    def test_paired_length_differences(self):
+        rows = [
+            {
+                "work": work,
+                "en": "right",
+                "outputs": {
+                    "before": {"input_tokens": 10, "prediction": "right"},
+                    "after": {"input_tokens": length, "prediction": output},
+                },
+            }
+            for work in ("A", "B")
+            for length, output in [(8, "right"), (10, "rig"), (12, "xyz")]
+        ]
+        result = length_effect(rows, "before", "after")
+        self.assertEqual(result["longer"], 2)
+        self.assertEqual(result["shorter"], 2)
+        self.assertAlmostEqual(result["spearman"], -1.0)
+        self.assertAlmostEqual(result["spearman_after_work_demeaning"], -1.0)
+        self.assertIsNone(length_effect(rows, "before", "before")["spearman"])
+
     def test_remove_punctuation_or_words(self):
         sample = ablations("ā mā | 23 śrī.")
         self.assertEqual(sample["letters"], "ā mā śrī")
