@@ -1,16 +1,19 @@
 """C1. Matched script and segmentation interventions at inference time."""
 
-from collections import defaultdict
+from collections import Counter, defaultdict
 import random
+import gc
 
 from ..corpus import model_source, normalize
 from ..experiments.scores import paired_chrf
-from ..config import fingerprint
+from ..config import fingerprint, read_json, write_json
 from .common import SEED, ascii_text, chrf, gita, groups, mitra_items
-from .inference import generate, load_nllb
+from .inference import checked_decode, generate, load_nllb
+from .postprocess import collapse, repetition
+from .routing import paired_work_chrf, statistics
 
 
-def samples(study):
+def script_sample(study):
     rng = random.Random(SEED)
     by_work = defaultdict(list)
     for row in study.validation:
@@ -18,7 +21,12 @@ def samples(study):
             by_work[row["work"]].append(row)
     for work in sorted(by_work):
         for row in rng.sample(by_work[work], 30):
-            yield "script", row, {"deva": row["deva"], "iast": row["sa"], "ascii": ascii_text(row["sa"])}
+            yield row
+
+
+def samples(study):
+    for row in script_sample(study):
+        yield "script", row, {"deva": row["deva"], "iast": row["sa"], "ascii": ascii_text(row["sa"])}
     for row in gita(study):
         yield "gita", row, {"joined": row["continuous"], "split": row["deva"]}
     for x in mitra_items(study):
@@ -29,13 +37,72 @@ def samples(study):
         yield "mitra", row, {"raw": model_source(x["sanskrit"])[0], "split": model_source(segmented)[0]}
 
 
+def precision_check(study, model, tokenizer, records):
+    """Re-decode a stratified diagnostic sample at two arithmetic precisions."""
+    import torch
+    from ..nllb import generation_kwargs
+
+    unique = {}
+    for rows in records.values():
+        for row in rows:
+            for result in row["outputs"].values():
+                unique[result["source"]] = result
+    strata = defaultdict(list)
+    for text, answer in unique.items():
+        key = "empty" if not answer["prediction"].strip() else "limit" if answer["capped"] else "ordinary"
+        strata[key].append(text)
+    rng = random.Random(SEED)
+    samples = {k: rng.sample(v, min(8, len(v))) for k, v in sorted(strata.items())}
+    kwargs = generation_kwargs(study.config, tokenizer) | {"max_new_tokens": 256}
+    signature = fingerprint([1, samples, study.params, study.inputs, torch.__version__, kwargs])
+    out = study.base / ("precision-" + signature[:16] + ".json")
+    if not out.exists():
+        results = {k: {} for k in samples}
+        for precision in ("float16", "float32"):
+            if precision == "float32":
+                # Cast the same merged weights. Only the arithmetic changes.
+                model.float()
+            with torch.inference_mode():
+                for key, texts in samples.items():
+                    x = tokenizer(texts, padding=True, truncation=True, max_length=256, return_tensors="pt")
+                    seq = checked_decode(model, x, kwargs)
+                    predictions = tokenizer.batch_decode(seq, skip_special_tokens=True)
+                    results[key][precision] = [
+                        {"prediction": hyp, "top_ids": Counter(ids[2:].tolist()).most_common(3)}
+                        for hyp, ids in zip(predictions, seq, strict=True)
+                    ]
+                    print(f"Precision {precision} {key} {len(texts)}", flush=True)
+        write_json(out, results)
+    answers = read_json(out)
+    study.rows(
+        "numerics",
+        (
+            {"source": t, "group": k, **{prec: items[i] for prec, items in answers[k].items()}}
+            for k, texts in samples.items()
+            for i, t in enumerate(texts)
+        ),
+    )
+    output = {}
+    for k, texts in samples.items():
+        fp16, fp32 = ([x["prediction"] for x in answers[k][prec]] for prec in ("float16", "float32"))
+        output[k] = {
+            "n": len(texts),
+            "pool": len(strata[k]),
+            "same_as_main": sum(x == unique[t]["prediction"] for t, x in zip(texts, fp16, strict=True)),
+            "same_across_precision": sum(x == y for x, y in zip(fp16, fp32, strict=True)),
+            "empty_fp16": sum(not x.strip() for x in fp16),
+            "empty_fp32": sum(not x.strip() for x in fp32),
+            "finite_logits": True,
+        }
+    return output
+
+
 def run(study):
     datasets = list(samples(study))
     study.params.update({"checkpoint": "e1-0384", "batch": 8, "max_new_tokens": 256, "per_file": 30})
     model, tokenizer = load_nllb(study, "e1")
     inputs = [text for _, _, variants in datasets for text in variants.values()]
     answers = iter(generate(study, "e1", inputs, model, tokenizer))
-    del model, tokenizer
     records = defaultdict(list)
     for name, row, variants in datasets:
         records[name].append(
@@ -46,18 +113,40 @@ def run(study):
                 "outputs": {k: {"source": v, **next(answers)} for k, v in variants.items()},
             }
         )
-    out = {}
+    out = {"precision": precision_check(study, model, tokenizer, records)}
+    del model, tokenizer
+    gc.collect()
+    study.params.update({"draws": 2000, "precision_check": "8 per available stratum, upcast merged weights"})
+    archive = study.predictions("e1")
+    original_by_id = {r["id"]: archive[i] for i, r in enumerate(study.validation)}
     for name, rows in records.items():
         study.rows(name, rows)
         refs = [row["en"] for row in rows]
         grouped = groups([r["work"] for r in rows])
         baseline = None
         stats = {"n": len(rows), "ids": fingerprint([r["id"] for r in rows]), "systems": {}}
+        usable = [
+            i
+            for i, r in enumerate(rows)
+            if all(
+                v["prediction"].strip() and not v["truncated"] and not v["capped"]
+                for v in r["outputs"].values()
+            )
+        ]
+        stats["joint_uncapped_n"] = len(usable)
+        first = next(iter(rows[0]["outputs"]))
+        labels = [r["work"] for r in rows]
         for key in rows[0]["outputs"]:
             results = [r["outputs"][key] for r in rows]
             hyps = [r["prediction"] for r in results]
             system = {
                 "chrf": chrf(hyps, refs),
+                "chrf_after_collapse": chrf([collapse(h) for h in hyps], refs),
+                "joint_uncapped_chrf": chrf([hyps[i] for i in usable], [refs[i] for i in usable])
+                if usable
+                else None,
+                "empty": sum(not h.strip() for h in hyps),
+                "mean_repetition": sum(map(repetition, hyps)) / len(rows),
                 "capped": sum(x["capped"] for x in results),
                 "truncated": sum(x["truncated"] for x in results),
                 "avg_input_tokens": sum(x["input_tokens"] for x in results) / len(rows),
@@ -68,9 +157,28 @@ def run(study):
             }
             if baseline is not None:
                 system["paired"] = paired_chrf(baseline, hyps, refs)
+                system["paired_work"] = paired_work_chrf(
+                    statistics(baseline, refs), statistics(hyps, refs), labels
+                )
                 system["changed"] = sum(a != b for a, b in zip(baseline, hyps, strict=True))
+                changed = [
+                    i
+                    for i, r in enumerate(rows)
+                    if r["outputs"][first]["source"] != r["outputs"][key]["source"]
+                ]
+                system["sources_changed"] = len(changed)
+                if 0 < len(changed) < len(rows):
+                    system["changed_sources_only"] = paired_chrf(
+                        *([seq[i] for i in changed] for seq in (baseline, hyps, refs))
+                    )
             else:
                 baseline = hyps
+                if name == "script":
+                    archived = [original_by_id[r["id"]] for r in rows]
+                    stats["kaggle_control"] = {
+                        "same_sentences": sum(x == y for x, y in zip(archived, hyps, strict=True)),
+                        "paired": paired_chrf(archived, hyps, refs),
+                    }
             stats["systems"][key] = system
             study.metrics[f"{name}_{key}_chrf"] = system["chrf"]
         out[name] = stats

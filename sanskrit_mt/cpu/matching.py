@@ -151,7 +151,6 @@ def controls(rows, source, target, allowed=39):
 
 
 def sources(study):
-
     configure()
     rows = study.validation
     texts = {
@@ -180,6 +179,26 @@ def sources(study):
         },
     }
     return texts
+
+
+def held_out_means(matrix, target, books):
+    """Center both sides on other works only, even when ranking the complete pool."""
+    cache = {}
+    for book, idx in groups(books).items():
+        other = books != book
+        if not other.any():
+            raise ValueError("Centering needs more than one work")
+        cache[book] = (matrix[other].mean(0), target[other].mean(0))
+
+    def batch(i, j):
+        labels = books[i:j]
+        result = np.empty((len(labels), len(target)), dtype=np.float32)
+        for book, idx in groups(labels).items():
+            src_center, tgt_center = cache[book]
+            result[idx] = unit_length(matrix[i:j][idx] - src_center) @ unit_length(target - tgt_center).T
+        return result
+
+    return batch
 
 
 def representations(study, name, texts):
@@ -228,6 +247,9 @@ def run(study):
     gold = gold_sets(rows)
     tie = np.random.default_rng(SEED).permutation(len(rows))
     strict = [i for i, r in enumerate(rows) if r["script"] == "iast"]
+    study.params.update(
+        {"centering": ["none", "pool", "other_works_deva"], "missing_pair_alarm_budget": 39, "draws": 2000}
+    )
     result = {
         "tokens": {},
         "matches": {},
@@ -306,6 +328,8 @@ def run(study):
                 method = label + ("_center" if centered else "")
                 evaluate(method, lambda i, j, x=a, y=b: x[i:j] @ y.T)
                 result["mismatch_detection"][method] = controls(rows, a, b)
+            if side == "deva":
+                evaluate(label + "_other_works", held_out_means(matrix, target, books))
             del matrix, a, b
         del target, tok
         gc.collect()
@@ -314,8 +338,12 @@ def run(study):
         ("e5_deva", "e5_iast"),
         ("e5_deva", "e5_ascii"),
         ("e5_deva", "letters"),
+        ("e5_deva_center", "e5_deva"),
+        ("e5_deva_other_works", "e5_deva"),
+        ("e5_deva_other_works", "e5_deva_center"),
         ("nllb_deva", "e5_deva"),
         ("nllb_deva_center", "nllb_deva"),
+        ("nllb_deva_other_works", "nllb_deva"),
     ):
         result["paired_recall"][a + "_minus_" + b] = paired_mean(
             (ranks[a] == 1).astype(int) - (ranks[b] == 1).astype(int), books

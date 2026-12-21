@@ -85,10 +85,11 @@ def labels_for(rows, target):
     return [r for r in rows if len(works[r[target]]) >= 2]
 
 
-def predict(rows, target, grouped):
+def predict(rows, target, grouped, channels=None):
     labels = np.array([r[target] for r in rows])
     works = np.array([r["work"] for r in rows])
-    channels = ["en"] if target == "translator" else ["sa", "en"]
+    if channels is None:
+        channels = ["en"] if target == "translator" else ["sa", "en"]
     names = sorted(set(labels))
     top = defaultdict(lambda: defaultdict(Counter))
     answers = {k: np.full(len(rows), "", dtype=object) for k in ("majority", "length", *channels)}

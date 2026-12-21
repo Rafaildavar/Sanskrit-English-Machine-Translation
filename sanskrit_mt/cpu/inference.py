@@ -31,7 +31,7 @@ def load_nllb(study, system):
         adapter = study.kaggle(system, 384, "adapter_model.safetensors")
         study.kaggle(system, 384, "adapter_config.json")
         model = PeftModel.from_pretrained(
-            model, adapter.parent, local_files_only=True, autocast_adapter_dtype=False
+            model, adapter.parent, local_files_only=True, autocast_adapter_dtype=False, torch_device="cpu"
         ).merge_and_unload()
     model.to("cpu").eval()
     if any(p.device.type != "cpu" for p in model.parameters()):
@@ -40,12 +40,38 @@ def load_nllb(study, system):
     return model, tokenizer
 
 
-def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8):
+def checked_decode(model, inputs, kwargs):
+    """Reject non-finite raw scores before the generator masks any tokens."""
+    import torch
+
+    calls = 0
+
+    def check_scores(module, args, scores):
+        nonlocal calls
+        if scores.device.type != "cpu" or not torch.isfinite(torch.stack(torch.aminmax(scores))).all():
+            raise FloatingPointError("Non-finite or non-CPU logits")
+        calls += 1
+
+    handle = model.get_output_embeddings().register_forward_hook(check_scores)
+    try:
+        seq = model.generate(**inputs, **kwargs)
+    finally:
+        handle.remove()
+    if not calls:
+        raise RuntimeError("The output layer was not checked")
+    if not seq[:, 1].eq(kwargs["forced_bos_token_id"]).all():
+        raise RuntimeError("Missing target language prefix")
+    return seq
+
+
+def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8, block=0):
     """Reuse exact batches, including padding order and model versions."""
     import torch
     from ..nllb import generation_kwargs
 
     kwargs = generation_kwargs(study.config, tokenizer) | {"max_new_tokens": limit}
+    if block:
+        kwargs["no_repeat_ngram_size"] = block
     identity = {
         "decode": kwargs,
         "max_input": 256,
@@ -62,7 +88,7 @@ def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8)
                 "",
             )
         ),
-        "revision": 1,
+        "revision": 1 if study.code == "c1" else 2,
     }
     unique = list(dict.fromkeys(texts))
     lengths = [len(seq) for seq in tokenizer(unique, verbose=False).input_ids]
@@ -76,11 +102,13 @@ def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8)
             path = root / (fingerprint(batch) + ".json")
             if path.exists():
                 answers = read_json(path)
+                if [x["input_tokens"] for x in answers] != [lengths[i] for i in idx]:
+                    raise ValueError(f"Cached token counts differ for {path.name}")
             else:
                 x = tokenizer(batch, padding=True, truncation=True, max_length=256, return_tensors="pt")
-                seq = model.generate(**x, **kwargs)
-                if not seq[:, 1].eq(kwargs["forced_bos_token_id"]).all():
-                    raise RuntimeError("Missing target language prefix")
+                started = monotonic()
+                seq = checked_decode(model, x, kwargs)
+                elapsed = monotonic() - started
                 answers = []
                 for i, ids, prediction in zip(
                     idx, seq, tokenizer.batch_decode(seq, skip_special_tokens=True), strict=True
@@ -92,6 +120,8 @@ def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8)
                             "truncated": lengths[i] > 256,
                             "capped": not ids[1:].eq(tokenizer.eos_token_id).any().item(),
                             "generated": int(ids[1:].ne(tokenizer.pad_token_id).sum()),
+                            "batch_seconds_per_row": elapsed / len(batch),
+                            "logits_checked": True,
                         }
                     )
                 tmp = path.with_suffix(".tmp")
