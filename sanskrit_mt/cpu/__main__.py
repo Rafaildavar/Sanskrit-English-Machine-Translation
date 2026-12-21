@@ -16,6 +16,7 @@ from .common import SOURCES, Study, check
 STUDIES = {
     "c1": ("scripts", "Письменность и разбиение слов"),
     "c1b": ("boundaries", "Только пробелы в двух санскритских чтениях"),
+    "c1c": ("unknown", "Пустые переводы на латинице"),
     "c2": ("matching", "Токенизация и сопоставление предложений"),
     "c3": ("routing", "Трудные строки и повторяющиеся переводы"),
     "c3b": ("ensemble", "Чувствительность к числу переводов"),
@@ -105,6 +106,8 @@ def main():
         plan = "0008-cpu-controls"
     elif args.study == "c1b":
         plan = "0009-cpu-boundaries"
+    elif args.study == "c1c":
+        plan = "0010-cpu-unknown"
     else:
         plan = "0006-cpu"
     with tracked_run(

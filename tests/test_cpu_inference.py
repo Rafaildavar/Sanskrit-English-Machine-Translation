@@ -14,6 +14,7 @@ from sanskrit_mt.cpu.layout import ablations
 from sanskrit_mt.cpu.matching import held_out_means
 from sanskrit_mt.cpu.roles import log_probabilities
 from sanskrit_mt.cpu.scripts import length_effect, script_sample
+from sanskrit_mt.cpu.unknown import analyze
 
 
 class SmallTokenizer:
@@ -41,6 +42,7 @@ class SmallTokenizer:
 class BatchTokenizer(SmallTokenizer):
     eos_token_id = 2
     pad_token_id = 1
+    unk_token_id = 10
 
     def __call__(self, source=None, text_target=None, **kwargs):
         if "return_tensors" not in kwargs:
@@ -148,9 +150,25 @@ class InferenceTests(unittest.TestCase):
             load.assert_called_once()
             generate(study, "b0", texts, again, tok, limit=8, block=3)
             self.assertEqual(load.call_count, 2)
+            censored = generate(study, "b0", texts, again, tok, limit=8, suppress_unk=True)
+            self.assertTrue(all(x["unknown_tokens"] == 0 for x in censored))
+            self.assertEqual(len(list(Path(path).glob("generation/*/*.json"))), 3)
 
 
 class TextControlTests(unittest.TestCase):
+    def test_unknown_suppression_keeps_empty_group(self):
+        blank = {"prediction": "", "unknown_tokens": 254, "capped": True, "truncated": False}
+        good = {"prediction": "It was a bird.", "unknown_tokens": 0, "capped": False, "truncated": False}
+        rows = [{"work": k, "en": good["prediction"]} for k in ("one", "two")]
+        predictions = {"greedy": [blank, good], "suppress": [good, good]}
+        result = analyze(rows, predictions)
+        self.assertEqual(result["greedy"]["greedy_empty"]["unknown_loop"], 1)
+        self.assertEqual(result["suppress"]["greedy_empty"]["empty"], 0)
+        self.assertEqual(result["suppress"]["greedy_nonempty"]["n"], 1)
+        self.assertGreater(result["suppress"]["vs_greedy"]["delta"], 0)
+        with self.assertRaises(ValueError):
+            analyze(rows, {"greedy": [blank, good], "suppress": [blank, good]})
+
     def test_paired_length_differences(self):
         rows = [
             {

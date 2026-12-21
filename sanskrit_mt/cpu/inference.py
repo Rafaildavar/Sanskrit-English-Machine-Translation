@@ -74,7 +74,9 @@ def checked_decode(model, inputs, kwargs):
     return seq
 
 
-def generate(study, system, texts, get_model, tokenizer, *, limit=256, batch_size=8, block=0):
+def generate(
+    study, system, texts, get_model, tokenizer, *, limit=256, batch_size=8, block=0, suppress_unk=False
+):
     """Reuse exact batches, including padding order and model versions."""
     import torch
     from ..nllb import generation_kwargs
@@ -82,6 +84,8 @@ def generate(study, system, texts, get_model, tokenizer, *, limit=256, batch_siz
     kwargs = generation_kwargs(study.config, tokenizer) | {"max_new_tokens": limit}
     if block:
         kwargs["no_repeat_ngram_size"] = block
+    if suppress_unk:
+        kwargs["suppress_tokens"] = [tokenizer.unk_token_id]
     identity = {
         "decode": kwargs,
         "max_input": 256,
@@ -98,7 +102,7 @@ def generate(study, system, texts, get_model, tokenizer, *, limit=256, batch_siz
                 "",
             )
         ),
-        "revision": 1 if study.code == "c1" else 2,
+        "revision": 1 if study.code == "c1" else 3,
     }
     unique = list(dict.fromkeys(texts))
     lengths = [len(seq) for seq in tokenizer(unique, verbose=False).input_ids]
@@ -131,6 +135,7 @@ def generate(study, system, texts, get_model, tokenizer, *, limit=256, batch_siz
                             "truncated": lengths[i] > 256,
                             "capped": not ids[1:].eq(tokenizer.eos_token_id).any().item(),
                             "generated": int(ids[1:].ne(tokenizer.pad_token_id).sum()),
+                            "unknown_tokens": int(ids[1:].eq(tokenizer.unk_token_id).sum()),
                             "batch_seconds_per_row": elapsed / len(batch),
                             "logits_checked": True,
                         }
