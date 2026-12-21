@@ -1,0 +1,420 @@
+{
+  "precision": {
+    "empty": {
+      "n": 8,
+      "pool": 94,
+      "same_as_main": 8,
+      "same_across_precision": 8,
+      "empty_fp16": 8,
+      "empty_fp32": 8,
+      "finite_logits": true,
+      "float16_special_loops": {
+        "<unk>": 8
+      },
+      "float32_special_loops": {
+        "<unk>": 8
+      }
+    },
+    "limit": {
+      "n": 8,
+      "pool": 692,
+      "same_as_main": 8,
+      "same_across_precision": 7,
+      "empty_fp16": 0,
+      "empty_fp32": 0,
+      "finite_logits": true
+    },
+    "ordinary": {
+      "n": 8,
+      "pool": 844,
+      "same_as_main": 8,
+      "same_across_precision": 7,
+      "empty_fp16": 0,
+      "empty_fp32": 0,
+      "finite_logits": true
+    }
+  },
+  "script": {
+    "n": 360,
+    "ids": "35100f224167f42e1f0b617b4ed22b630d30e01caab9f40b3fc951c8113ac029",
+    "systems": {
+      "deva": {
+        "chrf": 15.955258809060002,
+        "chrf_after_collapse": 18.217699958402946,
+        "joint_uncapped_chrf": 18.235129996189766,
+        "empty": 0,
+        "mean_repetition": 0.38356722385328823,
+        "capped": 101,
+        "truncated": 0,
+        "avg_input_tokens": 39.208333333333336,
+        "avg_generated": 108.06111111111112,
+        "work": {
+          "GE07bhg": 15.733287343184529,
+          "GK19asvbc": 17.352431538670025,
+          "GK21sokss": 19.615306890908496,
+          "GP10bhp": 15.417667606440258,
+          "GP12skp": 16.241911398734995,
+          "GSD36manu": 15.08200784507015,
+          "GSP27yogva": 13.2465707174683,
+          "GV01rvh": 11.58970091155154,
+          "GV03sb": 15.048286851842274,
+          "K10vimkn_u": 16.026406059983973,
+          "T04tat": 16.648151405969752,
+          "itihasa": 19.402175008685376
+        }
+      },
+      "iast": {
+        "chrf": 6.993669341429014,
+        "chrf_after_collapse": 7.16336597298283,
+        "joint_uncapped_chrf": 10.349611570567625,
+        "empty": 85,
+        "mean_repetition": 0.7085243468228672,
+        "capped": 272,
+        "truncated": 0,
+        "avg_input_tokens": 47.33888888888889,
+        "avg_generated": 211.45833333333334,
+        "work": {
+          "GE07bhg": 6.858015558324157,
+          "GK19asvbc": 6.316269165576928,
+          "GK21sokss": 8.115702591199035,
+          "GP10bhp": 7.215766897205945,
+          "GP12skp": 6.230451350111735,
+          "GSD36manu": 6.8857808175213915,
+          "GSP27yogva": 5.144857561991937,
+          "GV01rvh": 6.291519815490155,
+          "GV03sb": 7.477736008765989,
+          "K10vimkn_u": 7.230581499009661,
+          "T04tat": 7.113716623193556,
+          "itihasa": 8.405295141363055
+        },
+        "paired": {
+          "control_chrf": 15.955258809060002,
+          "treatment_chrf": 6.993669341429014,
+          "delta": -8.961589467630988,
+          "ci95": [
+            -9.884454269498473,
+            -8.075698815692876
+          ],
+          "n": 360,
+          "bootstrap_unit": "segment",
+          "replicates": 2000,
+          "seed": 42
+        },
+        "paired_work": {
+          "delta": -8.961589467630988,
+          "ci95": [
+            -9.843688630119324,
+            -8.044999290409304
+          ],
+          "works": 12,
+          "n": 360
+        },
+        "length_effect": {
+          "shorter": 10,
+          "longer": 335,
+          "same_length": 15,
+          "mean_token_delta": 8.130555555555556,
+          "spearman": -0.222968589716808,
+          "spearman_after_work_demeaning": -0.15089497035681823
+        },
+        "changed": 360,
+        "sources_changed": 360
+      },
+      "ascii": {
+        "chrf": 8.719789334127414,
+        "chrf_after_collapse": 9.932173295164926,
+        "joint_uncapped_chrf": 12.732472868229946,
+        "empty": 9,
+        "mean_repetition": 0.6894079788618516,
+        "capped": 255,
+        "truncated": 0,
+        "avg_input_tokens": 37.09722222222222,
+        "avg_generated": 198.59722222222223,
+        "work": {
+          "GE07bhg": 7.778424005481492,
+          "GK19asvbc": 8.270855898637953,
+          "GK21sokss": 8.553396697634787,
+          "GP10bhp": 7.970004974418885,
+          "GP12skp": 9.305114066130473,
+          "GSD36manu": 9.991274243215193,
+          "GSP27yogva": 8.402863256136825,
+          "GV01rvh": 8.456508510782982,
+          "GV03sb": 10.8013953633991,
+          "K10vimkn_u": 7.766221986405052,
+          "T04tat": 9.308729387929654,
+          "itihasa": 8.099038796295181
+        },
+        "paired": {
+          "control_chrf": 15.955258809060002,
+          "treatment_chrf": 8.719789334127414,
+          "delta": -7.235469474932588,
+          "ci95": [
+            -8.13776584340144,
+            -6.354636766109123
+          ],
+          "n": 360,
+          "bootstrap_unit": "segment",
+          "replicates": 2000,
+          "seed": 42
+        },
+        "paired_work": {
+          "delta": -7.235469474932588,
+          "ci95": [
+            -8.5683396130931,
+            -5.958414708968748
+          ],
+          "works": 12,
+          "n": 360
+        },
+        "length_effect": {
+          "shorter": 230,
+          "longer": 93,
+          "same_length": 37,
+          "mean_token_delta": -2.111111111111111,
+          "spearman": -0.2280956180617674,
+          "spearman_after_work_demeaning": -0.15097692868926774
+        },
+        "changed": 360,
+        "sources_changed": 360
+      }
+    },
+    "joint_uncapped_n": 34,
+    "kaggle_control": {
+      "same_sentences": 336,
+      "paired": {
+        "control_chrf": 15.97599814569009,
+        "treatment_chrf": 15.955258809060002,
+        "delta": -0.02073933663008809,
+        "ci95": [
+          -0.13474537243669768,
+          0.08917855680140985
+        ],
+        "n": 360,
+        "bootstrap_unit": "segment",
+        "replicates": 2000,
+        "seed": 42
+      },
+      "paired_work": {
+        "delta": -0.02073933663008809,
+        "ci95": [
+          -0.14259061667776246,
+          0.08186682577036428
+        ],
+        "works": 12,
+        "n": 360
+      }
+    },
+    "ascii_minus_iast": {
+      "paired": {
+        "control_chrf": 6.993669341429014,
+        "treatment_chrf": 8.719789334127414,
+        "delta": 1.7261199926984006,
+        "ci95": [
+          1.1873309008681199,
+          2.291874612348601
+        ],
+        "n": 360,
+        "bootstrap_unit": "segment",
+        "replicates": 2000,
+        "seed": 42
+      },
+      "paired_work": {
+        "delta": 1.7261199926984006,
+        "ci95": [
+          1.040009861453898,
+          2.406123750276994
+        ],
+        "works": 12,
+        "n": 360
+      },
+      "length_effect": {
+        "shorter": 356,
+        "longer": 0,
+        "same_length": 4,
+        "mean_token_delta": -10.241666666666667,
+        "spearman": -0.134371318030308,
+        "spearman_after_work_demeaning": -0.15171830423260713
+      }
+    }
+  },
+  "gita": {
+    "n": 209,
+    "ids": "fb804a588acd8b38643c2b10e3fa15e7895ba41a95442585daa00648506ba54e",
+    "systems": {
+      "joined": {
+        "chrf": 15.12099503243722,
+        "chrf_after_collapse": 17.396860595295017,
+        "joint_uncapped_chrf": 19.170737186373543,
+        "empty": 0,
+        "mean_repetition": 0.4687518570793937,
+        "capped": 62,
+        "truncated": 0,
+        "avg_input_tokens": 33.79425837320574,
+        "avg_generated": 115.82296650717703,
+        "work": {
+          "GE07bhg": 15.12099503243722
+        }
+      },
+      "split": {
+        "chrf": 15.925148212644737,
+        "chrf_after_collapse": 18.730437035270658,
+        "joint_uncapped_chrf": 20.5566055470171,
+        "empty": 0,
+        "mean_repetition": 0.440446066324307,
+        "capped": 62,
+        "truncated": 0,
+        "avg_input_tokens": 34.92344497607655,
+        "avg_generated": 113.25837320574162,
+        "work": {
+          "GE07bhg": 15.925148212644737
+        },
+        "paired": {
+          "control_chrf": 15.12099503243722,
+          "treatment_chrf": 15.925148212644737,
+          "delta": 0.8041531802075177,
+          "ci95": [
+            -0.23065018461648,
+            1.927511371140302
+          ],
+          "n": 209,
+          "bootstrap_unit": "segment",
+          "replicates": 2000,
+          "seed": 42
+        },
+        "paired_work": {
+          "delta": 0.8041531802075177,
+          "ci95": null,
+          "works": 1,
+          "n": 209
+        },
+        "length_effect": {
+          "shorter": 47,
+          "longer": 125,
+          "same_length": 37,
+          "mean_token_delta": 1.1291866028708133,
+          "spearman": 0.0207524012868864
+        },
+        "changed": 205,
+        "sources_changed": 209
+      }
+    },
+    "joint_uncapped_n": 113
+  },
+  "mitra": {
+    "n": 80,
+    "ids": "df5e1a6146cab451da7f59ebe1e0f2e8fb8b27594074a00ff96276f38142e2e7",
+    "systems": {
+      "raw": {
+        "chrf": 15.515733478129501,
+        "chrf_after_collapse": 19.014365095718667,
+        "joint_uncapped_chrf": 21.271344760717028,
+        "empty": 0,
+        "mean_repetition": 0.36137715744872445,
+        "capped": 22,
+        "truncated": 0,
+        "avg_input_tokens": 30.6875,
+        "avg_generated": 95.45,
+        "work": {
+          "G14garsa-eng": 12.10019456466986,
+          "GE07hv_conpu": 15.693438130975293,
+          "GK16dkavy": 15.673684913685898,
+          "GP12visnup": 16.17166302860976,
+          "GS38kautil": 14.04841423134833,
+          "GSD36manu_train": 23.474539502821905,
+          "GSD36visnu": 7.211402869996898,
+          "GSD37gautdh_u": 15.66749506766316,
+          "GSP28tantrava": 14.130935984606069,
+          "GSP29nyamanu": 10.384088109038252,
+          "GSP30tantralu2": 19.313059076882432,
+          "GSP31iskamatu": 5.684088926557114,
+          "GSP33jimuvi": 30.331489106762007,
+          "GSP33vacbhamu": 30.66720389326721,
+          "GSP36sadha": 33.41345206564769,
+          "GV03sb_train": 17.488882181339225,
+          "GV05chupsau": 18.047259166047713,
+          "GVKyajurvedu": 10.007501666831274,
+          "GVsyajurvedu": 22.417575947132114,
+          "Kv": 13.630322984646199,
+          "T06sthmavt1": 23.29660670881715,
+          "T06sthmavt_u": 11.031454677472379,
+          "T06sthtvbh": 11.506314402582749,
+          "T06vmvkbh_u": 13.476621137047001,
+          "T07vakobhku": 15.298644079618615,
+          "T09hjatm": 14.439371379778404
+        }
+      },
+      "split": {
+        "chrf": 15.486742535811606,
+        "chrf_after_collapse": 19.499659019551398,
+        "joint_uncapped_chrf": 19.58846963952263,
+        "empty": 0,
+        "mean_repetition": 0.3587992613888435,
+        "capped": 18,
+        "truncated": 0,
+        "avg_input_tokens": 28.7875,
+        "avg_generated": 99.8,
+        "work": {
+          "G14garsa-eng": 30.556893723847367,
+          "GE07hv_conpu": 14.02113770102828,
+          "GK16dkavy": 18.12050634094116,
+          "GP12visnup": 12.007113241775633,
+          "GS38kautil": 12.797744313730561,
+          "GSD36manu_train": 22.98296226688187,
+          "GSD36visnu": 8.194843781076642,
+          "GSD37gautdh_u": 9.662909979700258,
+          "GSP28tantrava": 19.349035134814518,
+          "GSP29nyamanu": 19.9568859991071,
+          "GSP30tantralu2": 15.497420244901248,
+          "GSP31iskamatu": 3.2592990750452264,
+          "GSP33jimuvi": 21.507537590004233,
+          "GSP33vacbhamu": 30.836785039014725,
+          "GSP36sadha": 37.6211946724868,
+          "GV03sb_train": 15.393325988549266,
+          "GV05chupsau": 18.229820274325867,
+          "GVKyajurvedu": 27.01555251539844,
+          "GVsyajurvedu": 20.366716198505923,
+          "Kv": 13.829734444660073,
+          "T06sthmavt1": 17.603543580815156,
+          "T06sthmavt_u": 16.21808059882542,
+          "T06sthtvbh": 11.050528083441067,
+          "T06vmvkbh_u": 19.748558753808176,
+          "T07vakobhku": 9.869632997544667,
+          "T09hjatm": 15.211586436413269
+        },
+        "paired": {
+          "control_chrf": 15.515733478129501,
+          "treatment_chrf": 15.486742535811606,
+          "delta": -0.02899094231789512,
+          "ci95": [
+            -2.037736140317348,
+            1.9438604437308757
+          ],
+          "n": 80,
+          "bootstrap_unit": "segment",
+          "replicates": 2000,
+          "seed": 42
+        },
+        "paired_work": {
+          "delta": -0.02899094231789512,
+          "ci95": [
+            -1.7413254558967415,
+            1.9635964949714169
+          ],
+          "works": 26,
+          "n": 80
+        },
+        "length_effect": {
+          "shorter": 60,
+          "longer": 8,
+          "same_length": 12,
+          "mean_token_delta": -1.9,
+          "spearman": -0.018335115324201328,
+          "spearman_after_work_demeaning": -0.026090271863379897
+        },
+        "changed": 80,
+        "sources_changed": 80
+      }
+    },
+    "joint_uncapped_n": 50
+  }
+}

@@ -16,6 +16,24 @@ def study(name):
 
 
 class PublicResultsTests(unittest.TestCase):
+    def test_paired_script_and_precision_controls(self):
+        data = study("c1")
+        systems = data["script"]["systems"]
+        self.assertEqual(data["script"]["n"], 360)
+        self.assertEqual(len(systems["deva"]["work"]), 12)
+        self.assertEqual(data["gita"]["n"], study("c4")["eligible"])
+        self.assertEqual(data["mitra"]["n"], 80)
+        for key in ("iast", "ascii"):
+            self.assertAlmostEqual(
+                systems[key]["chrf"] - systems["deva"]["chrf"], systems[key]["paired_work"]["delta"]
+            )
+            lengths = systems[key]["length_effect"]
+            self.assertEqual(sum(lengths[k] for k in ("shorter", "longer", "same_length")), 360)
+        precision = data["precision"]
+        self.assertEqual(sum(p["pool"] for p in precision.values()), 1630)
+        self.assertEqual(sum(p["n"] for p in precision.values()), 24)
+        self.assertTrue(all(p["finite_logits"] for p in precision.values()))
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

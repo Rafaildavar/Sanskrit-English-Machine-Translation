@@ -365,7 +365,42 @@ def voice():
     return fig
 
 
-CHARTS = {fn.__name__: fn for fn in (routing, budget, references, review, books, noise, voice)}
+def script():
+    d = data("c1")["script"]
+    systems = d["systems"]
+    fig = page(
+        "C1 · Письменность и перевод",
+        "Один E1 шага 384   ·   По 30 строк IAST из каждого из 12 файлов validation   ·   Greedy на CPU",
+        5.3,
+    )
+    keys = ("deva", "iast", "ascii")
+    for x, title, field, ylabel in (
+        (0.085, "Средний размер входа", "avg_input_tokens", "Токенов на строку"),
+        (0.565, "Качество перевода", "chrf", "Corpus chrF2"),
+    ):
+        ax = fig.add_axes([x, 0.21, 0.39, 0.50])
+        grid(ax)
+        ax.set_title(title, fontsize=12)
+        vals = [systems[k][field] for k in keys]
+        bars = ax.bar(range(3), vals, color=[BLUE, TEAL, RUST], width=0.58)
+        ax.bar_label(bars, labels=[fmt(v) for v in vals], padding=4)
+        ax.set(
+            xticks=range(3),
+            xticklabels=["Деванагари", "IAST", "Без диакритики"],
+            ylabel=ylabel,
+            ylim=(0, max(vals) * 1.18),
+        )
+    fig.text(
+        0.055,
+        0.05,
+        "Во всех трёх условиях неизменны исходные ID, языковой тег санскрита и английский эталон.",
+        color=SECONDARY,
+        fontsize=9,
+    )
+    return fig
+
+
+CHARTS = {fn.__name__: fn for fn in (routing, budget, references, review, books, noise, voice, script)}
 
 
 def main():

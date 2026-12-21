@@ -1,4 +1,64 @@
 {
+  "c1": {
+    "run_id": "4d4af823b6314667a42d32adc5da1ca8",
+    "summary_sha256": "bb8ff7805fef9b7f63a0c988d053a3e7e1f5f74ba58b92dca00b4e91bfe002a0",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "751c9214494359851773d292395f9c515f030b5db70162819e4f4fa7fe465356",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": "e1-0384",
+      "batch": 8,
+      "max_new_tokens": 256,
+      "per_file": 30,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "draws": 2000,
+      "precision_check": "8 per available stratum, upcast merged weights"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df"
+    },
+    "implementation": {
+      "git_commit": "a07946e73ba3088bf1cef848fbe8244efbe1a18f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/scripts.py",
+      "module_sha256": "167b77ea52bcb87b4cfa895690ad5ebb55ebee94fc28ed6f0d00ffda97389f2c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c3": {
     "run_id": "d7c6fe36c29a413ab7c2595e9416f11a",
     "summary_sha256": "ed62be10c3744abad35af95265998e081ed51d319e48d6676956029af4fc6229",
