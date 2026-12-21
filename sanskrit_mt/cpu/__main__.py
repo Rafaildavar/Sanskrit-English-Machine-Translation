@@ -22,6 +22,7 @@ STUDIES = {
     "c3b": ("ensemble", "Чувствительность к числу переводов"),
     "c3c": ("cascade", "Сколько переводов понадобится"),
     "c3d": ("blocking", "Запрет повторных троек токенов"),
+    "c3e": ("orders", "Влияние порядка запросов и перенос правила остановки"),
     "c4": ("references", "Зависимость метрики от эталона"),
     "c4b": ("duplicate_refs", "Проверка совпадающих эталонов"),
     "c4c": ("content", "Имена, отрицания и проверка метрик"),
@@ -111,6 +112,8 @@ def main():
         plan = "0010-cpu-unknown"
     elif args.study == "c5b":
         plan = "0011-cpu-voice"
+    elif args.study == "c3e":
+        plan = "0012-cpu-order"
     else:
         plan = "0006-cpu"
     with tracked_run(
