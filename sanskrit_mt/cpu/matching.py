@@ -150,17 +150,9 @@ def controls(rows, source, target, allowed=39):
     return out
 
 
-def sources(study):
-    configure()
-    rows = study.validation
-    texts = {
-        "deva": [r["deva"] for r in rows],
-        "iast": [r["sa"] for r in rows],
-        "ascii": [ascii_text(r["sa"]) for r in rows],
-        "en": [r["en"] for r in rows],
-    }
+def encoder_specs(study):
     spec = study.config["model"]
-    study.params["encoders"] = {
+    return {
         "nllb": {
             "weights": spec["weights_sha256"],
             "pool": "masked mean",
@@ -178,7 +170,18 @@ def sources(study):
             "limit": 512,
         },
     }
-    return texts
+
+
+def sources(study):
+    configure()
+    rows = study.validation
+    study.params["encoders"] = encoder_specs(study)
+    return {
+        "deva": [r["deva"] for r in rows],
+        "iast": [r["sa"] for r in rows],
+        "ascii": [ascii_text(r["sa"]) for r in rows],
+        "en": [r["en"] for r in rows],
+    }
 
 
 def held_out_means(matrix, target, books):

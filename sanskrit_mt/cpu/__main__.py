@@ -22,6 +22,7 @@ STUDIES = {
     "c3d": ("blocking", "Запрет повторных троек токенов"),
     "c4": ("references", "Зависимость метрики от эталона"),
     "c4b": ("duplicate_refs", "Проверка совпадающих эталонов"),
+    "c4c": ("content", "Имена, отрицания и проверка метрик"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
@@ -97,7 +98,12 @@ def main():
 
     label = args.study.upper()
     config = {**study.params, "study": label, "source_lock": file_sha256(SOURCES)}
-    plan = "0007-cpu-routing" if args.study in {"c3c", "c3d"} else "0006-cpu"
+    if args.study in {"c3c", "c3d"}:
+        plan = "0007-cpu-routing"
+    elif args.study in {"c4c", "c5"}:
+        plan = "0008-cpu-controls"
+    else:
+        plan = "0006-cpu"
     with tracked_run(
         f"{label} · {title}",
         stage="cpu-" + args.study,
