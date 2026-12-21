@@ -15,6 +15,7 @@ from .common import SOURCES, Study, check
 
 STUDIES = {
     "c1": ("scripts", "Письменность и разбиение слов"),
+    "c1b": ("boundaries", "Только пробелы в двух санскритских чтениях"),
     "c2": ("matching", "Токенизация и сопоставление предложений"),
     "c3": ("routing", "Трудные строки и повторяющиеся переводы"),
     "c3b": ("ensemble", "Чувствительность к числу переводов"),
@@ -102,6 +103,8 @@ def main():
         plan = "0007-cpu-routing"
     elif args.study in {"c4c", "c5"}:
         plan = "0008-cpu-controls"
+    elif args.study == "c1b":
+        plan = "0009-cpu-boundaries"
     else:
         plan = "0006-cpu"
     with tracked_run(
