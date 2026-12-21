@@ -13,7 +13,7 @@ import numpy as np
 from ..config import PROJECT, file_sha256, fingerprint, read_json, write_json
 from ..corpus import model_source
 from .common import SEED, ascii_text, chrf, groups, paired_mean
-from .inference import generate, load_nllb
+from .inference import generate, prepare_nllb
 
 FRAMES = PROJECT / "configs" / "cpu-role-frames.tsv"
 NOUNS = {
@@ -158,7 +158,7 @@ def log_probabilities(model, tok, pairs, batch_size=8):
     return out
 
 
-def likelihoods(rows, model, tok, study, system):
+def likelihoods(rows, get_model, tok, study, system):
     """Score each distinct source/alternative once, including symmetric stem controls."""
     queries = []
     orders = ("sov", "osv", "bare", "bare_osv", "original", "verb_only")
@@ -176,7 +176,7 @@ def likelihoods(rows, model, tok, study, system):
     if not path.exists():
         values = []
         for batch in batched(unique, 320):
-            values.extend(log_probabilities(model, tok, batch, batch_size=study.params["batch"]))
+            values.extend(log_probabilities(get_model(), tok, batch, batch_size=study.params["batch"]))
             print(f"{system} scores {len(values)}/{len(unique)}", flush=True)
         write_json(path, values)
     cache = dict(zip(unique, read_json(path), strict=True))
@@ -292,14 +292,14 @@ def name_status(text, a, b, *, aliases=False):
     return "in_order" if first[0].start() < last[0].start() else "reversed"
 
 
-def free_generation(study, system, model, tok, scored):
+def free_generation(study, system, get_model, tok, scored):
     tasks = list(free_sample(scored))
     texts = [model_source(r[k])[0] for r, k in tasks]
     predictions = generate(
         study,
         system,
         texts,
-        model,
+        get_model,
         tok,
         limit=study.params["free_limit"],
         batch_size=study.params["free_batch"],
@@ -377,11 +377,11 @@ def run(study):
     study.rows("events", rows)
     summary, generations, comparison = {}, [], {}
     for system in SYSTEMS:
-        model, tok = load_nllb(study, system)
-        scored = likelihoods(rows, model, tok, study, system)
+        get_model, tok = prepare_nllb(study, system)
+        scored = likelihoods(rows, get_model, tok, study, system)
         study.rows(system + "-contrast", scored)
         acc = accuracy(scored)
-        free, details = free_generation(study, system, model, tok, scored)
+        free, details = free_generation(study, system, get_model, tok, scored)
         generations.extend(details)
         summary[system] = {"forced": acc, "free": free}
         synthetic = [r for r in scored if r["kind"] != "natural"]
@@ -404,7 +404,7 @@ def run(study):
             f"нарицательные — {acc['common']['osv']['correct']}/120. "
             f"На полных исходниках — {acc['natural']['original']['correct']}/{acc['natural']['n']}."
         )
-        del model, tok
+        del get_model, tok
         gc.collect()
     labels = [r["pair"] for r in rows if r["kind"] != "natural"]
     work = [r["work"] for r in rows if r["kind"] == "natural"]

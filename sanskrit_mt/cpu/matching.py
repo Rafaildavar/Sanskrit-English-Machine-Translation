@@ -14,7 +14,7 @@ from sklearn.preprocessing import normalize as unit_length
 from ..config import fingerprint, read_json, write_json
 from .audit import fair_alarms, variants
 from .common import SEED, ascii_text, groups, paired_mean
-from .inference import configure, load_nllb
+from .inference import configure, prepare_nllb
 
 
 def fertility(tok, texts):
@@ -224,9 +224,9 @@ def representations(study, name, texts):
             if name == "e5":
                 model = AutoModel.from_pretrained(path, local_files_only=True).to("cpu").eval()
             else:
-                full, _ = load_nllb(study, "b0")
-                model = full.get_encoder()
-                del full
+                base_model, _ = prepare_nllb(study, "b0")
+                model = base_model().get_encoder()
+                del base_model
                 gc.collect()
         return model
 

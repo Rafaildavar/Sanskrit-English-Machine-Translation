@@ -12,7 +12,7 @@ from ..corpus import model_source, normalize
 from ..experiments.scores import paired_chrf
 from ..config import fingerprint, read_json, write_json
 from .common import SEED, ascii_text, chrf, gita, groups, mitra_items
-from .inference import checked_decode, generate, load_nllb
+from .inference import checked_decode, generate, prepare_nllb
 from .postprocess import collapse, repetition
 from .routing import paired_work_chrf, statistics
 
@@ -41,7 +41,7 @@ def samples(study):
         yield "mitra", row, {"raw": model_source(x["sanskrit"])[0], "split": model_source(segmented)[0]}
 
 
-def precision_check(study, model, tokenizer, records):
+def precision_check(study, get_model, tokenizer, records):
     """Re-decode a stratified diagnostic sample at two arithmetic precisions."""
     import torch
     from ..nllb import generation_kwargs
@@ -61,6 +61,7 @@ def precision_check(study, model, tokenizer, records):
     signature = fingerprint([1, samples, study.params, study.inputs, torch.__version__, kwargs])
     out = study.base / ("precision-" + signature[:16] + ".json")
     if not out.exists():
+        model = get_model()
         results = {k: {} for k in samples}
         for precision in ("float16", "float32"):
             if precision == "float32":
@@ -148,9 +149,9 @@ def length_effect(rows, before, after):
 def run(study):
     datasets = list(samples(study))
     study.params.update({"checkpoint": "e1-0384", "batch": 8, "max_new_tokens": 256, "per_file": 30})
-    model, tokenizer = load_nllb(study, "e1")
+    get_model, tokenizer = prepare_nllb(study, "e1")
     inputs = [text for _, _, variants in datasets for text in variants.values()]
-    answers = iter(generate(study, "e1", inputs, model, tokenizer))
+    answers = iter(generate(study, "e1", inputs, get_model, tokenizer))
     records = defaultdict(list)
     for name, row, variants in datasets:
         records[name].append(
@@ -161,8 +162,8 @@ def run(study):
                 "outputs": {k: {"source": v, **next(answers)} for k, v in variants.items()},
             }
         )
-    out = {"precision": precision_check(study, model, tokenizer, records)}
-    del model, tokenizer
+    out = {"precision": precision_check(study, get_model, tokenizer, records)}
+    del get_model, tokenizer
     gc.collect()
     study.params.update({"draws": 2000, "precision_check": "8 per available stratum, upcast merged weights"})
     archive = study.predictions("e1")

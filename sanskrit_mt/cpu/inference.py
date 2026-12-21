@@ -1,5 +1,6 @@
 """Small-batch CPU NLLB generation with content-addressed restartable batches."""
 
+from functools import cache
 import gc
 from importlib.metadata import version
 from itertools import batched
@@ -15,7 +16,8 @@ def configure():
     torch.manual_seed(42)
 
 
-def load_nllb(study, system):
+def prepare_nllb(study, system):
+    """Validate all files eagerly. Only materialize weights for a cache miss."""
     import torch
     from transformers import AutoModelForSeq2SeqLM
     from ..nllb import pinned_model, tokenizer_for
@@ -24,20 +26,28 @@ def load_nllb(study, system):
     path = pinned_model(study.config, study.work)
     study.params.update({"model": study.config["model"], "dtype": "float16", "threads": 4})
     tokenizer = tokenizer_for(study.config, path)
-    model = AutoModelForSeq2SeqLM.from_pretrained(path, local_files_only=True, dtype=torch.float16)
+    adapter = None
     if system != "b0":
-        from peft import PeftModel
-
         adapter = study.kaggle(system, 384, "adapter_model.safetensors")
         study.kaggle(system, 384, "adapter_config.json")
-        model = PeftModel.from_pretrained(
-            model, adapter.parent, local_files_only=True, autocast_adapter_dtype=False, torch_device="cpu"
-        ).merge_and_unload()
-    model.to("cpu").eval()
-    if any(p.device.type != "cpu" for p in model.parameters()):
-        raise RuntimeError("CPU only")
-    gc.collect()
-    return model, tokenizer
+
+    @cache
+    @torch.inference_mode(False)
+    def get_model():
+        model = AutoModelForSeq2SeqLM.from_pretrained(path, local_files_only=True, dtype=torch.float16)
+        if adapter:
+            from peft import PeftModel
+
+            model = PeftModel.from_pretrained(
+                model, adapter.parent, local_files_only=True, autocast_adapter_dtype=False, torch_device="cpu"
+            ).merge_and_unload()
+        model.to("cpu").eval()
+        if any(p.device.type != "cpu" for p in model.parameters()):
+            raise RuntimeError("CPU only")
+        gc.collect()
+        return model
+
+    return get_model, tokenizer
 
 
 def checked_decode(model, inputs, kwargs):
@@ -64,7 +74,7 @@ def checked_decode(model, inputs, kwargs):
     return seq
 
 
-def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8, block=0):
+def generate(study, system, texts, get_model, tokenizer, *, limit=256, batch_size=8, block=0):
     """Reuse exact batches, including padding order and model versions."""
     import torch
     from ..nllb import generation_kwargs
@@ -106,6 +116,7 @@ def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8,
                     raise ValueError(f"Cached token counts differ for {path.name}")
             else:
                 x = tokenizer(batch, padding=True, truncation=True, max_length=256, return_tensors="pt")
+                model = get_model()
                 started = monotonic()
                 seq = checked_decode(model, x, kwargs)
                 elapsed = monotonic() - started

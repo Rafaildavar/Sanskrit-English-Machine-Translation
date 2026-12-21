@@ -1,12 +1,15 @@
 """Use tiny random weights to test the CPU translation protocol offline."""
 
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
+from unittest.mock import patch
 
 import numpy as np
 import torch
 
-from sanskrit_mt.cpu.inference import checked_decode
+from sanskrit_mt.cpu.inference import checked_decode, generate, prepare_nllb
 from sanskrit_mt.cpu.layout import ablations
 from sanskrit_mt.cpu.matching import held_out_means
 from sanskrit_mt.cpu.roles import log_probabilities
@@ -33,6 +36,19 @@ class SmallTokenizer:
 
     def convert_tokens_to_ids(self, x):
         return 3
+
+
+class BatchTokenizer(SmallTokenizer):
+    eos_token_id = 2
+    pad_token_id = 1
+
+    def __call__(self, source=None, text_target=None, **kwargs):
+        if "return_tensors" not in kwargs:
+            return SimpleNamespace(input_ids=[[7, i, 2] for i, _ in enumerate(source)])
+        return super().__call__(source, text_target, **kwargs)
+
+    def batch_decode(self, output, **kwargs):
+        return [str(ids.tolist()) for ids in output]
 
 
 class InferenceTests(unittest.TestCase):
@@ -98,6 +114,40 @@ class InferenceTests(unittest.TestCase):
                 self.assertEqual(len(layer._forward_hooks), 1)
             finally:
                 hook.remove()
+
+    def test_complete_cache_reuses_all_rows_without_reloading_weights(self):
+        with (
+            TemporaryDirectory() as path,
+            patch("sanskrit_mt.nllb.pinned_model") as check,
+            patch("sanskrit_mt.nllb.tokenizer_for", return_value=BatchTokenizer()),
+            patch("sanskrit_mt.cpu.inference.configure"),
+            patch("transformers.AutoModelForSeq2SeqLM.from_pretrained", return_value=self.model) as load,
+            patch("builtins.print"),
+        ):
+            study = SimpleNamespace(
+                base=Path(path),
+                work=Path(path),
+                code="c3d",
+                config={
+                    "model": {"target_lang": "eng_Latn"},
+                    "decode": {"max_new_tokens": 8, "length_penalty": 1.0},
+                },
+                params={},
+                inputs={},
+            )
+            get, tok = prepare_nllb(study, "b0")
+            check.assert_called_once()
+            load.assert_not_called()
+            texts = ["x", "y", "x"]
+            original = generate(study, "b0", texts, get, tok, limit=8)
+            load.assert_called_once()
+            self.assertEqual(original[0], original[2])
+            again, tok = prepare_nllb(study, "b0")
+            self.assertEqual(generate(study, "b0", texts, again, tok, limit=8), original)
+            self.assertEqual(check.call_count, 2)
+            load.assert_called_once()
+            generate(study, "b0", texts, again, tok, limit=8, block=3)
+            self.assertEqual(load.call_count, 2)
 
 
 class TextControlTests(unittest.TestCase):

@@ -8,7 +8,7 @@ from sacrebleu.metrics import CHRF, BLEU
 
 from ..config import fingerprint
 from .common import groups
-from .inference import generate, load_nllb
+from .inference import generate, prepare_nllb
 from .postprocess import collapse, repetition
 from .routing import components, paired_work_chrf, score, statistics
 from .scripts import script_sample
@@ -18,13 +18,13 @@ NEGATIVE = re.compile(
 )
 
 
-def paired_outputs(study, rows, model, tok, archive):
+def paired_outputs(study, rows, get_model, tok, archive):
     texts = [r["deva"] for r in rows]
     batch = study.params["batch"]
     print(f"Greedy on {len(rows)} rows", flush=True)
-    a = generate(study, "e1", texts, model, tok, batch_size=batch)
+    a = generate(study, "e1", texts, get_model, tok, batch_size=batch)
     print(f"Trigram blocking on {len(rows)} rows", flush=True)
-    b = generate(study, "e1", texts, model, tok, block=3, batch_size=batch)
+    b = generate(study, "e1", texts, get_model, tok, block=3, batch_size=batch)
     records = []
     for row, left, right in zip(rows, a, b, strict=True):
         if left["input_tokens"] != right["input_tokens"] or not all(
@@ -123,14 +123,14 @@ def run(study):
     remainder = [r for r in study.validation if r["id"] not in chosen]
     if len(chosen) != 360 or len(remainder) != 5227:
         raise ValueError("Unexpected C1 sample")
-    model, tok = load_nllb(study, "e1")
-    records = paired_outputs(study, pilot, model, tok, archive)
+    get_model, tok = prepare_nllb(study, "e1")
+    records = paired_outputs(study, pilot, get_model, tok, archive)
     study.rows("pilot", records)
     summary = {"pilot": metrics(records)}
     gain = summary["pilot"]["systems"]["blocked"]["vs_collapse"]["delta"]
     print(f"Pilot difference {gain:+.4f}", flush=True)
     if gain > 0:
-        rest = paired_outputs(study, remainder, model, tok, archive)
+        rest = paired_outputs(study, remainder, get_model, tok, archive)
         study.rows("remainder", rest)
         summary["remainder"] = metrics(rest)
         by_id = {r["id"]: r for r in records + rest}
@@ -140,7 +140,7 @@ def run(study):
             "validation-predictions",
             ({"id": r["id"], "prediction": r["blocked"]["prediction"]} for r in ordered),
         )
-    del model, tok
+    del get_model, tok
     gc.collect()
     for subset, data in summary.items():
         for key, stats in data["systems"].items():

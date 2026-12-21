@@ -11,7 +11,7 @@ import regex
 from ..config import fingerprint
 from ..experiments.scores import paired_chrf
 from .common import SEED, chrf, gita, groups
-from .inference import generate, load_nllb
+from .inference import generate, prepare_nllb
 from .postprocess import collapse
 from .routing import paired_work_chrf, score, statistics
 
@@ -160,9 +160,9 @@ def run(study):
     identical = sum(parts(r["continuous"])[0] == parts(r["deva"])[0] for r in complete)
     selected, excluded = cohort(complete)
     texts = [text for r in selected for text in r["readings"].values()]
-    model, tok = load_nllb(study, "e1")
-    answers = iter(generate(study, "e1", texts, model, tok, batch_size=study.params["batch"]))
-    del model, tok
+    get_model, tok = prepare_nllb(study, "e1")
+    answers = iter(generate(study, "e1", texts, get_model, tok, batch_size=study.params["batch"]))
+    del get_model, tok
     gc.collect()
     for r in selected:
         r["outputs"] = {key: next(answers) for key in r["readings"]}
