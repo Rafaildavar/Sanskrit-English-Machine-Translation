@@ -9,7 +9,7 @@ from sanskrit_mt.cpu.audit import PassageIndex, fair_alarms, grams, variants
 from sanskrit_mt.cpu.duplicate_refs import max_similarity, switches
 from sanskrit_mt.cpu.entities import bio_mentions, key_text, prf
 from sanskrit_mt.cpu.genres import labels_for, work_folds
-from sanskrit_mt.cpu.matching import controls, gold_sets, rank, token_report
+from sanskrit_mt.cpu.matching import concentration, controls, gold_sets, rank, token_report, top_indices
 from sanskrit_mt.cpu.postprocess import cascade, choose
 from sanskrit_mt.cpu.routing import paired_work_chrf, statistics
 
@@ -95,6 +95,11 @@ class CorpusTests(unittest.TestCase):
         books = np.array(["a", "a", "b", "b"])
         pos = list(rank(scores, 0, gold, books, np.array([3, 2, 1, 0])))
         self.assertEqual(pos, [(2, 1), (2, 1)])
+        self.assertEqual(top_indices(scores, np.array([3, 2, 1, 0])).tolist(), [3, 3])
+        self.assertEqual(
+            concentration([3, 3, 0, 3], books),
+            {"distinct_targets": 2, "most_popular": 3, "ten_most_popular": 4, "other_work": 3},
+        )
 
     def test_tokens_are_weighted_by_actual_words(self):
         x = token_report([np.array([3, 256]), np.array([2, 10]), np.array([1, 0])], [0, 1])

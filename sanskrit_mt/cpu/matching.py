@@ -129,6 +129,22 @@ def rank_metrics(ranks):
     }
 
 
+def top_indices(matrix, tie):
+    """Return one top target per row, with the same seeded tie priority as rank()."""
+    top = matrix == matrix.max(axis=1, keepdims=True)
+    return np.where(top, tie, len(tie)).argmin(axis=1)
+
+
+def concentration(indices, books):
+    counts = np.bincount(indices, minlength=len(books))
+    return {
+        "distinct_targets": int((counts > 0).sum()),
+        "most_popular": int(counts.max()),
+        "ten_most_popular": int(np.sort(counts)[-10:].sum()),
+        "other_work": int((books[indices] != books).sum()),
+    }
+
+
 def controls(rows, source, target, allowed=39):
     """C8 follow-up. Score source/target mismatches without retrieving a replacement."""
     catalog = {r["en"]: i for i, r in enumerate(rows)}
@@ -250,6 +266,7 @@ def run(study):
     gold = gold_sets(rows)
     tie = np.random.default_rng(SEED).permutation(len(rows))
     strict = [i for i, r in enumerate(rows) if r["script"] == "iast"]
+    single = [i for i, targets in enumerate(gold) if len(targets) == 1]
     study.params.update(
         {"centering": ["none", "pool", "other_works_deva"], "missing_pair_alarm_budget": 39, "draws": 2000}
     )
@@ -266,16 +283,23 @@ def run(study):
 
     def evaluate(label, batch):
         all_ranks = []
+        winners = []
         for start in range(0, len(rows), 128):
             block = batch(start, start + 128)
             if not np.isfinite(block).all():
                 raise ValueError(f"Bad similarity: {label}")
             all_ranks.extend(rank(block, start, gold, books, tie))
+            winners.extend(top_indices(block, tie).tolist())
         values = np.array(all_ranks)
         ranks[label] = values[:, 0]
+        correct = np.array([w in g for w, g in zip(winners, gold, strict=True)])
+        if not np.array_equal(correct, ranks[label] == 1):
+            raise ValueError(f"Top candidates and ranks disagree for {label}")
         stats = {
             "global": rank_metrics(values[:, 0]),
             "local": rank_metrics(values[:, 1]),
+            "single_gold": rank_metrics(values[single, 0]),
+            "concentration": concentration(winners, books),
             "books": {b: rank_metrics(values[idx, 0]) for b, idx in strata.items()},
             "strict_iast": rank_metrics(values[strict, 0]),
             "strata": {
@@ -347,10 +371,16 @@ def run(study):
         ("nllb_deva", "e5_deva"),
         ("nllb_deva_center", "nllb_deva"),
         ("nllb_deva_other_works", "nllb_deva"),
+        ("e5_deva_center", "nllb_deva_center"),
+        ("e5_deva_other_works", "nllb_deva_other_works"),
+        ("e5_iast_center", "e5_ascii_center"),
     ):
-        result["paired_recall"][a + "_minus_" + b] = paired_mean(
-            (ranks[a] == 1).astype(int) - (ranks[b] == 1).astype(int), books
-        )
+        change = (ranks[a] == 1).astype(int) - (ranks[b] == 1).astype(int)
+        result["paired_recall"][a + "_minus_" + b] = {
+            **paired_mean(change, books),
+            "gained": int((change > 0).sum()),
+            "lost": int((change < 0).sum()),
+        }
     study.rows("ranks", positions)
     study.notes.append(
         f"В пуле из {len(rows)} строк Recall@1 на деванагари у E5 "
