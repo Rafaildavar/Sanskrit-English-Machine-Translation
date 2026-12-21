@@ -1,0 +1,327 @@
+"""Regenerate CPU figures exclusively from the aggregate JSON files in Git."""
+
+import argparse
+from pathlib import Path
+
+import matplotlib as mpl
+import numpy as np
+
+from ..config import PROJECT, read_json
+
+mpl.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.ticker import FuncFormatter
+
+INK, SECONDARY, GRID = "#172438", "#445575", "#DDE4EE"
+BLUE, RUST, TEAL, GRAY = "#194D9D", "#AB4A14", "#08735F", "#667994"
+plt.rcParams.update(
+    {
+        "font.family": "DejaVu Sans",
+        "font.size": 10,
+        "text.color": INK,
+        "axes.labelcolor": INK,
+        "xtick.color": SECONDARY,
+        "ytick.color": SECONDARY,
+        "axes.edgecolor": "#A5B4C9",
+        "axes.spines.right": False,
+        "axes.spines.top": False,
+        "axes.linewidth": 0.8,
+        "xtick.major.size": 3,
+        "ytick.major.size": 3,
+        "axes.titlecolor": INK,
+        "axes.titleweight": "bold",
+        "axes.titlelocation": "left",
+        "axes.titlepad": 10,
+        "legend.frameon": False,
+        "legend.fontsize": 9,
+        "axes.labelpad": 8,
+    }
+)
+HISTORY = PROJECT / "history"
+
+
+def data(code):
+    return read_json(HISTORY / "cpu" / f"{code}.json")
+
+
+def fmt(x, digits=2):
+    return f"{x:.{digits}f}".replace(".", ",").replace("-", "−")
+
+
+def page(title, subtitle, height=5.1):
+    fig = plt.figure(figsize=(11.4, height), facecolor="white")
+    fig.text(0.055, 1 - 0.42 / height, title, fontsize=18, weight="bold", va="center")
+    fig.text(0.055, 1 - 0.75 / height, subtitle, color=SECONDARY, va="center")
+    return fig
+
+
+def grid(ax, axis="y"):
+    ax.grid(axis=axis, color=GRID, lw=0.8)
+    ax.set_axisbelow(True)
+    for position in ("xaxis", "yaxis"):
+        getattr(ax, position).set_major_formatter(
+            FuncFormatter(lambda x, pos: f"{x:g}".replace(".", ",").replace("-", "−"))
+        )
+
+
+def routing():
+    orig = data("c3")["384"]
+    base = orig["e1"]["work"]
+    two = orig["both"]["work"]
+    eight = data("c3b")["systems"]["repeat_8"]["work"]
+    books = sorted(base, key=lambda k: eight[k] - base[k])
+    fig = page(
+        "C3 · Выигрыш по произведениям",
+        "Разница с E1 шага 384 по corpus chrF2   ·   5 587 строк validation   ·   Выбор по повторам и свёртка",
+        6.4,
+    )
+    ax = fig.add_axes([0.174, 0.115, 0.777, 0.668])
+    grid(ax, "x")
+    y = np.arange(len(books))
+    a, b = ([v[k] - base[k] for k in books] for v in (two, eight))
+    ax.hlines(y, a, b, lw=2.3, color="#B6C5DA")
+    ax.axvline(0, color=SECONDARY, lw=1)
+    ax.scatter(a, y, label="2 варианта", s=40, color=RUST, zorder=3)
+    ax.scatter(b, y, label="8 вариантов", s=47, marker="D", color=BLUE, zorder=3)
+    for yi, v in zip(y, b, strict=True):
+        ax.text(v + 0.14, yi, "+" + fmt(v), va="center", color=BLUE, fontsize=9)
+    for yi, value in enumerate(a):
+        if value < 0:
+            ax.text(value - 0.12, yi, fmt(value), va="center", ha="right", color=RUST, fontsize=9)
+    ax.set(yticks=y, yticklabels=books, xlim=(-1.3, 8.65), ylim=(-0.6, len(y) - 0.4))
+    ax.set_xlabel("Изменение corpus chrF2 в пунктах")
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0, pad=10)
+    ax.legend(loc="lower left", bbox_to_anchor=(0, 1.005), ncol=2, borderaxespad=0)
+    return fig
+
+
+def budget():
+    d = data("c3c")
+    exact = [d["policies"][f"n{i}_p0"] for i in range(1, 9)]
+    soft = [d["policies"][f"n8_p{i}"] for i in (0, 5, 10, 20)]
+    fig = page(
+        "C3c · Сколько переводов нужно на одну строку",
+        "Моделирование по готовым ответам E1 и E2   ·   5 587 строк validation   ·   Время загрузки и генерации не измерялось",
+    )
+    ax = fig.add_axes([0.092, 0.153, 0.861, 0.606])
+    grid(ax)
+    ax.plot(
+        range(1, 9),
+        list(d["static"].values()),
+        ls="--",
+        marker="o",
+        ms=4,
+        color=GRAY,
+        lw=1.6,
+        label="Фиксированное число вариантов",
+    )
+    for rows, color, marker, label in (
+        (exact, BLUE, "o", "Остановка без повторов"),
+        (soft, RUST, "D", "Допустимая доля повторов до 20%"),
+    ):
+        ax.plot(
+            [v["calls_per_row"] for v in rows],
+            [v["chrf"] for v in rows],
+            marker=marker,
+            lw=2.1,
+            ms=5,
+            color=color,
+            label=label,
+        )
+    ax.set(xlim=(0.76, 8.24), ylim=(17.78, 20.65), xticks=range(1, 9), yticks=[18, 18.5, 19, 19.5, 20, 20.5])
+    ax.set_xlabel("Среднее число запросов на строку")
+    ax.set_ylabel("Corpus chrF2")
+    for entry, offset, color in (
+        (soft[-1], (-75, 20), RUST),
+        (exact[-1], (20, -43), BLUE),
+    ):
+        label = f"{fmt(entry['calls_per_row'])} запроса · {fmt(entry['chrf'])}"
+        ax.annotate(
+            label,
+            (entry["calls_per_row"], entry["chrf"]),
+            xytext=offset,
+            textcoords="offset points",
+            color=color,
+            fontsize=9,
+            weight="bold",
+            arrowprops={"arrowstyle": "-", "color": color, "lw": 0.9},
+        )
+    ax.legend(
+        loc="lower right", borderaxespad=0.9, frameon=True, facecolor="white", edgecolor="none", framealpha=1
+    )
+    return fig
+
+
+def references():
+    d, b = data("c4"), data("c4b")
+    rows = [d[x]["all"] for x in ("chrf", "chrfpp", "bleu")] + [b["outside_chapter_8"], b["alternative"]]
+    labels = ["chrF2", "chrF++", "BLEU", "chrF2\nБез главы 8", "chrF2\nЗамена версии"]
+    fig = page(
+        "C4 · Как часто метрика выбирает другой стих",
+        "«Бхагавадгита»   ·   104 пары в основном опыте, 90 без главы 8 и 103 при замене переводчика",
+    )
+    ax = fig.add_axes([0.083, 0.141, 0.87, 0.566])
+    grid(ax)
+    ax.axvline(2.5, lw=1.1, color=SECONDARY, ls=":")
+    for key, dx, color, lab in (
+        ("same", -0.25, RUST, "Версия другого стиха"),
+        ("one", 0, BLUE, "Один внешний эталон"),
+        ("two", 0.25, TEAL, "Два внешних эталона"),
+    ):
+        values = [r[key]["rate"] * 100 for r in rows]
+        bars = ax.bar(np.arange(5) + dx, values, width=0.223, color=color, label=lab)
+        ax.bar_label(bars, labels=[fmt(x) for x in values], padding=4, color=color, fontsize=9)
+    ax.set(xticks=range(5), xticklabels=labels, ylim=(0, 16.9), yticks=range(0, 17, 4))
+    ax.set_ylabel("Ошибочные решения, %")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.02), ncol=3)
+    return fig
+
+
+def review():
+    d = data("c6")
+    fig = page(
+        "C6 · Где проверка эксперта находит больше расхождений",
+        "559 предложенных соответствий   ·   53 расхождения с большинством из трёх разметчиков   ·   26 файлов",
+    )
+    ax = fig.add_axes([0.092, 0.154, 0.862, 0.624])
+    grid(ax)
+    rows = sorted(d["curve"] + [d["main"]], key=lambda x: x["budget"])
+    for key, label, color, ls in (
+        ("votes", "Голоса пяти моделей", BLUE, "-"),
+        ("conf", "Уверенность основной модели", RUST, "-"),
+        ("random", "Случайный отбор", GRAY, "--"),
+    ):
+        ax.plot(
+            [0] + [r["budget"] for r in rows],
+            [0] + [100 * r["recall"][key] for r in rows],
+            ls=ls,
+            color=color,
+            marker="o" if key != "random" else None,
+            ms=4,
+            lw=2 if key != "random" else 1.3,
+            label=label,
+        )
+    ax.axvline(67, color=SECONDARY, ls=":", lw=1)
+    ax.scatter([67], [100 * 24 / 53], s=75, color=BLUE, edgecolors="white", zorder=4)
+    ax.annotate(
+        "24 из 53 за 67 проверок",
+        (67, 100 * 24 / 53),
+        xytext=(9, 77),
+        textcoords="offset points",
+        fontsize=10,
+        color=BLUE,
+        weight="bold",
+        arrowprops={"arrowstyle": "-", "color": BLUE, "lw": 1},
+    )
+    ax.set(
+        xlim=(0, 565),
+        ylim=(0, 104),
+        xticks=[0, 67, 140, 224, 280, 350, 419, 490, 559],
+        yticks=range(0, 101, 20),
+    )
+    ax.set_xlabel("Число проверенных соответствий")
+    ax.set_ylabel("Доля найденных расхождений, %")
+    ax.legend(
+        loc="lower right", borderaxespad=0.7, frameon=True, facecolor="white", edgecolor="none", framealpha=1
+    )
+    return fig
+
+
+def books():
+    d = data("c7")
+    fig = page(
+        "C7 · Перенос на другие книги и другие переводы",
+        "49 произведений в train   ·   Слева macro-F1 на отложенных строках, справа 104 пары стихов validation",
+    )
+    ax = fig.add_axes([0.075, 0.18, 0.39, 0.516])
+    bx = fig.add_axes([0.568, 0.18, 0.39, 0.516])
+    for chart in (ax, bx):
+        grid(chart)
+        chart.set_ylim(0, 1.04)
+    ax.set_title("Классификация по тексту", fontsize=12)
+    bx.set_title("Расстояние между темами", fontsize=12)
+    for split, label, dx, color in (
+        ("random", "Случайные строки", -0.18, GRAY),
+        ("grouped", "Новые книги", 0.18, BLUE),
+    ):
+        values = [
+            d[k][split]["en" if k == "translator" else "sa"]["macro_f1"]
+            for k in ("period", "genre", "translator")
+        ]
+        bars = ax.bar(np.arange(3) + dx, values, width=0.32, color=color, label=label)
+        ax.bar_label(bars, labels=[fmt(x) for x in values], padding=4, color=color, fontsize=9)
+    ax.set(xticks=range(3), xticklabels=["Период", "Жанр", "Переводчик"], ylabel="Macro-F1")
+    rows = [d["topic_sensitivity"][0], d["topics"], d["topic_sensitivity"][2]]
+    for key, label, dx, color in (
+        ("same_verse", "Тот же стих", -0.18, TEAL),
+        ("same_version", "Другой стих", 0.18, RUST),
+    ):
+        values = [r[key] for r in rows]
+        bars = bx.bar(np.arange(3) + dx, values, width=0.32, color=color, label=label)
+        bx.bar_label(bars, labels=[fmt(x) for x in values], padding=4, color=color, fontsize=9)
+    bx.set(xticks=range(3), xticklabels=["5 тем", "10 тем", "20 тем"], ylabel="Дженсен — Шеннон")
+    for chart in (ax, bx):
+        chart.legend(loc="upper center", bbox_to_anchor=(0.5, -0.13), ncol=2)
+    return fig
+
+
+def noise():
+    d = data("c8")["noise"]["systems"]
+    labels = {
+        "note": "Сноска с номером",
+        "cut": "Обрыв на середине",
+        "noise": "Помехи · 12%",
+        "same_work": "Другая строка",
+        "close_length": "Близкая длина",
+        "sparse_noise": "Помехи · 3%",
+        "note_no_digits": "Сноска без цифр",
+        "cut_20pct_period": "Обрыв на 80% с точкой",
+    }
+    fig = page(
+        "C8 · Какие искажения удаётся обнаружить",
+        "5 587 строк на условие   ·   У обоих методов одинаковый бюджет в 39 срабатываний на исходных примерах",
+        5.9,
+    )
+    ax = fig.add_axes([0.238, 0.136, 0.536, 0.617])
+    grid(ax, "x")
+    y = np.arange(len(labels))[::-1]
+    ax.set(
+        yticks=y, yticklabels=list(labels.values()), xlim=(-1, 73), ylim=(-0.6, 7.6), xticks=range(0, 71, 10)
+    )
+    ax.set_xlabel("Доля обнаруженных искажений, %")
+    ax.tick_params(axis="y", length=0, pad=10)
+    ax.spines["left"].set_visible(False)
+    for k, color, marker, col, lab in (
+        ("e1", RUST, "D", 79, "Длины"),
+        ("features", BLUE, "o", 94, "12 признаков"),
+    ):
+        values = [d[k][key]["recall_same_flag_budget"] * 100 for key in labels]
+        ax.scatter(
+            values, y + (0.10 if k == "e1" else -0.10), color=color, s=38, marker=marker, zorder=3, label=lab
+        )
+        ax.text(col, 8.05, lab, ha="center", color=color, fontsize=9, weight="bold")
+        for value, vertical in zip(values, y, strict=True):
+            ax.text(col, vertical, fmt(value), ha="center", va="center", color=color, fontsize=10)
+    ax.legend(loc="lower left", bbox_to_anchor=(0, 1.007), ncol=2)
+    return fig
+
+
+CHARTS = {fn.__name__: fn for fn in (routing, budget, references, review, books, noise)}
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--out", type=Path, default=HISTORY / "figures")
+    parser.add_argument("--dpi", type=int, default=175)
+    parser.add_argument("--only", nargs="+", choices=list(CHARTS))
+    args = parser.parse_args()
+    args.out.mkdir(parents=True, exist_ok=True)
+    for name in args.only or CHARTS:
+        fig = CHARTS[name]()
+        fig.savefig(args.out / f"cpu-{name}.png", dpi=args.dpi, metadata={"Title": fig.texts[0].get_text()})
+        plt.close(fig)
+
+
+if __name__ == "__main__":
+    main()

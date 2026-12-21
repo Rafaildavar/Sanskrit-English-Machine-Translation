@@ -1,0 +1,2146 @@
+{
+  "384": {
+    "e1": {
+      "chrf": 16.111369110773843,
+      "delta": 0.0,
+      "work_ci95": [
+        0.0,
+        0.0
+      ],
+      "changed": 0,
+      "wins": 0,
+      "losses": 0,
+      "empty": 1,
+      "mean_sentence": 17.479673498961972,
+      "mean_repetition": 0.38880688098323957,
+      "words": 436182,
+      "overlap": {
+        "precision": 0.10037642427000447,
+        "recall": 0.1898299816428255,
+        "character_length_ratio": 1.8866240480489478
+      },
+      "work": {
+        "GE07bhg": 15.952960395686272,
+        "GK19asvbc": 16.016270650153892,
+        "GK21sokss": 19.070612939695888,
+        "GP10bhp": 14.54091360513674,
+        "GP12skp": 17.58809371803287,
+        "GSD36manu": 16.45013892907268,
+        "GSP27yogva": 14.910163241400658,
+        "GV01rvh": 10.81849534474632,
+        "GV03sb": 14.898858141568688,
+        "K10vimkn_u": 15.502378647728898,
+        "T04tat": 19.0745860354688,
+        "itihasa": 17.098524870604585
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.09370893957981542,
+          "recall": 0.19350964158638873,
+          "character_length_ratio": 2.0590274817404155,
+          "n": 219,
+          "wins": 0,
+          "losses": 0
+        },
+        "GK19asvbc": {
+          "precision": 0.09114378817646213,
+          "recall": 0.19756424121087454,
+          "character_length_ratio": 2.1609707363776383,
+          "n": 344,
+          "wins": 0,
+          "losses": 0
+        },
+        "GK21sokss": {
+          "precision": 0.13714625255578158,
+          "recall": 0.2113398227481967,
+          "character_length_ratio": 1.5385195984159972,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GP10bhp": {
+          "precision": 0.09020724478885378,
+          "recall": 0.1716727089964999,
+          "character_length_ratio": 1.8994938389412106,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GP12skp": {
+          "precision": 0.13473594261632607,
+          "recall": 0.19041817703411068,
+          "character_length_ratio": 1.4109783780065577,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GSD36manu": {
+          "precision": 0.09975058149524808,
+          "recall": 0.19636840338201747,
+          "character_length_ratio": 1.9630913384627104,
+          "n": 499,
+          "wins": 0,
+          "losses": 0
+        },
+        "GSP27yogva": {
+          "precision": 0.08151601861154044,
+          "recall": 0.1880879576983455,
+          "character_length_ratio": 2.2992624130486927,
+          "n": 525,
+          "wins": 0,
+          "losses": 0
+        },
+        "GV01rvh": {
+          "precision": 0.04480234328384627,
+          "recall": 0.16738581993115279,
+          "character_length_ratio": 3.719754644787188,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GV03sb": {
+          "precision": 0.09835768713025955,
+          "recall": 0.17099391491331647,
+          "character_length_ratio": 1.7362922911362504,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "K10vimkn_u": {
+          "precision": 0.08263816633510186,
+          "recall": 0.1984898024915821,
+          "character_length_ratio": 2.391122400497058,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "T04tat": {
+          "precision": 0.16853170829404096,
+          "recall": 0.19724559209730028,
+          "character_length_ratio": 1.1696743115968078,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "itihasa": {
+          "precision": 0.1079235789289449,
+          "recall": 0.2002355481829126,
+          "character_length_ratio": 1.8501196560995066,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "e2": {
+      "chrf": 16.007834506548615,
+      "delta": -0.10353460422522787,
+      "work_ci95": [
+        -0.23563947029799798,
+        0.016932583477601067
+      ],
+      "changed": 4937,
+      "wins": 2367,
+      "losses": 2538,
+      "empty": 8,
+      "mean_sentence": 17.372671794173804,
+      "mean_repetition": 0.4028504017331155,
+      "words": 457233,
+      "overlap": {
+        "precision": 0.09700059597705778,
+        "recall": 0.1911544181066436,
+        "character_length_ratio": 1.9656752311507357
+      },
+      "work": {
+        "GE07bhg": 15.502791249625103,
+        "GK19asvbc": 15.932507660088202,
+        "GK21sokss": 19.15336317771991,
+        "GP10bhp": 14.271629229521334,
+        "GP12skp": 17.769021203826448,
+        "GSD36manu": 16.48760172513505,
+        "GSP27yogva": 14.488792792437774,
+        "GV01rvh": 10.506303189028952,
+        "GV03sb": 14.876184873857046,
+        "K10vimkn_u": 15.100380358399654,
+        "T04tat": 19.22315738322341,
+        "itihasa": 17.274387019056622
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.08741734480086115,
+          "recall": 0.19218869154251542,
+          "character_length_ratio": 2.1918606303464347,
+          "n": 219,
+          "wins": 82,
+          "losses": 97
+        },
+        "GK19asvbc": {
+          "precision": 0.08826702265925236,
+          "recall": 0.19947020767502452,
+          "character_length_ratio": 2.2525912667027432,
+          "n": 344,
+          "wins": 159,
+          "losses": 148
+        },
+        "GK21sokss": {
+          "precision": 0.13526324790259378,
+          "recall": 0.21376559887547963,
+          "character_length_ratio": 1.5776543937467042,
+          "n": 500,
+          "wins": 232,
+          "losses": 241
+        },
+        "GP10bhp": {
+          "precision": 0.08563749967507688,
+          "recall": 0.17125182750132986,
+          "character_length_ratio": 1.99582002240385,
+          "n": 500,
+          "wins": 217,
+          "losses": 229
+        },
+        "GP12skp": {
+          "precision": 0.13492874318657075,
+          "recall": 0.19297996129604775,
+          "character_length_ratio": 1.4278884736202508,
+          "n": 500,
+          "wins": 226,
+          "losses": 224
+        },
+        "GSD36manu": {
+          "precision": 0.1003857462975135,
+          "recall": 0.19642271181046111,
+          "character_length_ratio": 1.951321703359488,
+          "n": 499,
+          "wins": 218,
+          "losses": 239
+        },
+        "GSP27yogva": {
+          "precision": 0.07528077714886931,
+          "recall": 0.18844965878539088,
+          "character_length_ratio": 2.493958383305349,
+          "n": 525,
+          "wins": 220,
+          "losses": 262
+        },
+        "GV01rvh": {
+          "precision": 0.041757270128141954,
+          "recall": 0.169186464759416,
+          "character_length_ratio": 4.03333201846081,
+          "n": 500,
+          "wins": 182,
+          "losses": 240
+        },
+        "GV03sb": {
+          "precision": 0.09595754524714205,
+          "recall": 0.17249191440029596,
+          "character_length_ratio": 1.795156478297768,
+          "n": 500,
+          "wins": 190,
+          "losses": 212
+        },
+        "K10vimkn_u": {
+          "precision": 0.07638563328852496,
+          "recall": 0.1997973885986389,
+          "character_length_ratio": 2.6032856986221264,
+          "n": 500,
+          "wins": 193,
+          "losses": 205
+        },
+        "T04tat": {
+          "precision": 0.16931512395052986,
+          "recall": 0.19896391174357095,
+          "character_length_ratio": 1.1743834927025667,
+          "n": 500,
+          "wins": 214,
+          "losses": 218
+        },
+        "itihasa": {
+          "precision": 0.108256321500821,
+          "recall": 0.2029709748039855,
+          "character_length_ratio": 1.869530534463911,
+          "n": 500,
+          "wins": 234,
+          "losses": 223
+        }
+      }
+    },
+    "collapse": {
+      "chrf": 17.966439231721512,
+      "delta": 1.8550701209476692,
+      "work_ci95": [
+        0.8313532583588878,
+        2.913006575732678
+      ],
+      "changed": 1971,
+      "wins": 1324,
+      "losses": 647,
+      "empty": 1,
+      "mean_sentence": 18.36250181683012,
+      "mean_repetition": 0.16924746212204533,
+      "words": 162129,
+      "overlap": {
+        "precision": 0.24011557786485993,
+        "recall": 0.1690259537539943,
+        "character_length_ratio": 0.7056032502663204
+      },
+      "work": {
+        "GE07bhg": 18.376160369542653,
+        "GK19asvbc": 18.977988751395916,
+        "GK21sokss": 20.319482306077756,
+        "GP10bhp": 16.28627732553588,
+        "GP12skp": 18.71707750965778,
+        "GSD36manu": 19.16688057183262,
+        "GSP27yogva": 18.26712170124981,
+        "GV01rvh": 15.5741303088446,
+        "GV03sb": 13.335460397566626,
+        "K10vimkn_u": 18.32721598137726,
+        "T04tat": 19.663608939750073,
+        "itihasa": 19.532517139013013
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.2537855023440002,
+          "recall": 0.1719037819397724,
+          "character_length_ratio": 0.6793702219569727,
+          "n": 219,
+          "wins": 61,
+          "losses": 29
+        },
+        "GK19asvbc": {
+          "precision": 0.23569823241964158,
+          "recall": 0.1809660117596931,
+          "character_length_ratio": 0.7692211630520751,
+          "n": 344,
+          "wins": 84,
+          "losses": 37
+        },
+        "GK21sokss": {
+          "precision": 0.2543939192182952,
+          "recall": 0.1934608814042975,
+          "character_length_ratio": 0.7616551381866683,
+          "n": 500,
+          "wins": 93,
+          "losses": 60
+        },
+        "GP10bhp": {
+          "precision": 0.2476012598319344,
+          "recall": 0.1500265847904604,
+          "character_length_ratio": 0.6076940629797121,
+          "n": 500,
+          "wins": 136,
+          "losses": 85
+        },
+        "GP12skp": {
+          "precision": 0.2667656621744628,
+          "recall": 0.17417837218352003,
+          "character_length_ratio": 0.654999656065852,
+          "n": 500,
+          "wins": 93,
+          "losses": 40
+        },
+        "GSD36manu": {
+          "precision": 0.24892121117314925,
+          "recall": 0.18124700691076104,
+          "character_length_ratio": 0.7297935552677687,
+          "n": 499,
+          "wins": 133,
+          "losses": 39
+        },
+        "GSP27yogva": {
+          "precision": 0.2164249347130683,
+          "recall": 0.17581612890745035,
+          "character_length_ratio": 0.8136093787479012,
+          "n": 525,
+          "wins": 145,
+          "losses": 40
+        },
+        "GV01rvh": {
+          "precision": 0.18077235274623296,
+          "recall": 0.15053041995336078,
+          "character_length_ratio": 0.8338132618042681,
+          "n": 500,
+          "wins": 213,
+          "losses": 50
+        },
+        "GV03sb": {
+          "precision": 0.23186492027003372,
+          "recall": 0.12055032680326298,
+          "character_length_ratio": 0.5217197301766451,
+          "n": 500,
+          "wins": 87,
+          "losses": 162
+        },
+        "K10vimkn_u": {
+          "precision": 0.21398734992177715,
+          "recall": 0.1769233788937119,
+          "character_length_ratio": 0.8282409268667081,
+          "n": 500,
+          "wins": 118,
+          "losses": 33
+        },
+        "T04tat": {
+          "precision": 0.27300759966290783,
+          "recall": 0.18378315325852268,
+          "character_length_ratio": 0.6746081673736429,
+          "n": 500,
+          "wins": 63,
+          "losses": 45
+        },
+        "itihasa": {
+          "precision": 0.22750468421817996,
+          "recall": 0.18865410310870853,
+          "character_length_ratio": 0.8303394687860076,
+          "n": 500,
+          "wins": 98,
+          "losses": 27
+        }
+      }
+    },
+    "switch": {
+      "chrf": 17.293163499348474,
+      "delta": 1.1817943885746303,
+      "work_ci95": [
+        0.9947727529722299,
+        1.400330808001921
+      ],
+      "changed": 1772,
+      "wins": 1248,
+      "losses": 518,
+      "empty": 1,
+      "mean_sentence": 18.45307902988239,
+      "mean_repetition": 0.30821168062273363,
+      "words": 361912,
+      "overlap": {
+        "precision": 0.12163579409174892,
+        "recall": 0.19331239993491853,
+        "character_length_ratio": 1.5861484718658736
+      },
+      "work": {
+        "GE07bhg": 16.852327748128314,
+        "GK19asvbc": 17.489629626842238,
+        "GK21sokss": 20.565026044991942,
+        "GP10bhp": 15.443539295235349,
+        "GP12skp": 18.932919344181865,
+        "GSD36manu": 17.90992295088037,
+        "GSP27yogva": 15.886577730641635,
+        "GV01rvh": 12.101859667809165,
+        "GV03sb": 15.712845328198114,
+        "K10vimkn_u": 17.013577067110994,
+        "T04tat": 19.75448102695726,
+        "itihasa": 18.757031331981125
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.10814645275712977,
+          "recall": 0.19585980282274004,
+          "character_length_ratio": 1.8063773552732543,
+          "n": 219,
+          "wins": 50,
+          "losses": 25
+        },
+        "GK19asvbc": {
+          "precision": 0.11354138841581037,
+          "recall": 0.20221415604579052,
+          "character_length_ratio": 1.77633934146443,
+          "n": 344,
+          "wins": 95,
+          "losses": 33
+        },
+        "GK21sokss": {
+          "precision": 0.1683133512831925,
+          "recall": 0.21772471541883473,
+          "character_length_ratio": 1.2921616675455194,
+          "n": 500,
+          "wins": 131,
+          "losses": 48
+        },
+        "GP10bhp": {
+          "precision": 0.10795458209085429,
+          "recall": 0.17306395094139984,
+          "character_length_ratio": 1.6006306268929178,
+          "n": 500,
+          "wins": 115,
+          "losses": 40
+        },
+        "GP12skp": {
+          "precision": 0.1695393260158745,
+          "recall": 0.1950202398538501,
+          "character_length_ratio": 1.1494393873386375,
+          "n": 500,
+          "wins": 111,
+          "losses": 48
+        },
+        "GSD36manu": {
+          "precision": 0.12874864356070356,
+          "recall": 0.19850710172020905,
+          "character_length_ratio": 1.538660775500876,
+          "n": 499,
+          "wins": 121,
+          "losses": 48
+        },
+        "GSP27yogva": {
+          "precision": 0.09611316946253762,
+          "recall": 0.18985502086775027,
+          "character_length_ratio": 1.9691172943151836,
+          "n": 525,
+          "wins": 106,
+          "losses": 56
+        },
+        "GV01rvh": {
+          "precision": 0.05415930850510784,
+          "recall": 0.17504001607872713,
+          "character_length_ratio": 3.2181176284959174,
+          "n": 500,
+          "wins": 126,
+          "losses": 34
+        },
+        "GV03sb": {
+          "precision": 0.11216077926324004,
+          "recall": 0.17463187388429446,
+          "character_length_ratio": 1.5552376702800599,
+          "n": 500,
+          "wins": 102,
+          "losses": 46
+        },
+        "K10vimkn_u": {
+          "precision": 0.10183315657800497,
+          "recall": 0.20441213992681526,
+          "character_length_ratio": 1.9992873067504842,
+          "n": 500,
+          "wins": 90,
+          "losses": 30
+        },
+        "T04tat": {
+          "precision": 0.19947955146628157,
+          "recall": 0.19706697483241065,
+          "character_length_ratio": 0.9879574376303113,
+          "n": 500,
+          "wins": 95,
+          "losses": 72
+        },
+        "itihasa": {
+          "precision": 0.14037915417196017,
+          "recall": 0.204780545435532,
+          "character_length_ratio": 1.4558601944042309,
+          "n": 500,
+          "wins": 106,
+          "losses": 38
+        }
+      }
+    },
+    "both": {
+      "chrf": 18.804009948901964,
+      "delta": 2.6926408381281206,
+      "work_ci95": [
+        1.7213372614706746,
+        3.7280180973218213
+      ],
+      "changed": 2744,
+      "wins": 1907,
+      "losses": 837,
+      "empty": 1,
+      "mean_sentence": 19.106406489739857,
+      "mean_repetition": 0.15046623133207987,
+      "words": 164999,
+      "overlap": {
+        "precision": 0.24522883215206567,
+        "recall": 0.17768104649924468,
+        "character_length_ratio": 0.7261201157598919
+      },
+      "work": {
+        "GE07bhg": 19.032169337533734,
+        "GK19asvbc": 19.900116933144087,
+        "GK21sokss": 21.594727529743736,
+        "GP10bhp": 16.91641931335485,
+        "GP12skp": 19.679414437194872,
+        "GSD36manu": 19.871136075500768,
+        "GSP27yogva": 18.721962227620338,
+        "GV01rvh": 16.554157782020894,
+        "GV03sb": 14.467747342345458,
+        "K10vimkn_u": 19.408939161730736,
+        "T04tat": 20.067552226621714,
+        "itihasa": 20.38543634539585
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.25739640142915965,
+          "recall": 0.178681104344109,
+          "character_length_ratio": 0.6961093585699264,
+          "n": 219,
+          "wins": 86,
+          "losses": 36
+        },
+        "GK19asvbc": {
+          "precision": 0.2390470572558228,
+          "recall": 0.19100186636811298,
+          "character_length_ratio": 0.8002747367106523,
+          "n": 344,
+          "wins": 136,
+          "losses": 48
+        },
+        "GK21sokss": {
+          "precision": 0.2584219887527676,
+          "recall": 0.207424122703054,
+          "character_length_ratio": 0.8036436200461139,
+          "n": 500,
+          "wins": 162,
+          "losses": 65
+        },
+        "GP10bhp": {
+          "precision": 0.2520816255131399,
+          "recall": 0.15631036631938328,
+          "character_length_ratio": 0.6218001908476123,
+          "n": 500,
+          "wins": 182,
+          "losses": 96
+        },
+        "GP12skp": {
+          "precision": 0.27279176847955444,
+          "recall": 0.18398028233872063,
+          "character_length_ratio": 0.6763808956045216,
+          "n": 500,
+          "wins": 149,
+          "losses": 67
+        },
+        "GSD36manu": {
+          "precision": 0.2523384860878389,
+          "recall": 0.18868642300947266,
+          "character_length_ratio": 0.7492953454711663,
+          "n": 499,
+          "wins": 185,
+          "losses": 56
+        },
+        "GSP27yogva": {
+          "precision": 0.22133897268714467,
+          "recall": 0.18027238584144045,
+          "character_length_ratio": 0.8157082034060926,
+          "n": 525,
+          "wins": 188,
+          "losses": 77
+        },
+        "GV01rvh": {
+          "precision": 0.1840145994424557,
+          "recall": 0.16148866091329278,
+          "character_length_ratio": 0.8784071634255058,
+          "n": 500,
+          "wins": 253,
+          "losses": 54
+        },
+        "GV03sb": {
+          "precision": 0.23720820945900553,
+          "recall": 0.13182210432900315,
+          "character_length_ratio": 0.5574074560137187,
+          "n": 500,
+          "wins": 135,
+          "losses": 149
+        },
+        "K10vimkn_u": {
+          "precision": 0.22021598214748325,
+          "recall": 0.18849849077089528,
+          "character_length_ratio": 0.8571872373085779,
+          "n": 500,
+          "wins": 157,
+          "losses": 44
+        },
+        "T04tat": {
+          "precision": 0.28059027930101055,
+          "recall": 0.18733670715035358,
+          "character_length_ratio": 0.6691350923862247,
+          "n": 500,
+          "wins": 121,
+          "losses": 94
+        },
+        "itihasa": {
+          "precision": 0.23650963215678467,
+          "recall": 0.19705252304892706,
+          "character_length_ratio": 0.8342689160043726,
+          "n": 500,
+          "wins": 153,
+          "losses": 51
+        }
+      },
+      "segment_ci95": [
+        2.521482935985929,
+        2.860451799346618
+      ]
+    },
+    "raw_oracle_sentence_mean": 19.159748796677913,
+    "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "switched_to_e2": 1772,
+    "total": 5587,
+    "references_changed_by_collapse": 0
+  },
+  "difficulty": {
+    "e1": {
+      "length": {
+        "budget": 1118,
+        "found": 264,
+        "recall": 0.23613595706618962,
+        "spearman": -0.017299114204090492,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 11,
+            "recall": 0.25,
+            "mean_chrf": 17.565046258616256
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 21,
+            "recall": 0.30434782608695654,
+            "mean_chrf": 17.83570012650152
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 20,
+            "recall": 0.2,
+            "mean_chrf": 20.02783250795663
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 28,
+            "recall": 0.28,
+            "mean_chrf": 15.878592124610368
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 21,
+            "recall": 0.21,
+            "mean_chrf": 19.533164488355446
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 18,
+            "recall": 0.18,
+            "mean_chrf": 18.009865092867432
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 26,
+            "recall": 0.24761904761904763,
+            "mean_chrf": 16.851807727676288
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 18,
+            "recall": 0.18,
+            "mean_chrf": 12.936515572110658
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 31,
+            "recall": 0.31,
+            "mean_chrf": 15.275526446925037
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 21,
+            "recall": 0.21,
+            "mean_chrf": 17.434215056958344
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 25,
+            "recall": 0.25,
+            "mean_chrf": 19.562623796721244
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 24,
+            "recall": 0.24,
+            "mean_chrf": 19.036706258714602
+          }
+        }
+      },
+      "source": {
+        "budget": 1118,
+        "found": 291,
+        "recall": 0.26028622540250446,
+        "spearman": 0.22709007327387187,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 10,
+            "recall": 0.22727272727272727,
+            "mean_chrf": 17.565046258616256
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 24,
+            "recall": 0.34782608695652173,
+            "mean_chrf": 17.83570012650152
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 26,
+            "recall": 0.26,
+            "mean_chrf": 20.02783250795663
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 29,
+            "recall": 0.29,
+            "mean_chrf": 15.878592124610368
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 22,
+            "recall": 0.22,
+            "mean_chrf": 19.533164488355446
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 27,
+            "recall": 0.27,
+            "mean_chrf": 18.009865092867432
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 32,
+            "recall": 0.3047619047619048,
+            "mean_chrf": 16.851807727676288
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 14,
+            "recall": 0.14,
+            "mean_chrf": 12.936515572110658
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 29,
+            "recall": 0.29,
+            "mean_chrf": 15.275526446925037
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 27,
+            "recall": 0.27,
+            "mean_chrf": 17.434215056958344
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 27,
+            "recall": 0.27,
+            "mean_chrf": 19.562623796721244
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 24,
+            "recall": 0.24,
+            "mean_chrf": 19.036706258714602
+          }
+        },
+        "macro_recall_delta_vs_length": {
+          "delta": 0.022324487107095805,
+          "n": 12,
+          "clusters": 12,
+          "ci95": [
+            0.0005175277620929747,
+            0.04408748588368151
+          ],
+          "draws": 2000
+        }
+      },
+      "metadata": {
+        "budget": 1118,
+        "found": 276,
+        "recall": 0.24686940966010734,
+        "spearman": 0.26280554746230933,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 14,
+            "recall": 0.3181818181818182,
+            "mean_chrf": 17.565046258616256
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 23,
+            "recall": 0.3333333333333333,
+            "mean_chrf": 17.83570012650152
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 29,
+            "recall": 0.29,
+            "mean_chrf": 20.02783250795663
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 27,
+            "recall": 0.27,
+            "mean_chrf": 15.878592124610368
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 22,
+            "recall": 0.22,
+            "mean_chrf": 19.533164488355446
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 24,
+            "recall": 0.24,
+            "mean_chrf": 18.009865092867432
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 33,
+            "recall": 0.3142857142857143,
+            "mean_chrf": 16.851807727676288
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 25,
+            "recall": 0.25,
+            "mean_chrf": 12.936515572110658
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 15,
+            "recall": 0.15,
+            "mean_chrf": 15.275526446925037
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 27,
+            "recall": 0.27,
+            "mean_chrf": 17.434215056958344
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 13,
+            "recall": 0.13,
+            "mean_chrf": 19.562623796721244
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 24,
+            "recall": 0.24,
+            "mean_chrf": 19.036706258714602
+          }
+        },
+        "macro_recall_delta_vs_length": {
+          "delta": 0.0136528326745718,
+          "n": 12,
+          "clusters": 12,
+          "ci95": [
+            -0.03258621541501976,
+            0.05265085638998681
+          ],
+          "draws": 2000
+        }
+      },
+      "repetition_after": {
+        "budget": 1118,
+        "found": 831,
+        "recall": 0.7432915921288015,
+        "spearman": 0.6318683121770953,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 33,
+            "recall": 0.75,
+            "mean_chrf": 17.565046258616256
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 55,
+            "recall": 0.7971014492753623,
+            "mean_chrf": 17.83570012650152
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 75,
+            "recall": 0.75,
+            "mean_chrf": 20.02783250795663
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 70,
+            "recall": 0.7,
+            "mean_chrf": 15.878592124610368
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 72,
+            "recall": 0.72,
+            "mean_chrf": 19.533164488355446
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 78,
+            "recall": 0.78,
+            "mean_chrf": 18.009865092867432
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 88,
+            "recall": 0.8380952380952381,
+            "mean_chrf": 16.851807727676288
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 76,
+            "recall": 0.76,
+            "mean_chrf": 12.936515572110658
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 51,
+            "recall": 0.51,
+            "mean_chrf": 15.275526446925037
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 77,
+            "recall": 0.77,
+            "mean_chrf": 17.434215056958344
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 68,
+            "recall": 0.68,
+            "mean_chrf": 19.562623796721244
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 88,
+            "recall": 0.88,
+            "mean_chrf": 19.036706258714602
+          }
+        },
+        "macro_recall_delta_vs_length": {
+          "delta": 0.5061024844720496,
+          "n": 12,
+          "clusters": 12,
+          "ci95": [
+            0.4350386904761905,
+            0.5650067287784679
+          ],
+          "draws": 2000
+        }
+      }
+    },
+    "e2": {
+      "length": {
+        "budget": 1118,
+        "found": 268,
+        "recall": 0.23971377459749552,
+        "spearman": 0.002354980698139106,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 16,
+            "recall": 0.36363636363636365,
+            "mean_chrf": 17.135356142030357
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 15,
+            "recall": 0.21739130434782608,
+            "mean_chrf": 17.8831723800804
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 25,
+            "recall": 0.25,
+            "mean_chrf": 20.056149495939184
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 20,
+            "recall": 0.2,
+            "mean_chrf": 15.463575725577474
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 21,
+            "recall": 0.21,
+            "mean_chrf": 19.672352669950858
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 21,
+            "recall": 0.21,
+            "mean_chrf": 18.12475641538994
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 23,
+            "recall": 0.21904761904761905,
+            "mean_chrf": 16.555855816283824
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 25,
+            "recall": 0.25,
+            "mean_chrf": 12.499629667722486
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 29,
+            "recall": 0.29,
+            "mean_chrf": 15.29224383734324
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 27,
+            "recall": 0.27,
+            "mean_chrf": 17.019938046380826
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 21,
+            "recall": 0.21,
+            "mean_chrf": 19.681637489645322
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 25,
+            "recall": 0.25,
+            "mean_chrf": 19.15564359817691
+          }
+        }
+      },
+      "source": {
+        "budget": 1118,
+        "found": 287,
+        "recall": 0.2567084078711986,
+        "spearman": 0.2525011074206512,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 14,
+            "recall": 0.3181818181818182,
+            "mean_chrf": 17.135356142030357
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 20,
+            "recall": 0.2898550724637681,
+            "mean_chrf": 17.8831723800804
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 31,
+            "recall": 0.31,
+            "mean_chrf": 20.056149495939184
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 26,
+            "recall": 0.26,
+            "mean_chrf": 15.463575725577474
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 22,
+            "recall": 0.22,
+            "mean_chrf": 19.672352669950858
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 28,
+            "recall": 0.28,
+            "mean_chrf": 18.12475641538994
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 31,
+            "recall": 0.29523809523809524,
+            "mean_chrf": 16.555855816283824
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 18,
+            "recall": 0.18,
+            "mean_chrf": 12.499629667722486
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 21,
+            "recall": 0.21,
+            "mean_chrf": 15.29224383734324
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 26,
+            "recall": 0.26,
+            "mean_chrf": 17.019938046380826
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 24,
+            "recall": 0.24,
+            "mean_chrf": 19.681637489645322
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 26,
+            "recall": 0.26,
+            "mean_chrf": 19.15564359817691
+          }
+        },
+        "macro_recall_delta_vs_length": {
+          "delta": 0.0152666415709894,
+          "n": 12,
+          "clusters": 12,
+          "ci95": [
+            -0.016160028075788944,
+            0.04380638684986511
+          ],
+          "draws": 2000
+        }
+      },
+      "metadata": {
+        "budget": 1118,
+        "found": 269,
+        "recall": 0.240608228980322,
+        "spearman": 0.25769764604320555,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 12,
+            "recall": 0.2727272727272727,
+            "mean_chrf": 17.135356142030357
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 19,
+            "recall": 0.2753623188405797,
+            "mean_chrf": 17.8831723800804
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 31,
+            "recall": 0.31,
+            "mean_chrf": 20.056149495939184
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 22,
+            "recall": 0.22,
+            "mean_chrf": 15.463575725577474
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 15,
+            "recall": 0.15,
+            "mean_chrf": 19.672352669950858
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 29,
+            "recall": 0.29,
+            "mean_chrf": 18.12475641538994
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 31,
+            "recall": 0.29523809523809524,
+            "mean_chrf": 16.555855816283824
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 19,
+            "recall": 0.19,
+            "mean_chrf": 12.499629667722486
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 16,
+            "recall": 0.16,
+            "mean_chrf": 15.29224383734324
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 28,
+            "recall": 0.28,
+            "mean_chrf": 17.019938046380826
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 17,
+            "recall": 0.17,
+            "mean_chrf": 19.681637489645322
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 30,
+            "recall": 0.3,
+            "mean_chrf": 19.15564359817691
+          }
+        },
+        "macro_recall_delta_vs_length": {
+          "delta": -0.002228966685488424,
+          "n": 12,
+          "clusters": 12,
+          "ci95": [
+            -0.04240933794466403,
+            0.036105742988895156
+          ],
+          "draws": 2000
+        }
+      },
+      "repetition_after": {
+        "budget": 1118,
+        "found": 815,
+        "recall": 0.7289803220035778,
+        "spearman": 0.644826496054932,
+        "work": {
+          "GE07bhg": {
+            "n": 219,
+            "budget": 44,
+            "found": 34,
+            "recall": 0.7727272727272727,
+            "mean_chrf": 17.135356142030357
+          },
+          "GK19asvbc": {
+            "n": 344,
+            "budget": 69,
+            "found": 52,
+            "recall": 0.7536231884057971,
+            "mean_chrf": 17.8831723800804
+          },
+          "GK21sokss": {
+            "n": 500,
+            "budget": 100,
+            "found": 71,
+            "recall": 0.71,
+            "mean_chrf": 20.056149495939184
+          },
+          "GP10bhp": {
+            "n": 500,
+            "budget": 100,
+            "found": 72,
+            "recall": 0.72,
+            "mean_chrf": 15.463575725577474
+          },
+          "GP12skp": {
+            "n": 500,
+            "budget": 100,
+            "found": 77,
+            "recall": 0.77,
+            "mean_chrf": 19.672352669950858
+          },
+          "GSD36manu": {
+            "n": 499,
+            "budget": 100,
+            "found": 79,
+            "recall": 0.79,
+            "mean_chrf": 18.12475641538994
+          },
+          "GSP27yogva": {
+            "n": 525,
+            "budget": 105,
+            "found": 82,
+            "recall": 0.780952380952381,
+            "mean_chrf": 16.555855816283824
+          },
+          "GV01rvh": {
+            "n": 500,
+            "budget": 100,
+            "found": 73,
+            "recall": 0.73,
+            "mean_chrf": 12.499629667722486
+          },
+          "GV03sb": {
+            "n": 500,
+            "budget": 100,
+            "found": 45,
+            "recall": 0.45,
+            "mean_chrf": 15.29224383734324
+          },
+          "K10vimkn_u": {
+            "n": 500,
+            "budget": 100,
+            "found": 78,
+            "recall": 0.78,
+            "mean_chrf": 17.019938046380826
+          },
+          "T04tat": {
+            "n": 500,
+            "budget": 100,
+            "found": 64,
+            "recall": 0.64,
+            "mean_chrf": 19.681637489645322
+          },
+          "itihasa": {
+            "n": 500,
+            "budget": 100,
+            "found": 88,
+            "recall": 0.88,
+            "mean_chrf": 19.15564359817691
+          }
+        },
+        "macro_recall_delta_vs_length": {
+          "delta": 0.48643562958780345,
+          "n": 12,
+          "clusters": 12,
+          "ci95": [
+            0.4149857699667482,
+            0.5456873745216136
+          ],
+          "draws": 2000
+        }
+      }
+    }
+  },
+  "512": {
+    "e1": {
+      "chrf": 16.109222199451693,
+      "delta": 0.0,
+      "work_ci95": [
+        0.0,
+        0.0
+      ],
+      "changed": 0,
+      "wins": 0,
+      "losses": 0,
+      "empty": 1,
+      "mean_sentence": 17.53588636196269,
+      "mean_repetition": 0.39362213893750453,
+      "words": 444224,
+      "overlap": {
+        "precision": 0.09925302775912537,
+        "recall": 0.1908136365431782,
+        "character_length_ratio": 1.9177078043186326
+      },
+      "work": {
+        "GE07bhg": 16.175174505358807,
+        "GK19asvbc": 16.39716527598675,
+        "GK21sokss": 19.5068991603839,
+        "GP10bhp": 14.846515192769017,
+        "GP12skp": 16.927934308054823,
+        "GSD36manu": 17.164005902009286,
+        "GSP27yogva": 14.814511457804997,
+        "GV01rvh": 10.344959791966867,
+        "GV03sb": 14.0443925494277,
+        "K10vimkn_u": 15.439523260412324,
+        "T04tat": 19.494638249153383,
+        "itihasa": 17.097027035126743
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.09878701784800746,
+          "recall": 0.19241148366049823,
+          "character_length_ratio": 1.9423366584249866,
+          "n": 219,
+          "wins": 0,
+          "losses": 0
+        },
+        "GK19asvbc": {
+          "precision": 0.09387582592669762,
+          "recall": 0.20160573000991633,
+          "character_length_ratio": 2.140844190983641,
+          "n": 344,
+          "wins": 0,
+          "losses": 0
+        },
+        "GK21sokss": {
+          "precision": 0.14089424605161316,
+          "recall": 0.21581450896392365,
+          "character_length_ratio": 1.5292347777536524,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GP10bhp": {
+          "precision": 0.09423407008004252,
+          "recall": 0.1734149384319803,
+          "character_length_ratio": 1.8369186408330913,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GP12skp": {
+          "precision": 0.11712512248005609,
+          "recall": 0.19048436604509741,
+          "character_length_ratio": 1.6227844908628162,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GSD36manu": {
+          "precision": 0.10516326836156664,
+          "recall": 0.20385588155424575,
+          "character_length_ratio": 1.933114953911785,
+          "n": 499,
+          "wins": 0,
+          "losses": 0
+        },
+        "GSP27yogva": {
+          "precision": 0.07791490330437052,
+          "recall": 0.1912395455471566,
+          "character_length_ratio": 2.4454155672823217,
+          "n": 525,
+          "wins": 0,
+          "losses": 0
+        },
+        "GV01rvh": {
+          "precision": 0.04257527325392058,
+          "recall": 0.16099881101682026,
+          "character_length_ratio": 3.7650388544830578,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "GV03sb": {
+          "precision": 0.09094888493006065,
+          "recall": 0.16256058712225055,
+          "character_length_ratio": 1.7850424770553908,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "K10vimkn_u": {
+          "precision": 0.07908229606462212,
+          "recall": 0.20264076984555213,
+          "character_length_ratio": 2.5500164467672963,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "T04tat": {
+          "precision": 0.1753584320195084,
+          "recall": 0.20054676928039386,
+          "character_length_ratio": 1.143045869580847,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        },
+        "itihasa": {
+          "precision": 0.10746617714162005,
+          "recall": 0.20060585760971372,
+          "character_length_ratio": 1.8613023310780867,
+          "n": 500,
+          "wins": 0,
+          "losses": 0
+        }
+      }
+    },
+    "e2": {
+      "chrf": 15.972475098882738,
+      "delta": -0.13674710056895556,
+      "work_ci95": [
+        -0.46922894955325034,
+        0.23264711558027296
+      ],
+      "changed": 5142,
+      "wins": 2436,
+      "losses": 2678,
+      "empty": 1,
+      "mean_sentence": 17.432863774076928,
+      "mean_repetition": 0.42073080073489755,
+      "words": 480945,
+      "overlap": {
+        "precision": 0.09328610946688327,
+        "recall": 0.19432434316990002,
+        "character_length_ratio": 2.0775066896835113
+      },
+      "work": {
+        "GE07bhg": 16.07518942738009,
+        "GK19asvbc": 16.11612356042812,
+        "GK21sokss": 19.499795949331826,
+        "GP10bhp": 14.275080934011413,
+        "GP12skp": 18.233164187214616,
+        "GSD36manu": 16.118858643878745,
+        "GSP27yogva": 14.323662726017904,
+        "GV01rvh": 10.526169657005576,
+        "GV03sb": 14.49484076252995,
+        "K10vimkn_u": 14.685277589868642,
+        "T04tat": 19.165499371013688,
+        "itihasa": 17.058313830351306
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.09304522640501962,
+          "recall": 0.19649867927360107,
+          "character_length_ratio": 2.1055787648847586,
+          "n": 219,
+          "wins": 95,
+          "losses": 102
+        },
+        "GK19asvbc": {
+          "precision": 0.08690230920706456,
+          "recall": 0.20494263945178817,
+          "character_length_ratio": 2.3502893060816716,
+          "n": 344,
+          "wins": 152,
+          "losses": 171
+        },
+        "GK21sokss": {
+          "precision": 0.13684793299270803,
+          "recall": 0.21817492168872857,
+          "character_length_ratio": 1.5914678908568298,
+          "n": 500,
+          "wins": 251,
+          "losses": 239
+        },
+        "GP10bhp": {
+          "precision": 0.08220727374309635,
+          "recall": 0.1749651362196838,
+          "character_length_ratio": 2.1239368543334853,
+          "n": 500,
+          "wins": 212,
+          "losses": 259
+        },
+        "GP12skp": {
+          "precision": 0.1378298809405844,
+          "recall": 0.19834149735063814,
+          "character_length_ratio": 1.4365556141517437,
+          "n": 500,
+          "wins": 252,
+          "losses": 216
+        },
+        "GSD36manu": {
+          "precision": 0.08822336052788488,
+          "recall": 0.20320350649006028,
+          "character_length_ratio": 2.2959295091541607,
+          "n": 499,
+          "wins": 202,
+          "losses": 272
+        },
+        "GSP27yogva": {
+          "precision": 0.07032468112909519,
+          "recall": 0.19335334450930552,
+          "character_length_ratio": 2.738471455984649,
+          "n": 525,
+          "wins": 231,
+          "losses": 265
+        },
+        "GV01rvh": {
+          "precision": 0.04184374793148185,
+          "recall": 0.16947553594484108,
+          "character_length_ratio": 4.031635832906,
+          "n": 500,
+          "wins": 214,
+          "losses": 219
+        },
+        "GV03sb": {
+          "precision": 0.08946207115082033,
+          "recall": 0.17154783975196142,
+          "character_length_ratio": 1.9147571677296866,
+          "n": 500,
+          "wins": 206,
+          "losses": 203
+        },
+        "K10vimkn_u": {
+          "precision": 0.07187919738205793,
+          "recall": 0.19865437460335614,
+          "character_length_ratio": 2.7502284273235627,
+          "n": 500,
+          "wins": 182,
+          "losses": 240
+        },
+        "T04tat": {
+          "precision": 0.15858299239340748,
+          "recall": 0.2021968799805882,
+          "character_length_ratio": 1.2739053850025164,
+          "n": 500,
+          "wins": 223,
+          "losses": 241
+        },
+        "itihasa": {
+          "precision": 0.10192257436987566,
+          "recall": 0.20512976744719072,
+          "character_length_ratio": 2.0063373415664607,
+          "n": 500,
+          "wins": 216,
+          "losses": 251
+        }
+      }
+    },
+    "collapse": {
+      "chrf": 18.12209295520485,
+      "delta": 2.0128707557531555,
+      "work_ci95": [
+        0.9412921199070967,
+        3.06455745011247
+      ],
+      "changed": 2092,
+      "wins": 1412,
+      "losses": 679,
+      "empty": 1,
+      "mean_sentence": 18.472168413438972,
+      "mean_repetition": 0.15998282559534951,
+      "words": 160685,
+      "overlap": {
+        "precision": 0.24087545137124908,
+        "recall": 0.1706549509155851,
+        "character_length_ratio": 0.7101408882048954
+      },
+      "work": {
+        "GE07bhg": 18.59010643731647,
+        "GK19asvbc": 19.446607483580774,
+        "GK21sokss": 21.087529381296253,
+        "GP10bhp": 16.68826861235682,
+        "GP12skp": 18.68795999109625,
+        "GSD36manu": 19.838309330285405,
+        "GSP27yogva": 18.431147011244057,
+        "GV01rvh": 14.923928434653078,
+        "GV03sb": 12.384909122265839,
+        "K10vimkn_u": 18.68920010544786,
+        "T04tat": 20.02662396759597,
+        "itihasa": 19.552155917699356
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.26015154285764175,
+          "recall": 0.1735198824682688,
+          "character_length_ratio": 0.6690823315428993,
+          "n": 219,
+          "wins": 57,
+          "losses": 33
+        },
+        "GK19asvbc": {
+          "precision": 0.2290834964801707,
+          "recall": 0.18738693908337975,
+          "character_length_ratio": 0.8191316654872414,
+          "n": 344,
+          "wins": 98,
+          "losses": 24
+        },
+        "GK21sokss": {
+          "precision": 0.262480022491776,
+          "recall": 0.2009961134821369,
+          "character_length_ratio": 0.7669385940424124,
+          "n": 500,
+          "wins": 110,
+          "losses": 41
+        },
+        "GP10bhp": {
+          "precision": 0.25023915747806563,
+          "recall": 0.15405359475764316,
+          "character_length_ratio": 0.6173297929718292,
+          "n": 500,
+          "wins": 142,
+          "losses": 73
+        },
+        "GP12skp": {
+          "precision": 0.2721266322210525,
+          "recall": 0.17330696267398008,
+          "character_length_ratio": 0.6391098984247816,
+          "n": 500,
+          "wins": 106,
+          "losses": 68
+        },
+        "GSD36manu": {
+          "precision": 0.24680790307897513,
+          "recall": 0.18910717577744177,
+          "character_length_ratio": 0.7676417561768365,
+          "n": 499,
+          "wins": 137,
+          "losses": 46
+        },
+        "GSP27yogva": {
+          "precision": 0.21389402893309226,
+          "recall": 0.1781516650258832,
+          "character_length_ratio": 0.834012952746462,
+          "n": 525,
+          "wins": 157,
+          "losses": 44
+        },
+        "GV01rvh": {
+          "precision": 0.1774006933019556,
+          "recall": 0.1435426286666978,
+          "character_length_ratio": 0.8104019565303144,
+          "n": 500,
+          "wins": 219,
+          "losses": 62
+        },
+        "GV03sb": {
+          "precision": 0.2398764624342993,
+          "recall": 0.11048838399239856,
+          "character_length_ratio": 0.4626805602946709,
+          "n": 500,
+          "wins": 102,
+          "losses": 174
+        },
+        "K10vimkn_u": {
+          "precision": 0.20952739995369038,
+          "recall": 0.18197721792909236,
+          "character_length_ratio": 0.8696319578962757,
+          "n": 500,
+          "wins": 128,
+          "losses": 34
+        },
+        "T04tat": {
+          "precision": 0.2659532250692161,
+          "recall": 0.18861959346797677,
+          "character_length_ratio": 0.7104842188511036,
+          "n": 500,
+          "wins": 59,
+          "losses": 42
+        },
+        "itihasa": {
+          "precision": 0.22991055743104616,
+          "recall": 0.18847379138912337,
+          "character_length_ratio": 0.8209590214790085,
+          "n": 500,
+          "wins": 97,
+          "losses": 38
+        }
+      }
+    },
+    "switch": {
+      "chrf": 17.50513971754358,
+      "delta": 1.3959175180918884,
+      "work_ci95": [
+        1.1571590366179627,
+        1.7177952354878503
+      ],
+      "changed": 1804,
+      "wins": 1274,
+      "losses": 528,
+      "empty": 1,
+      "mean_sentence": 18.709153817659622,
+      "mean_repetition": 0.30886323420315287,
+      "words": 369395,
+      "overlap": {
+        "precision": 0.1211108143137536,
+        "recall": 0.1969847670614675,
+        "character_length_ratio": 1.623107251958433
+      },
+      "work": {
+        "GE07bhg": 17.49595991253546,
+        "GK19asvbc": 17.70707135367817,
+        "GK21sokss": 21.13294373278756,
+        "GP10bhp": 15.862103622564213,
+        "GP12skp": 19.62188174901563,
+        "GSD36manu": 18.21350991837948,
+        "GSP27yogva": 16.34093127928065,
+        "GV01rvh": 11.813961013526752,
+        "GV03sb": 15.228642359497666,
+        "K10vimkn_u": 16.867521381635093,
+        "T04tat": 20.289400240676343,
+        "itihasa": 18.619141624165934
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.11899172611656073,
+          "recall": 0.1982742162842025,
+          "character_length_ratio": 1.6623753090630062,
+          "n": 219,
+          "wins": 52,
+          "losses": 24
+        },
+        "GK19asvbc": {
+          "precision": 0.11341989638907594,
+          "recall": 0.20596780145039986,
+          "character_length_ratio": 1.8110144444906964,
+          "n": 344,
+          "wins": 74,
+          "losses": 34
+        },
+        "GK21sokss": {
+          "precision": 0.17737782226993912,
+          "recall": 0.2219502247763795,
+          "character_length_ratio": 1.2500491123587374,
+          "n": 500,
+          "wins": 129,
+          "losses": 48
+        },
+        "GP10bhp": {
+          "precision": 0.11170420113502083,
+          "recall": 0.17723068255481597,
+          "character_length_ratio": 1.5841907646351077,
+          "n": 500,
+          "wins": 116,
+          "losses": 50
+        },
+        "GP12skp": {
+          "precision": 0.1693639819990952,
+          "recall": 0.20431813383722439,
+          "character_length_ratio": 1.2051681837984087,
+          "n": 500,
+          "wins": 144,
+          "losses": 46
+        },
+        "GSD36manu": {
+          "precision": 0.12536330588494046,
+          "recall": 0.20538800677142877,
+          "character_length_ratio": 1.6345572738122445,
+          "n": 499,
+          "wins": 107,
+          "losses": 59
+        },
+        "GSP27yogva": {
+          "precision": 0.09843895862385765,
+          "recall": 0.19570015761998927,
+          "character_length_ratio": 1.9816352842408251,
+          "n": 525,
+          "wins": 132,
+          "losses": 45
+        },
+        "GV01rvh": {
+          "precision": 0.05193072638981135,
+          "recall": 0.1734125195821622,
+          "character_length_ratio": 3.3248589799218964,
+          "n": 500,
+          "wins": 131,
+          "losses": 24
+        },
+        "GV03sb": {
+          "precision": 0.10501253610609788,
+          "recall": 0.17159873525960626,
+          "character_length_ratio": 1.632090081104491,
+          "n": 500,
+          "wins": 115,
+          "losses": 40
+        },
+        "K10vimkn_u": {
+          "precision": 0.09691000711625941,
+          "recall": 0.20699739320714874,
+          "character_length_ratio": 2.1267314791126055,
+          "n": 500,
+          "wins": 82,
+          "losses": 38
+        },
+        "T04tat": {
+          "precision": 0.2031860644168211,
+          "recall": 0.20282111804878655,
+          "character_length_ratio": 0.9982115896182328,
+          "n": 500,
+          "wins": 92,
+          "losses": 65
+        },
+        "itihasa": {
+          "precision": 0.13250173436430998,
+          "recall": 0.20717860028591062,
+          "character_length_ratio": 1.5599757733329394,
+          "n": 500,
+          "wins": 100,
+          "losses": 55
+        }
+      }
+    },
+    "both": {
+      "chrf": 19.16572903646739,
+      "delta": 3.0565068370156965,
+      "work_ci95": [
+        2.1193474599063924,
+        4.082594885761689
+      ],
+      "changed": 2800,
+      "wins": 2016,
+      "losses": 784,
+      "empty": 1,
+      "mean_sentence": 19.467595193567167,
+      "mean_repetition": 0.1451445825237204,
+      "words": 167579,
+      "overlap": {
+        "precision": 0.24489181924467154,
+        "recall": 0.18177854547760666,
+        "character_length_ratio": 0.7437683215807152
+      },
+      "work": {
+        "GE07bhg": 19.600574466688236,
+        "GK19asvbc": 20.155711600248903,
+        "GK21sokss": 22.21876825350192,
+        "GP10bhp": 17.489748696432354,
+        "GP12skp": 20.593690428052053,
+        "GSD36manu": 20.43032581389151,
+        "GSP27yogva": 19.27535985198795,
+        "GV01rvh": 16.375834842543203,
+        "GV03sb": 14.021680091182429,
+        "K10vimkn_u": 19.50989421533421,
+        "T04tat": 20.664083047722134,
+        "itihasa": 20.408563919268154
+      },
+      "breakdown": {
+        "GE07bhg": {
+          "precision": 0.26581265954137395,
+          "recall": 0.18392996237659873,
+          "character_length_ratio": 0.6938926308011482,
+          "n": 219,
+          "wins": 84,
+          "losses": 38
+        },
+        "GK19asvbc": {
+          "precision": 0.22734858306938477,
+          "recall": 0.19599837706192683,
+          "character_length_ratio": 0.862985472255755,
+          "n": 344,
+          "wins": 124,
+          "losses": 43
+        },
+        "GK21sokss": {
+          "precision": 0.26425273653787257,
+          "recall": 0.21368386945631312,
+          "character_length_ratio": 0.8096094792022085,
+          "n": 500,
+          "wins": 165,
+          "losses": 60
+        },
+        "GP10bhp": {
+          "precision": 0.2524753751404891,
+          "recall": 0.16242076526594285,
+          "character_length_ratio": 0.6449093473841431,
+          "n": 500,
+          "wins": 193,
+          "losses": 83
+        },
+        "GP12skp": {
+          "precision": 0.27509884925895417,
+          "recall": 0.1937587952377022,
+          "character_length_ratio": 0.706154128356224,
+          "n": 500,
+          "wins": 183,
+          "losses": 59
+        },
+        "GSD36manu": {
+          "precision": 0.25153170791239027,
+          "recall": 0.1951430760657443,
+          "character_length_ratio": 0.7772149005865773,
+          "n": 499,
+          "wins": 189,
+          "losses": 71
+        },
+        "GSP27yogva": {
+          "precision": 0.22318446627728736,
+          "recall": 0.18639976627069862,
+          "character_length_ratio": 0.8363066682657712,
+          "n": 525,
+          "wins": 212,
+          "losses": 56
+        },
+        "GV01rvh": {
+          "precision": 0.18004225803329696,
+          "recall": 0.16013744341962297,
+          "character_length_ratio": 0.890181846869946,
+          "n": 500,
+          "wins": 272,
+          "losses": 43
+        },
+        "GV03sb": {
+          "precision": 0.23780927860494175,
+          "recall": 0.12716977676405908,
+          "character_length_ratio": 0.5365495157353212,
+          "n": 500,
+          "wins": 163,
+          "losses": 140
+        },
+        "K10vimkn_u": {
+          "precision": 0.21650388486784666,
+          "recall": 0.19039307637236957,
+          "character_length_ratio": 0.8804320017543218,
+          "n": 500,
+          "wins": 159,
+          "losses": 42
+        },
+        "T04tat": {
+          "precision": 0.27844011995571954,
+          "recall": 0.19412634981611201,
+          "character_length_ratio": 0.6985405133366884,
+          "n": 500,
+          "wins": 123,
+          "losses": 83
+        },
+        "itihasa": {
+          "precision": 0.23216080479378864,
+          "recall": 0.19809668966655503,
+          "character_length_ratio": 0.8542559163293645,
+          "n": 500,
+          "wins": 149,
+          "losses": 66
+        }
+      },
+      "segment_ci95": [
+        2.8775571139328577,
+        3.2283425796742447
+      ]
+    },
+    "raw_oracle_sentence_mean": 19.452067711711546,
+    "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+    "switched_to_e2": 1804,
+    "total": 5587,
+    "references_changed_by_collapse": 0
+  }
+}

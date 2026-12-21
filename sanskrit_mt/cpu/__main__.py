@@ -10,7 +10,7 @@ from tempfile import NamedTemporaryFile
 from time import monotonic
 from urllib.request import urlopen
 
-from ..config import DEFAULT_WORK_DIR, file_sha256, read_json, write_json
+from ..config import DEFAULT_CONFIG, DEFAULT_WORK_DIR, file_sha256, load_config, read_json, write_json
 from .common import SOURCES, Study, check
 
 STUDIES = {
@@ -32,6 +32,10 @@ STUDIES = {
 
 
 def fetch(work, selected):
+    if "nllb" in selected:
+        from ..nllb import pinned_model
+
+        pinned_model(load_config(DEFAULT_CONFIG), work)
     for name, info in read_json(SOURCES)["public"].items():
         if not any(name.startswith(prefix) for prefix in selected):
             continue
@@ -71,7 +75,9 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("study", choices=["fetch", *STUDIES])
     parser.add_argument("--work-dir", type=Path, default=DEFAULT_WORK_DIR)
-    parser.add_argument("--sources", nargs="+", choices=["gita", "lex", "ner", "e5"], default=["gita", "lex"])
+    parser.add_argument(
+        "--sources", nargs="+", choices=["gita", "lex", "ner", "e5", "nllb"], default=["gita", "lex"]
+    )
     parser.add_argument("--preview", action="store_true", help="Run without adding an MLflow record")
     args = parser.parse_args()
     if args.study == "fetch":

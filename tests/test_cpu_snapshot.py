@@ -1,0 +1,80 @@
+"""Cross-check published CPU numbers without the private validation outputs."""
+
+from contextlib import redirect_stdout
+import io
+import unittest
+
+from sanskrit_mt.config import PROJECT, read_json
+from sanskrit_mt.cpu.archive import verify
+
+
+ROOT = PROJECT / "history"
+
+
+def study(name):
+    return read_json(ROOT / "cpu" / (name + ".json"))
+
+
+class PublicResultsTests(unittest.TestCase):
+    def test_artifacts_match_notes_and_hashes(self):
+        manifest = study("manifest")
+        with redirect_stdout(io.StringIO()):
+            verify(ROOT, manifest)
+        self.assertEqual(len({x["run_id"] for x in manifest.values()}), len(manifest))
+        for name, info in manifest.items():
+            text = (ROOT / "cpu" / (name + ".md")).read_text(encoding="utf-8")
+            self.assertIn(info["run_id"], text)
+            self.assertIn(name + ".json", text)
+
+    def test_c3_series_and_cost(self):
+        a, b, c = study("c3")["384"], study("c3b"), study("c3c")
+        self.assertEqual(a["total"], b["n"])
+        self.assertEqual(b["n"], c["n"])
+        self.assertAlmostEqual(a["both"]["chrf"], b["systems"]["repeat_2"]["chrf"])
+        for n in (2, 4, 8):
+            self.assertAlmostEqual(c["static"][str(n)], b["systems"][f"repeat_{n}"]["chrf"])
+        for name, policy in c["policies"].items():
+            counts = policy["distribution"]
+            self.assertEqual(sum(counts.values()), c["n"])
+            self.assertEqual(sum(int(k) * v for k, v in counts.items()), policy["calls"])
+            self.assertAlmostEqual(policy["chrf"] - a["e1"]["chrf"], policy["vs_e1"]["delta"])
+            if name.endswith("_p0"):
+                self.assertEqual(policy["changed_selections"], 0)
+                self.assertAlmostEqual(policy["chrf"], c["static"][str(policy["max_calls"])])
+
+    def test_reference_denominators(self):
+        a, b = study("c4"), study("c4b")
+        self.assertEqual(a["chrf"]["all"], b["original"])
+        self.assertEqual(len(b["pairs"]), a["pairs"])
+        verses = {(row["chapter"], row[side]) for row in b["pairs"] for side in ("a", "b")}
+        self.assertEqual(len(verses), a["paired_verses"])
+        flips = b["second_reference_switches"]
+        initial = b["original"]["one"]
+        final = b["original"]["two"]
+        self.assertEqual(flips["resolved"] - flips["introduced"], 2 * (initial["errors"] - final["errors"]))
+
+    def test_expert_queue_denominators(self):
+        d = study("c6")
+        self.assertEqual(sum(v["n"] for v in d["by_vote"].values()), d["main"]["total"])
+        self.assertEqual(sum(v["errors"] for v in d["by_vote"].values()), d["main"]["errors"])
+        self.assertEqual(sum(d["by_vote"][str(i)]["errors"] for i in range(3)), d["main"]["hits"]["votes"])
+        self.assertEqual(sum(d["by_vote"][str(i)]["n"] for i in range(3)), d["main"]["budget"])
+
+    def test_work_split_replication(self):
+        for target in ("period", "genre", "translator"):
+            a, b = study("c7")[target], study("c7b")[target]
+            self.assertEqual(a["grouped"][b["side"]], b["grouped"][b["side"]])
+            for model in b["grouped"].values():
+                self.assertEqual(sum(map(sum, model["confusion"])), a["n"])
+
+    def test_overlap_exclusion(self):
+        d = study("c8")
+        for key in ("0.6", "0.8"):
+            x = d["exposure"][key]
+            self.assertLessEqual(x["either_512"], d["thresholds"][key]["targets"])
+            self.assertEqual(
+                x["without_all_potential"]["n"] + d["thresholds"][key]["targets"], study("c3b")["n"]
+            )
+            self.assertAlmostEqual(
+                x["without_all_potential"]["delta"], x["without_all_potential_work"]["delta"]
+            )
