@@ -1,4 +1,4 @@
-"""Collect blind C3b, C5 or C8 labels locally and score complete reviewer panels."""
+"""Collect blind C3b, C4d, C5 or C8 labels locally and score complete reviewer panels."""
 
 import argparse
 from collections import Counter, defaultdict
@@ -13,20 +13,24 @@ from ..config import DEFAULT_CONFIG, file_sha256, load_config, read_jsonl
 from .common import paired_mean
 from .content import lexical_metrics
 
+PANELS = {
+    "c3b": {"e1", "e2", "repeat_2", "repeat_8", "weighted_8"},
+    "c4d": {"e1", "ordered", "b0_blocked", "e1_blocked", "e2_blocked"},
+}
 PROMPTS = {
-    "c3b": "Сохранение смысла от 0 до 4, ? если оценка невозможна",
+    **{code: "Сохранение смысла от 0 до 4, ? если оценка невозможна" for code in PANELS},
     "c5": "1 роли сохранены, 2 перепутаны, 3 участник пропущен, ? неоднозначно",
     "c8": "1 согласованная пара, 2 другая строка, 3 обрыв, 4 посторонний текст, 5 иное нарушение, ? неясно",
 }
 CHOICES = {
-    "c3b": {str(i): i for i in range(5)},
+    **{code: {str(i): i for i in range(5)} for code in PANELS},
     "c5": {"1": "preserved", "2": "reversed", "3": "missing"},
     "c8": {"1": "ok", "2": "mismatch", "3": "cut", "4": "noise", "5": "other"},
 }
 
 
 def slot(code, row):
-    keys = ("task", "option") if code == "c3b" else ("task",)
+    keys = ("task", "option") if code in PANELS else ("task",)
     if any(type(row.get(k)) is not int or row[k] < 0 for k in keys):
         raise ValueError("Invalid task or option")
     return tuple(row[k] for k in keys)
@@ -51,7 +55,7 @@ def assignment(code, blank, response, reviewer):
     if response not in choice and response != "?":
         raise ValueError("Invalid rating")
     row = {**blank, "reviewer": reviewer}
-    if code == "c3b":
+    if code in PANELS:
         row.update(adequacy_0_4=choice.get(response), uncertain=response == "?")
     else:
         row.update(label=choice.get(response, "unclear"))
@@ -99,18 +103,20 @@ def collect(code, blank, out, reviewer):
 
 def check_blank(code, blank):
     schema = {
-        "c3b": {"option", "sanskrit", "reference", "translation", "adequacy_0_4", "uncertain"},
+        **{
+            k: {"option", "sanskrit", "reference", "translation", "adequacy_0_4", "uncertain"} for k in PANELS
+        },
         "c5": {"source", "translation", "label"},
         "c8": {"sa", "en", "label"},
     }[code] | {"task", "reviewer"}
-    field = "adequacy_0_4" if code == "c3b" else "label"
-    expected = None if code == "c3b" else ""
+    field = "adequacy_0_4" if code in PANELS else "label"
+    expected = None if code in PANELS else ""
     for row in blank.values():
         if (
             set(row) != schema
             or row["reviewer"] != ""
             or row[field] != expected
-            or (code == "c3b" and row["uncertain"] is not False)
+            or (code in PANELS and row["uncertain"] is not False)
         ):
             raise ValueError("Expected an unlabelled blind sheet")
 
@@ -135,10 +141,10 @@ def validate(code, blank, keys):
         if len(seen) != 200 or sum(row["top100"] for row in keys.values()) != 100:
             raise ValueError("Expected 100 audit records in each stratum")
     else:
-        expected = {"e1", "e2", "repeat_2", "repeat_8", "weighted_8"} if code == "c3b" else {"b0", "e1", "e2"}
+        expected = PANELS.get(code, {"b0", "e1", "e2"})
         if any(systems != expected for systems in units.values()):
             raise ValueError("Every source must have all the systems")
-        if code == "c3b":
+        if code in PANELS:
             prompts = {
                 (row["task"], keys[k]["id"], row["sanskrit"], row["reference"]) for k, row in blank.items()
             }
@@ -268,7 +274,7 @@ def score(code, blank, keys, panel):
         for a, b in combinations(ratings_for_item, 2)
         if a is not None and b is not None
     ]
-    if code == "c3b":
+    if code in PANELS:
         result = ratings(blank, keys, votes)
     elif code == "c5":
         result = role_counts(keys, votes)

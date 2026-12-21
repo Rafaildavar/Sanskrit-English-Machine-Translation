@@ -162,7 +162,10 @@ def evidence(texts, refs, names, works, vectors):
     return result
 
 
-def compare(translations, refs, names, works, vectors):
+DEFAULT_PAIRS = (("early_20", "e1"), ("early_20", "repeat_8"), ("collapse", "e1"))
+
+
+def compare(translations, refs, names, works, vectors, *, pairs=DEFAULT_PAIRS):
     rng = np.random.default_rng(SEED)
     n = len(set(works))
     draws = rng.integers(n, size=(2000, n))
@@ -187,7 +190,7 @@ def compare(translations, refs, names, works, vectors):
                 "negative": bool(NEGATIVE.search(t)),
             }
     deltas = {}
-    for a, b in (("early_20", "e1"), ("early_20", "repeat_8"), ("collapse", "e1")):
+    for a, b in pairs:
         record = {}
         for name in samples[a]:
             record[name] = {

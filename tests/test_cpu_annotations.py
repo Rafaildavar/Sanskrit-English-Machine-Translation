@@ -87,6 +87,20 @@ class AnnotationTests(unittest.TestCase):
         panel[1][0, 1] = None
         self.assertEqual(score("c3b", self.blank, self.keys, panel)["result"]["fully_rated_tasks"], 0)
 
+    def test_second_panel_keeps_its_own_systems(self):
+        blank = indexed("c4d", self.items)
+        with self.assertRaises(ValueError):
+            validate("c4d", blank, self.keys)
+        keys = {
+            (0, 0): {"task": 0, "id": "i", "systems": ["e1", "ordered", "b0_blocked"]},
+            (0, 1): {"task": 0, "id": "i", "systems": ["e1_blocked", "e2_blocked"]},
+        }
+        validate("c4d", blank, keys)
+        panel = [{(0, 0): 2, (0, 1): 3}]
+        result = score("c4d", blank, keys, panel)["result"]
+        self.assertEqual(result["means"]["ordered"], 2)
+        self.assertEqual(result["vs_e1"]["e1_blocked"]["delta"], 1)
+
     def test_weighted_audit_and_unresolved_items(self):
         keys = {(0,): {"top100": True}, (1,): {"top100": False}, (2,): {"top100": False}}
         votes = {(0,): ["cut", "noise"], (1,): ["ok", "ok"], (2,): [None, "ok"]}
