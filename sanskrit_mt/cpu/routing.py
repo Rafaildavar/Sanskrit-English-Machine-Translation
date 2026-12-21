@@ -39,6 +39,25 @@ def score(stats):
     return float(metric._compute_score_from_stats(stats.sum(0)).score)
 
 
+def paired_work_chrf(base, alternative, labels, draws=2000):
+    """Paired corpus delta with each resampled work contributing all of its rows."""
+    if len(labels) != len(base) or base.shape != alternative.shape or len(base) == 0:
+        raise ValueError("Need aligned chrF2 statistics and work labels")
+    grouped = groups(labels)
+    sample = np.random.default_rng(SEED).integers(len(grouped), size=(draws, len(grouped)))
+
+    def rescore(matrix):
+        sums = np.stack([matrix[idx].sum(0) for idx in grouped.values()])
+        return np.array([score(sums[idx]) for idx in sample])
+
+    return {
+        "delta": score(alternative) - score(base),
+        "ci95": interval(rescore(alternative) - rescore(base)) if len(grouped) > 1 else None,
+        "works": len(grouped),
+        "n": len(base),
+    }
+
+
 def components(matrix):
     """Unpack the six orders of SacreBLEU chrF2 counts."""
     hyp, ref, match = matrix.sum(0).reshape(-1, 3).T

@@ -18,6 +18,7 @@ STUDIES = {
     "c2": ("matching", "Токенизация и сопоставление предложений"),
     "c3": ("routing", "Трудные строки и повторяющиеся переводы"),
     "c3b": ("ensemble", "Чувствительность к числу переводов"),
+    "c3c": ("cascade", "Сколько переводов понадобится"),
     "c4": ("references", "Зависимость метрики от эталона"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
@@ -87,11 +88,12 @@ def main():
 
     label = args.study.upper()
     config = {**study.params, "study": label, "source_lock": file_sha256(SOURCES)}
+    plan = "0007-cpu-routing" if args.study in {"c3c", "c3d"} else "0006-cpu"
     with tracked_run(
         f"{label} · {title}",
         stage="cpu-" + args.study,
         config=config,
-        rationale="[Гипотезы и сравнения](../decisions/0006-cpu.md) · [Сводка серии](../cpu/README.md)",
+        rationale=f"[Гипотезы и сравнения](../decisions/{plan}.md) · [Сводка серии](../cpu/README.md)",
     ) as note:
         manifest = measure(study, run)
         mlflow.log_dict(manifest["params"], "parameters.json")

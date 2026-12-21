@@ -39,6 +39,25 @@ def repetition(text):
     return 1 - len(set(zip(tokens, tokens[1:], tokens[2:]))) / (len(tokens) - 2)
 
 
+def cascade(candidates, threshold=0.0):
+    """Consume only as many candidates as needed. Return text, chosen index, cost."""
+    if not 0 <= threshold < 1:
+        raise ValueError("Threshold must be in [0, 1)")
+    best = None
+    for i, text in enumerate(candidates):
+        if not isinstance(text, str):
+            raise ValueError("Expected a candidate string")
+        risk = repetition(text)
+        if best is None or risk < best[0]:
+            best = (risk, i, text)
+        # 1 - 19/20 rounds slightly above 0.05.
+        if risk <= threshold + 1e-14:
+            break
+    if best is None:
+        raise ValueError("No candidates")
+    return collapse(best[2]), best[1], i + 1
+
+
 def agreements(texts):
     """Mean pairwise character trigram Dice after collapsing exact loops."""
     grams = []
@@ -74,15 +93,22 @@ def choose(texts, rule="repeat"):
     return cleaned[index], index
 
 
-def select(files, rule):
+def select(files, rule, threshold=0.0):
+    if threshold and rule != "cascade":
+        raise ValueError("A stopping threshold requires --rule cascade")
     seen = set()
     for rows in zip(*[read_jsonl(p) for p in files], strict=True):
         identifier = rows[0]["id"]
         if identifier in seen or any(x["id"] != identifier for x in rows):
             raise ValueError(f"Unpaired or duplicate ID {identifier}")
         seen.add(identifier)
-        prediction, index = choose([x["prediction"] for x in rows], rule)
-        yield {"id": identifier, "prediction": prediction, "selected": index}
+        texts = [x["prediction"] for x in rows]
+        if rule == "cascade":
+            prediction, index, calls = cascade(texts, threshold)
+            yield {"id": identifier, "prediction": prediction, "selected": index, "calls": calls}
+        else:
+            prediction, index = choose(texts, rule)
+            yield {"id": identifier, "prediction": prediction, "selected": index}
     if not seen:
         raise ValueError("No translations to select")
 
@@ -90,11 +116,12 @@ def select(files, rule):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("files", nargs="+", type=Path)
-    parser.add_argument("--rule", choices=["repeat", "consensus", "weighted"], default="repeat")
+    parser.add_argument("--rule", choices=["repeat", "consensus", "weighted", "cascade"], default="repeat")
+    parser.add_argument("--threshold", type=float, default=0.0, help="Stop cascade at or below this risk")
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
     # Validate all rows before publishing the new file. Never overwrite an input.
-    rows = list(select(args.files, args.rule))
+    rows = list(select(args.files, args.rule, args.threshold))
     with args.output.open("x", encoding="utf-8") as stream:
         for record in rows:
             print(json.dumps(record, ensure_ascii=False), file=stream)
