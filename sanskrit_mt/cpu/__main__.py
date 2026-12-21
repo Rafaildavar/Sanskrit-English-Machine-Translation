@@ -24,6 +24,8 @@ STUDIES = {
     "c3c": ("cascade", "Сколько переводов понадобится"),
     "c3d": ("blocking", "Запрет повторных троек токенов"),
     "c3e": ("orders", "Влияние порядка запросов и перенос правила остановки"),
+    "c3f": ("transfer", "Декодирование исходной NLLB без адаптеров"),
+    "c3g": ("transfer", "Перенос запрета повторов на E2"),
     "c4": ("references", "Зависимость метрики от эталона"),
     "c4b": ("duplicate_refs", "Проверка совпадающих эталонов"),
     "c4c": ("content", "Имена, отрицания и проверка метрик"),
@@ -117,6 +119,8 @@ def main():
         plan = "0012-cpu-order"
     elif args.study == "c1d":
         plan = "0013-cpu-interaction"
+    elif args.study in {"c3f", "c3g", "c4d"}:
+        plan = "0014-cpu-transfer"
     else:
         plan = "0006-cpu"
     with tracked_run(
