@@ -547,6 +547,54 @@ def boundaries():
     return fig
 
 
+def unknown():
+    results = data("c1c")
+    d = results["systems"]
+    labels = ("Greedy", "Запрет <unk>", "Запрет повторов")
+    systems = ("greedy", "suppress", "block")
+    fig = page(
+        "C1c · Что меняется при запретах в декодере",
+        "Одни и те же 360 входов IAST   ·   E1, шаг 384   ·   12 произведений   ·   До 256 новых токенов",
+        5.2,
+    )
+    left = fig.add_axes([0.153, 0.245, 0.311, 0.44])
+    right = fig.add_axes([0.56, 0.245, 0.35, 0.44])
+    y = np.arange(3)[::-1]
+    for ax in [left, right]:
+        grid(ax, "x")
+        ax.spines["left"].set_visible(False)
+        ax.tick_params(axis="y", length=0, pad=10)
+        ax.set_yticks(y, labels if ax is left else [""] * len(y))
+        ax.set_ylim(-0.5, 2.5)
+    for offset, key, c, label in [(0.165, "empty", BLUE, "Пустые"), (-0.165, "capped", RUST, "Без EOS")]:
+        n = [d[k][key] for k in systems]
+        left.barh(y + offset, n, height=0.235, color=c, label=label)
+        for i, v in zip(y, n, strict=True):
+            left.text(v + 7, i + offset, str(v), ha="left", va="center", color=c, fontsize=9)
+    left.set_xlim(0, 390)
+    left.set_xlabel("Число выходов из 360")
+    left.legend(ncol=2, loc="lower left", bbox_to_anchor=(0, 1.005), borderaxespad=0)
+    for offset, key, c, label in [
+        (0.165, "chrf", BLUE, "Без обработки"),
+        (-0.165, "chrf_collapse", TEAL, "После свёртки"),
+    ]:
+        values = [d[k][key] for k in systems]
+        right.barh(y + offset, values, height=0.235, color=c, label=label)
+        for i, v in zip(y, values, strict=True):
+            right.text(v + 0.25, i + offset, fmt(v, 2), ha="left", va="center", color=c, fontsize=9)
+    right.set_xlim(0, max(d[k]["chrf_collapse"] for k in systems) + 2.5)
+    right.set_xlabel("Corpus chrF2")
+    right.legend(ncol=2, loc="lower left", bbox_to_anchor=(0, 1.005), borderaxespad=0)
+    fig.text(
+        0.055,
+        0.055,
+        "Пустой ответ может одновременно не иметь EOS. Запрет повторов относится к тройкам токенов.",
+        color=SECONDARY,
+        fontsize=9,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -562,6 +610,7 @@ CHARTS = {
         roles,
         orders,
         boundaries,
+        unknown,
     )
 }
 

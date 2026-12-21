@@ -49,6 +49,19 @@ class PublicResultsTests(unittest.TestCase):
             self.assertEqual(set(result["by_chapter"]), set(d["by_chapter"]))
             self.assertEqual(result["chapter"]["works"], len(d["by_chapter"]))
 
+    def test_unknown_token_interventions(self):
+        d = study("c1c")
+        self.assertEqual(study("c1")["script"]["ids"], d["ids"])
+        baseline = d["systems"]["greedy"]
+        self.assertEqual(d["systems"]["suppress"]["has_unknown"], 0)
+        for stats in d["systems"].values():
+            self.assertAlmostEqual(stats["chrf"] - baseline["chrf"], stats["vs_greedy"]["delta"])
+            self.assertEqual(stats["greedy_empty"]["n"], baseline["empty"])
+            self.assertEqual(stats["greedy_empty"]["n"] + stats["greedy_nonempty"]["n"], d["n"])
+            self.assertLessEqual(stats["wins"] + stats["losses"], stats["changed"])
+            for key in ("empty", "capped", "latin_letters", "unknown_loop"):
+                self.assertEqual(stats["greedy_empty"][key] + stats["greedy_nonempty"][key], stats[key])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

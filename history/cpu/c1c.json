@@ -1,0 +1,171 @@
+{
+  "n": 360,
+  "ids": "35100f224167f42e1f0b617b4ed22b630d30e01caab9f40b3fc951c8113ac029",
+  "input_unknown_tokens": 37,
+  "input_unknown_rows": 25,
+  "input_unknown_and_blank_greedy": 8,
+  "systems": {
+    "greedy": {
+      "chrf": 7.003319344289789,
+      "chrf_collapse": 7.174238848357079,
+      "work_delta": {
+        "GE07bhg": 0.0,
+        "GK19asvbc": 0.0,
+        "GK21sokss": 0.0,
+        "GP10bhp": 0.0,
+        "GP12skp": 0.0,
+        "GSD36manu": 0.0,
+        "GSP27yogva": 0.0,
+        "GV01rvh": 0.0,
+        "GV03sb": 0.0,
+        "K10vimkn_u": 0.0,
+        "T04tat": 0.0,
+        "itihasa": 0.0
+      },
+      "vs_greedy": {
+        "delta": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "works": 12,
+        "n": 360
+      },
+      "wins": 0,
+      "losses": 0,
+      "changed": 0,
+      "mean_unknown": 71.325,
+      "has_unknown": 131,
+      "unknown_loop": 100,
+      "empty": 85,
+      "latin_letters": 274,
+      "capped": 271,
+      "truncated": 0,
+      "mean_repetition": 0.707739619221686,
+      "greedy_empty": {
+        "n": 85,
+        "chrf": 0.0,
+        "empty": 85,
+        "unknown_loop": 85,
+        "capped": 85,
+        "latin_letters": 0
+      },
+      "greedy_nonempty": {
+        "n": 275,
+        "chrf": 8.222299419672535,
+        "empty": 0,
+        "unknown_loop": 15,
+        "capped": 186,
+        "latin_letters": 274
+      }
+    },
+    "suppress": {
+      "chrf": 7.60043220264185,
+      "chrf_collapse": 8.30194909055168,
+      "work_delta": {
+        "GE07bhg": -0.0814067838680792,
+        "GK19asvbc": 0.8505937676632183,
+        "GK21sokss": 0.9016448147329612,
+        "GP10bhp": 0.38882774859892866,
+        "GP12skp": 1.510069598239932,
+        "GSD36manu": 1.354137340364245,
+        "GSP27yogva": 1.7876794033068224,
+        "GV01rvh": 0.5228746738423604,
+        "GV03sb": 0.7990572133806548,
+        "K10vimkn_u": 1.3743704606361646,
+        "T04tat": -1.0612617643747706,
+        "itihasa": -0.21701692125625804
+      },
+      "vs_greedy": {
+        "delta": 0.5971128583520606,
+        "ci95": [
+          0.1382087753764738,
+          1.0669510376328264
+        ],
+        "works": 12,
+        "n": 360
+      },
+      "wins": 103,
+      "losses": 27,
+      "changed": 131,
+      "mean_unknown": 0.0,
+      "has_unknown": 0,
+      "unknown_loop": 0,
+      "empty": 0,
+      "latin_letters": 358,
+      "capped": 258,
+      "truncated": 0,
+      "mean_repetition": 0.6850918841853475,
+      "greedy_empty": {
+        "n": 85,
+        "chrf": 5.843213039080439,
+        "empty": 0,
+        "unknown_loop": 0,
+        "capped": 69,
+        "latin_letters": 84
+      },
+      "greedy_nonempty": {
+        "n": 275,
+        "chrf": 8.067063755875651,
+        "empty": 0,
+        "unknown_loop": 0,
+        "capped": 189,
+        "latin_letters": 274
+      }
+    },
+    "block": {
+      "chrf": 15.563993133939402,
+      "chrf_collapse": 15.564141365486392,
+      "work_delta": {
+        "GE07bhg": 9.317021918189353,
+        "GK19asvbc": 7.320343241338065,
+        "GK21sokss": 9.476992487852065,
+        "GP10bhp": 7.169892564481829,
+        "GP12skp": 11.005207367639564,
+        "GSD36manu": 7.379491534583707,
+        "GSP27yogva": 10.060764149153552,
+        "GV01rvh": 7.884972403139047,
+        "GV03sb": 9.525915201246429,
+        "K10vimkn_u": 7.774700535014869,
+        "T04tat": 6.571230776452767,
+        "itihasa": 9.334463727905634
+      },
+      "vs_greedy": {
+        "delta": 8.560673789649613,
+        "ci95": [
+          7.8092803844457475,
+          9.40374223458268
+        ],
+        "works": 12,
+        "n": 360
+      },
+      "wins": 308,
+      "losses": 15,
+      "changed": 325,
+      "mean_unknown": 4.716666666666667,
+      "has_unknown": 142,
+      "unknown_loop": 0,
+      "empty": 0,
+      "latin_letters": 360,
+      "capped": 2,
+      "truncated": 0,
+      "mean_repetition": 0.015402449770348327,
+      "greedy_empty": {
+        "n": 85,
+        "chrf": 13.28339903219937,
+        "empty": 0,
+        "unknown_loop": 0,
+        "capped": 0,
+        "latin_letters": 85
+      },
+      "greedy_nonempty": {
+        "n": 275,
+        "chrf": 16.19910481950745,
+        "empty": 0,
+        "unknown_loop": 0,
+        "capped": 2,
+        "latin_letters": 275
+      }
+    }
+  }
+}
