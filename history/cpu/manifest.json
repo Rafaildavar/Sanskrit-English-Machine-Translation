@@ -617,6 +617,72 @@
       "transformers": "5.17.0"
     }
   },
+  "c5": {
+    "run_id": "f71c8fa1def94b06954d141a444ed771",
+    "summary_sha256": "24e6bf92faf655485b9b373259c99881dd250722996839a65b1560985a7e1b15",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "88c0b987106e011af2de078d15986668e8a4a585aedfb10b6e4570ce4af8323f",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "batch": 8,
+      "free_batch": 24,
+      "free_limit": 64,
+      "sample_pairs_per_verb_and_vocabulary": 2,
+      "control": "crossed lexicons and verbs, bare stems both orders, natural verb only",
+      "score": "sum log p excluding language tag, including EOS",
+      "checkpoint": 384,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c"
+    },
+    "implementation": {
+      "git_commit": "f0060f36f0c21dccf4cfda81ad475f0897f502ae",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/roles.py",
+      "module_sha256": "564fa64ca4c928f9a42fcc84597328e61cf50893543fed6059379a2765c1513f",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c6": {
     "run_id": "090672f350374f4c9c5946b3b555b746",
     "summary_sha256": "d9afd4cafba2ec429882d22d9ba6feda8381cc1430aa095e2a7e1b5fc7acb7ea",

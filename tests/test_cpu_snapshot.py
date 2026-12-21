@@ -106,6 +106,29 @@ class PublicResultsTests(unittest.TestCase):
                     n = entry[condition]
                     self.assertEqual(n["correct"] + n["reversed"] + n["ties"], 720)
 
+    def test_role_directions_and_generation(self):
+        study5 = study("c5")
+        for system in ("b0", "e1", "e2"):
+            result = study5[system]
+            table = result["transfer"]
+            overall = table["all"]
+            self.assertEqual(overall["n"], 720)
+            self.assertEqual(overall["bare"] + overall["bare_osv"], overall["n"])
+            for by in ("by_verb", "vocabulary"):
+                for key, count in overall.items():
+                    self.assertEqual(sum(row[key] for row in table[by].values()), count)
+            free = result["free"]
+            self.assertEqual(sum(row["n"] for row in free.values()), 238)
+            natural = result["forced"]["natural"]
+            self.assertEqual(natural["original"]["correct"], free["original"]["contrast_correct"])
+            for row in free.values():
+                self.assertEqual(
+                    sum(row.get(k, 0) for k in ("in_order", "reversed", "repeated", "missing")), row["n"]
+                )
+            if system != "b0":
+                delta = study5["paired_osv"][system + "_minus_b0"]["delta"]
+                self.assertAlmostEqual(delta, (overall["osv"] - study5["b0"]["transfer"]["all"]["osv"]) / 720)
+
     def test_expert_queue_denominators(self):
         d = study("c6")
         self.assertEqual(sum(v["n"] for v in d["by_vote"].values()), d["main"]["total"])

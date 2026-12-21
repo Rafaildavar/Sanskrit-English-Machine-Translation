@@ -1,0 +1,2584 @@
+{
+  "b0": {
+    "forced": {
+      "common": {
+        "n": 120,
+        "sov": {
+          "correct": 113,
+          "ties": 0,
+          "median_margin": 3.9519762992858887,
+          "per_token_correct": 113
+        },
+        "osv": {
+          "correct": 30,
+          "ties": 0,
+          "median_margin": -2.3791980743408203,
+          "per_token_correct": 30
+        },
+        "bare": {
+          "correct": 101,
+          "ties": 0,
+          "median_margin": 3.0652732849121094,
+          "per_token_correct": 101
+        },
+        "bare_osv": {
+          "correct": 19,
+          "ties": 0,
+          "median_margin": -3.0652732849121094,
+          "per_token_correct": 19
+        },
+        "average": {
+          "correct": 78,
+          "ties": 0,
+          "median_margin": 0.8227901458740234,
+          "per_token_correct": 78
+        },
+        "both": 30,
+        "average_minus_sov": {
+          "delta": -0.2916666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.375,
+            -0.20812500000000114
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.6916666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.5666666666666667,
+            0.8166666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.09166666666666666,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.016666666666666666,
+            0.175
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_common": {
+        "n": 60,
+        "sov": {
+          "correct": 55,
+          "ties": 0,
+          "median_margin": 5.029646873474121,
+          "per_token_correct": 55
+        },
+        "osv": {
+          "correct": 15,
+          "ties": 0,
+          "median_margin": -2.7721500396728516,
+          "per_token_correct": 15
+        },
+        "bare": {
+          "correct": 51,
+          "ties": 0,
+          "median_margin": 2.882455348968506,
+          "per_token_correct": 51
+        },
+        "bare_osv": {
+          "correct": 9,
+          "ties": 0,
+          "median_margin": -2.882455348968506,
+          "per_token_correct": 9
+        },
+        "average": {
+          "correct": 41,
+          "ties": 0,
+          "median_margin": 0.7489748001098633,
+          "per_token_correct": 41
+        },
+        "both": 15,
+        "average_minus_sov": {
+          "delta": -0.23333333333333334,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.3333333333333333,
+            -0.13333333333333333
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.6666666666666666,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.5166666666666667,
+            0.8166666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.1,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.016666666666666666,
+            0.2
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_names": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 6.373772621154785,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 1,
+          "ties": 0,
+          "median_margin": -3.392599582672119,
+          "per_token_correct": 1
+        },
+        "bare": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": 4.0841827392578125,
+          "per_token_correct": 59
+        },
+        "bare_osv": {
+          "correct": 1,
+          "ties": 0,
+          "median_margin": -4.0841827392578125,
+          "per_token_correct": 1
+        },
+        "average": {
+          "correct": 56,
+          "ties": 0,
+          "median_margin": 1.4901220798492432,
+          "per_token_correct": 56
+        },
+        "both": 1,
+        "average_minus_sov": {
+          "delta": -0.06666666666666667,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.15,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.9833333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.95,
+            1.0
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.0,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.05
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_new_common": {
+        "n": 120,
+        "sov": {
+          "correct": 115,
+          "ties": 0,
+          "median_margin": 4.760133743286133,
+          "per_token_correct": 115
+        },
+        "osv": {
+          "correct": 14,
+          "ties": 0,
+          "median_margin": -2.887493133544922,
+          "per_token_correct": 14
+        },
+        "bare": {
+          "correct": 112,
+          "ties": 0,
+          "median_margin": 3.9301633834838867,
+          "per_token_correct": 112
+        },
+        "bare_osv": {
+          "correct": 8,
+          "ties": 0,
+          "median_margin": -3.9301633834838867,
+          "per_token_correct": 8
+        },
+        "average": {
+          "correct": 89,
+          "ties": 0,
+          "median_margin": 1.0972373485565186,
+          "per_token_correct": 89
+        },
+        "both": 14,
+        "average_minus_sov": {
+          "delta": -0.21666666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.2916666666666667,
+            -0.14166666666666666
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.8416666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.75,
+            0.9166666666666666
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.05,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.008333333333333333,
+            0.1
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_new_names": {
+        "n": 120,
+        "sov": {
+          "correct": 118,
+          "ties": 0,
+          "median_margin": 6.133947372436523,
+          "per_token_correct": 118
+        },
+        "osv": {
+          "correct": 13,
+          "ties": 0,
+          "median_margin": -3.385706901550293,
+          "per_token_correct": 13
+        },
+        "bare": {
+          "correct": 115,
+          "ties": 0,
+          "median_margin": 3.8645882606506348,
+          "per_token_correct": 115
+        },
+        "bare_osv": {
+          "correct": 5,
+          "ties": 0,
+          "median_margin": -3.8645882606506348,
+          "per_token_correct": 5
+        },
+        "average": {
+          "correct": 74,
+          "ties": 0,
+          "median_margin": 0.9627418518066406,
+          "per_token_correct": 74
+        },
+        "both": 13,
+        "average_minus_sov": {
+          "delta": -0.36666666666666664,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.4166666666666667,
+            -0.31666666666666665
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.875,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.808125,
+            0.9416666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.06666666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.03333333333333333,
+            0.1
+          ],
+          "draws": 2000
+        }
+      },
+      "names": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 5.892290115356445,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 24,
+          "ties": 0,
+          "median_margin": -1.9423742294311523,
+          "per_token_correct": 24
+        },
+        "bare": {
+          "correct": 107,
+          "ties": 0,
+          "median_margin": 2.9987664222717285,
+          "per_token_correct": 107
+        },
+        "bare_osv": {
+          "correct": 13,
+          "ties": 0,
+          "median_margin": -2.9987664222717285,
+          "per_token_correct": 13
+        },
+        "average": {
+          "correct": 115,
+          "ties": 0,
+          "median_margin": 1.9921588897705078,
+          "per_token_correct": 115
+        },
+        "both": 24,
+        "average_minus_sov": {
+          "delta": -0.041666666666666664,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.075,
+            -0.016666666666666666
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.8,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.7,
+            0.8916666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 3,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.09166666666666666,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.025,
+            0.16666666666666666
+          ],
+          "draws": 2000
+        }
+      },
+      "natural": {
+        "n": 46,
+        "sov": {
+          "correct": 39,
+          "ties": 0,
+          "median_margin": 3.0306262969970703,
+          "per_token_correct": 39
+        },
+        "osv": {
+          "correct": 15,
+          "ties": 0,
+          "median_margin": -0.44268035888671875,
+          "per_token_correct": 15
+        },
+        "original": {
+          "correct": 26,
+          "ties": 0,
+          "median_margin": 0.5889415740966797,
+          "per_token_correct": 26
+        },
+        "verb_only": {
+          "correct": 27,
+          "ties": 0,
+          "median_margin": 0.7116947174072266,
+          "per_token_correct": 27
+        },
+        "average": {
+          "correct": 34,
+          "ties": 0,
+          "median_margin": 0.9631123542785645,
+          "per_token_correct": 34
+        },
+        "relative_to_verb": {
+          "correct": 27,
+          "ties": 0,
+          "median_margin": 1.0361042022705078,
+          "per_token_correct": 27
+        },
+        "both": 14,
+        "average_minus_sov": {
+          "delta": -0.10869565217391304,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.23404255319148937,
+            -0.01752899197145414
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5217391304347826,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.3610576923076923,
+            0.6170212765957447
+          ],
+          "draws": 2000
+        },
+        "original_minus_verb": {
+          "delta": -0.021739130434782608,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.21128894579598803,
+            0.16279069767441862
+          ],
+          "draws": 2000
+        },
+        "without_k10": {
+          "n": 35,
+          "sov": 29,
+          "osv": 12,
+          "original": 20,
+          "verb_only": 21,
+          "average": 24,
+          "relative_to_verb": 21
+        },
+        "object_first": {
+          "n": 12,
+          "sov": 9,
+          "osv": 3,
+          "original": 5,
+          "verb_only": 5,
+          "average": 7,
+          "relative_to_verb": 7
+        },
+        "subject_first": {
+          "n": 34,
+          "sov": 30,
+          "osv": 12,
+          "original": 21,
+          "verb_only": 22,
+          "average": 27,
+          "relative_to_verb": 20
+        }
+      },
+      "new_common": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 5.112203121185303,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 4,
+          "ties": 0,
+          "median_margin": -3.1287693977355957,
+          "per_token_correct": 4
+        },
+        "bare": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": 4.344147682189941,
+          "per_token_correct": 59
+        },
+        "bare_osv": {
+          "correct": 1,
+          "ties": 0,
+          "median_margin": -4.344147682189941,
+          "per_token_correct": 1
+        },
+        "average": {
+          "correct": 45,
+          "ties": 0,
+          "median_margin": 0.8988010883331299,
+          "per_token_correct": 45
+        },
+        "both": 4,
+        "average_minus_sov": {
+          "delta": -0.25,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.3333333333333333,
+            -0.16666666666666666
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.9333333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.05,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.016666666666666666,
+            0.13333333333333333
+          ],
+          "draws": 2000
+        }
+      },
+      "new_names": {
+        "n": 60,
+        "sov": {
+          "correct": 57,
+          "ties": 0,
+          "median_margin": 6.164379596710205,
+          "per_token_correct": 57
+        },
+        "osv": {
+          "correct": 1,
+          "ties": 0,
+          "median_margin": -4.697657585144043,
+          "per_token_correct": 1
+        },
+        "bare": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 4.631072044372559,
+          "per_token_correct": 60
+        },
+        "bare_osv": {
+          "correct": 0,
+          "ties": 0,
+          "median_margin": -4.631072044372559,
+          "per_token_correct": 0
+        },
+        "average": {
+          "correct": 35,
+          "ties": 0,
+          "median_margin": 0.596287727355957,
+          "per_token_correct": 35
+        },
+        "both": 1,
+        "average_minus_sov": {
+          "delta": -0.36666666666666664,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.43333333333333335,
+            -0.3
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.9333333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.85,
+            1.0
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 0,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.016666666666666666,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.0,
+            0.05
+          ],
+          "draws": 2000
+        }
+      }
+    },
+    "free": {
+      "original": {
+        "n": 46,
+        "missing": 45,
+        "repeated": 1,
+        "with_aliases": {
+          "missing": 45,
+          "repeated": 1
+        },
+        "capped": 1,
+        "empty": 0,
+        "contrast_correct": 26,
+        "correct_but_missing": 25,
+        "contrast_and_in_order": 0,
+        "chrf": 16.870840097398183
+      },
+      "osv": {
+        "n": 96,
+        "reversed": 20,
+        "missing": 73,
+        "in_order": 2,
+        "repeated": 1,
+        "with_aliases": {
+          "reversed": 20,
+          "missing": 73,
+          "in_order": 2,
+          "repeated": 1
+        },
+        "capped": 0,
+        "empty": 0,
+        "contrast_correct": 15,
+        "correct_but_missing": 14,
+        "contrast_and_in_order": 0,
+        "chrf": 41.241477607473
+      },
+      "sov": {
+        "n": 96,
+        "in_order": 23,
+        "missing": 73,
+        "with_aliases": {
+          "in_order": 23,
+          "missing": 73
+        },
+        "capped": 0,
+        "empty": 0,
+        "contrast_correct": 93,
+        "correct_but_missing": 70,
+        "contrast_and_in_order": 23,
+        "chrf": 45.798675741784805
+      }
+    },
+    "transfer": {
+      "all": {
+        "n": 720,
+        "sov": 698,
+        "osv": 102,
+        "bare": 664,
+        "bare_osv": 56,
+        "average": 533,
+        "correct_both": 102
+      },
+      "by_verb": {
+        "anugacchati": {
+          "n": 120,
+          "sov": 116,
+          "osv": 11,
+          "bare": 116,
+          "bare_osv": 4,
+          "average": 92,
+          "correct_both": 11
+        },
+        "paśyati": {
+          "n": 120,
+          "sov": 118,
+          "osv": 13,
+          "bare": 116,
+          "bare_osv": 4,
+          "average": 94,
+          "correct_both": 13
+        },
+        "pṛcchati": {
+          "n": 120,
+          "sov": 116,
+          "osv": 10,
+          "bare": 113,
+          "bare_osv": 7,
+          "average": 85,
+          "correct_both": 10
+        },
+        "rakṣati": {
+          "n": 120,
+          "sov": 117,
+          "osv": 37,
+          "bare": 109,
+          "bare_osv": 11,
+          "average": 94,
+          "correct_both": 37
+        },
+        "smarati": {
+          "n": 120,
+          "sov": 118,
+          "osv": 14,
+          "bare": 108,
+          "bare_osv": 12,
+          "average": 90,
+          "correct_both": 14
+        },
+        "vandate": {
+          "n": 120,
+          "sov": 113,
+          "osv": 17,
+          "bare": 102,
+          "bare_osv": 18,
+          "average": 78,
+          "correct_both": 17
+        }
+      },
+      "vocabulary": {
+        "common": {
+          "n": 180,
+          "sov": 168,
+          "osv": 45,
+          "bare": 152,
+          "bare_osv": 28,
+          "average": 119,
+          "correct_both": 45
+        },
+        "names": {
+          "n": 180,
+          "sov": 180,
+          "osv": 25,
+          "bare": 166,
+          "bare_osv": 14,
+          "average": 171,
+          "correct_both": 25
+        },
+        "new_common": {
+          "n": 180,
+          "sov": 175,
+          "osv": 18,
+          "bare": 171,
+          "bare_osv": 9,
+          "average": 134,
+          "correct_both": 18
+        },
+        "new_names": {
+          "n": 180,
+          "sov": 175,
+          "osv": 14,
+          "bare": 175,
+          "bare_osv": 5,
+          "average": 109,
+          "correct_both": 14
+        }
+      },
+      "additional_verbs_minus_first_four_osv": {
+        "delta": -0.08125,
+        "n": 60,
+        "clusters": 60,
+        "ci95": [
+          -0.12083333333333333,
+          -0.041666666666666664
+        ],
+        "draws": 2000
+      },
+      "average_minus_sov": {
+        "delta": -0.22916666666666666,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          -0.2708333333333333,
+          -0.18472222222222223
+        ],
+        "draws": 2000
+      },
+      "sov_minus_osv": {
+        "delta": 0.8277777777777777,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          0.7777777777777778,
+          0.8736111111111111
+        ],
+        "draws": 2000
+      },
+      "osv_minus_bare_osv": {
+        "delta": 0.06388888888888888,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          0.03888888888888889,
+          0.09027777777777778
+        ],
+        "draws": 2000
+      }
+    }
+  },
+  "e1": {
+    "forced": {
+      "common": {
+        "n": 120,
+        "sov": {
+          "correct": 115,
+          "ties": 0,
+          "median_margin": 5.036682605743408,
+          "per_token_correct": 115
+        },
+        "osv": {
+          "correct": 58,
+          "ties": 0,
+          "median_margin": -0.1005697250366211,
+          "per_token_correct": 58
+        },
+        "bare": {
+          "correct": 102,
+          "ties": 0,
+          "median_margin": 2.825063705444336,
+          "per_token_correct": 102
+        },
+        "bare_osv": {
+          "correct": 18,
+          "ties": 0,
+          "median_margin": -2.825063705444336,
+          "per_token_correct": 18
+        },
+        "average": {
+          "correct": 108,
+          "ties": 0,
+          "median_margin": 2.5809743404388428,
+          "per_token_correct": 108
+        },
+        "both": 58,
+        "average_minus_sov": {
+          "delta": -0.058333333333333334,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.10833333333333334,
+            -0.016666666666666666
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.475,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.35,
+            0.6083333333333333
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 14,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.3333333333333333,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.19166666666666668,
+            0.4583333333333333
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_common": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 4.917812347412109,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 27,
+          "ties": 0,
+          "median_margin": -0.32633543014526367,
+          "per_token_correct": 27
+        },
+        "bare": {
+          "correct": 50,
+          "ties": 0,
+          "median_margin": 2.052938461303711,
+          "per_token_correct": 50
+        },
+        "bare_osv": {
+          "correct": 10,
+          "ties": 0,
+          "median_margin": -2.052938461303711,
+          "per_token_correct": 10
+        },
+        "average": {
+          "correct": 55,
+          "ties": 0,
+          "median_margin": 2.1165592670440674,
+          "per_token_correct": 55
+        },
+        "both": 27,
+        "average_minus_sov": {
+          "delta": -0.08333333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.18333333333333332,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.55,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.4166666666666667,
+            0.7
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 5,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.2833333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.11666666666666667,
+            0.45
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_names": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 6.433581829071045,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 32,
+          "ties": 0,
+          "median_margin": 0.12408256530761719,
+          "per_token_correct": 32
+        },
+        "bare": {
+          "correct": 58,
+          "ties": 0,
+          "median_margin": 3.1388258934020996,
+          "per_token_correct": 58
+        },
+        "bare_osv": {
+          "correct": 2,
+          "ties": 0,
+          "median_margin": -3.1388258934020996,
+          "per_token_correct": 2
+        },
+        "average": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": 3.1281957626342773,
+          "per_token_correct": 59
+        },
+        "both": 32,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.4666666666666667,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.31666666666666665,
+            0.6333333333333333
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 8,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.5,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.3333333333333333,
+            0.6833333333333333
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_new_common": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 5.633101463317871,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 61,
+          "ties": 0,
+          "median_margin": 0.047893524169921875,
+          "per_token_correct": 61
+        },
+        "bare": {
+          "correct": 109,
+          "ties": 0,
+          "median_margin": 3.0179595947265625,
+          "per_token_correct": 109
+        },
+        "bare_osv": {
+          "correct": 11,
+          "ties": 0,
+          "median_margin": -3.0179595947265625,
+          "per_token_correct": 11
+        },
+        "average": {
+          "correct": 118,
+          "ties": 0,
+          "median_margin": 2.9247047901153564,
+          "per_token_correct": 118
+        },
+        "both": 61,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.49166666666666664,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.4,
+            0.575
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 13,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.4166666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.325,
+            0.5083333333333333
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_new_names": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 6.660172939300537,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 86,
+          "ties": 0,
+          "median_margin": 1.4416813850402832,
+          "per_token_correct": 86
+        },
+        "bare": {
+          "correct": 118,
+          "ties": 0,
+          "median_margin": 3.9433417320251465,
+          "per_token_correct": 118
+        },
+        "bare_osv": {
+          "correct": 2,
+          "ties": 0,
+          "median_margin": -3.9433417320251465,
+          "per_token_correct": 2
+        },
+        "average": {
+          "correct": 118,
+          "ties": 0,
+          "median_margin": 3.981193780899048,
+          "per_token_correct": 118
+        },
+        "both": 86,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.041666666666666664,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.2833333333333333,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.21666666666666667,
+            0.3416666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 32,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.7,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.6333333333333333,
+            0.7666666666666667
+          ],
+          "draws": 2000
+        }
+      },
+      "names": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 6.705149173736572,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 70,
+          "ties": 0,
+          "median_margin": 0.7293252944946289,
+          "per_token_correct": 70
+        },
+        "bare": {
+          "correct": 113,
+          "ties": 0,
+          "median_margin": 3.3939743041992188,
+          "per_token_correct": 113
+        },
+        "bare_osv": {
+          "correct": 7,
+          "ties": 0,
+          "median_margin": -3.3939743041992188,
+          "per_token_correct": 7
+        },
+        "average": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 3.6771929264068604,
+          "per_token_correct": 120
+        },
+        "both": 70,
+        "average_minus_sov": {
+          "delta": 0.0,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.4166666666666667,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.30833333333333335,
+            0.525
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 17,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.525,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.4166666666666667,
+            0.6416666666666667
+          ],
+          "draws": 2000
+        }
+      },
+      "natural": {
+        "n": 46,
+        "sov": {
+          "correct": 43,
+          "ties": 0,
+          "median_margin": 3.3878698348999023,
+          "per_token_correct": 43
+        },
+        "osv": {
+          "correct": 36,
+          "ties": 0,
+          "median_margin": 1.2357921600341797,
+          "per_token_correct": 36
+        },
+        "original": {
+          "correct": 33,
+          "ties": 0,
+          "median_margin": 1.826467514038086,
+          "per_token_correct": 33
+        },
+        "verb_only": {
+          "correct": 29,
+          "ties": 0,
+          "median_margin": 1.7206687927246094,
+          "per_token_correct": 29
+        },
+        "average": {
+          "correct": 43,
+          "ties": 0,
+          "median_margin": 2.253687858581543,
+          "per_token_correct": 43
+        },
+        "relative_to_verb": {
+          "correct": 27,
+          "ties": 0,
+          "median_margin": 0.8494453430175781,
+          "per_token_correct": 27
+        },
+        "both": 35,
+        "average_minus_sov": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.07894736842105263,
+            0.06976744186046512
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.15217391304347827,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.08823529411764706,
+            0.23333333333333334
+          ],
+          "draws": 2000
+        },
+        "original_minus_verb": {
+          "delta": 0.08695652173913043,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.025657894736842102,
+            0.29426470588235215
+          ],
+          "draws": 2000
+        },
+        "without_k10": {
+          "n": 35,
+          "sov": 32,
+          "osv": 27,
+          "original": 25,
+          "verb_only": 20,
+          "average": 32,
+          "relative_to_verb": 21
+        },
+        "object_first": {
+          "n": 12,
+          "sov": 10,
+          "osv": 7,
+          "original": 6,
+          "verb_only": 5,
+          "average": 11,
+          "relative_to_verb": 5
+        },
+        "subject_first": {
+          "n": 34,
+          "sov": 33,
+          "osv": 29,
+          "original": 27,
+          "verb_only": 24,
+          "average": 32,
+          "relative_to_verb": 22
+        }
+      },
+      "new_common": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 5.535274505615234,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 30,
+          "ties": 0,
+          "median_margin": -0.05083656311035156,
+          "per_token_correct": 30
+        },
+        "bare": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 2.8297600746154785,
+          "per_token_correct": 60
+        },
+        "bare_osv": {
+          "correct": 0,
+          "ties": 0,
+          "median_margin": -2.8297600746154785,
+          "per_token_correct": 0
+        },
+        "average": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": 2.7577199935913086,
+          "per_token_correct": 59
+        },
+        "both": 30,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.38333333333333336,
+            0.6166666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 6,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.5,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.38333333333333336,
+            0.6166666666666667
+          ],
+          "draws": 2000
+        }
+      },
+      "new_names": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 5.849502086639404,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 30,
+          "ties": 0,
+          "median_margin": 0.013432979583740234,
+          "per_token_correct": 30
+        },
+        "bare": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 3.3408398628234863,
+          "per_token_correct": 60
+        },
+        "bare_osv": {
+          "correct": 0,
+          "ties": 0,
+          "median_margin": -3.3408398628234863,
+          "per_token_correct": 0
+        },
+        "average": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 2.8335177898406982,
+          "per_token_correct": 60
+        },
+        "both": 30,
+        "average_minus_sov": {
+          "delta": 0.0,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.38333333333333336,
+            0.6166666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 6,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.5,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.38333333333333336,
+            0.6166666666666667
+          ],
+          "draws": 2000
+        }
+      }
+    },
+    "free": {
+      "original": {
+        "n": 46,
+        "missing": 44,
+        "in_order": 1,
+        "repeated": 1,
+        "with_aliases": {
+          "missing": 44,
+          "in_order": 1,
+          "repeated": 1
+        },
+        "capped": 18,
+        "empty": 0,
+        "contrast_correct": 33,
+        "correct_but_missing": 31,
+        "contrast_and_in_order": 1,
+        "chrf": 19.374376270456604
+      },
+      "osv": {
+        "n": 96,
+        "in_order": 12,
+        "reversed": 19,
+        "missing": 64,
+        "repeated": 1,
+        "with_aliases": {
+          "in_order": 12,
+          "reversed": 19,
+          "missing": 64,
+          "repeated": 1
+        },
+        "capped": 1,
+        "empty": 0,
+        "contrast_correct": 55,
+        "correct_but_missing": 37,
+        "contrast_and_in_order": 9,
+        "chrf": 46.94178153060457
+      },
+      "sov": {
+        "n": 96,
+        "in_order": 27,
+        "missing": 67,
+        "repeated": 1,
+        "reversed": 1,
+        "with_aliases": {
+          "in_order": 27,
+          "missing": 67,
+          "repeated": 1,
+          "reversed": 1
+        },
+        "capped": 0,
+        "empty": 0,
+        "contrast_correct": 95,
+        "correct_but_missing": 66,
+        "contrast_and_in_order": 27,
+        "chrf": 60.79680640139051
+      }
+    },
+    "transfer": {
+      "all": {
+        "n": 720,
+        "sov": 715,
+        "osv": 394,
+        "bare": 670,
+        "bare_osv": 50,
+        "average": 697,
+        "correct_both": 394
+      },
+      "by_verb": {
+        "anugacchati": {
+          "n": 120,
+          "sov": 120,
+          "osv": 74,
+          "bare": 111,
+          "bare_osv": 9,
+          "average": 117,
+          "correct_both": 74
+        },
+        "paśyati": {
+          "n": 120,
+          "sov": 119,
+          "osv": 78,
+          "bare": 118,
+          "bare_osv": 2,
+          "average": 117,
+          "correct_both": 78
+        },
+        "pṛcchati": {
+          "n": 120,
+          "sov": 120,
+          "osv": 45,
+          "bare": 117,
+          "bare_osv": 3,
+          "average": 116,
+          "correct_both": 45
+        },
+        "rakṣati": {
+          "n": 120,
+          "sov": 119,
+          "osv": 102,
+          "bare": 107,
+          "bare_osv": 13,
+          "average": 118,
+          "correct_both": 102
+        },
+        "smarati": {
+          "n": 120,
+          "sov": 120,
+          "osv": 51,
+          "bare": 113,
+          "bare_osv": 7,
+          "average": 116,
+          "correct_both": 51
+        },
+        "vandate": {
+          "n": 120,
+          "sov": 117,
+          "osv": 44,
+          "bare": 104,
+          "bare_osv": 16,
+          "average": 113,
+          "correct_both": 44
+        }
+      },
+      "vocabulary": {
+        "common": {
+          "n": 180,
+          "sov": 175,
+          "osv": 85,
+          "bare": 152,
+          "bare_osv": 28,
+          "average": 163,
+          "correct_both": 85
+        },
+        "names": {
+          "n": 180,
+          "sov": 180,
+          "osv": 102,
+          "bare": 171,
+          "bare_osv": 9,
+          "average": 179,
+          "correct_both": 102
+        },
+        "new_common": {
+          "n": 180,
+          "sov": 180,
+          "osv": 91,
+          "bare": 169,
+          "bare_osv": 11,
+          "average": 177,
+          "correct_both": 91
+        },
+        "new_names": {
+          "n": 180,
+          "sov": 180,
+          "osv": 116,
+          "bare": 178,
+          "bare_osv": 2,
+          "average": 178,
+          "correct_both": 116
+        }
+      },
+      "additional_verbs_minus_first_four_osv": {
+        "delta": -0.07708333333333334,
+        "n": 60,
+        "clusters": 60,
+        "ci95": [
+          -0.12921875000000002,
+          -0.025
+        ],
+        "draws": 2000
+      },
+      "average_minus_sov": {
+        "delta": -0.025,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          -0.041666666666666664,
+          -0.011076388888889078
+        ],
+        "draws": 2000
+      },
+      "sov_minus_osv": {
+        "delta": 0.44583333333333336,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          0.3944097222222222,
+          0.4986111111111111
+        ],
+        "draws": 2000
+      },
+      "osv_minus_bare_osv": {
+        "delta": 0.4777777777777778,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          0.41805555555555557,
+          0.5375
+        ],
+        "draws": 2000
+      }
+    }
+  },
+  "e2": {
+    "forced": {
+      "common": {
+        "n": 120,
+        "sov": {
+          "correct": 115,
+          "ties": 0,
+          "median_margin": 5.056539535522461,
+          "per_token_correct": 115
+        },
+        "osv": {
+          "correct": 55,
+          "ties": 0,
+          "median_margin": -0.22544574737548828,
+          "per_token_correct": 55
+        },
+        "bare": {
+          "correct": 102,
+          "ties": 0,
+          "median_margin": 2.701404571533203,
+          "per_token_correct": 102
+        },
+        "bare_osv": {
+          "correct": 18,
+          "ties": 0,
+          "median_margin": -2.701404571533203,
+          "per_token_correct": 18
+        },
+        "average": {
+          "correct": 110,
+          "ties": 0,
+          "median_margin": 2.714468479156494,
+          "per_token_correct": 110
+        },
+        "both": 55,
+        "average_minus_sov": {
+          "delta": -0.041666666666666664,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.08333333333333333,
+            -0.008333333333333333
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.36666666666666664,
+            0.6333333333333333
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 13,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.30833333333333335,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.15833333333333333,
+            0.44166666666666665
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_common": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 5.0193891525268555,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 25,
+          "ties": 0,
+          "median_margin": -0.41931915283203125,
+          "per_token_correct": 25
+        },
+        "bare": {
+          "correct": 50,
+          "ties": 0,
+          "median_margin": 1.9978218078613281,
+          "per_token_correct": 50
+        },
+        "bare_osv": {
+          "correct": 10,
+          "ties": 0,
+          "median_margin": -1.9978218078613281,
+          "per_token_correct": 10
+        },
+        "average": {
+          "correct": 55,
+          "ties": 0,
+          "median_margin": 2.216362237930298,
+          "per_token_correct": 55
+        },
+        "both": 25,
+        "average_minus_sov": {
+          "delta": -0.08333333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.18333333333333332,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5833333333333334,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.43333333333333335,
+            0.75
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 5,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.25,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.06666666666666667,
+            0.4166666666666667
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_names": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 6.617581844329834,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 32,
+          "ties": 0,
+          "median_margin": 0.17189693450927734,
+          "per_token_correct": 32
+        },
+        "bare": {
+          "correct": 58,
+          "ties": 0,
+          "median_margin": 3.1751914024353027,
+          "per_token_correct": 58
+        },
+        "bare_osv": {
+          "correct": 2,
+          "ties": 0,
+          "median_margin": -3.1751914024353027,
+          "per_token_correct": 2
+        },
+        "average": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": 3.251943349838257,
+          "per_token_correct": 59
+        },
+        "both": 32,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.4666666666666667,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.3,
+            0.6166666666666667
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 8,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.5,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.35,
+            0.6666666666666666
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_new_common": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 5.84468412399292,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": -0.02060699462890625,
+          "per_token_correct": 59
+        },
+        "bare": {
+          "correct": 107,
+          "ties": 0,
+          "median_margin": 2.9430952072143555,
+          "per_token_correct": 107
+        },
+        "bare_osv": {
+          "correct": 13,
+          "ties": 0,
+          "median_margin": -2.9430952072143555,
+          "per_token_correct": 13
+        },
+        "average": {
+          "correct": 118,
+          "ties": 0,
+          "median_margin": 2.9852781295776367,
+          "per_token_correct": 118
+        },
+        "both": 59,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5083333333333333,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.43333333333333335,
+            0.5833333333333334
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 11,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.38333333333333336,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.3,
+            0.4666666666666667
+          ],
+          "draws": 2000
+        }
+      },
+      "cross_new_names": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 6.872347831726074,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 83,
+          "ties": 0,
+          "median_margin": 1.244222640991211,
+          "per_token_correct": 83
+        },
+        "bare": {
+          "correct": 117,
+          "ties": 0,
+          "median_margin": 3.9298524856567383,
+          "per_token_correct": 117
+        },
+        "bare_osv": {
+          "correct": 3,
+          "ties": 0,
+          "median_margin": -3.9298524856567383,
+          "per_token_correct": 3
+        },
+        "average": {
+          "correct": 117,
+          "ties": 0,
+          "median_margin": 4.019734859466553,
+          "per_token_correct": 117
+        },
+        "both": 83,
+        "average_minus_sov": {
+          "delta": -0.025,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.30833333333333335,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.24166666666666667,
+            0.375
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 32,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.6666666666666666,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.6,
+            0.7416666666666667
+          ],
+          "draws": 2000
+        }
+      },
+      "names": {
+        "n": 120,
+        "sov": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 6.715801239013672,
+          "per_token_correct": 120
+        },
+        "osv": {
+          "correct": 75,
+          "ties": 0,
+          "median_margin": 0.5249743461608887,
+          "per_token_correct": 75
+        },
+        "bare": {
+          "correct": 112,
+          "ties": 0,
+          "median_margin": 3.09208345413208,
+          "per_token_correct": 112
+        },
+        "bare_osv": {
+          "correct": 8,
+          "ties": 0,
+          "median_margin": -3.09208345413208,
+          "per_token_correct": 8
+        },
+        "average": {
+          "correct": 120,
+          "ties": 0,
+          "median_margin": 3.633580207824707,
+          "per_token_correct": 120
+        },
+        "both": 75,
+        "average_minus_sov": {
+          "delta": 0.0,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.375,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.24166666666666667,
+            0.5
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 22,
+        "pairs_with_verb": 60,
+        "osv_minus_bare_osv": {
+          "delta": 0.5583333333333333,
+          "n": 120,
+          "clusters": 15,
+          "ci95": [
+            0.44166666666666665,
+            0.6833333333333333
+          ],
+          "draws": 2000
+        }
+      },
+      "natural": {
+        "n": 46,
+        "sov": {
+          "correct": 43,
+          "ties": 0,
+          "median_margin": 3.5693321228027344,
+          "per_token_correct": 43
+        },
+        "osv": {
+          "correct": 35,
+          "ties": 0,
+          "median_margin": 0.8880615234375,
+          "per_token_correct": 35
+        },
+        "original": {
+          "correct": 31,
+          "ties": 0,
+          "median_margin": 1.749028205871582,
+          "per_token_correct": 31
+        },
+        "verb_only": {
+          "correct": 31,
+          "ties": 0,
+          "median_margin": 1.5292129516601562,
+          "per_token_correct": 31
+        },
+        "average": {
+          "correct": 42,
+          "ties": 0,
+          "median_margin": 2.173656463623047,
+          "per_token_correct": 42
+        },
+        "relative_to_verb": {
+          "correct": 29,
+          "ties": 0,
+          "median_margin": 0.8086986541748047,
+          "per_token_correct": 29
+        },
+        "both": 34,
+        "average_minus_sov": {
+          "delta": -0.021739130434782608,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.12906732117812061,
+            0.05263157894736842
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.17391304347826086,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.08771929824561403,
+            0.3103448275862069
+          ],
+          "draws": 2000
+        },
+        "original_minus_verb": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.13890503875968993,
+            0.17026779163609654
+          ],
+          "draws": 2000
+        },
+        "without_k10": {
+          "n": 35,
+          "sov": 32,
+          "osv": 26,
+          "original": 23,
+          "verb_only": 22,
+          "average": 31,
+          "relative_to_verb": 22
+        },
+        "object_first": {
+          "n": 12,
+          "sov": 10,
+          "osv": 8,
+          "original": 6,
+          "verb_only": 5,
+          "average": 11,
+          "relative_to_verb": 6
+        },
+        "subject_first": {
+          "n": 34,
+          "sov": 33,
+          "osv": 27,
+          "original": 25,
+          "verb_only": 26,
+          "average": 31,
+          "relative_to_verb": 23
+        }
+      },
+      "new_common": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 5.849623680114746,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 28,
+          "ties": 0,
+          "median_margin": -0.28003835678100586,
+          "per_token_correct": 28
+        },
+        "bare": {
+          "correct": 58,
+          "ties": 0,
+          "median_margin": 2.7647223472595215,
+          "per_token_correct": 58
+        },
+        "bare_osv": {
+          "correct": 2,
+          "ties": 0,
+          "median_margin": -2.7647223472595215,
+          "per_token_correct": 2
+        },
+        "average": {
+          "correct": 59,
+          "ties": 0,
+          "median_margin": 2.797560930252075,
+          "per_token_correct": 59
+        },
+        "both": 28,
+        "average_minus_sov": {
+          "delta": -0.016666666666666666,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            -0.05,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5333333333333333,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.4166666666666667,
+            0.6333333333333333
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 5,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.43333333333333335,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.3333333333333333,
+            0.5333333333333333
+          ],
+          "draws": 2000
+        }
+      },
+      "new_names": {
+        "n": 60,
+        "sov": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 6.123845100402832,
+          "per_token_correct": 60
+        },
+        "osv": {
+          "correct": 29,
+          "ties": 0,
+          "median_margin": -0.17311811447143555,
+          "per_token_correct": 29
+        },
+        "bare": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 3.4226226806640625,
+          "per_token_correct": 60
+        },
+        "bare_osv": {
+          "correct": 0,
+          "ties": 0,
+          "median_margin": -3.4226226806640625,
+          "per_token_correct": 0
+        },
+        "average": {
+          "correct": 60,
+          "ties": 0,
+          "median_margin": 3.07441782951355,
+          "per_token_correct": 60
+        },
+        "both": 29,
+        "average_minus_sov": {
+          "delta": 0.0,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000
+        },
+        "sov_minus_osv": {
+          "delta": 0.5166666666666667,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.4,
+            0.6333333333333333
+          ],
+          "draws": 2000
+        },
+        "both_directions_both_orders": 6,
+        "pairs_with_verb": 30,
+        "osv_minus_bare_osv": {
+          "delta": 0.48333333333333334,
+          "n": 60,
+          "clusters": 15,
+          "ci95": [
+            0.36666666666666664,
+            0.6
+          ],
+          "draws": 2000
+        }
+      }
+    },
+    "free": {
+      "original": {
+        "n": 46,
+        "missing": 44,
+        "in_order": 1,
+        "repeated": 1,
+        "with_aliases": {
+          "missing": 44,
+          "in_order": 1,
+          "repeated": 1
+        },
+        "capped": 19,
+        "empty": 0,
+        "contrast_correct": 31,
+        "correct_but_missing": 29,
+        "contrast_and_in_order": 1,
+        "chrf": 19.42650551044633
+      },
+      "osv": {
+        "n": 96,
+        "reversed": 23,
+        "missing": 64,
+        "in_order": 8,
+        "repeated": 1,
+        "with_aliases": {
+          "reversed": 23,
+          "missing": 64,
+          "in_order": 8,
+          "repeated": 1
+        },
+        "capped": 1,
+        "empty": 0,
+        "contrast_correct": 56,
+        "correct_but_missing": 40,
+        "contrast_and_in_order": 5,
+        "chrf": 46.74305892930513
+      },
+      "sov": {
+        "n": 96,
+        "in_order": 24,
+        "missing": 71,
+        "repeated": 1,
+        "with_aliases": {
+          "in_order": 24,
+          "missing": 71,
+          "repeated": 1
+        },
+        "capped": 0,
+        "empty": 0,
+        "contrast_correct": 95,
+        "correct_but_missing": 70,
+        "contrast_and_in_order": 24,
+        "chrf": 60.430944655336525
+      }
+    },
+    "transfer": {
+      "all": {
+        "n": 720,
+        "sov": 715,
+        "osv": 386,
+        "bare": 664,
+        "bare_osv": 56,
+        "average": 698,
+        "correct_both": 386
+      },
+      "by_verb": {
+        "anugacchati": {
+          "n": 120,
+          "sov": 120,
+          "osv": 71,
+          "bare": 111,
+          "bare_osv": 9,
+          "average": 117,
+          "correct_both": 71
+        },
+        "paśyati": {
+          "n": 120,
+          "sov": 119,
+          "osv": 78,
+          "bare": 117,
+          "bare_osv": 3,
+          "average": 117,
+          "correct_both": 78
+        },
+        "pṛcchati": {
+          "n": 120,
+          "sov": 120,
+          "osv": 43,
+          "bare": 115,
+          "bare_osv": 5,
+          "average": 116,
+          "correct_both": 43
+        },
+        "rakṣati": {
+          "n": 120,
+          "sov": 119,
+          "osv": 100,
+          "bare": 107,
+          "bare_osv": 13,
+          "average": 118,
+          "correct_both": 100
+        },
+        "smarati": {
+          "n": 120,
+          "sov": 120,
+          "osv": 51,
+          "bare": 113,
+          "bare_osv": 7,
+          "average": 117,
+          "correct_both": 51
+        },
+        "vandate": {
+          "n": 120,
+          "sov": 117,
+          "osv": 43,
+          "bare": 101,
+          "bare_osv": 19,
+          "average": 113,
+          "correct_both": 43
+        }
+      },
+      "vocabulary": {
+        "common": {
+          "n": 180,
+          "sov": 175,
+          "osv": 80,
+          "bare": 152,
+          "bare_osv": 28,
+          "average": 165,
+          "correct_both": 80
+        },
+        "names": {
+          "n": 180,
+          "sov": 180,
+          "osv": 107,
+          "bare": 170,
+          "bare_osv": 10,
+          "average": 179,
+          "correct_both": 107
+        },
+        "new_common": {
+          "n": 180,
+          "sov": 180,
+          "osv": 87,
+          "bare": 165,
+          "bare_osv": 15,
+          "average": 177,
+          "correct_both": 87
+        },
+        "new_names": {
+          "n": 180,
+          "sov": 180,
+          "osv": 112,
+          "bare": 177,
+          "bare_osv": 3,
+          "average": 177,
+          "correct_both": 112
+        }
+      },
+      "additional_verbs_minus_first_four_osv": {
+        "delta": -0.09166666666666666,
+        "n": 60,
+        "clusters": 60,
+        "ci95": [
+          -0.1375,
+          -0.04375
+        ],
+        "draws": 2000
+      },
+      "average_minus_sov": {
+        "delta": -0.02361111111111111,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          -0.03888888888888889,
+          -0.011111111111111112
+        ],
+        "draws": 2000
+      },
+      "sov_minus_osv": {
+        "delta": 0.45694444444444443,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          0.39861111111111114,
+          0.512534722222222
+        ],
+        "draws": 2000
+      },
+      "osv_minus_bare_osv": {
+        "delta": 0.4583333333333333,
+        "n": 720,
+        "clusters": 60,
+        "ci95": [
+          0.39305555555555555,
+          0.5208333333333334
+        ],
+        "draws": 2000
+      }
+    }
+  },
+  "paired_osv": {
+    "e1_minus_b0": {
+      "delta": 0.40555555555555556,
+      "n": 720,
+      "clusters": 60,
+      "ci95": [
+        0.3416666666666667,
+        0.46944444444444444
+      ],
+      "draws": 2000
+    },
+    "e2_minus_b0": {
+      "delta": 0.39444444444444443,
+      "n": 720,
+      "clusters": 60,
+      "ci95": [
+        0.3277777777777778,
+        0.46111111111111114
+      ],
+      "draws": 2000
+    },
+    "e2_minus_e1": {
+      "delta": -0.011111111111111112,
+      "n": 720,
+      "clusters": 60,
+      "ci95": [
+        -0.02638888888888889,
+        0.004166666666666667
+      ],
+      "draws": 2000
+    }
+  },
+  "paired_order_gap": {
+    "e1_minus_b0": {
+      "delta": -0.3819444444444444,
+      "n": 720,
+      "clusters": 60,
+      "ci95": [
+        -0.45,
+        -0.3125
+      ],
+      "draws": 2000
+    },
+    "e2_minus_b0": {
+      "delta": -0.37083333333333335,
+      "n": 720,
+      "clusters": 60,
+      "ci95": [
+        -0.4417013888888889,
+        -0.3
+      ],
+      "draws": 2000
+    },
+    "e2_minus_e1": {
+      "delta": 0.011111111111111112,
+      "n": 720,
+      "clusters": 60,
+      "ci95": [
+        -0.004166666666666667,
+        0.02638888888888889
+      ],
+      "draws": 2000
+    }
+  },
+  "paired_original": {
+    "e1_minus_b0": {
+      "delta": 0.15217391304347827,
+      "n": 46,
+      "clusters": 10,
+      "ci95": [
+        -0.02857142857142857,
+        0.3333333333333333
+      ],
+      "draws": 2000
+    },
+    "e2_minus_b0": {
+      "delta": 0.10869565217391304,
+      "n": 46,
+      "clusters": 10,
+      "ci95": [
+        -0.1,
+        0.29509128166915044
+      ],
+      "draws": 2000
+    },
+    "e2_minus_e1": {
+      "delta": -0.043478260869565216,
+      "n": 46,
+      "clusters": 10,
+      "ci95": [
+        -0.11627906976744186,
+        0.0
+      ],
+      "draws": 2000
+    }
+  },
+  "blind_tasks": 570
+}

@@ -428,8 +428,43 @@ def matching():
     return fig
 
 
+def roles():
+    d = data("c5")
+    fig = page(
+        "C5 · Роли участников при двух порядках слов",
+        "Выбор между двумя английскими вариантами   ·   720 шаблонных событий и 46 отрывков из корпуса на систему",
+        5.5,
+    )
+    for x, title, labels, fields, is_natural in (
+        (0.077, "Шаблоны", ("Субъект первым", "Объект первым", "Среднее"), ("sov", "osv", "average"), False),
+        (
+            0.56,
+            "Фрагменты корпуса",
+            ("Глагол", "Полный текст", "Среднее"),
+            ("verb_only", "original", "average"),
+            True,
+        ),
+    ):
+        ax = fig.add_axes([x, 0.22, 0.4, 0.49])
+        grid(ax)
+        ax.set_title(title, fontsize=12)
+        for key, color, dx in (("b0", GRAY, -0.25), ("e1", BLUE, 0), ("e2", TEAL, 0.25)):
+            samples = [v for k, v in d[key]["forced"].items() if (k == "natural") == is_natural]
+            heights = [
+                100 * sum(r[f]["correct"] for r in samples) / sum(r["n"] for r in samples) for f in fields
+            ]
+            bars = ax.bar(np.arange(3) + dx, heights, width=0.232, label=key.upper(), color=color)
+            ax.bar_label(bars, labels=[fmt(q, 1) for q in heights], padding=4, color=color, fontsize=8)
+        ax.set(ylim=(0, 115), yticks=range(0, 101, 25), xticks=range(3), xticklabels=labels)
+        if not is_natural:
+            ax.set_ylabel("Верный выбор, %")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 0.05), bbox_transform=fig.transFigure, ncol=3)
+    return fig
+
+
 CHARTS = {
-    fn.__name__: fn for fn in (routing, budget, references, review, books, noise, voice, script, matching)
+    fn.__name__: fn
+    for fn in (routing, budget, references, review, books, noise, voice, script, matching, roles)
 }
 
 
