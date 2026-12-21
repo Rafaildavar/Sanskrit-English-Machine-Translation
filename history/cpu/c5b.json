@@ -1,0 +1,280 @@
+{
+  "strict": {
+    "preferences": {
+      "active_vs_active": {
+        "n": 52,
+        "correct": 37,
+        "chrf": {
+          "agree": 48,
+          "tie": 4,
+          "oppose": 0
+        },
+        "chrfpp": {
+          "agree": 48,
+          "tie": 4,
+          "oppose": 0
+        },
+        "bleu": {
+          "agree": 47,
+          "tie": 5,
+          "oppose": 0
+        }
+      },
+      "passive_vs_active": {
+        "n": 13,
+        "correct": 13,
+        "chrf": {
+          "agree": 0,
+          "tie": 1,
+          "oppose": 12
+        },
+        "chrfpp": {
+          "agree": 0,
+          "tie": 1,
+          "oppose": 12
+        },
+        "bleu": {
+          "agree": 0,
+          "tie": 1,
+          "oppose": 12
+        }
+      },
+      "passive_vs_passive": {
+        "n": 13,
+        "correct": 13,
+        "chrf": {
+          "agree": 13,
+          "tie": 0,
+          "oppose": 0
+        },
+        "chrfpp": {
+          "agree": 13,
+          "tie": 0,
+          "oppose": 0
+        },
+        "bleu": {
+          "agree": 12,
+          "tie": 1,
+          "oppose": 0
+        }
+      }
+    },
+    "b0": {
+      "sov": {
+        "n": 96,
+        "unknown": 79,
+        "active_correct": 17,
+        "active_reversed": 0,
+        "passive_correct": 0,
+        "passive_reversed": 0,
+        "surface_reversed": 0,
+        "flagged_passive_correct": 0,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 0
+      },
+      "osv": {
+        "n": 96,
+        "unknown": 82,
+        "active_correct": 0,
+        "active_reversed": 13,
+        "passive_correct": 1,
+        "passive_reversed": 0,
+        "surface_reversed": 20,
+        "flagged_passive_correct": 1,
+        "flagged_active_reversed": 13,
+        "flagged_unknown": 6
+      }
+    },
+    "e1": {
+      "sov": {
+        "n": 96,
+        "unknown": 79,
+        "active_correct": 17,
+        "active_reversed": 0,
+        "passive_correct": 0,
+        "passive_reversed": 0,
+        "surface_reversed": 1,
+        "flagged_passive_correct": 0,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 1
+      },
+      "osv": {
+        "n": 96,
+        "unknown": 80,
+        "active_correct": 3,
+        "active_reversed": 2,
+        "passive_correct": 11,
+        "passive_reversed": 0,
+        "surface_reversed": 19,
+        "flagged_passive_correct": 11,
+        "flagged_active_reversed": 2,
+        "flagged_unknown": 6
+      }
+    },
+    "e2": {
+      "sov": {
+        "n": 96,
+        "unknown": 81,
+        "active_correct": 15,
+        "active_reversed": 0,
+        "passive_correct": 0,
+        "passive_reversed": 0,
+        "surface_reversed": 0,
+        "flagged_passive_correct": 0,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 0
+      },
+      "osv": {
+        "n": 96,
+        "unknown": 82,
+        "active_correct": 2,
+        "active_reversed": 0,
+        "passive_correct": 12,
+        "passive_reversed": 0,
+        "surface_reversed": 23,
+        "flagged_passive_correct": 12,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 11
+      }
+    }
+  },
+  "expanded": {
+    "preferences": {
+      "active_vs_active": {
+        "n": 103,
+        "correct": 77,
+        "chrf": {
+          "agree": 98,
+          "tie": 5,
+          "oppose": 0
+        },
+        "chrfpp": {
+          "agree": 98,
+          "tie": 5,
+          "oppose": 0
+        },
+        "bleu": {
+          "agree": 97,
+          "tie": 6,
+          "oppose": 0
+        }
+      },
+      "passive_vs_active": {
+        "n": 26,
+        "correct": 26,
+        "chrf": {
+          "agree": 0,
+          "tie": 7,
+          "oppose": 19
+        },
+        "chrfpp": {
+          "agree": 0,
+          "tie": 7,
+          "oppose": 19
+        },
+        "bleu": {
+          "agree": 0,
+          "tie": 7,
+          "oppose": 19
+        }
+      },
+      "passive_vs_passive": {
+        "n": 26,
+        "correct": 26,
+        "chrf": {
+          "agree": 24,
+          "tie": 2,
+          "oppose": 0
+        },
+        "chrfpp": {
+          "agree": 24,
+          "tie": 2,
+          "oppose": 0
+        },
+        "bleu": {
+          "agree": 23,
+          "tie": 3,
+          "oppose": 0
+        }
+      }
+    },
+    "b0": {
+      "sov": {
+        "n": 96,
+        "unknown": 72,
+        "active_correct": 24,
+        "active_reversed": 0,
+        "passive_correct": 0,
+        "passive_reversed": 0,
+        "surface_reversed": 0,
+        "flagged_passive_correct": 0,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 0
+      },
+      "osv": {
+        "n": 96,
+        "unknown": 75,
+        "active_correct": 1,
+        "active_reversed": 17,
+        "passive_correct": 3,
+        "passive_reversed": 0,
+        "surface_reversed": 20,
+        "flagged_passive_correct": 1,
+        "flagged_active_reversed": 13,
+        "flagged_unknown": 6
+      }
+    },
+    "e1": {
+      "sov": {
+        "n": 96,
+        "unknown": 54,
+        "active_correct": 42,
+        "active_reversed": 0,
+        "passive_correct": 0,
+        "passive_reversed": 0,
+        "surface_reversed": 1,
+        "flagged_passive_correct": 0,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 1
+      },
+      "osv": {
+        "n": 96,
+        "unknown": 58,
+        "active_correct": 10,
+        "active_reversed": 8,
+        "passive_correct": 20,
+        "passive_reversed": 0,
+        "surface_reversed": 19,
+        "flagged_passive_correct": 11,
+        "flagged_active_reversed": 3,
+        "flagged_unknown": 5
+      }
+    },
+    "e2": {
+      "sov": {
+        "n": 96,
+        "unknown": 55,
+        "active_correct": 41,
+        "active_reversed": 0,
+        "passive_correct": 0,
+        "passive_reversed": 0,
+        "surface_reversed": 0,
+        "flagged_passive_correct": 0,
+        "flagged_active_reversed": 0,
+        "flagged_unknown": 0
+      },
+      "osv": {
+        "n": 96,
+        "unknown": 60,
+        "active_correct": 6,
+        "active_reversed": 7,
+        "passive_correct": 23,
+        "passive_reversed": 0,
+        "surface_reversed": 23,
+        "flagged_passive_correct": 12,
+        "flagged_active_reversed": 1,
+        "flagged_unknown": 10
+      }
+    }
+  }
+}

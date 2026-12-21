@@ -683,6 +683,58 @@
       "transformers": "5.17.0"
     }
   },
+  "c5b": {
+    "run_id": "c26ed5f16aa7426bb4685226c3681642",
+    "summary_sha256": "feb96605b2db159499fdceccb6fb8d3314b66e8b9aef29fd9ffc634814276e00",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "7ab1e2437e38412328d52a8e0b9f85eab949f81f998e5a1ce9086cf7afd65934",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "parent_run": "f71c8fa1def94b06954d141a444ed771",
+      "sample": "free synthetic clauses only",
+      "variants": {
+        "student": "disciple",
+        "doctor": "physician",
+        "boy": "child",
+        "teacher": "guru",
+        "bhima": "bhim",
+        "rama": "ram",
+        "gopala": "gopal",
+        "govinda": "govind",
+        "shiva": "siva",
+        "krishna": "krsna"
+      },
+      "deduplicate_on": [
+        "id",
+        "prediction"
+      ]
+    },
+    "inputs": {
+      "c5-translations.jsonl": "b76cf84737edf961adc43ba20e12729c9faa7b90ff194b578f4ad4ed4d697c87"
+    },
+    "implementation": {
+      "git_commit": "f4a6fc93f80a04ac56c9bfdbfbc00fad3b67ee29",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/voice.py",
+      "module_sha256": "8cfad56a39af61c4634da35827f3648c5b11069e591d752a3f9fc5f2e975d3ec",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c6": {
     "run_id": "090672f350374f4c9c5946b3b555b746",
     "summary_sha256": "d9afd4cafba2ec429882d22d9ba6feda8381cc1430aa095e2a7e1b5fc7acb7ea",

@@ -129,6 +129,27 @@ class PublicResultsTests(unittest.TestCase):
                 delta = study5["paired_osv"][system + "_minus_b0"]["delta"]
                 self.assertAlmostEqual(delta, (overall["osv"] - study5["b0"]["transfer"]["all"]["osv"]) / 720)
 
+    def test_voice_diagnostic_reuses_c5(self):
+        manifest = study("manifest")
+        self.assertEqual(manifest["c5b"]["params"]["parent_run"], manifest["c5"]["run_id"])
+        parent, data = study("c5"), study("c5b")
+        for variant in data.values():
+            for model in ("b0", "e1", "e2"):
+                for order, x in variant[model].items():
+                    base = parent[model]["free"][order]
+                    self.assertEqual(x["n"], base["n"])
+                    self.assertEqual(x["surface_reversed"], base.get("reversed", 0))
+                    self.assertEqual(
+                        sum(v for k, v in x.items() if k.startswith("flagged_")), x["surface_reversed"]
+                    )
+                    total = sum(v for k, v in x.items() if k.startswith(("active_", "passive_")))
+                    self.assertEqual(total + x["unknown"], x["n"])
+            metrics = variant["preferences"]
+            self.assertEqual(metrics["passive_vs_passive"]["n"], metrics["passive_vs_active"]["n"])
+            for item in metrics.values():
+                for metric in ("chrf", "chrfpp", "bleu"):
+                    self.assertEqual(sum(item[metric].values()), item["n"])
+
     def test_expert_queue_denominators(self):
         d = study("c6")
         self.assertEqual(sum(v["n"] for v in d["by_vote"].values()), d["main"]["total"])
