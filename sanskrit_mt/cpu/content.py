@@ -24,7 +24,7 @@ VERB_FORMS = {
 }
 
 
-def probes():
+def probes(*, plain=False):
     """Compare equivalent and role-reversed alternatives with the same voice and lexicon."""
     for r in chain(templates(), templates(cross=True)):
         base, participle = VERB_FORMS[r["verb"]]
@@ -33,7 +33,7 @@ def probes():
             ("passive", f"is {participle} by", True),
         ):
             a, b = (r["b"], r["a"]) if swap else (r["a"], r["b"])
-            yield {
+            row = {
                 "id": r["id"],
                 "pair": r["pair"],
                 "style": style,
@@ -41,6 +41,11 @@ def probes():
                 "correct": f"{a[0].upper() + a[1:]} {verb} {b}.",
                 "reversed": f"{b[0].upper() + b[1:]} {verb} {a}.",
             }
+            if plain:
+                # Exploratory control after the initial voice contrast.
+                for key in ("reference", "correct", "reversed"):
+                    row[key] = row[key].removesuffix(".").casefold()
+            yield row
 
 
 def outputs(study):
@@ -209,6 +214,7 @@ def run(study):
             "draws": 2000,
             "ner": "dslim/distilbert-NER",
             "voices": ["active", "passive"],
+            "additional_control": "casefold and remove final period on both sides",
             "cosine": "uncentered, query prefix on both sides, blank answers included",
             "roles_tolerance": 1e-8,
             "threshold": 0.2,
@@ -237,6 +243,13 @@ def run(study):
     summary["embedding_inputs"] = counts
     summary["role_test"], roles = role_scores(contrasts, vectors)
     study.rows("role-test", roles)
+    plain = list(probes(plain=True))
+    control, control_counts = embeddings(
+        study, (r[k] for r in plain for k in ("reference", "correct", "reversed"))
+    )
+    summary["plain_inputs"] = control_counts
+    summary["role_test_plain"], sensitivity = role_scores(plain, control)
+    study.rows("role-test-plain", sensitivity)
     study.rows(
         "signals",
         (

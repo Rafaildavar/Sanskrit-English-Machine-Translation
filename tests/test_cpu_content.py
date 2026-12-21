@@ -19,6 +19,12 @@ class ContentTests(unittest.TestCase):
         self.assertEqual(rows[1]["reference"], "Rama sees Krishna.")
         self.assertEqual(rows[1]["correct"], "Krishna is seen by Rama.")
         self.assertEqual(rows[1]["reversed"], "Rama is seen by Krishna.")
+        control = list(probes(plain=True))
+        for r, c in zip(rows, control, strict=True):
+            self.assertEqual(r["id"], c["id"])
+            for key in ("correct", "reversed", "reference"):
+                self.assertEqual(r[key].rstrip(".").lower(), c[key])
+                self.assertNotEqual(c["correct"], c["reversed"])
         vectors = {r[k]: np.array([1.0, 0.0]) for r in rows[:8] for k in ("reference", "correct", "reversed")}
         stats, _ = role_scores(rows[:8], vectors)
         self.assertEqual(stats["e5"]["active"]["ties"], 4)
