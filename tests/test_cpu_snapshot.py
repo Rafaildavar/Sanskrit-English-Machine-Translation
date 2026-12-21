@@ -60,6 +60,28 @@ class PublicResultsTests(unittest.TestCase):
                 self.assertEqual(policy["changed_selections"], 0)
                 self.assertAlmostEqual(policy["chrf"], c["static"][str(policy["max_calls"])])
 
+    def test_order_and_calibration_controls(self):
+        fixed, d = study("c3c")["policies"], study("c3e")
+        self.assertEqual(d["permutations"], 40320)
+        delta = d["p20_minus_p0"]
+        self.assertEqual(sum(delta[k] for k in ("negative", "positive", "tied")), 40320)
+        for t, item in d["thresholds"].items():
+            earlier = fixed["n8_p" + t]
+            self.assertAlmostEqual(item["original"]["chrf"], earlier["chrf"])
+            self.assertEqual(item["original"]["calls"], earlier["calls"])
+        folds = list(d["folds"].values())
+        self.assertEqual(sum(f["held_out_n"] for f in folds), d["n"])
+        for f in folds:
+            self.assertEqual(f["fit_n"] + f["held_out_n"] + f["excluded_extra"], d["n"])
+            base = f["fixed"]["calibration"]
+            self.assertLessEqual(f["budgeted"]["calibration"]["calls"], base["calls"])
+            self.assertEqual(f["tune_threshold"]["calibration"]["order"], base["order"])
+            self.assertEqual(f["tune_order"]["calibration"]["threshold"], base["threshold"])
+            self.assertGreaterEqual(f["joint"]["calibration"]["chrf"], base["chrf"])
+        for name, result in d["held_out"].items():
+            self.assertEqual(result["calls"], sum(f[name]["calls"] for f in folds))
+            self.assertAlmostEqual(result["chrf"] - fixed["n8_p20"]["chrf"], result["vs_fixed"]["delta"])
+
     def test_alignment_and_top_choice_counts(self):
         data = study("c2")
         n = study("c3b")["n"]

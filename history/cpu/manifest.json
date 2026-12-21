@@ -382,6 +382,96 @@
       "transformers": "5.17.0"
     }
   },
+  "c3e": {
+    "run_id": "ea9bc66092e1490a8d5b5a0e9eb3456e",
+    "summary_sha256": "5767fddcabbcd825893245c0bc793daacf4acd1f7148ff4db077d25a3ad2bd01",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "f22785e9549415f541310508bafaa48957f42640cbc498660abe8cdac19211b1",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "order": [
+        [
+          "e1",
+          384
+        ],
+        [
+          "e2",
+          384
+        ],
+        [
+          "e1",
+          512
+        ],
+        [
+          "e2",
+          512
+        ],
+        [
+          "e1",
+          256
+        ],
+        [
+          "e2",
+          256
+        ],
+        [
+          "e1",
+          128
+        ],
+        [
+          "e2",
+          128
+        ]
+      ],
+      "thresholds": [
+        0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "permutations": 40320,
+      "draws": 2000,
+      "split": "hold out whole file and remove matching Devanagari inputs from calibration",
+      "tie_break": "fewer calls, lower threshold, lexical permutation of C3c indices",
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e"
+    },
+    "implementation": {
+      "git_commit": "c7bf96f60009484330970dae07c712b54f6be861",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/orders.py",
+      "module_sha256": "ef9c903872caa0aca5e93c1398e22c956670564ad17fdeb07e245c250f54488a",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c4": {
     "run_id": "2d878fa429e54a14ab9a6feb470baa62",
     "summary_sha256": "7559b55b307ed8eda101be8e393f7a0150d1fc8c895eaa1376b603f90be9cf7a",

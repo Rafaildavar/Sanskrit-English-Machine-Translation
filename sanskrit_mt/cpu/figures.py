@@ -462,9 +462,51 @@ def roles():
     return fig
 
 
+def orders():
+    d = data("c3e")
+    changes = d["p20_minus_p0"]["by_first"]
+    names = sorted(changes, key=lambda k: changes[k]["median"])
+    fig = page(
+        "C3e · Когда помогает порог 20% вместо 0%",
+        "Все 40 320 порядков   ·   5 040 перестановок при каждом первом кандидате   ·   5 587 строк validation",
+        5.9,
+    )
+    ax = fig.add_axes([0.175, 0.2, 0.73, 0.551])
+    grid(ax, "x")
+    ax.axvline(0, color=SECONDARY, lw=1)
+    y = np.arange(len(names))
+    for k, i in zip(names, y, strict=True):
+        r = changes[k]
+        color = TEAL if r["median"] > 0 else RUST
+        ax.hlines(i, r["p05"], r["p95"], color=color, lw=2.3)
+        ax.scatter(r["median"], i, s=44, color=color, zorder=3)
+        ax.annotate(
+            ("+" if r["median"] > 0 else "") + fmt(r["median"], 3),
+            (r["p95"], i),
+            xytext=(8, 0),
+            textcoords="offset points",
+            va="center",
+            color=color,
+            fontsize=9,
+        )
+    ax.set(yticks=y, yticklabels=[k.replace("_", " / ").upper() for k in names], ylim=(-0.6, len(y) - 0.4))
+    ax.set_xlabel("Разница corpus chrF2 при неизменном порядке кандидатов")
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0, pad=8)
+    fig.text(0.055, 0.8, "Первый ответ", color=SECONDARY, fontsize=9)
+    fig.text(
+        0.055,
+        0.044,
+        "Точка — медиана разницы. Отрезок охватывает центральные 90% порядков. Разброс описывает чувствительность к порядку.",
+        color=SECONDARY,
+        fontsize=9,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
-    for fn in (routing, budget, references, review, books, noise, voice, script, matching, roles)
+    for fn in (routing, budget, references, review, books, noise, voice, script, matching, roles, orders)
 }
 
 
