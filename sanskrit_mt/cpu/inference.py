@@ -1,0 +1,105 @@
+"""Small-batch CPU NLLB generation with content-addressed restartable batches."""
+
+import gc
+from importlib.metadata import version
+from itertools import batched
+from time import monotonic
+
+from ..config import fingerprint, read_json, write_json
+
+
+def configure():
+    import torch
+
+    torch.set_num_threads(4)
+    torch.manual_seed(42)
+
+
+def load_nllb(study, system):
+    import torch
+    from transformers import AutoModelForSeq2SeqLM
+    from ..nllb import pinned_model, tokenizer_for
+
+    configure()
+    path = pinned_model(study.config, study.work)
+    study.params.update({"model": study.config["model"], "dtype": "float16", "threads": 4})
+    tokenizer = tokenizer_for(study.config, path)
+    model = AutoModelForSeq2SeqLM.from_pretrained(path, local_files_only=True, dtype=torch.float16)
+    if system != "b0":
+        from peft import PeftModel
+
+        adapter = study.kaggle(system, 384, "adapter_model.safetensors")
+        study.kaggle(system, 384, "adapter_config.json")
+        model = PeftModel.from_pretrained(
+            model, adapter.parent, local_files_only=True, autocast_adapter_dtype=False
+        ).merge_and_unload()
+    model.to("cpu").eval()
+    if any(p.device.type != "cpu" for p in model.parameters()):
+        raise RuntimeError("CPU only")
+    gc.collect()
+    return model, tokenizer
+
+
+def generate(study, system, texts, model, tokenizer, *, limit=256, batch_size=8):
+    """Reuse exact batches, including padding order and model versions."""
+    import torch
+    from ..nllb import generation_kwargs
+
+    kwargs = generation_kwargs(study.config, tokenizer) | {"max_new_tokens": limit}
+    identity = {
+        "decode": kwargs,
+        "max_input": 256,
+        "system": system,
+        "params": study.params,
+        "packages": {k: version(k) for k in ("torch", "transformers", "peft")},
+        "adapter": study.inputs.get(
+            next(
+                (
+                    k
+                    for k in study.inputs
+                    if f"/runs/{system}/" in k and k.endswith("adapter_model.safetensors")
+                ),
+                "",
+            )
+        ),
+        "revision": 1,
+    }
+    unique = list(dict.fromkeys(texts))
+    lengths = [len(seq) for seq in tokenizer(unique, verbose=False).input_ids]
+    by_length = sorted(range(len(unique)), key=lengths.__getitem__)
+    root = study.base / "generation" / fingerprint(identity)[:16]
+    root.mkdir(exist_ok=True, parents=True)
+    records, start = {}, monotonic()
+    with torch.inference_mode():
+        for k, idx in enumerate(batched(by_length, batch_size)):
+            batch = [unique[i] for i in idx]
+            path = root / (fingerprint(batch) + ".json")
+            if path.exists():
+                answers = read_json(path)
+            else:
+                x = tokenizer(batch, padding=True, truncation=True, max_length=256, return_tensors="pt")
+                seq = model.generate(**x, **kwargs)
+                if not seq[:, 1].eq(kwargs["forced_bos_token_id"]).all():
+                    raise RuntimeError("Missing target language prefix")
+                answers = []
+                for i, ids, prediction in zip(
+                    idx, seq, tokenizer.batch_decode(seq, skip_special_tokens=True), strict=True
+                ):
+                    answers.append(
+                        {
+                            "prediction": prediction,
+                            "input_tokens": lengths[i],
+                            "truncated": lengths[i] > 256,
+                            "capped": not ids[1:].eq(tokenizer.eos_token_id).any().item(),
+                            "generated": int(ids[1:].ne(tokenizer.pad_token_id).sum()),
+                        }
+                    )
+                tmp = path.with_suffix(".tmp")
+                write_json(tmp, answers)
+                tmp.replace(path)
+            records.update(zip(batch, answers, strict=True))
+            if k % 5 == 0 or len(records) == len(unique):
+                print(
+                    f"{system} greedy {len(records)}/{len(unique)} | {monotonic() - start:.1f}s", flush=True
+                )
+    return [records[text] for text in texts]

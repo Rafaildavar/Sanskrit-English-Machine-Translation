@@ -1,0 +1,121 @@
+"""Measure one study and save local MLflow artifacts. No external inference services."""
+
+import argparse
+from importlib import import_module
+import json
+import os
+from pathlib import Path
+from shutil import copyfileobj
+from tempfile import NamedTemporaryFile
+from time import monotonic
+from urllib.request import urlopen
+
+from ..config import DEFAULT_WORK_DIR, file_sha256, read_json, write_json
+from .common import SOURCES, Study, check
+
+STUDIES = {
+    "c1": ("scripts", "Письменность и разбиение слов"),
+    "c2": ("matching", "Токенизация и сопоставление предложений"),
+    "c3": ("routing", "Трудные строки и повторяющиеся переводы"),
+    "c3b": ("ensemble", "Чувствительность к числу переводов"),
+    "c4": ("references", "Зависимость метрики от эталона"),
+    "c5": ("roles", "Порядок слов и роли участников"),
+    "c6": ("review", "Очередь эксперта и проекция имён"),
+    "c6b": ("entities", "Имена и перенос выравниваний"),
+    "c7": ("genres", "Период, жанр, переводчик и темы"),
+    "c8": ("audit", "Близкие места и искусственные искажения"),
+}
+
+
+def fetch(work, selected):
+    for name, info in read_json(SOURCES)["public"].items():
+        if not any(name.startswith(prefix) for prefix in selected):
+            continue
+        path = work / "cpu" / "sources" / name
+        if not path.exists():
+            print(f"Downloading {name}", flush=True)
+            path.parent.mkdir(parents=True, exist_ok=True)
+            with (
+                NamedTemporaryFile(dir=path.parent, delete_on_close=False) as tmp,
+                urlopen(info["url"], timeout=180) as response,
+            ):
+                copyfileobj(response, tmp)
+                tmp.close()
+                check(Path(tmp.name), info["sha256"]).replace(path)
+        check(path, info["sha256"])
+
+
+def measure(study, run):
+    start = monotonic()
+    report = run(study)
+    # A missing or non-finite measurement must be handled explicitly by the study.
+    json.dumps(report, allow_nan=False)
+    write_json(study.out / "summary.json", report)
+    manifest = {
+        "params": study.params,
+        "inputs": study.inputs,
+        "metrics": study.metrics,
+        "elapsed_seconds": monotonic() - start,
+        "sources_sha256": file_sha256(SOURCES),
+    }
+    write_json(study.out / "measurement.json", manifest)
+    print(json.dumps(study.metrics, ensure_ascii=False))
+    return manifest
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("study", choices=["fetch", *STUDIES])
+    parser.add_argument("--work-dir", type=Path, default=DEFAULT_WORK_DIR)
+    parser.add_argument("--sources", nargs="+", choices=["gita", "lex", "ner", "e5"], default=["gita", "lex"])
+    parser.add_argument("--preview", action="store_true", help="Run without adding an MLflow record")
+    args = parser.parse_args()
+    if args.study == "fetch":
+        fetch(args.work_dir, args.sources)
+        return
+    os.environ["TOKENIZERS_PARALLELISM"] = "false"
+    os.environ["MLFLOW_DISABLE_AGENT_HINT"] = "1"
+    os.environ["HF_HUB_OFFLINE"] = "1"
+    study = Study(args.work_dir, args.study)
+    module, title = STUDIES[args.study]
+    run = import_module("." + module, __package__).run
+    if args.preview:
+        measure(study, run)
+        return
+    from tracking import tracked_run
+    import mlflow
+
+    label = args.study.upper()
+    config = {**study.params, "study": label, "source_lock": file_sha256(SOURCES)}
+    with tracked_run(
+        f"{label} · {title}",
+        stage="cpu-" + args.study,
+        config=config,
+        rationale="[Гипотезы и сравнения](../decisions/0006-cpu.md) · [Сводка серии](../cpu/README.md)",
+    ) as note:
+        manifest = measure(study, run)
+        mlflow.log_dict(manifest["params"], "parameters.json")
+        mlflow.log_params(
+            {
+                k: v
+                for k, v in study.params.items()
+                if k not in config and isinstance(v, (int, float, str, bool))
+            }
+        )
+        mlflow.log_artifact(str(SOURCES))
+        mlflow.log_metrics({**study.metrics, "elapsed_seconds": manifest["elapsed_seconds"]})
+        mlflow.log_artifacts(str(study.out), artifact_path="study")
+        with note.open("a", encoding="utf-8") as file:
+            file.write(
+                "\n## Результат\n\n"
+                + "\n\n".join(study.notes)
+                + f"\n\n[Метод и ограничения](../cpu/{args.study}.md) · "
+                f"[Агрегаты](../cpu/{args.study}.json)\n\n"
+                "В MLflow параметры и контрольные суммы записаны в "
+                "`study/measurement.json`, детальные результаты — в `study/`.\n"
+            )
+        print(f"Run ID {note.stem}", flush=True)
+
+
+if __name__ == "__main__":
+    main()
