@@ -9,7 +9,7 @@ from sanskrit_mt.cpu.common import paired_mean
 from sanskrit_mt.cpu.postprocess import choose, collapse, repetition, select
 from sanskrit_mt.cpu.references import pairs, summarize
 from sanskrit_mt.cpu.review import expected, parse_tags
-from sanskrit_mt.cpu.roles import accuracy, free_sample, name_status, templates
+from sanskrit_mt.cpu.roles import HELD, accuracy, free_sample, name_status, templates, transfer
 from sanskrit_mt.cpu.routing import options, score, statistics
 from sanskrit_mt.metrics import corpus_chrf
 
@@ -104,6 +104,15 @@ class DesignTests(unittest.TestCase):
         self.assertEqual({(r["id"], o) for r, o in sample}, {(r["id"], o) for r, o in free_sample(events)})
         for r, order in sample:
             self.assertTrue(any(x["wrong"] == r["right"] and o == order for x, o in sample))
+        for r in events:
+            hit = int(r["verb"] in dict(HELD))
+            r["margin"] = {"sov": 1, "osv": hit, "bare": 1, "bare_osv": 0, "average": 1}
+        summary = transfer(events)
+        self.assertEqual(summary["additional_verbs_minus_first_four_osv"]["delta"], 1.0)
+        self.assertEqual(summary["all"]["osv"], 240)
+        self.assertEqual(summary["sov_minus_osv"]["clusters"], 60)
+        with self.assertRaises(ValueError):
+            transfer(events[:-1])
 
     def test_stem_controls_reverse_together(self):
         events = list(templates())[:2]

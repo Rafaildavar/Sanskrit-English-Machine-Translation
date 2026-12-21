@@ -256,6 +256,52 @@ def accuracy(rows):
     return data
 
 
+def transfer(rows):
+    """Keep the same 60 unordered noun pairs when comparing the two verb sets."""
+    events = [r for r in rows if r["kind"] != "natural"]
+    first = {v for v, _ in VERBS}
+    extra = {v for v, _ in HELD}
+    pairs = groups([r["pair"] for r in events])
+
+    def correct(r, order):
+        return int(r["margin"][order] > 0)
+
+    def counts(sample):
+        return {
+            "n": len(sample),
+            **{
+                key: sum(correct(r, key) for r in sample)
+                for key in ("sov", "osv", "bare", "bare_osv", "average")
+            },
+            "correct_both": sum(correct(r, "sov") * correct(r, "osv") for r in sample),
+        }
+
+    def strata(field):
+        return {
+            key: counts([events[i] for i in idx]) for key, idx in groups([field(r) for r in events]).items()
+        }
+
+    def rate(indices, verbs):
+        kept = [events[i] for i in indices if events[i]["verb"] in verbs]
+        if len(kept) != 2 * len(verbs) or set(r["verb"] for r in kept) != verbs:
+            raise ValueError("Both directions and all verbs required in each pair")
+        return sum(correct(r, "osv") for r in kept) / len(kept)
+
+    labels = [r["pair"] for r in events]
+    return {
+        "all": counts(events),
+        "by_verb": strata(lambda r: r["verb"]),
+        "vocabulary": strata(lambda r: r["kind"].removeprefix("cross_")),
+        "additional_verbs_minus_first_four_osv": paired_mean(
+            [rate(idx, extra) - rate(idx, first) for idx in pairs.values()]
+        ),
+        **{
+            f"{a}_minus_{b}": paired_mean([correct(r, a) - correct(r, b) for r in events], labels)
+            for a, b in (("average", "sov"), ("sov", "osv"), ("osv", "bare_osv"))
+        },
+    }
+
+
 def free_sample(rows):
     """Select two noun pairs per verb and vocabulary, both directions, both word orders."""
     rng = random.Random(SEED)
@@ -383,7 +429,7 @@ def run(study):
         acc = accuracy(scored)
         free, details = free_generation(study, system, get_model, tok, scored)
         generations.extend(details)
-        summary[system] = {"forced": acc, "free": free}
+        summary[system] = {"forced": acc, "free": free, "transfer": transfer(scored)}
         synthetic = [r for r in scored if r["kind"] != "natural"]
 
         def hits(order, data=synthetic):
