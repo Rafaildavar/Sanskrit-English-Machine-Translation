@@ -53,6 +53,23 @@ class PublicResultsTests(unittest.TestCase):
         final = b["original"]["two"]
         self.assertEqual(flips["resolved"] - flips["introduced"], 2 * (initial["errors"] - final["errors"]))
 
+    def test_quality_signals_match_independent_runs(self):
+        data = study("c4c")
+        systems = data["systems"]
+        refs = study("c6b")["people"]["folded"]
+        for system in ("e1", "e2"):
+            self.assertEqual(systems[system]["names"]["count"], refs[system + "_hits"])
+            self.assertEqual(systems[system]["names"]["n"], refs["denominator"])
+        self.assertAlmostEqual(systems["early_20"]["chrf"], study("c3c")["policies"]["n8_p20"]["chrf"])
+        self.assertAlmostEqual(systems["repeat_8"]["chrf"], study("c3b")["systems"]["repeat_8"]["chrf"])
+        for item in systems.values():
+            self.assertEqual(item["negative_when_present"]["n"] + item["negative_when_absent"]["n"], 5587)
+        for table in ("role_test", "role_test_plain"):
+            for entry in data[table].values():
+                for condition in ("active", "passive"):
+                    n = entry[condition]
+                    self.assertEqual(n["correct"] + n["reversed"] + n["ties"], 720)
+
     def test_expert_queue_denominators(self):
         d = study("c6")
         self.assertEqual(sum(v["n"] for v in d["by_vote"].values()), d["main"]["total"])

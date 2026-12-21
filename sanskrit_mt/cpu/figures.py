@@ -307,7 +307,65 @@ def noise():
     return fig
 
 
-CHARTS = {fn.__name__: fn for fn in (routing, budget, references, review, books, noise)}
+def voice():
+    d = data("c4c")
+    fig = page(
+        "C4c · Когда правильный ответ начинается с объекта",
+        "720 событий   ·   Эталон в активном залоге   ·   Выбор между двумя предложениями с перестановкой участников",
+        5.55,
+    )
+    keys = ("chrf", "chrfpp", "bleu", "e5")
+    for x, voice, table, label in (
+        (0.117, "active", "role_test", "Активный залог"),
+        (0.412, "passive", "role_test", "Пассивный залог"),
+        (0.707, "passive", "role_test_plain", "Пассивный, без регистра и точки"),
+    ):
+        ax = fig.add_axes([x, 0.255, 0.252, 0.44])
+        ax.set_title(label, fontsize=11)
+        y = np.arange(len(keys))[::-1]
+        bottom = np.zeros(len(keys))
+        for field, lab, color in (
+            ("correct", "Верный выбор", TEAL),
+            ("ties", "Ничья", "#CCD6E7"),
+            ("reversed", "Перепутанные роли", RUST),
+        ):
+            values = np.array([100 * d[table][k][voice][field] / d[table][k][voice]["n"] for k in keys])
+            ax.barh(y, values, height=0.56, left=bottom, color=color, label=lab)
+            for yi, w, start in zip(y, values, bottom, strict=True):
+                if w >= 19:
+                    ax.text(
+                        start + w / 2,
+                        yi,
+                        fmt(w, 1) + "%",
+                        ha="center",
+                        va="center",
+                        color=INK if field == "ties" else "white",
+                        weight="bold",
+                        fontsize=9,
+                    )
+            bottom += values
+        ax.set(
+            yticks=y,
+            yticklabels=["chrF2", "chrF++", "BLEU", "E5"] if x < 0.2 else [""] * 4,
+            xlim=(0, 100),
+            ylim=(-0.6, 3.55),
+            xticks=range(0, 101, 25),
+        )
+        ax.spines["left"].set_visible(False)
+        ax.tick_params(axis="y", length=0, pad=8)
+        ax.xaxis.set_major_formatter(FuncFormatter(lambda x, pos: f"{x:g}%"))
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 0.096), bbox_transform=fig.transFigure, ncol=3)
+    fig.text(
+        0.055,
+        0.048,
+        "В третьем условии эталон и оба варианта приведены к нижнему регистру, конечные точки удалены.",
+        color=SECONDARY,
+        fontsize=9,
+    )
+    return fig
+
+
+CHARTS = {fn.__name__: fn for fn in (routing, budget, references, review, books, noise, voice)}
 
 
 def main():
