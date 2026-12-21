@@ -26,6 +26,7 @@ STUDIES = {
     "c4b": ("duplicate_refs", "Проверка совпадающих эталонов"),
     "c4c": ("content", "Имена, отрицания и проверка метрик"),
     "c5": ("roles", "Порядок слов и роли участников"),
+    "c5b": ("voice", "Пассивный залог и порядок упоминаний"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
@@ -108,6 +109,8 @@ def main():
         plan = "0009-cpu-boundaries"
     elif args.study == "c1c":
         plan = "0010-cpu-unknown"
+    elif args.study == "c5b":
+        plan = "0011-cpu-voice"
     else:
         plan = "0006-cpu"
     with tracked_run(
