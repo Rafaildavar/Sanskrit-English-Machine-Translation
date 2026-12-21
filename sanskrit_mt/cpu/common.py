@@ -138,7 +138,7 @@ class Study:
         rows = []
         for original, link in zip(self.corpus.rows("validation"), self.links("validation"), strict=True):
             identifier = self.corpus.id(original)
-            if link["id"] != identifier:
+            if link["id"] != identifier or original["row_idx"] != len(rows):
                 raise ValueError("Metadata order mismatch")
             book = link["work_id"]
             if not book and all("/itihasa-" in x["file"] for x in link["sources"]):
@@ -153,6 +153,7 @@ class Study:
                     "work": book,
                     "genre": meta.get("category", "unknown"),
                     "period": meta.get("period", "unknown"),
+                    "translator": (meta.get("Translator") or "unknown").strip(),
                     "sa": normalize(original["sanskrit"]),
                     "deva": original["model_source"],
                     "en": normalize(original["english"]),

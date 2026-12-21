@@ -8,9 +8,11 @@ import re
 
 import numpy as np
 from sklearn.feature_extraction.text import TfidfVectorizer
+from sklearn.metrics import roc_auc_score
 from sklearn.preprocessing import normalize as unit_length
 
-from ..config import fingerprint
+from ..config import fingerprint, read_json, write_json
+from .audit import fair_alarms, variants
 from .common import SEED, ascii_text, groups, paired_mean
 from .inference import configure, load_nllb
 
@@ -40,7 +42,7 @@ def token_report(values, indices):
     }
 
 
-def encode(study, model, tok, name, side, texts):
+def encode(study, get_model, tok, name, side, texts):
     import torch
 
     key = fingerprint(
@@ -49,10 +51,14 @@ def encode(study, model, tok, name, side, texts):
     root = study.base / "embeddings"
     root.mkdir(exist_ok=True)
     path = root / (key + ".npy")
-    if path.exists():
-        return np.load(path, allow_pickle=False)
+    if path.exists() and path.with_suffix(".json").exists():
+        matrix = np.load(path, allow_pickle=False)
+        if matrix.shape[0] != len(texts) or not np.isfinite(matrix).all():
+            raise ValueError(f"Bad cached matrix {name} {side}")
+        return matrix, read_json(path.with_suffix(".json"))["truncated"]
     is_e5 = name == "e5"
-    width = model.config.hidden_size
+    model = get_model()
+    width = model.config.hidden_size if is_e5 else model.config.d_model
     matrix = np.empty((len(texts), width), dtype=np.float32)
     truncated = 0
     with torch.inference_mode():
@@ -83,7 +89,8 @@ def encode(study, model, tok, name, side, texts):
     tmp = path.with_suffix(".tmp.npy")
     np.save(tmp, matrix, allow_pickle=False)
     tmp.replace(path)
-    return matrix
+    write_json(path.with_suffix(".json"), {"truncated": truncated})
+    return matrix, truncated
 
 
 def gold_sets(rows):
@@ -122,15 +129,31 @@ def rank_metrics(ranks):
     }
 
 
-def run(study):
-    from transformers import AutoModel, AutoTokenizer
+def controls(rows, source, target, allowed=39):
+    """C8 follow-up. Score source/target mismatches without retrieving a replacement."""
+    catalog = {r["en"]: i for i, r in enumerate(rows)}
+    altered = list(variants(rows))
+    margin = -np.einsum("ij,ij->i", source, target)
+    out = {}
+    for key in ("same_work", "close_length"):
+        ids = [catalog[row[key]] for row in altered]
+        wrong = -np.einsum("ij,ij->i", source, target[ids])
+        fair = fair_alarms(margin, wrong, allowed)
+        out[key] = {
+            "n": len(rows),
+            "unchanged_budget": allowed,
+            "recall": float(fair.mean()),
+            "auc": float(roc_auc_score([0] * len(rows) + [1] * len(rows), np.r_[margin, wrong])),
+            "paired_correct": float((wrong > margin).mean()),
+            "ties": int((wrong == margin).sum()),
+        }
+    return out
+
+
+def sources(study):
 
     configure()
     rows = study.validation
-    books = np.array([r["work"] for r in rows])
-    strata = groups(books)
-    gold = gold_sets(rows)
-    tie = np.random.default_rng(SEED).permutation(len(rows))
     texts = {
         "deva": [r["deva"] for r in rows],
         "iast": [r["sa"] for r in rows],
@@ -156,11 +179,62 @@ def run(study):
             "limit": 512,
         },
     }
+    return texts
+
+
+def representations(study, name, texts):
+    """Yield one matrix at a time. Avoid reloading weights on a completed cache."""
+    from transformers import AutoModel, AutoTokenizer
+    from ..nllb import pinned_model, tokenizer_for
+
+    if name == "e5":
+        path = study.hf_dir("e5")
+        tok = AutoTokenizer.from_pretrained(path, local_files_only=True)
+    else:
+        path = pinned_model(study.config, study.work)
+        tok = tokenizer_for(study.config, path)
+        study.params.update({"model": study.config["model"], "dtype": "float16", "threads": 4})
+    model = None
+
+    def get_model():
+        nonlocal model
+        if model is None:
+            if name == "e5":
+                model = AutoModel.from_pretrained(path, local_files_only=True).to("cpu").eval()
+            else:
+                full, _ = load_nllb(study, "b0")
+                model = full.get_encoder()
+                del full
+                gc.collect()
+        return model
+
+    for side in ("en", "deva", "iast", "ascii"):
+        if name == "nllb" and side not in ("en", "deva"):
+            yield tok, side, None, None
+        else:
+            matrix, truncated = encode(study, get_model, tok, name, side, texts[side])
+            yield tok, side, matrix, truncated
+            del matrix
+    del model
+    gc.collect()
+
+
+def run(study):
+    texts = sources(study)
+    rows = study.validation
+    books = np.array([r["work"] for r in rows])
+    strata = groups(books)
+    groupings = {field: groups([r[field] for r in rows]) for field in ("period", "genre", "translator")}
+    gold = gold_sets(rows)
+    tie = np.random.default_rng(SEED).permutation(len(rows))
+    strict = [i for i, r in enumerate(rows) if r["script"] == "iast"]
     result = {
         "tokens": {},
         "matches": {},
         "multi_gold": sum(len(g) > 1 for g in gold),
         "expected_random_r1": sum(map(len, gold)) / len(rows) ** 2,
+        "truncated": {},
+        "mismatch_detection": {},
     }
     positions = [{"id": r["id"], "work": r["work"]} for r in rows]
     ranks = {}
@@ -178,6 +252,11 @@ def run(study):
             "global": rank_metrics(values[:, 0]),
             "local": rank_metrics(values[:, 1]),
             "books": {b: rank_metrics(values[idx, 0]) for b, idx in strata.items()},
+            "strict_iast": rank_metrics(values[strict, 0]),
+            "strata": {
+                name: {b: rank_metrics(values[idx, 0]) for b, idx in strata_map.items()}
+                for name, strata_map in groupings.items()
+            },
         }
         result["matches"][label] = stats
         study.metrics[label + "_r1"] = stats["global"]["recall1"]
@@ -202,33 +281,33 @@ def run(study):
     target = tfidf[len(rows) :].T.tocsr()
     evaluate("letters", lambda i, j, x=tfidf, y=target: (x[i : min(j, len(rows))] @ y).toarray())
     del tfidf, target
-    path = study.hf_dir("e5")
     for name in ("e5", "nllb"):
-        if name == "e5":
-            tok = AutoTokenizer.from_pretrained(path, local_files_only=True)
-            model = AutoModel.from_pretrained(path, local_files_only=True).to("cpu").eval()
-        else:
-            full, tok = load_nllb(study, "b0")
-            model = full.get_encoder()
-            del full
-            gc.collect()
-        target = encode(study, model, tok, name, "en", texts["en"])
-        for side in ("deva", "iast", "ascii"):
+        for tok, side, matrix, truncated in representations(study, name, texts):
             label = f"{name}_{side}"
+            if matrix is not None:
+                result["truncated"][label] = truncated
+            if side == "en":
+                target = matrix
+                continue
             values = fertility(tok, texts[side])
             result["tokens"][label] = {
                 "all": token_report(values, list(range(len(rows)))),
                 "books": {k: token_report(values, idx) for k, idx in strata.items()},
-                "strict_iast": token_report(values, [i for i, r in enumerate(rows) if r["script"] == "iast"]),
+                "strict_iast": token_report(values, strict),
+                "strata": {
+                    group: {b: token_report(values, idx) for b, idx in strata_map.items()}
+                    for group, strata_map in groupings.items()
+                },
             }
             if name == "nllb" and side != "deva":
                 continue
-            matrix = encode(study, model, tok, name, side, texts[side])
             for centered in (False, True):
                 a, b = (unit_length(mat - mat.mean(0) if centered else mat) for mat in (matrix, target))
-                evaluate(label + ("_center" if centered else ""), lambda i, j, x=a, y=b: x[i:j] @ y.T)
+                method = label + ("_center" if centered else "")
+                evaluate(method, lambda i, j, x=a, y=b: x[i:j] @ y.T)
+                result["mismatch_detection"][method] = controls(rows, a, b)
             del matrix, a, b
-        del target, tok, model
+        del target, tok
         gc.collect()
     result["paired_recall"] = {}
     for a, b in (

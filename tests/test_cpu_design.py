@@ -6,9 +6,10 @@ import unittest
 import numpy as np
 
 from sanskrit_mt.cpu.audit import PassageIndex, fair_alarms, grams, variants
+from sanskrit_mt.cpu.duplicate_refs import max_similarity, switches
 from sanskrit_mt.cpu.entities import bio_mentions, key_text, prf
 from sanskrit_mt.cpu.genres import labels_for, work_folds
-from sanskrit_mt.cpu.matching import gold_sets, rank, token_report
+from sanskrit_mt.cpu.matching import controls, gold_sets, rank, token_report
 from sanskrit_mt.cpu.postprocess import cascade, choose
 from sanskrit_mt.cpu.routing import paired_work_chrf, statistics
 
@@ -43,6 +44,19 @@ class PassageTests(unittest.TestCase):
 
 
 class CorpusTests(unittest.TestCase):
+    def test_reference_duplicates_and_paired_switches(self):
+        self.assertEqual(max_similarity(["Test, example.", "test example!", "Unrelated."]), 1.0)
+        row = {"foil": "a", "margins": {"a": 1, "b": -2, "c": 1, "d": 3}}
+        self.assertEqual(switches([row]), {"n": 6, "resolved": 1, "introduced": 1})
+
+    def test_mismatch_control(self):
+        rows = [{"work": "a", "en": v} for v in ("one", "two", "third")]
+        results = controls(rows, np.eye(3), np.eye(3), allowed=1)
+        for stats in results.values():
+            self.assertEqual(stats["auc"], 1.0)
+            self.assertEqual(stats["recall"], 1.0)
+            self.assertEqual(stats["paired_correct"], 1.0)
+
     def test_group_disjoint_and_all_classes_in_training(self):
         rows = [{"work": str(j), "period": j % 3} for j in range(12) for _ in range(4)]
         self.assertEqual(labels_for(rows + [{"work": "solo", "period": 9}], "period"), rows)

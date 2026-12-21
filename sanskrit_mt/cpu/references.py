@@ -41,18 +41,18 @@ def status(first, second):
     return int(first < second) + 0.5 * (first == second)
 
 
-def contrasts(metric, rows, matched):
+def contrasts(metric, rows, matched, versions=VERSIONS):
     for i, j, _ in matched:
         for correct, distractor in ((i, j), (j, i)):
             a, b = rows[correct]["versions"], rows[distractor]["versions"]
             scores = {}
-            for ref in VERSIONS:
-                for v in VERSIONS:
+            for ref in versions:
+                for v in versions:
                     if v != ref:
                         scores[ref, v, True] = metric.sentence_score(a[v], [a[ref]]).score
                     scores[ref, v, False] = metric.sentence_score(b[v], [a[ref]]).score
-            for u, v in permutations(VERSIONS, 2):
-                active = [k for k in VERSIONS if k not in (u, v)]
+            for u, v in permutations(versions, 2):
+                active = [k for k in versions if k not in (u, v)]
                 margins = {k: scores[k, u, True] - scores[k, v, False] for k in [v, *active]}
                 ratio = len(a[u]) / len(b[v])
                 yield {
