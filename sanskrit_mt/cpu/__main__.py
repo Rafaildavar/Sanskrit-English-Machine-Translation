@@ -37,6 +37,7 @@ STUDIES = {
     "c5d": ("role_panel", "Карточка 02 · Направление действия в самостоятельных переводах"),
     "c5e": ("short_roles", "Карточка 02 · Самостоятельный перевод 46 событий в шести порядках"),
     "c5f": ("case_controls", "Карточка 02 · Выбор ролей после вычитания предпочтений модели"),
+    "c5g": ("case_transfer", "Карточка 02 · Контроль окончаний на корпусных событиях"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
@@ -128,7 +129,7 @@ def main():
         plan = "0013-cpu-interaction"
     elif args.study in {"c3f", "c3g", "c4d"}:
         plan = "0014-cpu-transfer"
-    elif args.study in {"c5f"}:
+    elif args.study in {"c5f", "c5g"}:
         plan = "0019-card-extension"
     elif args.study == "c5e":
         plan = "0017-card-short-input"

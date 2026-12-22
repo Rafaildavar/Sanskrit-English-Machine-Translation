@@ -29,3 +29,25 @@ class RoleControlsTests(unittest.TestCase):
         self.assertEqual(result["all"]["ties"]["tuned"], 4)
         with self.assertRaises(ValueError):
             summarize(rows[:-1], 1)
+
+
+class NaturalControlsTests(unittest.TestCase):
+    def test_surface_and_involution(self):
+        from sanskrit_mt.cpu.case_transfer import edit
+
+        for pair in (("rāmaḥ", "kṛṣṇam"), ("kṛṣṇam", "rāmaḥ")):
+            new = edit(*pair, "exchange")
+            self.assertNotEqual(pair, new)
+            self.assertEqual(edit(*new, "exchange"), pair)
+            self.assertEqual(edit(*pair, "stripped"), edit(*new, "stripped"))
+        self.assertIsNone(edit("rājā", "siṃham", "exchange"))
+        self.assertEqual(edit("rājā", "siṃham", "stripped"), ("rājā", "siṃha"))
+        self.assertIsNone(edit("rājā", "haṃsau", "stripped"))
+
+    def test_fallback_keeps_unedited_choice(self):
+        from sanskrit_mt.cpu.case_transfer import summarize
+
+        scores = {"VSO": dict(base=[1, 1], exchange=[1, 1], stripped=[-1, -1])}
+        data = summarize([dict(scores=scores, observed="VSO", exchange=False, stripped=True)])
+        self.assertEqual(data["eligible"]["exchange"], 0)
+        self.assertEqual(data["correct"], dict(base=1, exchange=1, stripped=0))
