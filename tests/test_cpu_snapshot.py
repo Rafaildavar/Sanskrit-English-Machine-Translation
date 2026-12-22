@@ -125,6 +125,43 @@ class PublicResultsTests(unittest.TestCase):
             self.assertLess(e["margin_first"] * e["margin_mean"], 0)
             self.assertAlmostEqual(e["margin_first"] + e["margin_second"], 2 * e["margin_mean"])
 
+    def test_masked_roles_match_source_and_metrics(self):
+        import csv
+        from collections import Counter
+        from sanskrit_mt.cpu.role_panel import LABELS
+
+        base, d = study("c5"), study("c5d")
+        with LABELS.open(encoding="utf-8") as file:
+            ratings = list(csv.DictReader(file, delimiter="\t"))
+        self.assertEqual(len(set(r["task_sha256"] for r in ratings)), d["unique"])
+        self.assertEqual(Counter(r["agent"] for r in ratings), d["codes"])
+        self.assertEqual(sum(int(r["borderline"]) for r in ratings), d["borderline"])
+        self.assertEqual(d["n"], d["templates"]["n"] + d["corpus"]["n"])
+        self.assertEqual(d["grammar"]["agree"], d["grammar"]["n"])
+        for s, parts in d["systems"].items():
+            for key, stats in parts.items():
+                reference = base[s]["free"][key]
+                self.assertEqual(stats["n"], reference["n"])
+                self.assertEqual(sum(stats["counts"].values()), stats["n"])
+                self.assertEqual(sum(stats["strict"].values()), stats["n"])
+                self.assertEqual(sum(stats["both"].values()), stats["n"] - reference.get("missing", 0))
+                self.assertEqual(sum(stats["forced_correct"].values()), reference["contrast_correct"])
+                self.assertEqual(stats["totals"]["capped"], reference["capped"])
+        templates = d["templates"]
+        for k, v in templates["counts"].items():
+            self.assertEqual(
+                v,
+                sum(
+                    templates[q][k]
+                    for q in ("prefers_swapped_reference", "prefers_true_reference", "tied_references")
+                ),
+            )
+        with (ROOT / "cards" / "02-minimal-pairs.csv").open(encoding="utf-8") as f:
+            examples = list(csv.DictReader(f))
+        self.assertEqual(len(examples), 1440)
+        self.assertEqual(set(Counter(r["event"] for r in examples).values()), {2})
+        self.assertEqual(len({(r["event"], r["correct"], r["swapped"]) for r in examples}), 720)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

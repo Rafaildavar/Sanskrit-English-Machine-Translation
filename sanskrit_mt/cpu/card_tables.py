@@ -61,8 +61,44 @@ def verse_tables():
     return {"01-pairs.csv": table(pairs), "01-verse-boundaries.csv": table(spans)}
 
 
+def role_tables():
+    from .roles import templates
+
+    events = [*templates(), *templates(cross=True)]
+    examples = [
+        dict(
+            event=e["id"],
+            pair=e["pair"],
+            set=e["kind"],
+            order=order.upper(),
+            sanskrit=e[order],
+            correct=e["right"],
+            swapped=e["wrong"],
+        )
+        for e in events
+        for order in ("sov", "osv")
+    ]
+    outputs = read_json(ROOT / "cpu" / "c5d.json")
+    rows = [
+        dict(
+            system=s,
+            order=order,
+            n=part["n"],
+            **part["counts"],
+            strict_preserved=part["strict"]["preserved"],
+            forced=part["totals"]["forced"],
+            both_terms=part["totals"]["both"],
+            capped=part["totals"]["capped"],
+            mean_sentence_chrf2=round(part["totals"]["sentence_chrf"], 6),
+        )
+        for s, parts in outputs["systems"].items()
+        for order, part in parts.items()
+    ]
+    return {"02-minimal-pairs.csv": table(examples), "02-free.csv": table(rows)}
+
+
 def tables():
-    return {**verse_tables(), **review_tables()}
+    return {**verse_tables(), **role_tables(), **review_tables()}
 
 
 def main():

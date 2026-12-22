@@ -595,6 +595,72 @@ def unknown():
     return fig
 
 
+def directions():
+    d = data("c5d")
+    fig = page(
+        "C5d · Кого удалось узнать в самостоятельном переводе",
+        "Шаблоны   ·   96 событий на строку   ·   Оценка ИИ с закрытым ключом   ·   Одинаковые фразы оценены один раз",
+        6.1,
+    )
+    ax = fig.add_axes([0.257, 0.187, 0.677, 0.55])
+    offsets = [6.5, 5.5, 4.0, 3.0, 1.5, 0.5]
+    labels = []
+    for i, system in enumerate(("b0", "e1", "e2")):
+        for j, order in enumerate(("sov", "osv")):
+            item = d["systems"][system][order]
+            left = 0
+            y = offsets[i * 2 + j]
+            labels.append(system.upper() + ("   ·   Субъект первым" if j == 0 else "   ·   Объект первым"))
+            for k, legend, color, fg in (
+                ("preserved", "Роли сохранены", TEAL, "white"),
+                ("reversed", "Перепутаны", RUST, "white"),
+                ("missing", "Участник не распознан", "#B9C9DE", INK),
+                ("unclear", "Неясно", "#E9EDF4", INK),
+            ):
+                value = item["counts"][k]
+                ax.barh(
+                    y, value, left=left, height=0.76, color=color, label=legend if i == 0 and j == 0 else None
+                )
+                if value:
+                    ax.text(
+                        left + value / 2,
+                        y,
+                        str(value),
+                        ha="center",
+                        va="center",
+                        color=fg,
+                        weight="bold",
+                        fontsize=10,
+                    )
+                left += value
+    ax.set(yticks=offsets, yticklabels=labels, xticks=[], xlim=(0, 96), ylim=(-0.1, 7.1))
+    ax.tick_params(axis="y", length=0, pad=12)
+    for spine in ax.spines.values():
+        spine.set_visible(False)
+    ax.legend(
+        loc="lower center",
+        bbox_to_anchor=(0.35, 1.04),
+        ncol=4,
+        handlelength=1.6,
+        columnspacing=2,
+        borderaxespad=0,
+    )
+    full = d["corpus"]["counts"]
+    fig.text(
+        0.055,
+        0.108,
+        "На 138 переводах полных фрагментов направление действия установить не удалось.",
+        weight="bold",
+    )
+    fig.text(
+        0.055,
+        0.059,
+        f"Хотя бы один участник не распознан в {full['missing']} ответах, в остальных {full['unclear']} связь неясна. Нужна оценка специалиста.",
+        color=SECONDARY,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -611,6 +677,7 @@ CHARTS = {
         orders,
         boundaries,
         unknown,
+        directions,
     )
 }
 
