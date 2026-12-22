@@ -79,3 +79,27 @@ class BootstrapBudgetTests(unittest.TestCase):
         data = rerank([1, 1, 2, 2], gaps, gaps > 0, np.ones(3), np.zeros(3), draws=30)
         self.assertEqual(data["vs_one"]["delta"], 0)
         self.assertEqual(data["vs_random"]["delta"], 0.25)
+
+
+class VerseReuseTests(unittest.TestCase):
+    def test_priority_and_weighted_boundary(self):
+        from sanskrit_mt.cpu.reference_reuse import priority, quota
+
+        x = np.array([1, -1, 0.1, 3])
+        different = np.array([True, True, False, True])
+        w = np.array([[1, 1, 1, 1], [1, 2, 1, 0]])
+        rank = priority(x, different, w)
+        self.assertEqual(rank[0, 2], 0)
+        self.assertAlmostEqual(rank[1, 1], 0.5)
+        self.assertAlmostEqual(rank[0, 1], 2 / 3)
+        p = quota(rank, w, np.array([1, 1]))
+        np.testing.assert_allclose(p, [[0.5, 0.5, 0, 0], [1 / 3, 1 / 3, 0, 0]])
+        self.assertTrue(np.allclose((p * w).sum(1), 1))
+
+    def test_priority_ignores_sign(self):
+        from sanskrit_mt.cpu.reference_reuse import priority
+
+        x = np.array([15, 12, 7, 3])
+        active = np.repeat(True, len(x))
+        weights = np.ones((1, len(x)))
+        np.testing.assert_array_equal(priority(x, active, weights), priority(-x, active, weights))
