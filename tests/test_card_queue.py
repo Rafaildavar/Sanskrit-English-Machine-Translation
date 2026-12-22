@@ -148,3 +148,60 @@ class ReviewConcentrationTests(unittest.TestCase):
         words = {1: {1}, 2: {1, 2}, 3: {2}, 4: set(), 5: {4}, 6: {4}, 7: {9}}
         self.assertEqual(list(components(words, words)), [[1, 2, 3], [5, 6]])
         self.assertEqual(list(components(words, [1, 3, 7])), [])
+
+
+class ReserveTests(unittest.TestCase):
+    def test_population_share_and_equal_ties(self):
+        import numpy as np
+        from sanskrit_mt.cpu.review_reserve import quota, reserve
+
+        self.assertEqual(quota(400, 959, 67), 28)
+        self.assertEqual(quota(1, 2, 1), 1)
+        offered = np.array([True, False, True, True, False])
+        v = reserve(np.array([1, 1, 1, -1, 1]), offered, 3, 1)
+        np.testing.assert_array_equal(v, [0.5, 0.5, 0.5, 1, 0.5])
+
+    def test_schedule_is_label_blind(self):
+        import numpy as np
+        from sanskrit_mt.cpu.review_reserve import concrete, rules
+
+        rows = [
+            dict(
+                id="s",
+                word=i,
+                conflict=i == 1,
+                votes=3,
+                alt=1,
+                conf=0.2,
+                fraction=0.6,
+                proposed=i < 3,
+                error=i > 2,
+            )
+            for i in range(6)
+        ]
+
+        def queue():
+            mask, _, r = rules(rows)
+            return concrete(rows, r, mask, 3, 2)
+
+        start = queue()
+        self.assertIn(1, start)
+        self.assertEqual(np.count_nonzero(np.array(start) >= 3), 2)
+        for r in rows:
+            r["error"] = not r["error"]
+        self.assertListEqual(start, queue())
+
+    def test_weighted_bootstrap_matches_physical_duplication(self):
+        import numpy as np
+        from sanskrit_mt.cpu.review_reserve import OUTCOMES, hits
+        from sanskrit_mt.cpu.review_empty import weights
+
+        scores = np.array([1, 2, 0, 1, 0, 2])
+        rows = [{k: i % 2 for k in OUTCOMES} for i in range(6)]
+        idx = np.array([0, 0, 1, 1, 2, 2])
+        copies = np.array([[1, 2, 0], [0, 2, 1]])
+        costs = [2, 3]
+        counts = hits(rows, scores, np.ones(6, bool), idx, copies, costs)
+        for i, k in enumerate(costs):
+            actual = np.repeat(np.arange(len(rows)), copies[i, idx])
+            self.assertAlmostEqual(counts[i, 0], weights(scores[actual], k) @ (actual % 2))
