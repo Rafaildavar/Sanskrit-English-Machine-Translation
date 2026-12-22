@@ -371,6 +371,25 @@ class PublicResultsTests(unittest.TestCase):
         self.assertEqual(sum(refit["n"] - v["n"] for v in full["leave_one_out"].values()), refit["n"])
         self.assertAlmostEqual(full["remove_feature"]["conf"]["full"], before["structure"]["error"])
 
+    def test_reference_weight_controls(self):
+        data = study("c4i")
+        for a, b in (("main", "evaluation"), ("matched", "matched")):
+            z = data[a]
+            old = study("c4f")[b]
+            self.assertEqual(z["n"], old["comparisons"])
+            for approach, summary in z["methods"].items():
+                for label in ("same", "one", "two"):
+                    r = summary[label]
+                    self.assertAlmostEqual(r["rate"], (r["losses"] + 0.5 * r["ties"]) / r["n"])
+                    if approach == "chrf":
+                        self.assertAlmostEqual(r["rate"], old["fixed"][label]["rate"])
+        x = data["negatives"]
+        for k, r in x["all"]["methods"].items():
+            self.assertEqual(
+                r["prefer_deletion"],
+                sum(x[j]["methods"][k]["prefer_deletion"] for j in ("same", "different")),
+            )
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
