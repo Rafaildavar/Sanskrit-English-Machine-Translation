@@ -1,9 +1,10 @@
 """Regenerate the public ZIP-card tables from committed aggregates, without raw texts."""
 
+from collections import Counter
 import csv
 from io import StringIO
 
-from ..config import PROJECT, read_json
+from ..config import PROJECT, file_sha256, read_json, read_jsonl
 
 ROOT = PROJECT / "history"
 CARDS = ROOT / "cards"
@@ -94,15 +95,102 @@ def role_tables():
         for s, parts in outputs["systems"].items()
         for order, part in parts.items()
     ]
-    return {"02-minimal-pairs.csv": table(examples), "02-free.csv": table(rows)}
+    short = read_json(ROOT / "cpu" / "c5e.json")
+
+    def fields(part):
+        return dict(
+            n=part["n"],
+            **part["labels"],
+            strict_preserved=part["strict"]["preserved"],
+            strict_reversed=part["strict"]["reversed"],
+            forced=part["forced"],
+            both_terms=part["both"],
+            capped=part["capped"],
+            mean_sentence_chrf2=round(part["mean_sentence_chrf"], 6),
+        )
+
+    by_event = [
+        {k: part[k] for k in ("index", "work", "observed", "check")} | fields(part)
+        for part in short["by_event"]
+    ]
+    by_order = []
+    for s, parts in short["systems"].items():
+        views = {**parts["fixed"], **parts["all"]["conditions"]}
+        by_order.extend(dict(system=s, order=k, **fields(part)) for k, part in views.items())
+    return {
+        "02-minimal-pairs.csv": table(examples),
+        "02-free.csv": table(rows),
+        "02-frames.csv": table(by_event),
+        "02-orders.csv": table(by_order),
+    }
 
 
 def tables():
     return {**verse_tables(), **role_tables(), **review_tables()}
 
 
+def moved_rows(records):
+    """Post-run bounds for changed prompts. Identical unresolved answers must cancel."""
+    rows = []
+    for system in ("b0", "e1", "e2"):
+        selected = [r for r in records if r["system"] == system]
+
+        def index(policy):
+            slots = [r for r in selected if r["order"] == r[policy]]
+            result = {r["id"]: r for r in slots}
+            if len(result) != len(slots) or not slots:
+                raise ValueError("Check policy coverage")
+            return result
+
+        observed, front = index("observed"), index("front")
+        if observed.keys() != front.keys():
+            raise ValueError("Mismatched policy groups")
+        counts = Counter()
+        for i, x in observed.items():
+            y = front[i]
+            if x["order"] == y["order"]:
+                continue
+            same = x["task_sha256"] == y["task_sha256"]
+            if same and x["label"] != y["label"]:
+                raise ValueError("Changed judgement for identical output")
+            counts[x["label"], y["label"], same] += 1
+        for (old, new, same), n in sorted(counts.items()):
+            low = int(new == "preserved") - int(old in ("preserved", "unclear"))
+            high = int(new in ("preserved", "unclear")) - int(old == "preserved")
+            rows.append(
+                dict(
+                    system=system,
+                    before=old,
+                    after=new,
+                    identical=int(same),
+                    n=n,
+                    worst_delta=0 if same else low * n,
+                    best_delta=0 if same else high * n,
+                )
+            )
+    return rows
+
+
+def movement_table():
+    run = read_json(ROOT / "cpu" / "manifest.json")["c5e"]
+    path = ROOT / "mlflow" / "artifacts" / run["run_id"] / "artifacts" / "study"
+    if file_sha256(path / "summary.json") != run["summary_sha256"]:
+        raise ValueError("C5e summary differs from recorded run")
+    return table(moved_rows(list(read_jsonl(path / "ratings.jsonl"))))
+
+
 def main():
-    for name, body in tables().items():
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument(
+        "--with-local-moves", action="store_true", help="Include the C5e transition counts from local MLflow"
+    )
+    args = parser.parse_args()
+    outputs = tables()
+    if args.with_local_moves:
+        outputs["02-moves.csv"] = movement_table()
+    for name, body in outputs.items():
         (CARDS / name).write_text(body, encoding="utf-8")
         print(name)
 

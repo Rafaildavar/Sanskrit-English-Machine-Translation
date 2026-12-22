@@ -1,0 +1,12 @@
+system,before,after,identical,n,worst_delta,best_delta
+b0,missing,missing,0,7,0,0
+b0,missing,unclear,0,3,0,3
+b0,unclear,missing,0,1,-1,0
+b0,unclear,unclear,0,2,-2,2
+e1,missing,missing,0,7,0,0
+e1,unclear,missing,0,2,-2,0
+e1,unclear,unclear,0,4,-4,4
+e2,missing,missing,0,5,0,0
+e2,missing,unclear,0,5,0,5
+e2,unclear,missing,0,2,-2,0
+e2,unclear,unclear,0,1,-1,1

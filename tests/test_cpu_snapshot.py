@@ -162,6 +162,35 @@ class PublicResultsTests(unittest.TestCase):
         self.assertEqual(set(Counter(r["event"] for r in examples).values()), {2})
         self.assertEqual(len({(r["event"], r["correct"], r["swapped"]) for r in examples}), 720)
 
+    def test_short_frame_generation_matches_forced_orders_and_all_rows(self):
+        import csv
+        from sanskrit_mt.cpu.short_roles import SHORT_LABELS
+
+        c, d = study("c5c"), study("c5e")
+        with SHORT_LABELS.open(encoding="utf-8") as file:
+            decisions = list(csv.DictReader(file, delimiter="\t"))
+        self.assertEqual(len({r["task_sha256"] for r in decisions}), d["unique"])
+        self.assertEqual(sum(int(r["borderline"]) for r in decisions), d["borderline"])
+        self.assertEqual(d["n"], c["n"] * 6 * 3)
+        self.assertEqual(len(d["by_event"]), c["n"])
+        self.assertEqual(sum(x["n"] for x in d["by_event"]), d["n"])
+        self.assertEqual(sum(d["forced_correct"].values()), d["totals"]["forced"])
+        self.assertEqual(sum(d["uncapped"].values()), d["n"] - d["totals"]["capped"])
+        for method in ("labels", "strict"):
+            for name, count in d["totals"][method].items():
+                self.assertEqual(count, sum(e[method][name] for e in d["by_event"]))
+        for model, data in d["systems"].items():
+            for k, part in {**data["fixed"], **data["all"]["conditions"]}.items():
+                self.assertEqual(part["forced"], c["systems"][model]["all"]["hits"][k])
+                self.assertEqual(sum(part["labels"].values()), 46)
+        with (ROOT / "cards" / "02-moves.csv").open(encoding="utf-8") as file:
+            moves = list(csv.DictReader(file))
+        for model in d["systems"]:
+            group = [r for r in moves if r["system"] == model]
+            self.assertEqual(sum(int(r["n"]) for r in group), c["systems"][model]["subject_moved"]["n"])
+            self.assertLessEqual(sum(int(r["worst_delta"]) for r in group), 0)
+            self.assertGreaterEqual(sum(int(r["best_delta"]) for r in group), 0)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
