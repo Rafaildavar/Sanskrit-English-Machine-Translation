@@ -96,14 +96,12 @@ class FreeTests(unittest.TestCase):
         for r in rows.values():
             expected = rows[opposite(r, exchange=False)] if r["early"] else r
             self.assertEqual(natural_order(r["sa"], r["verb"]), expected["sa"])
-        for v in FORMS:
-            r = next(x for x in rows.values() if x["verb"] == v)
-            for passive in (False, True):
-                correct = wording(r["a"], r["b"], v, passive)
-                wrong = wording(r["b"], r["a"], v, passive)
-                self.assertEqual(parse(correct, r, forms=FORMS)[1], "correct")
-                self.assertEqual(parse(wrong, r, forms=FORMS)[1], "reversed")
-                self.assertEqual(parse("Not " + correct, r, forms=FORMS)[1], "unknown")
+            for passive, voice in ((False, "active"), (True, "passive")):
+                correct = wording(r["a"], r["b"], r["verb"], passive)
+                wrong = wording(r["b"], r["a"], r["verb"], passive)
+                self.assertEqual(parse(correct, r, forms=FORMS), (voice, "correct"))
+                self.assertEqual(parse(wrong, r, forms=FORMS), (voice, "reversed"))
+                self.assertEqual(parse("Not " + correct, r, forms=FORMS), ("unknown", "unknown"))
         with self.assertRaises(ValueError):
             natural_order("rudra naram jayati", "jayati")
 
@@ -148,3 +146,49 @@ class LexicalTests(unittest.TestCase):
         scores[NULL, "Rama"] = (-2.5, 4)
         with self.assertRaises(ValueError):
             next(rerank(table, scores))
+
+
+class SampleTests(unittest.TestCase):
+    def test_blind_subset_covers_all_nouns_and_verbs_in_both_directions(self):
+        from sanskrit_mt.cpu.card_review import mixed_focus
+
+        rows = list(panel())
+        inputs = [(r["sa"], None, r["id"], "mixed", system) for r in rows for system in ("b0", "e1", "e2")]
+        tasks = list(mixed_focus(inputs))
+        self.assertEqual(len(tasks), 72)
+        selected = {x[2] for x in tasks}
+        self.assertEqual(len(selected), 24)
+        subset = [r for r in rows if r["id"] in selected]
+        self.assertEqual({r["order"] for r in subset}, {"OSV", "SOV"})
+        for key in ("name", "common", "verb", "group"):
+            self.assertEqual(sorted(Counter(r[key] for r in subset).values()), [4] * 6)
+
+
+class BlindReadingTests(unittest.TestCase):
+    def test_hash_order_and_blinded_reuse_without_disclosing_the_expected_direction(self):
+        from pathlib import Path
+        import tempfile
+        from sanskrit_mt.cpu.mixed_reading import pairs, reviewed
+
+        rows = list(panel())
+        observations = [(r["sa"], r["right"], r["id"], "mixed", s) for s in ("b0", "e1", "e2") for r in rows]
+        tasks, uses = pairs(observations)
+        self.assertEqual(len(tasks), 12)
+        self.assertEqual(Counter(uses.values()), {k: 6 for k in tasks})
+        self.assertEqual(list(tasks), sorted(tasks))
+        self.assertEqual(pairs(reversed(observations)), (tasks, uses))
+        with tempfile.TemporaryDirectory() as folder:
+            out = Path(folder) / "test.tsv"
+            records = ["task_sha256\tagent\tborderline"]
+            for key, (a, b, _, answer) in tasks.items():
+                self.assertLess(a.lower(), b.lower())
+                who = "A" if answer.lower().startswith(a.lower() + " ") else "B"
+                records.append(f"{key}\t{who}\t0")
+            out.write_text("\n".join(records) + "\n")
+            checks = reviewed(observations, out)
+            self.assertEqual(len(checks), 72)
+            self.assertTrue(all(x["audit_strict"] == "preserved" for x in checks.values()))
+        with self.assertRaises(ValueError):
+            pairs(observations[:2592])
+        with self.assertRaises(ValueError):
+            pairs(observations + observations)

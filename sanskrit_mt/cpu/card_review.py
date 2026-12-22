@@ -57,20 +57,33 @@ def blind_panel(output, name, rows, expected):
     return len(tasks)
 
 
-def worksheet(original, manifest):
+def worksheet(original, manifest, code="c6j"):
     path = DEFAULT_WORK_DIR / "cpu" / "sources" / "lex-items.json"
-    if file_sha256(path) != manifest["c6j"]["inputs"]["lex-items.json"]:
-        raise ValueError("Wrong alignment source")
-    items = {x["id"]: x for x in read_json(path)}
-    queue = list(read_jsonl(original("c6j") / "queue.jsonl"))
+    codes = ("c6j", "c6o") if code == "c6-paired" else (code,)
     words = {(r["id"], r["word"]): r for r in read_jsonl(original("c6d") / "words.jsonl")}
-    observed = read_json(original("c6j") / "summary.json")
-    units = [(r["id"], r["word"]) for r in queue]
-    if len(units) != 67 or len(set(units)) != 67 or len({x[0] for x in units}) != observed["contexts"]:
-        raise ValueError("Wrong review budget or duplicate word")
-    for metric, count in observed["observed"].items():
-        if sum(words[u][metric] for u in units) != count:
-            raise ValueError("Unexpected review totals")
+    queues = {}
+    for trial in codes:
+        if file_sha256(path) != manifest[trial]["inputs"]["lex-items.json"]:
+            raise ValueError("Wrong alignment source")
+        queue = list(read_jsonl(original(trial) / "queue.jsonl"))
+        observed = read_json(original(trial) / "summary.json")
+        units = [(r["id"], r["word"]) for r in queue]
+        if len(units) != 67 or len(set(units)) != 67 or len({x[0] for x in units}) != observed["contexts"]:
+            raise ValueError("Wrong review budget or duplicate word")
+        for metric, count in observed["observed"].items():
+            if sum(words[u][metric] for u in units) != count:
+                raise ValueError("Unexpected review totals")
+        queues[trial] = units
+    items = {x["id"]: x for x in read_json(path)}
+    return alignment_sheet(items, queues, code)
+
+
+def alignment_sheet(items, queues, code):
+    """Deduplicate by sentence ID and position, not by word form or English text."""
+    if any(len(set(group)) != len(group) for group in queues.values()):
+        raise ValueError("Repeated word within a single queue")
+    paired = len(queues) > 1
+    units = sorted(set.union(*(set(group) for group in queues.values()))) if paired else queues[code]
     # Keep words from the same sentence together to reduce reading effort. Hide rank and vote counts.
     order = list(dict.fromkeys(x[0] for x in units))
     random.Random(SEED).shuffle(order)
@@ -95,15 +108,37 @@ def worksheet(original, manifest):
                     reviewer="",
                 )
             )
-            key.append(dict(task=i, id=identity, word=pos))
+            entry = dict(task=i, id=identity, word=pos)
+            if paired:
+                entry.update({"in_" + k: int((identity, pos) in group) for k, group in queues.items()})
+            key.append(entry)
     return {
-        "reviewer/c6j.csv": table(sheet).encode("utf-8-sig"),
-        "coordinator/c6j-key.csv": table(key).encode("utf-8-sig"),
+        f"reviewer/{code}.csv": table(sheet).encode("utf-8-sig"),
+        f"coordinator/{code}-key.csv": table(key).encode("utf-8-sig"),
     }
+
+
+def mixed_focus(rows):
+    """Cover every lexical item and verb once in a small independent review set."""
+    from .mixed_cases import FORMS
+    from .roles import NOUNS
+
+    rng = random.Random(SEED)
+    names = [x for x, _ in NOUNS["new_names"]]
+    common = [x for x, _ in NOUNS["new_common"]]
+    rng.shuffle(names)
+    rng.shuffle(common)
+    selected = {f"{a}-{b}:{v}" for a, b, v in zip(names, common, FORMS, strict=True)}
+    for row in rows:
+        key, _, order = row[2].rsplit(":", 2)
+        if key in selected and order in ("OSV", "SOV"):
+            yield row
 
 
 def extended(original, events, manifest):
     output = worksheet(original, manifest)
+    output.update(worksheet(original, manifest, "c6o"))
+    output.update(worksheet(original, manifest, "c6-paired"))
     surrogate, restored, focus = [], [], []
     for code in ("c5h", "c5i"):
         for t in read_jsonl(original(code) / "translations.jsonl"):
@@ -127,6 +162,24 @@ def extended(original, events, manifest):
             ]:
                 for system, field in (("before", "baseline"), ("after", "prediction")):
                     focus.append((source, t[field], t["id"], "confirmed-e1", system))
+    mixed = [
+        (r["sa"], r["prediction"], r["id"], "mixed", s)
+        for s in ("b0", "e1", "e2")
+        for r in read_jsonl(original("c5q") / (s + "-free.jsonl"))
+    ]
+    rerank = (
+        (
+            events[t["id"]]["forms"][events[t["id"]]["observed"]],
+            t["prediction"],
+            t["id"],
+            t["policy"],
+            t["system"],
+        )
+        for t in read_jsonl(original("c5r") / "ratings.jsonl")
+    )
+    mix_tasks = blind_panel(output, "mixed", mixed, 7776)
+    quick_tasks = blind_panel(output, "mixed-focus", mixed_focus(mixed), 72)
+    rank_tasks = blind_panel(output, "rerank", rerank, 414)
     n = blind_panel(output, "focus", focus, 22)
     a = blind_panel(output, "names", surrogate, 2160)
     b = blind_panel(output, "restored", restored, 2622)
@@ -137,7 +190,12 @@ def extended(original, events, manifest):
         f"В names.jsonl {a} заданий на замену имён, в restored.jsonl ещё {b} с исходными участниками. "
         "Для всех файлов JSONL используйте команду fill c5, меняя пути к файлам. "
         "Часть текстов повторяется между наборами. Для независимой проверки дайте их разным людям.\n\n"
-        "В c6j.csv у 67 слов нужно указать соответствие в английском предложении. "
+        f"В mixed-focus.jsonl {quick_tasks} заданий для короткой проверки новых фраз. "
+        f"Полный набор mixed.jsonl содержит {mix_tasks} заданий, в rerank.jsonl {rank_tasks} "
+        "заданий на восстановление имён. Правила подсчёта те же.\n\n"
+        "Для общей проверки используйте только c6-paired.csv. В нём 79 разных заданий из двух очередей. "
+        "Для проверки одной очереди подойдут c6j.csv или c6o.csv по 67 слов. Заполняйте один из этих трёх файлов. "
+        "Для каждого слова укажите соответствие в английском предложении. "
         "Ориентируйтесь на position в segmented. В selected впишите через пробел номера из options, "
         "начиная с 1. Введите 0, если соответствия нет, или ? при сомнении. "
         "В reviewer укажите псевдоним, в comment можно объяснить решение. Сохраните CSV в UTF-8.\n"
@@ -153,10 +211,21 @@ def extended(original, events, manifest):
         "~~~bash\n.venv/bin/python -m sanskrit_mt.cpu.card_review --blank reviewer/focus.jsonl "
         "--key coordinator/focus-key.jsonl --labels R1-focus.jsonl --output focus-scores.json\n~~~\n\n"
         "Для проверки бланка с ключом опустите --labels и --output. Для других наборов замените focus "
-        "на names или restored. Несколько файлов оценок перечислите после --labels. "
+        "на names, restored, mixed, mixed-focus или rerank. Несколько файлов оценок перечислите после --labels. "
         "Таблица c6j.csv содержит 41 предложение из опубликованной части MITRA train. Номера английских "
         "позиций в бланке начинаются с 1. Ключ c6j-key.csv хранит идентификатор предложения и номер "
-        "слова в нём. Ранее опубликованные ответы экспертов в бланк не включены.\n"
+        "слова в нём. В c6o.csv 40 предложений. Для них используйте c6o-key.csv.\n\n"
+        "Для общей проверки передайте только c6-paired.csv. В c6-paired-key.csv столбцы in_c6j и in_c6o "
+        "обозначают принадлежность слова к каждой очереди. После получения оценок соедините бланк и ключ по task. "
+        "Среди 79 слов 55 входят в обе очереди. Каждую очередь оценивайте по её 67 словам. "
+        "Чтобы получить независимые оценки, выдайте копии одного бланка разным людям.\n\n"
+        "В mixed включены "
+        "7 776 выходов C5q, в rerank 414 результатов C5r. В mixed-focus выделены 72 выхода C5q "
+        "для шести пар, двух направлений действия, SOV и OSV и трёх моделей. Каждое имя, "
+        "нарицательное и глагол участвуют в одной паре. Сочетания выбраны по спискам слов с seed 42 "
+        "без учёта качества. Это часть mixed, исключите двойной счёт при объединении. "
+        "Передайте разметчику только reviewer. "
+        "Ранее опубликованные ответы экспертов в бланки не включены.\n"
     ).encode()
     return output
 

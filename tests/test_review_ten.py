@@ -124,3 +124,43 @@ class StageTests(unittest.TestCase):
         offered = np.array([r["proposed"] for r in rows])
         p = reserve(np.array(scores), offered, 67, quota(int(sum(~offered)), len(rows), 67))
         self.assertAlmostEqual(expected, count(rows, p)["error"])
+
+
+class AlignmentSheetTests(unittest.TestCase):
+    def test_blind_union_preserves_two_memberships_at_one_position(self):
+        import csv
+        import io
+        from sanskrit_mt.cpu.card_review import alignment_sheet
+
+        items = {
+            name: dict(
+                sanskrit="devaḥ devaḥ",
+                english="the god",
+                tokens=[dict(i=n, unsandhied="devaḥ") for n in (1, 2)],
+                en_tokens=[dict(t="the"), dict(t="god")],
+            )
+            for name in ("u", "v")
+        }
+        groups = {"c6j": [("u", 1), ("v", 1)], "c6o": [("u", 1), ("u", 2)]}
+
+        def sheets(g):
+            output = alignment_sheet(items, g, "c6-paired")
+            return [
+                list(csv.DictReader(io.StringIO(output[path].decode("utf-8-sig"))))
+                for path in ("reviewer/c6-paired.csv", "coordinator/c6-paired-key.csv")
+            ]
+
+        blank, key = sheets(groups)
+        self.assertEqual(len(blank), 3)
+        self.assertEqual(len(key), 3)
+        self.assertEqual([x["task"] for x in blank], [x["task"] for x in key])
+        self.assertEqual(len({x["context"] for x in blank}), 2)
+        for k, selected in groups.items():
+            self.assertEqual({(r["id"], int(r["word"])) for r in key if r["in_" + k] == "1"}, set(selected))
+        for t in blank:
+            self.assertFalse({"id", "in_c6j", "in_c6o", "votes", "rank"} & set(t))
+            self.assertFalse(t["selected"] or t["comment"] or t["reviewer"])
+        other, _ = sheets({"c6o": groups["c6o"][::-1], "c6j": groups["c6j"]})
+        self.assertEqual(other, blank)
+        with self.assertRaises(ValueError):
+            sheets({**groups, "c6j": [("u", 1), ("u", 1)]})
