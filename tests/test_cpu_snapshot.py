@@ -425,6 +425,20 @@ class PublicResultsTests(unittest.TestCase):
                     sum(e[mode].count("preserved") for e in r["events"]),
                 )
 
+    def test_restored_names_vs_names_only(self):
+        for model, x in study("c5j")["systems"].items():
+            old = study("c5e")["systems"][model]["all"]["conditions"]["observed"]["strict"]
+            for mode, data in x.items():
+                a = data["all"]
+                self.assertEqual(a["baseline_strict"], old)
+                self.assertEqual(len(data["events"]), 46)
+                self.assertEqual(sum(r["active"] for r in data["events"]), a["active"])
+                self.assertEqual(a["strict"]["preserved"] - old["preserved"], a["gains"] - a["losses"])
+                self.assertEqual(sum(a["strict"].values()), 46)
+                if mode == "other_events":
+                    self.assertEqual(a["dictionary"], 0)
+                    self.assertEqual(a["chrf2"]["baseline"], a["chrf2"]["prediction"])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

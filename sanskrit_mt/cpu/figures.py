@@ -815,6 +815,71 @@ def triage():
     return fig
 
 
+def restored():
+    canonical = data("c5i")["systems"]
+    restored = data("c5j")["systems"]
+    fig = page(
+        "Имена помогают, если известны их соответствия",
+        "Строгая оценка направления действия по ответам ИИ  ·  Слева четыре назначения имён, справа один ответ на событие",
+        5.65,
+    )
+    left = fig.add_axes((0.055, 0.255, 0.425, 0.465))
+    right = fig.add_axes((0.595, 0.255, 0.34, 0.465))
+    left.axis("off")
+    left.set_title("После перестановки, 11 событий с ранним объектом", fontsize=11.2)
+    for j, k in enumerate(("b0", "e1", "e2")):
+        x = canonical[k]["object_first"]
+        by_event = {
+            e["row"]: e["canonical"].count("preserved") for e in canonical[k]["events"] if e["first"] == "O"
+        }
+        y = 0.76 - 0.28 * j
+        left.text(0.00, y, k.upper(), fontsize=11, weight="bold", va="center")
+        counts = [by_event[i] for i in sorted(by_event)]
+        for i, v in enumerate(counts):
+            for m in range(4):
+                left.add_patch(
+                    mpl.patches.Rectangle(
+                        (0.1 + 0.071 * i + 0.031 * (m % 2), y + 0.005 - 0.057 * (m // 2)),
+                        0.026,
+                        0.049,
+                        color=TEAL if v > m else GRID,
+                        lw=0,
+                    )
+                )
+        left.text(
+            0.905,
+            y,
+            str(x["canonical"]["strict"]["preserved"]) + "/44",
+            weight="bold",
+            va="center",
+            ha="left",
+        )
+    left.text(
+        0.00, -0.025, "Один блок — событие, цвет — число успехов из четырёх.", size=9.4, color=SECONDARY
+    )
+    right.set_title("46 событий после возврата имён", fontsize=11.4)
+    grid(right)
+    for j, k in enumerate(("other_events", "cross_pair")):
+        xs = np.arange(3) + 0.165 * (2 * j - 1)
+        vals = [restored[s][k]["all"]["strict"]["preserved"] for s in ("b0", "e1", "e2")]
+        color = (GRAY, TEAL)[j]
+        right.bar(xs, vals, 0.29, color=color, label=("Словарь остальных строк", "Готовый словарь")[j])
+        for a, b in zip(xs, vals, strict=True):
+            right.text(a, b + 0.35, str(b), color=color, ha="center", weight="bold")
+    right.set_xticks(range(3), ["B0", "E1", "E2"])
+    right.set_ylim(0, 16.5)
+    right.set_yticks([0, 3, 6, 9, 12, 15])
+    right.legend(loc="upper left", fontsize=9)
+    fig.text(
+        0.055,
+        0.058,
+        "В исходном порядке слева все три системы получили 0 из 44. В остальных строках не нашлось готовых пар для возврата обоих имён.",
+        size=9.1,
+        color=SECONDARY,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -835,6 +900,7 @@ CHARTS = {
         cases,
         refcost,
         triage,
+        restored,
     )
 }
 
