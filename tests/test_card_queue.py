@@ -62,3 +62,36 @@ class ReviewFitTests(unittest.TestCase):
         folds[0] = (folds[0] + 1) % 5
         with self.assertRaises(ValueError):
             fit(rows, folds, ["signal"])
+
+
+class ReviewOpeningCostTests(unittest.TestCase):
+    def test_exact_program_matches_exhaustive_subsets(self):
+        from itertools import combinations
+        from sanskrit_mt.cpu.review_cost import optimal
+
+        batch = [
+            dict(id=x, risk=v, tie=j)
+            for j, (x, v) in enumerate(zip("aaabbcd", [0.3, 0.14, 0.08, 0.51, 0.5, 0.61, 0.32], strict=True))
+        ]
+        for price in (0, 1, 2, 4):
+            for budget in range(1, 14):
+
+                def cost(pick):
+                    return len(pick) + price * len({x["id"] for x in pick})
+
+                def expected(pick):
+                    return sum(x["risk"] for x in pick)
+
+                best = max(expected(p) for k in range(8) for p in combinations(batch, k) if cost(p) <= budget)
+                answer = optimal(batch, budget, price)
+                self.assertLessEqual(cost(answer), budget)
+                self.assertAlmostEqual(expected(answer), best)
+
+    def test_algorithm_never_uses_outcomes(self):
+        from sanskrit_mt.cpu.review_cost import greedy, optimal
+
+        sample = [dict(id=x, risk=0.5, tie=j) for j, x in enumerate("aaabbcd")]
+        for algorithm in (greedy, optimal):
+            p = algorithm(sample, 7, 2)
+            q = algorithm([dict(r, error=i % 2 == 0) for i, r in enumerate(sample)], 7, 2)
+            self.assertEqual([x["tie"] for x in p], [x["tie"] for x in q])
