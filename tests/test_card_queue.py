@@ -95,3 +95,28 @@ class ReviewOpeningCostTests(unittest.TestCase):
             p = algorithm(sample, 7, 2)
             q = algorithm([dict(r, error=i % 2 == 0) for i, r in enumerate(sample)], 7, 2)
             self.assertEqual([x["tie"] for x in p], [x["tie"] for x in q])
+
+
+class ReviewRefitTests(unittest.TestCase):
+    def test_group_replicates_never_split_a_work(self):
+        from sanskrit_mt.cpu.review_refit import resample_blocks
+
+        works = np.repeat(np.arange(20), 5)
+        folds = works % 5
+        chunks = resample_blocks(folds, works, np.random.default_rng(42))
+        for j, chunk in enumerate(chunks):
+            self.assertTrue((folds[chunk] == j).all())
+            self.assertEqual(len(chunk), 20)
+            counts = np.bincount(chunk, minlength=len(works)).reshape(-1, 5)
+            self.assertTrue((np.ptp(counts, axis=1) == 0).all())
+
+    def test_retrained_comparison_reproduces_primary_scores(self):
+        from sanskrit_mt.cpu.review_refit import comparison
+
+        rng = np.random.default_rng(10)
+        x = rng.normal(size=(100, 3))
+        y = (x[:, 1] > 0).astype(int)
+        a, b, n = comparison(np.split(np.arange(100), 5), [3] * 5, x, y, np.zeros(100))
+        self.assertAlmostEqual(b, y.sum() * 15 / 100)
+        self.assertGreater(a, b)
+        self.assertEqual(n, 100)

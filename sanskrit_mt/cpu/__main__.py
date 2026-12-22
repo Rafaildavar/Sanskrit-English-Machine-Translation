@@ -48,6 +48,7 @@ STUDIES = {
     "c6d": ("review_empty", "Карточка 03 · Как находить пропуски в той же очереди"),
     "c6e": ("review_fit", "Карточка 03 · Отбор на произведениях вне обучения"),
     "c6f": ("review_cost", "Карточка 03 · Цена чтения предложения перед проверкой слова"),
+    "c6g": ("review_refit", "Карточка 03 · Повторное обучение при пересборке произведений"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
     "c7b": ("layout", "Признаки издания и метки каталога"),
     "c8": ("audit", "Близкие места и искусственные искажения"),
@@ -138,7 +139,7 @@ def main():
         plan = "0014-cpu-transfer"
     elif args.study in {"c5f", "c5g", "c4f", "c4g", "c6d", "c6e"}:
         plan = "0019-card-extension"
-    elif args.study in {"c4h", "c6f", "c5h"}:
+    elif args.study in {"c4h", "c6f", "c5h", "c6g"}:
         plan = "0020-card-budgets"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
