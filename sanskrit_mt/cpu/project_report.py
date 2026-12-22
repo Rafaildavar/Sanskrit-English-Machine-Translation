@@ -8,6 +8,7 @@ import re
 from ..config import read_json
 from .card_index import TITLES, CODES
 from .card_tables import CARDS, ROOT, table
+from .outcomes import OBSERVATIONS
 
 ORIGINAL = {
     "ff90d9": ("MLflow", "Проверка локального журнала"),
@@ -68,6 +69,7 @@ def journal(cards=False):
                 series=CATEGORIES[group],
                 code=short,
                 question=title,
+                result=OBSERVATIONS[k or run[:6]],
                 run_id=run,
                 note="runs/" + run + ".md",
                 report=("cpu/" + k + ".md") if k else "runs/" + run + ".md",

@@ -178,7 +178,7 @@
 <ol id="runs">
 {% for r in journal %}<li data-topic="{{ r.series }}" data-run="{{ r.run_id }}">
 <time datetime="{{ r.start_utc }}">{{ r.start_utc[8:10] }}.{{ r.start_utc[5:7] }} · {{ r.start_utc[11:16] }}</time>
-<strong>{{ r.code }}</strong><a href="{{ root }}{{ r.report }}">{{ r.question }}</a>
+<strong>{{ r.code }}</strong><div><a href="{{ root }}{{ r.report }}">{{ r.question }}</a><p class="observation">{{ r.result }}</p></div>
 <a class="runid" href="{{ root }}{{ r.note }}" title="MLflow {{ r.run_id }}" aria-label="Запуск {{ r.run_id }}">{{ r.run_id[:9] }}</a></li>
 {% endfor %}</ol>
 <button type="button" id="more" hidden>Показать весь журнал</button>

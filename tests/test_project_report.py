@@ -3,6 +3,7 @@
 import re
 import unittest
 
+from sanskrit_mt.cpu.project_bundle import PUBLIC
 from sanskrit_mt.cpu.project_report import (
     ROOT,
     CARDS,
@@ -17,6 +18,20 @@ from sanskrit_mt.cpu.project_report import (
 
 
 class ProjectReportTests(unittest.TestCase):
+    def test_project_zip_excludes_local_review_and_tracking_files(self):
+        for name in (
+            "history/mlflow/artifacts/user/study/answers.json",
+            "history/figures/something.json",
+            "history/cpu/c5n/ratings.jsonl",
+            "history/cards/key.jsonl",
+            "history/../private.md",
+            "outputs/previous.zip",
+        ):
+            self.assertIsNone(PUBLIC.fullmatch(name))
+        for r in journal():
+            self.assertTrue(PUBLIC.fullmatch("history/" + r["report"]))
+            self.assertTrue(PUBLIC.fullmatch("history/" + r["note"]))
+
     def test_tables_and_fold_totals(self):
         methods = translation()
         works = comparisons()
@@ -45,6 +60,8 @@ class ProjectReportTests(unittest.TestCase):
             self.assertEqual(page.count("<li data-topic="), len(rows))
             for r in rows:
                 self.assertIn(r["run_id"], page)
+                self.assertTrue(r["result"].strip())
+                self.assertIn(r["result"], page)
             ids = re.findall(r' id="([^"]+)"', page)
             self.assertEqual(len(ids), len(set(ids)))
             for link in re.findall(r'<a [^>]*?href="([^"]+)"', page):

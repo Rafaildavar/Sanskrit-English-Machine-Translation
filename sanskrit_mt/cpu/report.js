@@ -132,7 +132,9 @@
         let matches=0;
         for (const row of records) {
             const full = (row.dataset.run +" "+ row.dataset.topic +" "+ row.dataset.keywords).toLowerCase().replace(/ё/g,"е");
-            const keep = (!group || row.dataset.topic===group) && full.includes(q);
+            const code = row.querySelector("strong").textContent.toLowerCase();
+            const match = /^(c[1-8][a-z]?|[be][012])$/.test(q) ? code===q : full.includes(q);
+            const keep = (!group || row.dataset.topic===group) && match;
             if (keep) matches++;
             row.hidden = !keep || (!expanded && matches>8);
         }

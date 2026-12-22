@@ -98,6 +98,7 @@ dt {font-weight:700}dd {max-width:72ch}
 ol {padding:0;margin:.7rem 0 1rem;list-style:none}
 li {display:grid;grid-template-columns:7.1rem 4.5rem 1fr auto;gap:.35rem .75rem;align-items:baseline;font-size:.92rem;padding:.76rem 0;border-bottom:1px solid var(--rule)}
 li time {color:var(--muted);font-size:.88rem}
+.observation {font-size:.91rem;line-height:1.45;margin-top:.3rem;color:var(--ink)}
 .runid {font-family:ui-monospace,Menlo,monospace;font-size:.84rem}
 li[hidden],[hidden] {display:none}
 footer {padding:2rem 0 3rem}
@@ -125,7 +126,7 @@ footer {padding:2rem 0 3rem}
     li {grid-template-columns:auto 1fr auto}
     li strong {grid-area:1/1}
     li time {grid-area:1/2;font-size:.79rem}
-    li a:first-of-type {grid-area:2/1/3/-1}
+    li>div {grid-area:2/1/3/-1}
     .runid {grid-area:1/3}
     .finding {padding:.85rem 1rem}
     .bar {font-size:.92rem;gap:.4rem .55rem}
@@ -308,243 +309,243 @@ footer {padding:2rem 0 3rem}
 <ol id="runs">
 <li data-topic="Начало и обучение" data-run="ff90d9f1910543818a419aa15561b94b">
 <time datetime="2026-11-23T11:40:13+00:00">23.11 · 11:40</time>
-<strong>MLflow</strong><a href="runs/ff90d9f1910543818a419aa15561b94b.md">Проверка локального журнала</a>
+<strong>MLflow</strong><div><a href="runs/ff90d9f1910543818a419aa15561b94b.md">Проверка локального журнала</a><p class="observation">Записаны тестовая метрика и файл. Этот запуск проверял только журнал.</p></div>
 <a class="runid" href="runs/ff90d9f1910543818a419aa15561b94b.md" title="MLflow ff90d9f1910543818a419aa15561b94b" aria-label="Запуск ff90d9f1910543818a419aa15561b94b">ff90d9f19</a></li>
 <li data-topic="Начало и обучение" data-run="db1f99667bcb42c1b217959749d7369c">
 <time datetime="2026-11-23T12:30:54+00:00">23.11 · 12:30</time>
-<strong>Данные</strong><a href="runs/db1f99667bcb42c1b217959749d7369c.md">Аудит данных и исключение пересечений</a>
+<strong>Данные</strong><div><a href="runs/db1f99667bcb42c1b217959749d7369c.md">Аудит данных и исключение пересечений</a><p class="observation">Из 391 541 обучающей пары осталось 390 579. Исключено 8 неполных и 954 пересекающихся пары.</p></div>
 <a class="runid" href="runs/db1f99667bcb42c1b217959749d7369c.md" title="MLflow db1f99667bcb42c1b217959749d7369c" aria-label="Запуск db1f99667bcb42c1b217959749d7369c">db1f99667</a></li>
 <li data-topic="Начало и обучение" data-run="eeb07964af574a3c9168050769a36592">
 <time datetime="2026-11-23T12:35:57+00:00">23.11 · 12:35</time>
-<strong>Лексика</strong><a href="runs/eeb07964af574a3c9168050769a36592.md">15 многозначных лемм для проверки</a>
+<strong>Лексика</strong><div><a href="runs/eeb07964af574a3c9168050769a36592.md">15 многозначных лемм для проверки</a><p class="observation">Собрано 458 примеров из обучения. Значения лемм требуют подтверждения специалистом.</p></div>
 <a class="runid" href="runs/eeb07964af574a3c9168050769a36592.md" title="MLflow eeb07964af574a3c9168050769a36592" aria-label="Запуск eeb07964af574a3c9168050769a36592">eeb07964a</a></li>
 <li data-topic="Начало и обучение" data-run="4745ccf4e6ac410fb385ecf61282b3fc">
 <time datetime="2026-11-23T12:37:00+00:00">23.11 · 12:37</time>
-<strong>B1</strong><a href="runs/4745ccf4e6ac410fb385ecf61282b3fc.md">Проверка ресурсов, обучение не начато</a>
+<strong>B1</strong><div><a href="runs/4745ccf4e6ac410fb385ecf61282b3fc.md">Проверка ресурсов, обучение не начато</a><p class="observation">При 8 ГиБ памяти требовалось около 9,17 ГиБ только для параметров, градиентов и оптимизатора. Обновлений не было.</p></div>
 <a class="runid" href="runs/4745ccf4e6ac410fb385ecf61282b3fc.md" title="MLflow 4745ccf4e6ac410fb385ecf61282b3fc" aria-label="Запуск 4745ccf4e6ac410fb385ecf61282b3fc">4745ccf4e</a></li>
 <li data-topic="Начало и обучение" data-run="74719e4d051d49cab23ec70823c5267b">
 <time datetime="2026-11-23T12:42:58+00:00">23.11 · 12:42</time>
-<strong>Данные</strong><a href="runs/74719e4d051d49cab23ec70823c5267b.md">Произведения для валидации и теста</a>
+<strong>Данные</strong><div><a href="runs/74719e4d051d49cab23ec70823c5267b.md">Произведения для валидации и теста</a><p class="observation">Произведение установлено для 5 087 строк валидации и 5 052 строк теста. Это проверка метаданных.</p></div>
 <a class="runid" href="runs/74719e4d051d49cab23ec70823c5267b.md" title="MLflow 74719e4d051d49cab23ec70823c5267b" aria-label="Запуск 74719e4d051d49cab23ec70823c5267b">74719e4d0</a></li>
 <li data-topic="Начало и обучение" data-run="de718bce83674455a91493bcbd6aed08">
 <time datetime="2026-11-23T12:48:24+00:00">23.11 · 12:48</time>
-<strong>B0</strong><a href="runs/de718bce83674455a91493bcbd6aed08.md">Первая генерация на 32 сегментах</a>
+<strong>B0</strong><div><a href="runs/de718bce83674455a91493bcbd6aed08.md">Первая генерация на 32 сегментах</a><p class="observation">Базовая модель на CPU получила 15,1759 chrF2. Все входы поместились в лимит.</p></div>
 <a class="runid" href="runs/de718bce83674455a91493bcbd6aed08.md" title="MLflow de718bce83674455a91493bcbd6aed08" aria-label="Запуск de718bce83674455a91493bcbd6aed08">de718bce8</a></li>
 <li data-topic="Начало и обучение" data-run="26844497a2fa4bcaa2b67e1792c3a688">
 <time datetime="2026-11-23T12:53:25+00:00">23.11 · 12:53</time>
-<strong>Данные</strong><a href="runs/26844497a2fa4bcaa2b67e1792c3a688.md">Первая попытка привязки обучения, прервана</a>
+<strong>Данные</strong><div><a href="runs/26844497a2fa4bcaa2b67e1792c3a688.md">Первая попытка привязки обучения, прервана</a><p class="observation">Загрузка прервалась из-за сбоя DNS. Результат получен в следующем запуске.</p></div>
 <a class="runid" href="runs/26844497a2fa4bcaa2b67e1792c3a688.md" title="MLflow 26844497a2fa4bcaa2b67e1792c3a688" aria-label="Запуск 26844497a2fa4bcaa2b67e1792c3a688">26844497a</a></li>
 <li data-topic="Начало и обучение" data-run="f5e88cb834af475ab180979fd5ff4c2f">
 <time datetime="2026-11-23T12:57:01+00:00">23.11 · 12:57</time>
-<strong>Данные</strong><a href="runs/f5e88cb834af475ab180979fd5ff4c2f.md">Привязка обучающей части к произведениям</a>
+<strong>Данные</strong><div><a href="runs/f5e88cb834af475ab180979fd5ff4c2f.md">Привязка обучающей части к произведениям</a><p class="observation">Удалось установить произведение для 391 510 из 391 541 строк обучения.</p></div>
 <a class="runid" href="runs/f5e88cb834af475ab180979fd5ff4c2f.md" title="MLflow f5e88cb834af475ab180979fd5ff4c2f" aria-label="Запуск f5e88cb834af475ab180979fd5ff4c2f">f5e88cb83</a></li>
 <li data-topic="Начало и обучение" data-run="8d42c66739794af6a8afa276be1dd35a">
 <time datetime="2026-11-23T14:17:02+00:00">23.11 · 14:17</time>
-<strong>Данные</strong><a href="runs/8d42c66739794af6a8afa276be1dd35a.md">Повтор аудита в облачной среде</a>
+<strong>Данные</strong><div><a href="runs/8d42c66739794af6a8afa276be1dd35a.md">Повтор аудита в облачной среде</a><p class="observation">Числа локального аудита совпали, для обучения допущено 390 579 пар.</p></div>
 <a class="runid" href="runs/8d42c66739794af6a8afa276be1dd35a.md" title="MLflow 8d42c66739794af6a8afa276be1dd35a" aria-label="Запуск 8d42c66739794af6a8afa276be1dd35a">8d42c6673</a></li>
 <li data-topic="Начало и обучение" data-run="362f83a092e24c3582d35043613025e1">
 <time datetime="2026-11-23T14:19:19+00:00">23.11 · 14:19</time>
-<strong>B1</strong><a href="runs/362f83a092e24c3582d35043613025e1.md">Четыре шага обучения всех параметров на 128 парах</a>
+<strong>B1</strong><div><a href="runs/362f83a092e24c3582d35043613025e1.md">Четыре шага обучения всех параметров на 128 парах</a><p class="observation">Выбран второй шаг. После загрузки весов получили 16,0759 chrF2 на 32 строках.</p></div>
 <a class="runid" href="runs/362f83a092e24c3582d35043613025e1.md" title="MLflow 362f83a092e24c3582d35043613025e1" aria-label="Запуск 362f83a092e24c3582d35043613025e1">362f83a09</a></li>
 <li data-topic="Начало и обучение" data-run="132e8411c7fc4955b6b1a46c1b05951f">
 <time datetime="2026-12-09T14:21:39+00:00">09.12 · 14:21</time>
-<strong>E1</strong><a href="runs/132e8411c7fc4955b6b1a46c1b05951f.md">Адаптер с фильтрацией по отношению длин</a>
+<strong>E1</strong><div><a href="runs/132e8411c7fc4955b6b1a46c1b05951f.md">Адаптер с фильтрацией по отношению длин</a><p class="observation">Максимум 16,1114 chrF2 на шаге 384. На шаге 512 получили 16,1092 против 15,9132 у контроля.</p></div>
 <a class="runid" href="runs/132e8411c7fc4955b6b1a46c1b05951f.md" title="MLflow 132e8411c7fc4955b6b1a46c1b05951f" aria-label="Запуск 132e8411c7fc4955b6b1a46c1b05951f">132e8411c</a></li>
 <li data-topic="Начало и обучение" data-run="051e74cd9ab943d6829efc9cbaee5a44">
 <time datetime="2026-12-15T07:08:48+00:00">15.12 · 07:08</time>
-<strong>E2</strong><a href="runs/051e74cd9ab943d6829efc9cbaee5a44.md">Адаптер с повышенной долей редких жанров</a>
+<strong>E2</strong><div><a href="runs/051e74cd9ab943d6829efc9cbaee5a44.md">Адаптер с повышенной долей редких жанров</a><p class="observation">Максимум 16,0078 chrF2 на шаге 384. На шаге 512 разница с E1 составила -0,1367, интервал включает ноль.</p></div>
 <a class="runid" href="runs/051e74cd9ab943d6829efc9cbaee5a44.md" title="MLflow 051e74cd9ab943d6829efc9cbaee5a44" aria-label="Запуск 051e74cd9ab943d6829efc9cbaee5a44">051e74cd9</a></li>
 <li data-topic="Остальные CPU" data-run="d7c6fe36c29a413ab7c2595e9416f11a">
 <time datetime="2026-12-21T16:06:26+00:00">21.12 · 16:06</time>
-<strong>C3</strong><a href="cpu/c3.md">Как заранее найти трудные строки</a>
+<strong>C3</strong><div><a href="cpu/c3.md">Как заранее найти трудные строки</a><p class="observation">Из 1 118 слабых переводов повторы выявили 831, признаки исходника только 291.</p></div>
 <a class="runid" href="runs/d7c6fe36c29a413ab7c2595e9416f11a.md" title="MLflow d7c6fe36c29a413ab7c2595e9416f11a" aria-label="Запуск d7c6fe36c29a413ab7c2595e9416f11a">d7c6fe36c</a></li>
 <li data-topic="Остальные CPU" data-run="970fe7133b2e4089a96f5f0d74c1ef22">
 <time datetime="2026-12-21T16:08:06+00:00">21.12 · 16:08</time>
-<strong>C3b</strong><a href="cpu/c3b.md">Помогают ли дополнительные варианты</a>
+<strong>C3b</strong><div><a href="cpu/c3b.md">Помогают ли дополнительные варианты</a><p class="observation">Выбор из восьми дал 20,1382 chrF2 против 16,1114 у E1. Рост во всех 12 файлах.</p></div>
 <a class="runid" href="runs/970fe7133b2e4089a96f5f0d74c1ef22.md" title="MLflow 970fe7133b2e4089a96f5f0d74c1ef22" aria-label="Запуск 970fe7133b2e4089a96f5f0d74c1ef22">970fe7133</a></li>
 <li data-topic="Эталоны" data-run="2d878fa429e54a14ab9a6feb470baa62">
 <time datetime="2026-12-21T16:09:20+00:00">21.12 · 16:09</time>
-<strong>C4</strong><a href="cpu/c4.md">Основное сравнение пяти версий и трёх метрик</a>
+<strong>C4</strong><div><a href="cpu/c4.md">Основное сравнение пяти версий и трёх метрик</a><p class="observation">При общей версии эталона и ложного кандидата ошибка 10,05%. С одним внешним эталоном 4,37%, с двумя 2,53%.</p></div>
 <a class="runid" href="runs/2d878fa429e54a14ab9a6feb470baa62.md" title="MLflow 2d878fa429e54a14ab9a6feb470baa62" aria-label="Запуск 2d878fa429e54a14ab9a6feb470baa62">2d878fa42</a></li>
 <li data-topic="Эксперт" data-run="090672f350374f4c9c5946b3b555b746">
 <time datetime="2026-12-21T16:09:52+00:00">21.12 · 16:09</time>
-<strong>C6</strong><a href="cpu/c6.md">Точный повтор отбора из 559 соответствий</a>
+<strong>C6</strong><div><a href="cpu/c6.md">Точный повтор отбора из 559 соответствий</a><p class="observation">Голосование нашло 24 расхождения из 53 за 67 проверок. По уверенности ожидали 8,81, случайно 6,35.</p></div>
 <a class="runid" href="runs/090672f350374f4c9c5946b3b555b746.md" title="MLflow 090672f350374f4c9c5946b3b555b746" aria-label="Запуск 090672f350374f4c9c5946b3b555b746">090672f35</a></li>
 <li data-topic="Остальные CPU" data-run="161f929b6c1849b192c0e4fa9f5d6b2d">
 <time datetime="2026-12-21T16:25:32+00:00">21.12 · 16:25</time>
-<strong>C6b</strong><a href="cpu/c6b.md">Как имена переходят из перевода в оригинал</a>
+<strong>C6b</strong><div><a href="cpu/c6b.md">Как имена переходят из перевода в оригинал</a><p class="observation">На 41 связи при фиксированных английских упоминаниях F1 основной модели 0,932, у eflomal 0,776.</p></div>
 <a class="runid" href="runs/161f929b6c1849b192c0e4fa9f5d6b2d.md" title="MLflow 161f929b6c1849b192c0e4fa9f5d6b2d" aria-label="Запуск 161f929b6c1849b192c0e4fa9f5d6b2d">161f929b6</a></li>
 <li data-topic="Остальные CPU" data-run="8384f6c3c8fc4af5a7ae691fc6b764dc">
 <time datetime="2026-12-21T16:25:57+00:00">21.12 · 16:25</time>
-<strong>C3c</strong><a href="cpu/c3c.md">Когда остановить перебор переводов</a>
+<strong>C3c</strong><div><a href="cpu/c3c.md">Когда остановить перебор переводов</a><p class="observation">При пороге 20% получено 20,2586 chrF2. По архиву нужно 18 752 запроса вместо 44 696.</p></div>
 <a class="runid" href="runs/8384f6c3c8fc4af5a7ae691fc6b764dc.md" title="MLflow 8384f6c3c8fc4af5a7ae691fc6b764dc" aria-label="Запуск 8384f6c3c8fc4af5a7ae691fc6b764dc">8384f6c3c</a></li>
 <li data-topic="Остальные CPU" data-run="f6e53a44c9484b3ea73e3660331f8d8c">
 <time datetime="2026-12-21T16:27:20+00:00">21.12 · 16:27</time>
-<strong>C8</strong><a href="cpu/c8.md">Близкие места и ошибочные пары</a>
+<strong>C8</strong><div><a href="cpu/c8.md">Близкие места и ошибочные пары</a><p class="observation">У 192 из 5 320 строк есть близкий исходник. Без них выбор из восьми всё ещё выше E1 на 4,01 chrF2.</p></div>
 <a class="runid" href="runs/f6e53a44c9484b3ea73e3660331f8d8c.md" title="MLflow f6e53a44c9484b3ea73e3660331f8d8c" aria-label="Запуск f6e53a44c9484b3ea73e3660331f8d8c">f6e53a44c</a></li>
 <li data-topic="Остальные CPU" data-run="ec4cd91027bb4c08bff3df6af49b0b75">
 <time datetime="2026-12-21T16:29:39+00:00">21.12 · 16:29</time>
-<strong>C7</strong><a href="cpu/c7.md">Период, жанр и переводчик на новых произведениях</a>
+<strong>C7</strong><div><a href="cpu/c7.md">Период, жанр и переводчик на новых произведениях</a><p class="observation">При проверке на новых книгах macro-F1 жанра упала с 0,704 до 0,412, периода с 0,717 до 0,405.</p></div>
 <a class="runid" href="runs/ec4cd91027bb4c08bff3df6af49b0b75.md" title="MLflow ec4cd91027bb4c08bff3df6af49b0b75" aria-label="Запуск ec4cd91027bb4c08bff3df6af49b0b75">ec4cd9102</a></li>
 <li data-topic="Эталоны" data-run="235925ee3e034ccf89c4fde1f7c182c6">
 <time datetime="2026-12-21T16:33:02+00:00">21.12 · 16:33</time>
-<strong>C4b</strong><a href="cpu/c4b.md">Дубли, замена версии и исключение глав</a>
+<strong>C4b</strong><div><a href="cpu/c4b.md">Дубли, замена версии и исключение глав</a><p class="observation">После исключения главы 8 осталось 90 пар. Два внешних эталона дали 2,02% ошибок против 3,53% с одним.</p></div>
 <a class="runid" href="runs/235925ee3e034ccf89c4fde1f7c182c6.md" title="MLflow 235925ee3e034ccf89c4fde1f7c182c6" aria-label="Запуск 235925ee3e034ccf89c4fde1f7c182c6">235925ee3</a></li>
 <li data-topic="Остальные CPU" data-run="bab3732cfa7e40768b477dfe9429dc43">
 <time datetime="2026-12-21T16:45:29+00:00">21.12 · 16:45</time>
-<strong>C7b</strong><a href="cpu/c7b.md">Роль оформления в классификации</a>
+<strong>C7b</strong><div><a href="cpu/c7b.md">Роль оформления в классификации</a><p class="observation">Без пунктуации macro-F1 для переводчика осталась 0,557. По одному оформлению получили 0,267.</p></div>
 <a class="runid" href="runs/bab3732cfa7e40768b477dfe9429dc43.md" title="MLflow bab3732cfa7e40768b477dfe9429dc43" aria-label="Запуск bab3732cfa7e40768b477dfe9429dc43">bab3732cf</a></li>
 <li data-topic="Остальные CPU" data-run="8a753dfc765f4816b99482a7774b4824">
 <time datetime="2026-12-21T17:25:45+00:00">21.12 · 17:25</time>
-<strong>C4c</strong><a href="cpu/c4c.md">Что ещё меняется вместе с chrF2</a>
+<strong>C4c</strong><div><a href="cpu/c4c.md">Что ещё меняется вместе с chrF2</a><p class="observation">Ранняя остановка повысила BLEU на 1,28. При смене залога в 720 фразах метрики предпочли ответы с перепутанными ролями.</p></div>
 <a class="runid" href="runs/8a753dfc765f4816b99482a7774b4824.md" title="MLflow 8a753dfc765f4816b99482a7774b4824" aria-label="Запуск 8a753dfc765f4816b99482a7774b4824">8a753dfc7</a></li>
 <li data-topic="Остальные CPU" data-run="4d4af823b6314667a42d32adc5da1ca8">
 <time datetime="2026-12-21T18:48:19+00:00">21.12 · 18:48</time>
-<strong>C1</strong><a href="cpu/c1.md">Письменность и разбиение слов</a>
+<strong>C1</strong><div><a href="cpu/c1.md">Письменность и разбиение слов</a><p class="observation">На 360 строках E1 дала 15,96 chrF2 в деванагари, 6,99 в IAST и 8,72 без диакритики.</p></div>
 <a class="runid" href="runs/4d4af823b6314667a42d32adc5da1ca8.md" title="MLflow 4d4af823b6314667a42d32adc5da1ca8" aria-label="Запуск 4d4af823b6314667a42d32adc5da1ca8">4d4af823b</a></li>
 <li data-topic="Остальные CPU" data-run="e5bdb11e754c40299231fbe0182388cf">
 <time datetime="2026-12-21T19:37:46+00:00">21.12 · 19:37</time>
-<strong>C2</strong><a href="cpu/c2.md">Токенизация и сопоставление предложений</a>
+<strong>C2</strong><div><a href="cpu/c2.md">Токенизация и сопоставление предложений</a><p class="observation">При центрировании по другим книгам E5 нашла 1 713 строк из 5 587, NLLB нашла 1 283.</p></div>
 <a class="runid" href="runs/e5bdb11e754c40299231fbe0182388cf.md" title="MLflow e5bdb11e754c40299231fbe0182388cf" aria-label="Запуск e5bdb11e754c40299231fbe0182388cf">e5bdb11e7</a></li>
 <li data-topic="Роли" data-run="f71c8fa1def94b06954d141a444ed771">
 <time datetime="2026-12-21T20:30:31+00:00">21.12 · 20:30</time>
-<strong>C5</strong><a href="cpu/c5.md">Шаблоны, полные события и 714 самостоятельных выходов</a>
+<strong>C5</strong><div><a href="cpu/c5.md">Шаблоны, полные фразы и 714 самостоятельных переводов</a><p class="observation">При объекте в начале из 720 пар верный ответ выбрали B0 в 102 случаях, E1 в 394 и E2 в 386.</p></div>
 <a class="runid" href="runs/f71c8fa1def94b06954d141a444ed771.md" title="MLflow f71c8fa1def94b06954d141a444ed771" aria-label="Запуск f71c8fa1def94b06954d141a444ed771">f71c8fa1d</a></li>
 <li data-topic="Роли" data-run="c26ed5f16aa7426bb4685226c3681642">
 <time datetime="2026-12-21T20:38:34+00:00">21.12 · 20:38</time>
-<strong>C5b</strong><a href="cpu/c5b.md">Проверка направления по залогу</a>
+<strong>C5b</strong><div><a href="cpu/c5b.md">Проверка направления по залогу</a><p class="observation">У E1 в 11 из 19 ответов с обратным порядком упоминаний направление действия верное.</p></div>
 <a class="runid" href="runs/c26ed5f16aa7426bb4685226c3681642.md" title="MLflow c26ed5f16aa7426bb4685226c3681642" aria-label="Запуск c26ed5f16aa7426bb4685226c3681642">c26ed5f16</a></li>
 <li data-topic="Остальные CPU" data-run="ea9bc66092e1490a8d5b5a0e9eb3456e">
 <time datetime="2026-12-21T20:45:04+00:00">21.12 · 20:45</time>
-<strong>C3e</strong><a href="cpu/c3e.md">В каком порядке запрашивать переводы</a>
+<strong>C3e</strong><div><a href="cpu/c3e.md">В каком порядке запрашивать переводы</a><p class="observation">Подбор на других книгах дал 20,4679 chrF2 за 18 530 запросов. Прежний порядок уступил в 11 файлах.</p></div>
 <a class="runid" href="runs/ea9bc66092e1490a8d5b5a0e9eb3456e.md" title="MLflow ea9bc66092e1490a8d5b5a0e9eb3456e" aria-label="Запуск ea9bc66092e1490a8d5b5a0e9eb3456e">ea9bc6609</a></li>
 <li data-topic="Остальные CPU" data-run="e443b90cdb8842119dea576a368f36be">
 <time datetime="2026-12-21T21:18:20+00:00">21.12 · 21:18</time>
-<strong>C1b</strong><a href="cpu/c1b.md">Изолированная проверка пробелов</a>
+<strong>C1b</strong><div><a href="cpu/c1b.md">Изолированная проверка пробелов</a><p class="observation">Вставка пробелов дала -0,32 chrF2 на 143 стихах. Устойчивого эффекта нет.</p></div>
 <a class="runid" href="runs/e443b90cdb8842119dea576a368f36be.md" title="MLflow e443b90cdb8842119dea576a368f36be" aria-label="Запуск e443b90cdb8842119dea576a368f36be">e443b90cd</a></li>
 <li data-topic="Остальные CPU" data-run="a9c8ca6a77d442e19baadeb18c3bf2c4">
 <time datetime="2026-12-21T22:01:39+00:00">21.12 · 22:01</time>
-<strong>C1c</strong><a href="cpu/c1c.md">Достаточно ли запретить неизвестный токен</a>
+<strong>C1c</strong><div><a href="cpu/c1c.md">Достаточно ли запретить неизвестный токен</a><p class="observation">Убрали 85 пустых ответов. Запрет повторных троек поднял chrF2 с 7,00 до 15,56 на IAST.</p></div>
 <a class="runid" href="runs/a9c8ca6a77d442e19baadeb18c3bf2c4.md" title="MLflow a9c8ca6a77d442e19baadeb18c3bf2c4" aria-label="Запуск a9c8ca6a77d442e19baadeb18c3bf2c4">a9c8ca6a7</a></li>
 <li data-topic="Роли" data-run="5b18f94aad6140009d69800ff1f44772">
 <time datetime="2026-12-22T05:02:55+00:00">22.12 · 05:02</time>
-<strong>C5c</strong><a href="cpu/c5c.md">Выбор ответа для всех шести порядков слов</a>
+<strong>C5c</strong><div><a href="cpu/c5c.md">Выбор ответа для всех шести порядков слов</a><p class="observation">Подлежащее в начале дало E1 41 вместо 39 из 46. Без трёх спорных фраз в обоих случаях 38 из 43.</p></div>
 <a class="runid" href="runs/5b18f94aad6140009d69800ff1f44772.md" title="MLflow 5b18f94aad6140009d69800ff1f44772" aria-label="Запуск 5b18f94aad6140009d69800ff1f44772">5b18f94aa</a></li>
 <li data-topic="Эксперт" data-run="7776010b460e4a1bba7a512b9ba3276a">
 <time datetime="2026-12-22T05:03:10+00:00">22.12 · 05:03</time>
-<strong>C6c</strong><a href="cpu/c6c.md">Потеря одного голоса, ничьи и разбор единогласия</a>
+<strong>C6c</strong><div><a href="cpu/c6c.md">Потеря одного голоса, ничьи и разбор единогласия</a><p class="observation">Без одного дополнительного голоса ожидается от 20,95 до 24,35 находки. При единогласии осталось 11 расхождений.</p></div>
 <a class="runid" href="runs/7776010b460e4a1bba7a512b9ba3276a.md" title="MLflow 7776010b460e4a1bba7a512b9ba3276a" aria-label="Запуск 7776010b460e4a1bba7a512b9ba3276a">7776010b4</a></li>
 <li data-topic="Эталоны" data-run="2fb0f8c4122a48069160747b4d869332">
 <time datetime="2026-12-22T05:08:40+00:00">22.12 · 05:08</time>
-<strong>C4e</strong><a href="cpu/c4e.md">Нумерация стихов и совместное ограничение выборки</a>
+<strong>C4e</strong><div><a href="cpu/c4e.md">Нумерация стихов и совместное ограничение выборки</a><p class="observation">На 63 парах после всех ограничений второй эталон снизил число ошибок со 161 до 96 из 3 210.</p></div>
 <a class="runid" href="runs/2fb0f8c4122a48069160747b4d869332.md" title="MLflow 2fb0f8c4122a48069160747b4d869332" aria-label="Запуск 2fb0f8c4122a48069160747b4d869332">2fb0f8c41</a></li>
 <li data-topic="Роли" data-run="da5e06ec96f34f3989d1b373cfa26353">
 <time datetime="2026-12-22T05:15:22+00:00">22.12 · 05:15</time>
-<strong>C5d</strong><a href="cpu/c5d.md">Чтение 714 выходов ИИ с закрытым ключом</a>
+<strong>C5d</strong><div><a href="cpu/c5d.md">Оценка 714 ответов без названия системы и ключа</a><p class="observation">При 23 перестановках ролей из 41 сохранились оба имени. На полных входах в 122 из 138 ответов не распознан участник.</p></div>
 <a class="runid" href="runs/da5e06ec96f34f3989d1b373cfa26353.md" title="MLflow da5e06ec96f34f3989d1b373cfa26353" aria-label="Запуск da5e06ec96f34f3989d1b373cfa26353">da5e06ec9</a></li>
 <li data-topic="Роли" data-run="f9f4e15ec93a49439987c54faedfc464">
 <time datetime="2026-12-22T05:25:15+00:00">22.12 · 05:25</time>
-<strong>C5e</strong><a href="cpu/c5e.md">828 самостоятельных переводов коротких событий</a>
+<strong>C5e</strong><div><a href="cpu/c5e.md">828 самостоятельных переводов коротких событий</a><p class="observation">Направление различимо в 30 из 828 переводов. Все 30 ответов относятся всего к четырём событиям.</p></div>
 <a class="runid" href="runs/f9f4e15ec93a49439987c54faedfc464.md" title="MLflow f9f4e15ec93a49439987c54faedfc464" aria-label="Запуск f9f4e15ec93a49439987c54faedfc464">f9f4e15ec</a></li>
 <li data-topic="Роли" data-run="ac2ccc5b2b2441509db5b85b1b16b1ae">
 <time datetime="2026-12-22T05:51:27+00:00">22.12 · 05:51</time>
-<strong>C5f</strong><a href="cpu/c5f.md">Влияние окончаний в парах с готовыми ответами</a>
+<strong>C5f</strong><div><a href="cpu/c5f.md">Влияние окончаний в парах с готовыми ответами</a><p class="observation">При объекте в начале E1 дала 394 верных выбора из 720, с вычетом основ 691, с обменом окончаний 710.</p></div>
 <a class="runid" href="runs/ac2ccc5b2b2441509db5b85b1b16b1ae.md" title="MLflow ac2ccc5b2b2441509db5b85b1b16b1ae" aria-label="Запуск ac2ccc5b2b2441509db5b85b1b16b1ae">ac2ccc5b2</a></li>
 <li data-topic="Эталоны" data-run="8953a90d19fd430cb6f1522b73625d8d">
 <time datetime="2026-12-22T05:55:58+00:00">22.12 · 05:55</time>
-<strong>C4f</strong><a href="cpu/c4f.md">Порог второго эталона на 204 парах стихов</a>
+<strong>C4f</strong><div><a href="cpu/c4f.md">Порог второго эталона на 204 парах стихов</a><p class="observation">На 204 новых парах второй эталон понадобился в 28,62% решений. Ошибка снизилась с 4,67% до 2,95%.</p></div>
 <a class="runid" href="runs/8953a90d19fd430cb6f1522b73625d8d.md" title="MLflow 8953a90d19fd430cb6f1522b73625d8d" aria-label="Запуск 8953a90d19fd430cb6f1522b73625d8d">8953a90d1</a></li>
 <li data-topic="Роли" data-run="53d1f538f34c4aea95a614f936bf9335">
 <time datetime="2026-12-22T05:59:10+00:00">22.12 · 05:59</time>
-<strong>C5g</strong><a href="cpu/c5g.md">Перенос обмена окончаниями на корпусные события</a>
+<strong>C5g</strong><div><a href="cpu/c5g.md">Перенос обмена окончаниями на корпусные события</a><p class="observation">Обмен применим для 16 из 46 событий. У E1 два исправления и одна потеря, общий счёт вырос с 39 до 40.</p></div>
 <a class="runid" href="runs/53d1f538f34c4aea95a614f936bf9335.md" title="MLflow 53d1f538f34c4aea95a614f936bf9335" aria-label="Запуск 53d1f538f34c4aea95a614f936bf9335">53d1f538f</a></li>
 <li data-topic="Эталоны" data-run="83642e1450714021ad1fa90853aaf8d0">
 <time datetime="2026-12-22T05:59:39+00:00">22.12 · 05:59</time>
-<strong>C4g</strong><a href="cpu/c4g.md">Перенос правила на реальные переводы E1 и E2</a>
+<strong>C4g</strong><div><a href="cpu/c4g.md">Перенос правила на реальные переводы E1 и E2</a><p class="observation">На шаге 384 отбор четверти сравнений дал 10,29% расхождений против 11,20% при случайном отборе. Интервал включает ноль.</p></div>
 <a class="runid" href="runs/83642e1450714021ad1fa90853aaf8d0.md" title="MLflow 83642e1450714021ad1fa90853aaf8d0" aria-label="Запуск 83642e1450714021ad1fa90853aaf8d0">83642e145</a></li>
 <li data-topic="Эксперт" data-run="fc1cb3591f1648c7b87ce25e7b181971">
 <time datetime="2026-12-22T06:03:47+00:00">22.12 · 06:03</time>
-<strong>C6d</strong><a href="cpu/c6d.md">Включение в очередь 400 пустых ответов</a>
+<strong>C6d</strong><div><a href="cpu/c6d.md">Включение в очередь 400 пустых ответов</a><p class="observation">Очередь расширили с 559 до 959 слов. При 67 проверках новая схема даёт 28,64 расхождения из 125.</p></div>
 <a class="runid" href="runs/fc1cb3591f1648c7b87ce25e7b181971.md" title="MLflow fc1cb3591f1648c7b87ce25e7b181971" aria-label="Запуск fc1cb3591f1648c7b87ce25e7b181971">fc1cb3591</a></li>
 <li data-topic="Эксперт" data-run="44dbe2d28cc34d4da115c13de9967c3e">
 <time datetime="2026-12-22T06:05:29+00:00">22.12 · 06:05</time>
-<strong>C6e</strong><a href="cpu/c6e.md">Сравнение с регрессией на отложенных произведениях</a>
+<strong>C6e</strong><div><a href="cpu/c6e.md">Сравнение с регрессией на отложенных произведениях</a><p class="observation">При пяти квотах модель нашла 37 расхождений, из них 11 пропусков. У правила C6d ожидалось 29,78.</p></div>
 <a class="runid" href="runs/44dbe2d28cc34d4da115c13de9967c3e.md" title="MLflow 44dbe2d28cc34d4da115c13de9967c3e" aria-label="Запуск 44dbe2d28cc34d4da115c13de9967c3e">44dbe2d28</a></li>
 <li data-topic="Эталоны" data-run="d86d118929704e3f955ed60b0274099f">
 <time datetime="2026-12-22T06:13:03+00:00">22.12 · 06:13</time>
-<strong>C4h</strong><a href="cpu/c4h.md">Один набор дополнительных эталонов для четырёх шагов</a>
+<strong>C4h</strong><div><a href="cpu/c4h.md">Один набор дополнительных эталонов для четырёх шагов</a><p class="observation">Общий набор из 46 версий снизил расхождения с 12,16% до 11,63%. Отбор по ранним шагам для поздних не помог.</p></div>
 <a class="runid" href="runs/d86d118929704e3f955ed60b0274099f.md" title="MLflow d86d118929704e3f955ed60b0274099f" aria-label="Запуск d86d118929704e3f955ed60b0274099f">d86d11892</a></li>
 <li data-topic="Эксперт" data-run="2fa185f1164544a69f0b6e7845dd1da6">
 <time datetime="2026-12-22T06:14:05+00:00">22.12 · 06:14</time>
-<strong>C6f</strong><a href="cpu/c6f.md">Стоимость чтения контекста</a>
+<strong>C6f</strong><div><a href="cpu/c6f.md">Стоимость чтения контекста</a><p class="observation">Если чтение нового предложения стоит две единицы, группировка при бюджете 67 дала 25 находок вместо 22.</p></div>
 <a class="runid" href="runs/2fa185f1164544a69f0b6e7845dd1da6.md" title="MLflow 2fa185f1164544a69f0b6e7845dd1da6" aria-label="Запуск 2fa185f1164544a69f0b6e7845dd1da6">2fa185f11</a></li>
 <li data-topic="Роли" data-run="6659574b286341748cd0596b71d660c3">
 <time datetime="2026-12-22T06:16:36+00:00">22.12 · 06:16</time>
-<strong>C5h</strong><a href="cpu/c5h.md">Подстановка двух имён и контроль основ</a>
+<strong>C5h</strong><div><a href="cpu/c5h.md">Подстановка двух имён и контроль основ</a><p class="observation">У E1 верны 11 из 90 ответов. Оба варианта имён сработали в 3 из 45 событий.</p></div>
 <a class="runid" href="runs/6659574b286341748cd0596b71d660c3.md" title="MLflow 6659574b286341748cd0596b71d660c3" aria-label="Запуск 6659574b286341748cd0596b71d660c3">6659574b2</a></li>
 <li data-topic="Эксперт" data-run="8abc8d6625ba4e33864f3050b923c802">
 <time datetime="2026-12-22T06:18:18+00:00">22.12 · 06:18</time>
-<strong>C6g</strong><a href="cpu/c6g.md">Повторное обучение при пересборке произведений</a>
+<strong>C6g</strong><div><a href="cpu/c6g.md">Повторное обучение при пересборке произведений</a><p class="observation">После 5 000 пересборок с обучением интервал разницы с C6d составил [-4,50, +13,50]. Он включает ноль.</p></div>
 <a class="runid" href="runs/8abc8d6625ba4e33864f3050b923c802.md" title="MLflow 8abc8d6625ba4e33864f3050b923c802" aria-label="Запуск 8abc8d6625ba4e33864f3050b923c802">8abc8d662</a></li>
 <li data-topic="Эталоны" data-run="745b8680494c4cc38ee9f017c6bc5b12">
 <time datetime="2026-12-22T06:23:41+00:00">22.12 · 06:23</time>
-<strong>C4i</strong><a href="cpu/c4i.md">Веса редких слов, chrF++ и потеря отрицания</a>
+<strong>C4i</strong><div><a href="cpu/c4i.md">Веса редких слов, chrF++ и потеря отрицания</a><p class="observation">Смесь с TF-IDF дала 4,49% ошибок против 4,67% у chrF2. Уверенный выигрыш не установлен.</p></div>
 <a class="runid" href="runs/745b8680494c4cc38ee9f017c6bc5b12.md" title="MLflow 745b8680494c4cc38ee9f017c6bc5b12" aria-label="Запуск 745b8680494c4cc38ee9f017c6bc5b12">745b86804</a></li>
 <li data-topic="Эксперт" data-run="17c07775a1dd4a90a4cc3361bf728090">
 <time datetime="2026-12-22T06:24:52+00:00">22.12 · 06:24</time>
-<strong>C6h</strong><a href="cpu/c6h.md">Приоритет пересечений без обучения</a>
+<strong>C6h</strong><div><a href="cpu/c6h.md">Приоритет пересечений без обучения</a><p class="observation">Фиксированная поправка за пересечение позиций подняла ожидание лишь с 28,64 до 28,78 находки.</p></div>
 <a class="runid" href="runs/17c07775a1dd4a90a4cc3361bf728090.md" title="MLflow 17c07775a1dd4a90a4cc3361bf728090" aria-label="Запуск 17c07775a1dd4a90a4cc3361bf728090">17c07775a</a></li>
 <li data-topic="Роли" data-run="30300558bba54c6885f23931bb10a505">
 <time datetime="2026-12-22T06:28:32+00:00">22.12 · 06:28</time>
-<strong>C5i</strong><a href="cpu/c5i.md">Канонический порядок и четыре назначения имён</a>
+<strong>C5i</strong><div><a href="cpu/c5i.md">Канонический порядок и четыре назначения имён</a><p class="observation">После перестановки E1 сохранила роли в 18 из 44 фраз, E2 в 21, B0 ни в одной.</p></div>
 <a class="runid" href="runs/30300558bba54c6885f23931bb10a505.md" title="MLflow 30300558bba54c6885f23931bb10a505" aria-label="Запуск 30300558bba54c6885f23931bb10a505">30300558b</a></li>
 <li data-topic="Роли" data-run="4f52f26c42b0442294ac6100d72f9f78">
 <time datetime="2026-12-22T06:34:10+00:00">22.12 · 06:34</time>
-<strong>C5j</strong><a href="cpu/c5j.md">Возврат участников из заданного словаря</a>
+<strong>C5j</strong><div><a href="cpu/c5j.md">Возврат участников из заданного словаря</a><p class="observation">С готовыми словами получили 10 верных событий из 46 у E1, 12 у E2. По другим фразам не нашли ни одной пары.</p></div>
 <a class="runid" href="runs/4f52f26c42b0442294ac6100d72f9f78.md" title="MLflow 4f52f26c42b0442294ac6100d72f9f78" aria-label="Запуск 4f52f26c42b0442294ac6100d72f9f78">4f52f26c4</a></li>
 <li data-topic="Эталоны" data-run="a4d25bb6c6954354aa099b89f1669546">
 <time datetime="2026-12-22T06:35:12+00:00">22.12 · 06:35</time>
-<strong>C4j</strong><a href="cpu/c4j.md">Цена ложной вставки отрицания</a>
+<strong>C4j</strong><div><a href="cpu/c4j.md">Цена ложной вставки отрицания</a><p class="observation">Приоритет отрицания снизил ошибки при удалении not, но средняя ошибка двух задач выросла с 18,29% до 20,42%.</p></div>
 <a class="runid" href="runs/a4d25bb6c6954354aa099b89f1669546.md" title="MLflow a4d25bb6c6954354aa099b89f1669546" aria-label="Запуск a4d25bb6c6954354aa099b89f1669546">a4d25bb6c</a></li>
 <li data-topic="Эксперт" data-run="e9ac18ceac7e409296348048b7eff293">
 <time datetime="2026-12-22T06:36:21+00:00">22.12 · 06:36</time>
-<strong>C6i</strong><a href="cpu/c6i.md">Влияние четырёх предложений и сегментации</a>
+<strong>C6i</strong><div><a href="cpu/c6i.md">Влияние четырёх предложений и сегментации</a><p class="observation">Проверка всех пересечений в первую очередь дала 34,70 вместо 28,64. Весь выигрыш связан с четырьмя предложениями.</p></div>
 <a class="runid" href="runs/e9ac18ceac7e409296348048b7eff293.md" title="MLflow e9ac18ceac7e409296348048b7eff293" aria-label="Запуск e9ac18ceac7e409296348048b7eff293">e9ac18cea</a></li>
 <li data-topic="Эталоны" data-run="0e5ef178f3094ff48d93739ce9832f40">
 <time datetime="2026-12-22T06:45:30+00:00">22.12 · 06:45</time>
-<strong>C4k</strong><a href="cpu/c4k.md">Одинаковый бюджет на вторую и третью версии</a>
+<strong>C4k</strong><div><a href="cpu/c4k.md">Одинаковый бюджет на вторую и третью версии</a><p class="observation">При 12 240 дополнительных запросах получили 1 287 ошибок вместо 1 449. На E1 и E2 расхождения выросли.</p></div>
 <a class="runid" href="runs/0e5ef178f3094ff48d93739ce9832f40.md" title="MLflow 0e5ef178f3094ff48d93739ce9832f40" aria-label="Запуск 0e5ef178f3094ff48d93739ce9832f40">0e5ef178f</a></li>
 <li data-topic="Эталоны" data-run="abfe6d4fedec47d2a8d702b8fd3f2ab0">
 <time datetime="2026-12-22T06:48:03+00:00">22.12 · 06:48</time>
-<strong>C4l</strong><a href="cpu/c4l.md">Проверка двух нулевых оценок на четырёх шагах</a>
+<strong>C4l</strong><div><a href="cpu/c4l.md">Проверка двух нулевых оценок на четырёх шагах</a><p class="observation">Отсрочка после двух нулевых оценок убрала 20 расхождений на шаге 384. Осталось на семь больше, чем при 25 вторых.</p></div>
 <a class="runid" href="runs/abfe6d4fedec47d2a8d702b8fd3f2ab0.md" title="MLflow abfe6d4fedec47d2a8d702b8fd3f2ab0" aria-label="Запуск abfe6d4fedec47d2a8d702b8fd3f2ab0">abfe6d4fe</a></li>
 <li data-topic="Роли" data-run="c767c3cb956647eb8bc30ebaaf6dd3eb">
 <time datetime="2026-12-22T06:50:38+00:00">22.12 · 06:50</time>
-<strong>C5k</strong><a href="cpu/c5k.md">Транслитерация участников без английской подсказки</a>
+<strong>C5k</strong><div><a href="cpu/c5k.md">Транслитерация участников без английской подсказки</a><p class="observation">У E1 балл вырос с 20,95 до 25,75. При этом утеряно единственное верное действие.</p></div>
 <a class="runid" href="runs/c767c3cb956647eb8bc30ebaaf6dd3eb.md" title="MLflow c767c3cb956647eb8bc30ebaaf6dd3eb" aria-label="Запуск c767c3cb956647eb8bc30ebaaf6dd3eb">c767c3cb9</a></li>
 <li data-topic="Эксперт" data-run="2fb3f19575634e72a33d7a7d84f0bed9">
 <time datetime="2026-12-22T06:55:30+00:00">22.12 · 06:55</time>
-<strong>C6j</strong><a href="cpu/c6j.md">Резерв для пустых ответов и бланк на 67 слов</a>
+<strong>C6j</strong><div><a href="cpu/c6j.md">Резерв для пустых ответов и бланк на 67 слов</a><p class="observation">При резерве 28 из 67 мест ожидается 36,07 находки. В конкретном бланке 36, в том числе 11 пропусков.</p></div>
 <a class="runid" href="runs/2fb3f19575634e72a33d7a7d84f0bed9.md" title="MLflow 2fb3f19575634e72a33d7a7d84f0bed9" aria-label="Запуск 2fb3f19575634e72a33d7a7d84f0bed9">2fb3f1957</a></li>
 <li data-topic="Роли" data-run="3748b17756164ad4aee834e9e746ac11">
 <time datetime="2026-12-22T06:56:28+00:00">22.12 · 06:56</time>
-<strong>C5l</strong><a href="cpu/c5l.md">402 перевода изолированных слов</a>
+<strong>C5l</strong><div><a href="cpu/c5l.md">402 перевода изолированных слов</a><p class="observation">У E1 совпали 10 из 92 обозначений. Обе точные пары остались без подходящей фразы. Сохранений 0 из 46.</p></div>
 <a class="runid" href="runs/3748b17756164ad4aee834e9e746ac11.md" title="MLflow 3748b17756164ad4aee834e9e746ac11" aria-label="Запуск 3748b17756164ad4aee834e9e746ac11">3748b1775</a></li>
 <li data-topic="Эксперт" data-run="c92379d4fef5455eb66ca34a6170d2f1">
 <time datetime="2026-12-22T07:03:03+00:00">22.12 · 07:03</time>
-<strong>C6k</strong><a href="cpu/c6k.md">Сравнение при одинаковых квотах в пяти блоках</a>
+<strong>C6k</strong><div><a href="cpu/c6k.md">Сравнение при одинаковых квотах в пяти блоках</a><p class="observation">При одинаковых квотах модель дала 37 находок, правило с резервом 37,60. Интервал разницы включает ноль.</p></div>
 <a class="runid" href="runs/c92379d4fef5455eb66ca34a6170d2f1.md" title="MLflow c92379d4fef5455eb66ca34a6170d2f1" aria-label="Запуск c92379d4fef5455eb66ca34a6170d2f1">c92379d4f</a></li>
 <li data-topic="Роли" data-run="7620eb59716b42e2bd0ca429c09c002d">
 <time datetime="2026-12-22T07:05:50+00:00">22.12 · 07:05</time>
-<strong>C5m</strong><a href="cpu/c5m.md">Обозначения из частот на train</a>
+<strong>C5m</strong><div><a href="cpu/c5m.md">Частотный словарь по обучающим парам</a><p class="observation">Словарь дал 38 точных обозначений из 92. Ни одно из девяти событий с двумя совпадениями не прошло отбор.</p></div>
 <a class="runid" href="runs/7620eb59716b42e2bd0ca429c09c002d.md" title="MLflow 7620eb59716b42e2bd0ca429c09c002d" aria-label="Запуск 7620eb59716b42e2bd0ca429c09c002d">7620eb597</a></li>
 <li data-topic="Роли" data-run="67cfd83dade24e1daf22d423c2261370">
 <time datetime="2026-12-22T07:09:32+00:00">22.12 · 07:09</time>
-<strong>C5n</strong><a href="cpu/c5n.md">Свободный выбор фразы и подтверждение написаний</a>
+<strong>C5n</strong><div><a href="cpu/c5n.md">Свободный выбор фразы и подтверждение написаний</a><p class="observation">E1 сохранила 3 события из 46 вместо 1. Подтверждение написаний дало тот же счёт за 11 замен вместо 33.</p></div>
 <a class="runid" href="runs/67cfd83dade24e1daf22d423c2261370.md" title="MLflow 67cfd83dade24e1daf22d423c2261370" aria-label="Запуск 67cfd83dade24e1daf22d423c2261370">67cfd83da</a></li>
 <li data-topic="Эксперт" data-run="490a3f443a10453a87450b339f32983f">
 <time datetime="2026-12-22T07:11:41+00:00">22.12 · 07:11</time>
-<strong>C6l</strong><a href="cpu/c6l.md">Разделение размера резерва и порядка проверки</a>
+<strong>C6l</strong><div><a href="cpu/c6l.md">Разделение размера резерва и порядка проверки</a><p class="observation">При 139 проверках с теми же квотами правило нашло 28,67 пропуска вместо 19. У регрессии 29.</p></div>
 <a class="runid" href="runs/490a3f443a10453a87450b339f32983f.md" title="MLflow 490a3f443a10453a87450b339f32983f" aria-label="Запуск 490a3f443a10453a87450b339f32983f">490a3f443</a></li>
 </ol>
 <button type="button" id="more" hidden>Показать весь журнал</button>
@@ -786,7 +787,9 @@ $Id: LICENSE 2133 2007-11-28 02:46:28Z lechimp $</script>
         let matches=0;
         for (const row of records) {
             const full = (row.dataset.run +" "+ row.dataset.topic +" "+ row.dataset.keywords).toLowerCase().replace(/ё/g,"е");
-            const keep = (!group || row.dataset.topic===group) && full.includes(q);
+            const code = row.querySelector("strong").textContent.toLowerCase();
+            const match = /^(c[1-8][a-z]?|[be][012])$/.test(q) ? code===q : full.includes(q);
+            const keep = (!group || row.dataset.topic===group) && match;
             if (keep) matches++;
             row.hidden = !keep || (!expanded && matches>8);
         }

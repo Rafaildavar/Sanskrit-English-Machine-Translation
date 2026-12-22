@@ -1,6 +1,6 @@
 # Результаты Sanskrit → English
 
-**[Итоги проекта](overview.md)** · [Интерактивный отчёт](report.html) · [Сравнение методов](project-methods.csv) · [12 файлов](project-works.csv) · [Все записи](project-runs.csv)
+**[Итоги проекта](overview.md)** · [PDF](../output/pdf/sanskrit-english-report-2026-12-22.pdf) · [Интерактивный отчёт](report.html) · [Сравнение методов](project-methods.csv) · [12 файлов](project-works.csv) · [Все записи](project-runs.csv)
 
 ## Три эксперимента из ZIP · 21–22 декабря 2026 года
 
