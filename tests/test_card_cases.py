@@ -149,3 +149,44 @@ class RestoringNamesTests(unittest.TestCase):
         self.assertIsNone(lookup(x, {"i": x}, exclude=True))
         self.assertEqual(lookup(x, {"i": x}, exclude=False), ["B", "A"])
         self.assertEqual(lookup(x, {"i": x, "j": dict(x, id="j")}, exclude=True), ["B", "A"])
+
+
+class RomanizationTests(unittest.TestCase):
+    def test_isolated_iast_forms_keep_source_order(self):
+        from sanskrit_mt.cpu.render_names import participants, render
+
+        self.assertEqual(render("kṛṣṇam"), "Krishna")
+        self.assertEqual(render("śāntā"), "Shanta")
+        self.assertEqual(participants("kṛṣṇam āha rāmaḥ", "āha"), ["Krishna", "Rama"])
+        self.assertEqual(participants("rāmaḥ kṛṣṇam uvāca sma", "uvāca sma"), ["Rama", "Krishna"])
+        with self.assertRaises(ValueError):
+            participants("iti rāmaḥ kṛṣṇam uvāca", "uvāca")
+
+    def test_only_whole_words_in_uncapped_output_count(self):
+        from sanskrit_mt.cpu.render_names import gates
+
+        terms = ["Rama", "Krishna"]
+        outputs = [("Rāma and Krishnam", False), ("Rama saw Krishna", True)]
+        self.assertFalse(gates(terms, outputs)["attested"])
+        outputs.append(("Krishna.", False))
+        self.assertEqual(gates(terms, outputs), dict(attested=True, together=False, all=True))
+
+    def test_anonymous_selection_and_fallback(self):
+        from sanskrit_mt.cpu.render_names import choose
+
+        candidates = [
+            ("one", ["Rama", "Krishna"], "Krishna saw Rama.", False),
+            ("two", ["Bhima", "Arjuna"], "Arjuna saw Bhima.", False),
+        ]
+        rows = list(
+            choose(
+                "sugrīvam rāmaḥ dadarśa",
+                "dadarśa",
+                [("Rama", False), ("Sugriva", False)],
+                "Original.",
+                candidates,
+            )
+        )
+        self.assertEqual(
+            [r["prediction"] for r in rows], ["Rama saw Sugriva.", "Original.", "Rama saw Sugriva."]
+        )
