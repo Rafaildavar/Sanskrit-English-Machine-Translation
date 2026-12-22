@@ -311,6 +311,20 @@ class PublicResultsTests(unittest.TestCase):
             else:
                 self.assertAlmostEqual(x["pooled"]["votes"]["error"], study("c6")["main"]["hits"]["votes"])
 
+    def test_shared_reference_accounting(self):
+        reuse = study("c4h")
+        for key in ("shared", "early", "current"):
+            r = reuse[key]
+            self.assertEqual(r["n"], sum(x["n"] for x in r["by_version"].values()))
+            self.assertAlmostEqual(r["n"] * (r["one"] - r["shared"]), r["fixed"] - r["loss"])
+            self.assertAlmostEqual(
+                r["random"], r["one"] + (r["two"] - r["one"]) * reuse["verses"] / reuse["n"]
+            )
+            old = [x["clean"] for k, x in study("c4g").items() if key == "shared" or int(k) >= 384]
+            self.assertEqual(sum(x["n"] for x in old), r["n"])
+            for approach in ("one", "two"):
+                self.assertAlmostEqual(sum(x["n"] * x[approach] for x in old) / r["n"], r[approach])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
