@@ -1,0 +1,3 @@
+NLLB-600M + LoRA (E1, step 384) — post-processing to collapse repetitive loops in greedy translations.	chrF2 = 17.9743 (+1.8706 vs. greedy decoding at 16.1037).
+NLLB-600M + LoRA (C3e) — repetition-based selection among eight saved E1/E2 outputs, with checkpoint order and threshold tuned on the other 11 validation files.	chrF2 = 20.4679 (+0.2093 vs. the fixed cascade at 20.2586).
+NLLB-600M + LoRA (C3d, E1 step 384) — blocking repeated token trigrams during decoding without retraining.	chrF2 = 22.1741 (+6.0704 vs. greedy decoding, +4.1998 vs. post-processing). chrF++ = 20.8207. BLEU = 2.3355. Outputs without an end-of-sequence token fell from 1,583 to 13 out of 5,587.
