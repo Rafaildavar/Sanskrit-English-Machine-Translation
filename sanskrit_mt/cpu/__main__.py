@@ -49,6 +49,7 @@ STUDIES = {
     "c5i": ("canonical_roles", "Карточка 02 · Нормализация порядка при двух парах имён"),
     "c5j": ("restoration", "Карточка 02 · Возврат исходных участников после генерации"),
     "c5k": ("rendered_roles", "Карточка 02 · Восстановление исходных слов без английского словаря"),
+    "c5l": ("isolated_roles", "Карточка 02 · Перевод обозначений участников без контекста"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
@@ -159,6 +160,8 @@ def main():
         plan = "0026-card-tradeoffs"
     elif args.study in {"c4l"}:
         plan = "0027-card-tied-scores"
+    elif args.study in {"c5l"}:
+        plan = "0029-card-isolated-terms"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
     elif args.study in {"c4e", "c5c", "c5d", "c6c"}:

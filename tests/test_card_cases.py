@@ -232,3 +232,14 @@ class IsolatedGenerationTests(unittest.TestCase):
         self.assertFalse(
             any(r["active"] for r in candidate("{0} to {1}", "baseline", [("a", "A"), ("a", "A")]))
         )
+
+
+class IsolatedCoverageTests(unittest.TestCase):
+    def test_role_order_is_observed_and_articles_count(self):
+        from sanskrit_mt.cpu.isolated_roles import coverage
+
+        event = dict(id="a", sov="rāmaḥ sūtam āha", first="O", a="Rama", b="the driver")
+        result = coverage([dict(id="a", terms=["driver", "RAMA"])], {"a": event})
+        self.assertEqual(result["exact"], 1)
+        self.assertEqual(result["both"], 0)
+        self.assertEqual(result["both_without_article"], 1)
