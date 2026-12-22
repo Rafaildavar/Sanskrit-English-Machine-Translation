@@ -81,6 +81,28 @@ class PublicResultsTests(unittest.TestCase):
                 self.assertEqual(s["hits"], s["per_token"])
                 self.assertFalse(any(s["ties"].values()))
 
+    def test_vote_simulation_and_public_card_tables(self):
+        from sanskrit_mt.cpu.card_tables import tables
+
+        for name, body in tables().items():
+            self.assertEqual((ROOT / "cards" / name).read_text(encoding="utf-8"), body)
+        source, d = study("c6"), study("c6c")
+        self.assertEqual(d["strict"], source["main"])
+        self.assertEqual(d["thresholds"]["3"]["overlap"], source["overlap"])
+        self.assertEqual(len(d["unanimous_discrepancies"]), source["unanimous_errors"])
+        self.assertEqual(d["by_category"], {"empty": 8, "boundary": 3})
+        self.assertEqual(len(d["omit"]), 5)
+        for key, base in (("error", source["main"]), ("partial_error", source["overlap"])):
+            for name, row in d["simulation"][key].items():
+                self.assertAlmostEqual(row["exact"], base["hits"][name])
+                self.assertEqual(sum(row["histogram"].values()), 10000)
+                self.assertLess(abs(row["exact"] - row["mean"]), 0.1)
+        for omitted in d["omit"].values():
+            self.assertEqual(omitted["strict"]["budget"], d["strict"]["budget"])
+            self.assertGreater(
+                omitted["simulation"]["possible"][0], d["simulation"]["error"]["conf"]["possible"][1]
+            )
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

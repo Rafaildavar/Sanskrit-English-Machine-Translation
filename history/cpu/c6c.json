@@ -1,0 +1,839 @@
+{
+  "sentences": 80,
+  "tokens": 959,
+  "strict": {
+    "budget": 67,
+    "total": 559,
+    "errors": 53,
+    "hits": {
+      "random": 6.352415026833632,
+      "votes": 24.0,
+      "fraction": 23.81081081081081,
+      "conf": 8.8125
+    },
+    "recall": {
+      "random": 0.11985688729874777,
+      "votes": 0.4528301886792453,
+      "fraction": 0.449260581336053,
+      "conf": 0.16627358490566038
+    }
+  },
+  "unanimous_discrepancies": [
+    {
+      "id": "train/cc-by-sa/GSD36visnu.tsv:270",
+      "word": 4,
+      "en_positions": [
+        2
+      ],
+      "experts_exact": 1,
+      "experts_overlap": 3,
+      "experts_empty": 0,
+      "category": "boundary"
+    },
+    {
+      "id": "train/cc-by-sa/GK16dkavy.tsv:199",
+      "word": 7,
+      "en_positions": [
+        10
+      ],
+      "experts_exact": 1,
+      "experts_overlap": 3,
+      "experts_empty": 0,
+      "category": "boundary"
+    },
+    {
+      "id": "train/cc-by-sa/Kv.tsv:943",
+      "word": 5,
+      "en_positions": [
+        7
+      ],
+      "experts_exact": 1,
+      "experts_overlap": 1,
+      "experts_empty": 2,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/GV05chupsau.tsv:2096",
+      "word": 5,
+      "en_positions": [
+        2
+      ],
+      "experts_exact": 0,
+      "experts_overlap": 0,
+      "experts_empty": 3,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/GV05chupsau.tsv:2096",
+      "word": 6,
+      "en_positions": [
+        3,
+        4
+      ],
+      "experts_exact": 0,
+      "experts_overlap": 0,
+      "experts_empty": 3,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/GV05chupsau.tsv:2096",
+      "word": 12,
+      "en_positions": [
+        9
+      ],
+      "experts_exact": 0,
+      "experts_overlap": 0,
+      "experts_empty": 3,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/T09hjatm.tsv:1809",
+      "word": 9,
+      "en_positions": [
+        13
+      ],
+      "experts_exact": 1,
+      "experts_overlap": 1,
+      "experts_empty": 2,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/T09hjatm.tsv:1490",
+      "word": 9,
+      "en_positions": [
+        14
+      ],
+      "experts_exact": 0,
+      "experts_overlap": 0,
+      "experts_empty": 3,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/GSD36visnu.tsv:746",
+      "word": 6,
+      "en_positions": [
+        8
+      ],
+      "experts_exact": 0,
+      "experts_overlap": 0,
+      "experts_empty": 3,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/GV03sb_train.tsv:5785",
+      "word": 10,
+      "en_positions": [
+        19
+      ],
+      "experts_exact": 1,
+      "experts_overlap": 1,
+      "experts_empty": 2,
+      "category": "empty"
+    },
+    {
+      "id": "train/cc-by-sa/GV03sb_train.tsv:5785",
+      "word": 19,
+      "en_positions": [
+        42
+      ],
+      "experts_exact": 1,
+      "experts_overlap": 3,
+      "experts_empty": 0,
+      "category": "boundary"
+    }
+  ],
+  "by_category": {
+    "boundary": 3,
+    "empty": 8
+  },
+  "missing_votes": {
+    "0": 456,
+    "1": 80,
+    "2": 23
+  },
+  "thresholds": {
+    "1": {
+      "strict": {
+        "budget": 8,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 0.7584973166368515,
+          "votes": 7.0,
+          "fraction": 7.0,
+          "conf": 3.3333333333333335
+        },
+        "recall": {
+          "random": 0.014311270125223614,
+          "votes": 0.1320754716981132,
+          "fraction": 0.1320754716981132,
+          "conf": 0.06289308176100629
+        }
+      },
+      "overlap": {
+        "budget": 8,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 0.5867620751341681,
+          "votes": 6.0,
+          "fraction": 6.0,
+          "conf": 2.3333333333333335
+        },
+        "recall": {
+          "random": 0.014311270125223612,
+          "votes": 0.14634146341463414,
+          "fraction": 0.14634146341463414,
+          "conf": 0.05691056910569106
+        }
+      }
+    },
+    "2": {
+      "strict": {
+        "budget": 29,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 2.749552772808587,
+          "votes": 15.0,
+          "fraction": 15.0,
+          "conf": 5.666666666666667
+        },
+        "recall": {
+          "random": 0.0518783542039356,
+          "votes": 0.2830188679245283,
+          "fraction": 0.2830188679245283,
+          "conf": 0.1069182389937107
+        }
+      },
+      "overlap": {
+        "budget": 29,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 2.1270125223613596,
+          "votes": 12.0,
+          "fraction": 12.0,
+          "conf": 4.666666666666667
+        },
+        "recall": {
+          "random": 0.0518783542039356,
+          "votes": 0.2926829268292683,
+          "fraction": 0.2926829268292683,
+          "conf": 0.11382113821138212
+        }
+      }
+    },
+    "3": {
+      "strict": {
+        "budget": 67,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 6.352415026833632,
+          "votes": 24.0,
+          "fraction": 23.81081081081081,
+          "conf": 8.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.4528301886792453,
+          "fraction": 0.449260581336053,
+          "conf": 0.16627358490566038
+        }
+      },
+      "overlap": {
+        "budget": 67,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 4.914132379248659,
+          "votes": 19.0,
+          "fraction": 19.54054054054054,
+          "conf": 7.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.4634146341463415,
+          "fraction": 0.47659854976928145,
+          "conf": 0.19054878048780488
+        }
+      }
+    },
+    "4": {
+      "strict": {
+        "budget": 139,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 13.178890876565296,
+          "votes": 31.0,
+          "fraction": 33.21739130434783,
+          "conf": 18.46153846153846
+        },
+        "recall": {
+          "random": 0.2486583184257603,
+          "votes": 0.5849056603773585,
+          "fraction": 0.6267432321575062,
+          "conf": 0.3483309143686502
+        }
+      },
+      "overlap": {
+        "budget": 139,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 10.194991055456171,
+          "votes": 23.0,
+          "fraction": 24.847826086956523,
+          "conf": 15.0
+        },
+        "recall": {
+          "random": 0.24865831842576028,
+          "votes": 0.5609756097560976,
+          "fraction": 0.6060445387062566,
+          "conf": 0.36585365853658536
+        }
+      }
+    },
+    "5": {
+      "strict": {
+        "budget": 236,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 22.37567084078712,
+          "votes": 42.0,
+          "fraction": 39.78260869565217,
+          "conf": 29.586206896551722
+        },
+        "recall": {
+          "random": 0.4221824686940966,
+          "votes": 0.7924528301886793,
+          "fraction": 0.7506152584085315,
+          "conf": 0.5582303188028627
+        }
+      },
+      "overlap": {
+        "budget": 236,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 17.30948121645796,
+          "votes": 33.0,
+          "fraction": 30.26086956521739,
+          "conf": 23.586206896551722
+        },
+        "recall": {
+          "random": 0.4221824686940966,
+          "votes": 0.8048780487804879,
+          "fraction": 0.7380699893955461,
+          "conf": 0.5752733389402859
+        }
+      }
+    },
+    "6": {
+      "strict": {
+        "budget": 559,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 53.0,
+          "votes": 53.0,
+          "fraction": 53.0,
+          "conf": 53.0
+        },
+        "recall": {
+          "random": 1.0,
+          "votes": 1.0,
+          "fraction": 1.0,
+          "conf": 1.0
+        }
+      },
+      "overlap": {
+        "budget": 559,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 41.0,
+          "votes": 41.0,
+          "fraction": 41.0,
+          "conf": 41.0
+        },
+        "recall": {
+          "random": 1.0,
+          "votes": 1.0,
+          "fraction": 1.0,
+          "conf": 1.0
+        }
+      }
+    }
+  },
+  "omit": {
+    "gemma2-9b-mitra": {
+      "strict": {
+        "budget": 67,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 6.352415026833632,
+          "votes": 23.013513513513512,
+          "fraction": 22.666666666666668,
+          "conf": 8.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.4342172361040285,
+          "fraction": 0.4276729559748428,
+          "conf": 0.16627358490566038
+        }
+      },
+      "overlap": {
+        "budget": 67,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 4.914132379248659,
+          "votes": 18.60810810810811,
+          "fraction": 18.77777777777778,
+          "conf": 7.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.45385629531970995,
+          "fraction": 0.45799457994579945,
+          "conf": 0.19054878048780488
+        }
+      },
+      "budget_if_lt3": 126,
+      "unavailable": 99,
+      "simulation": {
+        "exact": 23.013513513513512,
+        "before": 52,
+        "ties": 74,
+        "take": 15,
+        "possible": [
+          22,
+          27
+        ],
+        "mean": 23.0116,
+        "p025_p975": [
+          22,
+          25
+        ],
+        "histogram": {
+          "22": 3112,
+          "23": 4274,
+          "24": 2066,
+          "25": 488,
+          "26": 54,
+          "27": 6
+        }
+      }
+    },
+    "qwen35-2b-mitra-3ep": {
+      "strict": {
+        "budget": 67,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 6.352415026833632,
+          "votes": 22.176470588235293,
+          "fraction": 24.2,
+          "conf": 8.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.4184239733629301,
+          "fraction": 0.45660377358490567,
+          "conf": 0.16627358490566038
+        }
+      },
+      "overlap": {
+        "budget": 67,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 4.914132379248659,
+          "votes": 17.80392156862745,
+          "fraction": 20.0,
+          "conf": 7.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.43424198947871834,
+          "fraction": 0.4878048780487805,
+          "conf": 0.19054878048780488
+        }
+      },
+      "budget_if_lt3": 83,
+      "unavailable": 78,
+      "simulation": {
+        "exact": 22.176470588235293,
+        "before": 32,
+        "ties": 51,
+        "take": 35,
+        "possible": [
+          16,
+          25
+        ],
+        "mean": 22.1976,
+        "p025_p975": [
+          20,
+          25
+        ],
+        "histogram": {
+          "17": 4,
+          "18": 19,
+          "19": 159,
+          "20": 708,
+          "21": 1944,
+          "22": 2972,
+          "23": 2732,
+          "24": 1209,
+          "25": 253
+        }
+      }
+    },
+    "qwen35-2b-mitra": {
+      "strict": {
+        "budget": 67,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 6.352415026833632,
+          "votes": 24.346153846153847,
+          "fraction": 24.486486486486488,
+          "conf": 8.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.4593613933236575,
+          "fraction": 0.4620091789903111,
+          "conf": 0.16627358490566038
+        }
+      },
+      "overlap": {
+        "budget": 67,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 4.914132379248659,
+          "votes": 18.46153846153846,
+          "fraction": 19.054054054054056,
+          "conf": 7.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.450281425891182,
+          "fraction": 0.4647330257086355,
+          "conf": 0.19054878048780488
+        }
+      },
+      "budget_if_lt3": 89,
+      "unavailable": 64,
+      "simulation": {
+        "exact": 24.346153846153847,
+        "before": 37,
+        "ties": 52,
+        "take": 30,
+        "possible": [
+          18,
+          29
+        ],
+        "mean": 24.3457,
+        "p025_p975": [
+          21,
+          27
+        ],
+        "histogram": {
+          "19": 5,
+          "20": 37,
+          "21": 222,
+          "22": 772,
+          "23": 1737,
+          "24": 2616,
+          "25": 2424,
+          "26": 1532,
+          "27": 538,
+          "28": 110,
+          "29": 7
+        }
+      }
+    },
+    "qwen35-9b-mitra-3ep": {
+      "strict": {
+        "budget": 67,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 6.352415026833632,
+          "votes": 21.285714285714285,
+          "fraction": 22.48936170212766,
+          "conf": 8.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.40161725067385445,
+          "fraction": 0.4243275792854275,
+          "conf": 0.16627358490566038
+        }
+      },
+      "overlap": {
+        "budget": 67,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 4.914132379248659,
+          "votes": 16.818181818181817,
+          "fraction": 17.93617021276596,
+          "conf": 7.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.4101995565410199,
+          "fraction": 0.43746756616502336,
+          "conf": 0.19054878048780488
+        }
+      },
+      "budget_if_lt3": 135,
+      "unavailable": 96,
+      "simulation": {
+        "exact": 21.285714285714285,
+        "before": 58,
+        "ties": 77,
+        "take": 9,
+        "possible": [
+          20,
+          29
+        ],
+        "mean": 21.3068,
+        "p025_p975": [
+          20,
+          23
+        ],
+        "histogram": {
+          "20": 2182,
+          "21": 3977,
+          "22": 2690,
+          "23": 926,
+          "24": 194,
+          "25": 29,
+          "26": 2
+        }
+      }
+    },
+    "qwen35-9b-vanilla": {
+      "strict": {
+        "budget": 67,
+        "total": 559,
+        "errors": 53,
+        "hits": {
+          "random": 6.352415026833632,
+          "votes": 20.94736842105263,
+          "fraction": 22.583333333333332,
+          "conf": 8.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.39523336643495527,
+          "fraction": 0.42610062893081757,
+          "conf": 0.16627358490566038
+        }
+      },
+      "overlap": {
+        "budget": 67,
+        "total": 559,
+        "errors": 41,
+        "hits": {
+          "random": 4.914132379248659,
+          "votes": 15.289473684210526,
+          "fraction": 16.833333333333336,
+          "conf": 7.8125
+        },
+        "recall": {
+          "random": 0.11985688729874777,
+          "votes": 0.3729139922978177,
+          "fraction": 0.410569105691057,
+          "conf": 0.19054878048780488
+        }
+      },
+      "budget_if_lt3": 118,
+      "unavailable": 98,
+      "simulation": {
+        "exact": 20.94736842105263,
+        "before": 42,
+        "ties": 76,
+        "take": 25,
+        "possible": [
+          17,
+          29
+        ],
+        "mean": 20.9418,
+        "p025_p975": [
+          18,
+          24
+        ],
+        "histogram": {
+          "17": 39,
+          "18": 360,
+          "19": 1285,
+          "20": 2246,
+          "21": 2670,
+          "22": 1922,
+          "23": 1016,
+          "24": 358,
+          "25": 80,
+          "26": 22,
+          "27": 2
+        }
+      }
+    }
+  },
+  "simulation": {
+    "error": {
+      "votes": {
+        "exact": 24.0,
+        "before": 29,
+        "ties": 38,
+        "take": 38,
+        "possible": [
+          24,
+          24
+        ],
+        "mean": 24.0,
+        "p025_p975": [
+          24,
+          24
+        ],
+        "histogram": {
+          "24": 10000
+        }
+      },
+      "conf": {
+        "exact": 8.8125,
+        "before": 52,
+        "ties": 16,
+        "take": 15,
+        "possible": [
+          8,
+          9
+        ],
+        "mean": 8.8121,
+        "p025_p975": [
+          8,
+          9
+        ],
+        "histogram": {
+          "8": 1879,
+          "9": 8121
+        }
+      },
+      "random": {
+        "exact": 6.352415026833631,
+        "before": 0,
+        "ties": 559,
+        "take": 67,
+        "possible": [
+          0,
+          53
+        ],
+        "mean": 6.3009,
+        "p025_p975": [
+          2,
+          11
+        ],
+        "histogram": {
+          "0": 14,
+          "1": 70,
+          "2": 236,
+          "3": 640,
+          "4": 1180,
+          "5": 1634,
+          "6": 1760,
+          "7": 1625,
+          "8": 1244,
+          "9": 786,
+          "10": 461,
+          "11": 201,
+          "12": 94,
+          "13": 32,
+          "14": 17,
+          "15": 5,
+          "18": 1
+        }
+      }
+    },
+    "partial_error": {
+      "votes": {
+        "exact": 19.0,
+        "before": 29,
+        "ties": 38,
+        "take": 38,
+        "possible": [
+          19,
+          19
+        ],
+        "mean": 19.0,
+        "p025_p975": [
+          19,
+          19
+        ],
+        "histogram": {
+          "19": 10000
+        }
+      },
+      "conf": {
+        "exact": 7.8125,
+        "before": 52,
+        "ties": 16,
+        "take": 15,
+        "possible": [
+          7,
+          8
+        ],
+        "mean": 7.8147,
+        "p025_p975": [
+          7,
+          8
+        ],
+        "histogram": {
+          "7": 1853,
+          "8": 8147
+        }
+      },
+      "random": {
+        "exact": 4.914132379248658,
+        "before": 0,
+        "ties": 559,
+        "take": 67,
+        "possible": [
+          0,
+          41
+        ],
+        "mean": 4.9278,
+        "p025_p975": [
+          1,
+          9
+        ],
+        "histogram": {
+          "0": 38,
+          "1": 259,
+          "2": 758,
+          "3": 1432,
+          "4": 1892,
+          "5": 1938,
+          "6": 1583,
+          "7": 1046,
+          "8": 610,
+          "9": 270,
+          "10": 123,
+          "11": 28,
+          "12": 20,
+          "13": 2,
+          "15": 1
+        }
+      }
+    }
+  }
+}
