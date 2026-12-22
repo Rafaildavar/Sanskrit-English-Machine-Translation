@@ -880,6 +880,54 @@ def restored():
     return fig
 
 
+def collisions():
+    s = data("c6i")["annotation"]
+    fig = page(
+        "Четыре предложения меняют вывод об очереди",
+        "Находки за 67 проверок  ·  Пять блоков произведений  ·  Модель переобучена после исключения спорных предложений",
+        5.5,
+    )
+    ax = fig.add_axes((0.11, 0.22, 0.46, 0.49))
+    grid(ax)
+    for i, (k, label, c) in enumerate((("rule", "Правило", BLUE), ("full", "Регрессия", TEAL))):
+        values = [s[j][k] for j in ("regression", "regression_without")]
+        pos = np.arange(2) + 0.16 * (2 * i - 1)
+        ax.bar(pos, values, width=0.285, label=label, color=c)
+        for x, v in zip(pos, values, strict=True):
+            ax.text(x, v + 0.8, fmt(v, 0 if v.is_integer() else 2), ha="center", color=c, weight="bold")
+    ax.set_xticks([0, 1], ["Все 959 слов", "Остальные 913 слов"])
+    ax.set_ylim(0, 43)
+    ax.set_ylabel("Строгие расхождения")
+    ax.legend(loc="lower center", bbox_to_anchor=(0.5, 1.015), ncol=2)
+    ax = fig.add_axes((0.635, 0.212, 0.31, 0.49))
+    ax.axis("off")
+    ax.set_title("Семь пар с пересечением", size=11.4)
+    for i, label in enumerate(("GV05chupsau", "Kv", "T09hjatm", "GSD36visnu")):
+        chosen = [r for r in s["components"] if r["file"] == label]
+        y = 0.87 - i * 0.216
+        ax.text(0, y, label, va="center", fontsize=10)
+        for j, r in enumerate(chosen):
+            for m in range(2):
+                ax.scatter(
+                    0.47 + j * 0.19 + m * 0.074,
+                    y,
+                    s=131,
+                    c=RUST if m < r["disagreements"] else GRID,
+                    marker="s",
+                    edgecolors="none",
+                )
+    ax.set(xlim=(0, 1), ylim=(0, 1))
+    ax.text(0, 0.00, "■  13 из 14 слов без подтверждения", color=RUST, fontsize=9.6, weight="bold")
+    fig.text(
+        0.055,
+        0.058,
+        "Справа указаны четыре произведения. Одна пара объединяет два слова с пересекающимися английскими позициями.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -901,6 +949,7 @@ CHARTS = {
         refcost,
         triage,
         restored,
+        collisions,
     )
 }
 

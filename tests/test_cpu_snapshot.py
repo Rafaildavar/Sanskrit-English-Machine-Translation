@@ -450,6 +450,22 @@ class PublicResultsTests(unittest.TestCase):
         for group in z["paired"].values():
             self.assertEqual(group["valid"], 5000)
 
+    def test_four_sentence_effect(self):
+        result = study("c6i")
+        for key in ("annotation", "regex"):
+            r = result[key]
+            self.assertEqual(len(r["leave_one_out"]), 4)
+            self.assertEqual(sum(len(x["positions"]) for x in r["components"]), r["all"]["collisions"])
+            self.assertEqual(sum(x["disagreements"] for x in r["components"]), r["all"]["collision_errors"])
+            self.assertEqual(r["leave_all_out"]["collisions"], 0)
+            self.assertEqual(r["leave_all_out"]["ordinary"], r["leave_all_out"]["priority"])
+            self.assertEqual(r["regression_without"]["n"], 913)
+            self.assertLessEqual(r["regression_without"]["delta"], 0)
+        r = result["annotation"]
+        self.assertEqual(r["all"]["ordinary"], study("c6d")["budgets"]["67"]["support_alt"])
+        self.assertEqual(r["regression"]["full"], study("c6e")["all"]["budgets"]["67"]["full"]["error"])
+        self.assertEqual(result["changed"], {"conflict": 4, "error": 1, "votes": 1})
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
