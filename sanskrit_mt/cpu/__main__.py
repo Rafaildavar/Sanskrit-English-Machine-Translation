@@ -38,6 +38,9 @@ STUDIES = {
     "c4j": ("negation_guard", "Карточка 01 · Вставка и потеря отрицания"),
     "c4k": ("reference_stages", "Карточка 01 · Сколько третьих эталонов стоит запрашивать"),
     "c4l": ("reference_ties", "Карточка 01 · Как распределить запросы после двух нулевых разниц"),
+    "c4m": ("reference_choice", "Карточка 01 · Выбор одной версии по другим главам"),
+    "c4n": ("reference_distance", "Карточка 01 · Повторная оценка с поправкой на сходство E1 и E2"),
+    "c4o": ("negation_source", "Карточка 01 · Отрицание в санскрите и согласие двух эталонов"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c5b": ("voice", "Пассивный залог и порядок упоминаний"),
     "c5c": ("frame_order", "Карточка 02 · Порядок трёх компонентов в корпусных событиях"),
@@ -173,7 +176,7 @@ def main():
         plan = "0031-card-transfer"
     elif args.study in {"c5n", "c6l"}:
         plan = "0033-card-bottlenecks"
-    elif args.study in {"c5o", "c5p", "c5q"}:
+    elif args.study in {"c5o", "c5p", "c5q", "c4m", "c4n", "c4o"}:
         plan = "0035-card-ten"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
