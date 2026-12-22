@@ -31,6 +31,7 @@ STUDIES = {
     "c4c": ("content", "Имена, отрицания и проверка метрик"),
     "c4d": ("quality", "Сопоставление трёх моделей после запрета повторов"),
     "c4e": ("verse_audit", "Карточка 01 · Границы стихов и совместный контроль эталонов"),
+    "c4f": ("reference_budget", "Карточка 01 · Когда запрашивать второй эталон"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c5b": ("voice", "Пассивный залог и порядок упоминаний"),
     "c5c": ("frame_order", "Карточка 02 · Порядок трёх компонентов в корпусных событиях"),
@@ -129,7 +130,7 @@ def main():
         plan = "0013-cpu-interaction"
     elif args.study in {"c3f", "c3g", "c4d"}:
         plan = "0014-cpu-transfer"
-    elif args.study in {"c5f", "c5g"}:
+    elif args.study in {"c5f", "c5g", "c4f"}:
         plan = "0019-card-extension"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
