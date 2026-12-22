@@ -528,6 +528,21 @@ class PublicResultsTests(unittest.TestCase):
         self.assertEqual(d["observed"]["error"], 36)
         self.assertEqual(d["observed"]["omission"], 11)
 
+    def test_isolated_term_accounting(self):
+        d = study("c5l")
+        self.assertEqual(sum(r["complete"] for r in d["generation"].values()), 402)
+        for s, methods in d["systems"].items():
+            for r in methods.values():
+                c, a = r["coverage"], r["all"]
+                self.assertEqual(c["positions"], 2 * a["n"])
+                self.assertEqual(sum(x["term_hits"] for x in r["events"]), c["exact"])
+                self.assertEqual(sum(x["term_hits"] == 2 for x in r["events"]), c["both"])
+                self.assertEqual(a["terms_correct"]["2"], 0)
+                self.assertEqual(
+                    a["baseline_strict"], study("c5k")["systems"][s]["attested"]["all"]["baseline_strict"]
+                )
+            self.assertEqual(methods["stripped"]["all"]["strict"]["preserved"], 1)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

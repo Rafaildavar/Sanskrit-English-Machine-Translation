@@ -2022,6 +2022,89 @@
       "transformers": "5.17.0"
     }
   },
+  "c5l": {
+    "run_id": "3748b17756164ad4aee834e9e746ac11",
+    "summary_sha256": "6ba7d250b27d7a4f7e080ed04192a355a2238d40bc5904b9f3cb9a51d5ec68e4",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "901bdffd1920573f4803f8cdffb11b08719d2c6d1ee39dce23dd3bbc42c907b4",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "limit": 16,
+      "batch": 12,
+      "sampling": "greedy",
+      "input": "isolated participant original and stripped",
+      "policies": [
+        "original",
+        "stripped",
+        "either",
+        "stable"
+      ],
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44",
+      "draws": 5000,
+      "readout": "masked AI, uncertain to unclear",
+      "primary": "e1 original",
+      "prior": "c5i canonical + terms",
+      "fallback": "c5e observed"
+    },
+    "inputs": {
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "cpu-role-isolated-ai.tsv": "c6aa445a4af012474ec0ca9ecfd130e3518e8cbf89c7eb1adc118a06fcb2a680",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed"
+    },
+    "implementation": {
+      "git_commit": "9449d5423dd1e32e018826d66f279ce7b6f5b215",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/isolated_roles.py",
+      "module_sha256": "12ac383760ee573473340c218a9c423b43318ce674fd04f6af3a8d39c83b36dc",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c6": {
     "run_id": "090672f350374f4c9c5946b3b555b746",
     "summary_sha256": "d9afd4cafba2ec429882d22d9ba6feda8381cc1430aa095e2a7e1b5fc7acb7ea",
