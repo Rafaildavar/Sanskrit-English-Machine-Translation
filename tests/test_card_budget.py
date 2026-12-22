@@ -151,3 +151,42 @@ class NegationTests(unittest.TestCase):
         self.assertEqual(data["any_negative"], 1)
         self.assertEqual(data["any_not"], 0)
         self.assertEqual(data["both_negative"], 0)
+
+
+class MultiStageTests(unittest.TestCase):
+    def test_equal_cost_and_no_lookahead(self):
+        from sanskrit_mt.cpu.reference_stages import Comparison, PLANS
+
+        x = Comparison((i, i // 5, i + 1, -i - 1, 3, 1 if i else 0) for i in range(20))
+        y = Comparison((i, i // 5, i + 1, -i - 1, -50, -1) for i in range(20))
+        m = np.ones(20)
+        for plan in PLANS:
+            s, t = x.requests(m, plan)
+            self.assertTrue((t <= s).all())
+            self.assertEqual((s + t).sum(), 5)
+            np.testing.assert_array_equal([s, t], y.requests(m, plan))
+        r = x.report()
+        self.assertEqual(r["n"], 19)
+        self.assertEqual(r["policies"]["flat"]["target_tie_cost"], 1)
+        self.assertAlmostEqual(r["policies"]["staged"]["target_tie_cost"], 1.25)
+        self.assertAlmostEqual(
+            x.changes(m)[0], r["policies"]["staged"]["rate"] - r["policies"]["flat"]["rate"]
+        )
+
+    def test_weighted_ties(self):
+        from sanskrit_mt.cpu.reference_stages import spend
+
+        mass = np.array([0, 2, 1, 1.5])
+        np.testing.assert_allclose(spend([0, 1, 1, 2], mass, 1.5), [0, 1, 0.5, 0])
+        with self.assertRaises(ValueError):
+            spend([0, 1, 1, 2], mass, 5)
+
+    def test_machine_panel_never_votes_on_itself(self):
+        from sanskrit_mt.cpu.reference_stages import machines, VERSIONS
+
+        scores = dict(zip(VERSIONS, range(1, 6), strict=True))
+        panel = list(machines([dict(i=1, chapter=5, identical=False, clean=True, gaps=scores)]))
+        self.assertEqual(len(panel), 60)
+        for _, _, a, b, c, t in panel:
+            self.assertEqual(a + b + c + 2 * t, 15)
+            self.assertEqual(len({a, b, c}), 3)
