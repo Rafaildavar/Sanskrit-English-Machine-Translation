@@ -1226,6 +1226,56 @@
       "transformers": "5.17.0"
     }
   },
+  "c4l": {
+    "run_id": "abfe6d4fedec47d2a8d702b8fd3f2ab0",
+    "summary_sha256": "8f5fbe6ee90ab8eaca0bde71e6969d1d788c3c28b333ba6c516b2a00f40d217b",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "430dc7f73f9406e76ec07b1a01e22e7759a12855257bba6faac90ec3b42c46bf",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "steps": [
+        128,
+        256,
+        384,
+        512
+      ],
+      "primary": 384,
+      "rule": "defer iff first and second gaps both zero",
+      "second": 0.2,
+      "third": 0.05,
+      "draws": 5000,
+      "metric": "chrF2"
+    },
+    "inputs": {
+      "c4i-contrasts": "c54eb9a6d26cd426114cbb0868214143907720fdf8483d6529544733b36605b6",
+      "c4g-gaps-128": "3f6941f44ea60c09f8923eb1ebaad0228af72dea22cb4c79def23d972b923640",
+      "c4g-gaps-256": "5424c92db4f3dce5361f9a384ded0c39f555c89a1e3d04275fde97485f3b7e74",
+      "c4g-gaps-384": "81e15626e2d9e1da0f80e368d5da214c5de0f6e1587adb82d0f5d4df8a55c868",
+      "c4g-gaps-512": "37266dfef90cc0ea7bb6836054dddb1c5058ecbb8f2d536e75a529ff7409ed3b"
+    },
+    "implementation": {
+      "git_commit": "9c0d20d5c66ba2cb9c2eb571f7361dc18b2f6a3f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_ties.py",
+      "module_sha256": "3ab2e79f8e9e4f48432cb6e38d0095ccc93d03153a32aad9d9427867d377da4e",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c5": {
     "run_id": "f71c8fa1def94b06954d141a444ed771",
     "summary_sha256": "24e6bf92faf655485b9b373259c99881dd250722996839a65b1560985a7e1b15",

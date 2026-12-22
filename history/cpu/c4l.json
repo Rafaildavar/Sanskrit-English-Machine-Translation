@@ -1,0 +1,350 @@
+{
+  "verses": {
+    "chrf": {
+      "n": 48960,
+      "decisions": 48960,
+      "extra": 12240.0,
+      "third": 2448.0,
+      "no_control_before": 0.0,
+      "no_control_after": 0.0,
+      "double_zero": {
+        "decisions": 0,
+        "second": 0.0,
+        "third_nonzero": 0.0,
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "deferred": {
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "promoted": {
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "flat": 0.029595588235294117,
+      "before": 0.026286764705882353,
+      "after": 0.026286764705882353
+    },
+    "chrfpp": {
+      "n": 48960,
+      "decisions": 48960,
+      "extra": 12240.0,
+      "third": 2448.0,
+      "no_control_before": 0.0,
+      "no_control_after": 0.0,
+      "double_zero": {
+        "decisions": 0,
+        "second": 0.0,
+        "third_nonzero": 0.0,
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "deferred": {
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "promoted": {
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "flat": 0.028799019607843136,
+      "before": 0.02624591503267974,
+      "after": 0.02624591503267974
+    }
+  },
+  "steps": {
+    "128": {
+      "n": 8040,
+      "decisions": 8160,
+      "extra": 2040.0,
+      "third": 408.0,
+      "no_control_before": 240.0,
+      "no_control_after": 120.0,
+      "double_zero": {
+        "decisions": 120,
+        "second": 120.0,
+        "third_nonzero": 0.0,
+        "requests": 120.0,
+        "no_control": 120.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "deferred": {
+        "requests": 120.0,
+        "no_control": 120.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "promoted": {
+        "requests": 120.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 4.0
+      },
+      "flat": 0.12524875621890547,
+      "before": 0.12014925373134329,
+      "after": 0.12064676616915423,
+      "paired": {
+        "unit": {
+          "clusters": 136,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": 0.0004975124378109452,
+            "ci95": [
+              -0.005137844611528822,
+              0.0012626262626262627
+            ]
+          },
+          "vs_flat": {
+            "delta": -0.004601990049751244,
+            "ci95": [
+              -0.016419798474945534,
+              0.004835009114731679
+            ]
+          }
+        },
+        "chapter": {
+          "clusters": 7,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": 0.0004975124378109452,
+            "ci95": [
+              -0.00299625468164794,
+              0.0012169955843921716
+            ]
+          },
+          "vs_flat": {
+            "delta": -0.004601990049751244,
+            "ci95": [
+              -0.016435185185185185,
+              0.007984507640067882
+            ]
+          }
+        }
+      }
+    },
+    "256": {
+      "n": 9240,
+      "decisions": 9480,
+      "extra": 2370.0,
+      "third": 474.0,
+      "no_control_before": 480.0,
+      "no_control_after": 240.0,
+      "double_zero": {
+        "decisions": 240,
+        "second": 240.0,
+        "third_nonzero": 0.0,
+        "requests": 240.0,
+        "no_control": 240.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "deferred": {
+        "requests": 240.0,
+        "no_control": 240.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "promoted": {
+        "requests": 240.0,
+        "no_control": 0.0,
+        "fixed": 45.0,
+        "introduced": 14.0
+      },
+      "flat": 0.12716450216450217,
+      "before": 0.12867965367965367,
+      "after": 0.1253246753246753,
+      "paired": {
+        "unit": {
+          "clusters": 158,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": -0.003354978354978355,
+            "ci95": [
+              -0.006030701754385965,
+              0.002000335570469794
+            ]
+          },
+          "vs_flat": {
+            "delta": -0.00183982683982684,
+            "ci95": [
+              -0.0061296095836039545,
+              0.007034632034632035
+            ]
+          }
+        },
+        "chapter": {
+          "clusters": 7,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": -0.003354978354978355,
+            "ci95": [
+              -0.00797390875568133,
+              0.004348505434782599
+            ]
+          },
+          "vs_flat": {
+            "delta": -0.00183982683982684,
+            "ci95": [
+              -0.006607537577365164,
+              0.005107575935954792
+            ]
+          }
+        }
+      }
+    },
+    "384": {
+      "n": 9204,
+      "decisions": 9420,
+      "extra": 2355.0,
+      "third": 471.0,
+      "no_control_before": 432.0,
+      "no_control_after": 240.0,
+      "double_zero": {
+        "decisions": 216,
+        "second": 216.0,
+        "third_nonzero": 12.0,
+        "requests": 216.0,
+        "no_control": 192.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "deferred": {
+        "requests": 216.0,
+        "no_control": 192.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "promoted": {
+        "requests": 216.0,
+        "no_control": 0.0,
+        "fixed": 35.0,
+        "introduced": 15.0
+      },
+      "flat": 0.10843111690569318,
+      "before": 0.11136462407648848,
+      "after": 0.1091916558018253,
+      "paired": {
+        "unit": {
+          "clusters": 157,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": -0.0021729682746631897,
+            "ci95": [
+              -0.0051067619349339614,
+              0.0012045950330820474
+            ]
+          },
+          "vs_flat": {
+            "delta": 0.0007605388961321165,
+            "ci95": [
+              -0.006515485265485265,
+              0.008366340115358428
+            ]
+          }
+        },
+        "chapter": {
+          "clusters": 7,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": -0.0021729682746631897,
+            "ci95": [
+              -0.004827235772357724,
+              0.0009910802775024777
+            ]
+          },
+          "vs_flat": {
+            "delta": 0.0007605388961321165,
+            "ci95": [
+              -0.0058823529411764705,
+              0.006177969858156028
+            ]
+          }
+        }
+      }
+    },
+    "512": {
+      "n": 9780,
+      "decisions": 9780,
+      "extra": 2445.0,
+      "third": 489.0,
+      "no_control_before": 0.0,
+      "no_control_after": 0.0,
+      "double_zero": {
+        "decisions": 0,
+        "second": 0.0,
+        "third_nonzero": 0.0,
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "deferred": {
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "promoted": {
+        "requests": 0.0,
+        "no_control": 0.0,
+        "fixed": 0.0,
+        "introduced": 0.0
+      },
+      "flat": 0.11163087934560327,
+      "before": 0.11768916155419223,
+      "after": 0.11768916155419223,
+      "paired": {
+        "unit": {
+          "clusters": 163,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "vs_flat": {
+            "delta": 0.006058282208588957,
+            "ci95": [
+              -0.00030674846625766873,
+              0.01152926891615541
+            ]
+          }
+        },
+        "chapter": {
+          "clusters": 7,
+          "draws": 5000,
+          "vs_staged": {
+            "delta": 0.0,
+            "ci95": [
+              0.0,
+              0.0
+            ]
+          },
+          "vs_flat": {
+            "delta": 0.006058282208588957,
+            "ci95": [
+              -0.0019965277777777776,
+              0.015040650406504066
+            ]
+          }
+        }
+      }
+    }
+  }
+}

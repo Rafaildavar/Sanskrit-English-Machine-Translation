@@ -487,6 +487,19 @@ class PublicResultsTests(unittest.TestCase):
                 self.assertEqual(policies["staged"]["target_tie_cost"], 432)
                 self.assertGreater(pair["delta"], 0)
 
+    def test_tied_reference_filter(self):
+        d = study("c4l")
+        before = study("c4k")["e1_e2"]["policies"]["staged"]
+        self.assertEqual(d["steps"]["384"]["before"], before["rate"])
+        self.assertEqual(d["steps"]["384"]["no_control_before"], before["target_tie_cost"])
+        for r in [*d["steps"].values(), *d["verses"].values()]:
+            self.assertAlmostEqual(r["extra"], r["decisions"] / 4)
+            self.assertAlmostEqual(r["promoted"]["requests"], r["deferred"]["requests"])
+            effect = sum(
+                s * (r[k]["introduced"] - r[k]["fixed"]) for k, s in (("promoted", 1), ("deferred", -1))
+            )
+            self.assertAlmostEqual(effect, r["n"] * (r["after"] - r["before"]))
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
