@@ -199,3 +199,36 @@ class TermAuditTests(unittest.TestCase):
         self.assertEqual(matches(["Rāma", "Rajana"], ["Rama", "the king"]), 1)
         self.assertEqual(matches(["Rama", "Krishna"], ["Krishna", "Rama"]), 0)
         self.assertEqual(matches(["RAma", "the King"], ["Rama", "the king"]), 2)
+
+
+class IsolatedGenerationTests(unittest.TestCase):
+    def test_isolated_term_filter(self):
+        from sanskrit_mt.cpu.isolated_generation import clean
+
+        for word, expected in [
+            ("The prince.", "the prince"),
+            ("the", ""),
+            ("Śānta.", "Śānta"),
+            ("he", ""),
+            ("The city is", ""),
+            ("a king king", ""),
+            ("the king!", ""),
+            ("King's son", "King's son"),
+        ]:
+            r = dict(prediction=word, capped=False, unknown_tokens=0, truncated=False)
+            self.assertEqual(clean(r), expected)
+            self.assertFalse(clean(dict(r, capped=True)))
+            self.assertFalse(clean(dict(r, unknown_tokens=1)))
+
+    def test_optional_second_form_is_local_to_a_position(self):
+        from sanskrit_mt.cpu.isolated_generation import candidate
+
+        data = [("the king", "the ruler"), ("", "the lion")]
+        q = list(candidate("{0} saw {1}.", "Baseline", data))
+        self.assertEqual(
+            [r["prediction"] for r in q],
+            ["Baseline", "The ruler saw the lion.", "The king saw the lion.", "Baseline"],
+        )
+        self.assertFalse(
+            any(r["active"] for r in candidate("{0} to {1}", "baseline", [("a", "A"), ("a", "A")]))
+        )

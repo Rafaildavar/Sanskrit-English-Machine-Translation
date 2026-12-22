@@ -26,13 +26,17 @@ def render(form):
     return plain.capitalize()
 
 
-def participants(source, verb):
+def surface_forms(source, verb):
     """Use the verb span to obtain two forms in mention order, without their role tags."""
     left, hit, right = (" " + source + " ").partition(" " + verb + " ")
     words = (left + " " + right).split()
     if not hit or len(words) != 2:
         raise ValueError("Expected the verb and two source forms")
-    return [render(w) for w in words]
+    return words
+
+
+def participants(source, verb):
+    return [render(w) for w in surface_forms(source, verb)]
 
 
 def gates(terms, predictions):
@@ -63,7 +67,7 @@ def choose(source, verb, outputs, baseline, candidates):
         )
 
 
-def prepare(study):
+def inputs(study):
     def prior(code, stem):
         f = study.base / code / (stem + ".jsonl")
         study.inputs[code + "-" + stem] = file_sha256(f)
@@ -82,6 +86,11 @@ def prepare(study):
             candidates[r["system"], r["id"]].append((r["pair"], r["names"], r["prediction"], r["capped"]))
     if len(events) != 46 or len(candidates) != 135 or any(len(v) != 4 for v in candidates.values()):
         raise ValueError("Changed C5i assignments")
+    return events, variants, candidates
+
+
+def prepare(study):
+    events, variants, candidates = inputs(study)
     raw = []
     for system in SYSTEMS:
         for i, event in events.items():
