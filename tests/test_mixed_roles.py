@@ -85,3 +85,24 @@ class MixedTests(unittest.TestCase):
             crossed(self.rows[1:], [1] * (len(self.rows) - 1), 50)
         with self.assertRaises(ValueError):
             bounds([float("nan")])
+
+
+class FreeTests(unittest.TestCase):
+    def test_controlled_endings_and_all_active_passive_forms(self):
+        from sanskrit_mt.cpu.mixed_free import natural_order
+        from sanskrit_mt.cpu.voice import parse
+
+        rows = {r["id"]: r for r in panel()}
+        for r in rows.values():
+            expected = rows[opposite(r, exchange=False)] if r["early"] else r
+            self.assertEqual(natural_order(r["sa"], r["verb"]), expected["sa"])
+        for v in FORMS:
+            r = next(x for x in rows.values() if x["verb"] == v)
+            for passive in (False, True):
+                correct = wording(r["a"], r["b"], v, passive)
+                wrong = wording(r["b"], r["a"], v, passive)
+                self.assertEqual(parse(correct, r, forms=FORMS)[1], "correct")
+                self.assertEqual(parse(wrong, r, forms=FORMS)[1], "reversed")
+                self.assertEqual(parse("Not " + correct, r, forms=FORMS)[1], "unknown")
+        with self.assertRaises(ValueError):
+            natural_order("rudra naram jayati", "jayati")

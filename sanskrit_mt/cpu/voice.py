@@ -25,7 +25,7 @@ VARIANTS = {
 }
 
 
-def parse(text, event, *, expanded=False):
+def parse(text, event, *, expanded=False, forms=None):
     """Only score an entire clause with the given participants and predicate."""
     text = " ".join(ascii_text(text).casefold().split()).removesuffix(".").rstrip()
 
@@ -38,8 +38,11 @@ def parse(text, event, *, expanded=False):
         return "(?:(?:the|a|an) )?" + title + "(?:" + "|".join(map(re.escape, choices)) + ")"
 
     agent, patient = noun(event["a"]), noun(event["b"])
-    finite = FINITE[event["verb"]]
-    passive = f"is {VERB_FORMS[event['verb']][1]} by"
+    if forms is None:
+        finite, participle = FINITE[event["verb"]], VERB_FORMS[event["verb"]][1]
+    else:
+        finite, participle = forms[event["verb"]]
+    passive = f"is {participle} by"
     for label, a, b in (("correct", agent, patient), ("reversed", patient, agent)):
         if re.fullmatch(f"{a} {finite} {b}", text):
             return "active", label
