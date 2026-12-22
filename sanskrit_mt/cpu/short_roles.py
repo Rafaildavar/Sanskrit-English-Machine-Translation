@@ -115,6 +115,19 @@ def run(study):
         codes=dict(Counter(a for a, _ in answers.values())),
         borderline=sum(b for _, b in answers.values()),
         totals=counts(rows),
+        forced_correct=tally([r for r in rows if r["forced"]]),
+        both_terms=tally([r for r in rows if r["both"]]),
+        uncapped=tally([r for r in rows if not r["capped"]]),
+        by_event=[
+            dict(
+                index=int(k.split(":")[-1]),
+                work=e["work"],
+                observed=e["observed"],
+                check=e["check"],
+                **counts([r for r in rows if r["id"] == k]),
+            )
+            for k, e in events.items()
+        ],
         systems={},
     )
     for s in SYSTEMS:
