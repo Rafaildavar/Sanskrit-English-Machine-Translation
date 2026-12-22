@@ -1040,6 +1040,69 @@ def third():
     return fig
 
 
+def lexicon():
+    d = data("c5n")["systems"]
+    earlier = data("c5m")["systems"]["e1"]["dice"]
+    fig = page(
+        "Почему правильных имён недостаточно",
+        "Карточка 02   ·   46 коротких событий   ·   Изменённые ответы E1 и строгая оценка направления по всем 46 фразам",
+        5.9,
+    )
+    ax = fig.add_axes((0.267, 0.22, 0.33, 0.525))
+    right = fig.add_axes((0.69, 0.22, 0.26, 0.525))
+    grid(ax, "x")
+    grid(right)
+    first = d["e1"]["plurality"]["all"]["baseline_strict"]["preserved"]
+    rows = [None, earlier, d["e1"]["plurality"], d["e1"]["supported"], d["e1"]["supplied"]]
+    colors = [GRAY, BLUE, BLUE, TEAL, RUST]
+    y = np.arange(4, -1, -1)
+    names = [
+        "Исходный ответ",
+        "Совпадение двух пар",
+        "Свободный выбор",
+        "Проверка обозначений",
+        "Известны оба слова",
+    ]
+    vals = [0] + [r["all"]["active"] for r in rows[1:]]
+    exact = [0] + [r["all"]["terms_correct"]["2"] for r in rows[1:]]
+    solved = [first] + [r["all"]["strict"]["preserved"] for r in rows[1:]]
+    ax.barh(y, vals, height=0.51, color=GRID)
+    ax.barh(y, exact, height=0.51, color=colors)
+    ax.set_yticks(y, names)
+    ax.set_xticks([0, 10, 20, 30, 40])
+    ax.set(xlim=(0, 52), ylim=(-0.56, 4.55))
+    ax.set_title("Оба слова точны / все замены", fontsize=11.2)
+    for yy, e, v, c in zip(y, exact, vals, colors, strict=True):
+        ax.text(
+            v + 0.8, yy, f"{e} / {v}" if v else "Без замен", va="center", weight="bold", color=c, fontsize=9.4
+        )
+    right.barh(y, solved, height=0.51, color=colors)
+    right.set(xlim=(0, 17), ylim=(-0.56, 4.55), yticks=[], xticks=[0, 5, 10, 15])
+    right.set_title("Сохранено из 46", fontsize=11.2)
+    grid(right, "x")
+    for yy, v, c in zip(y, solved, colors, strict=True):
+        right.text(v + 0.35, yy, str(v), va="center", weight="bold", color=c)
+    for a in ax, right:
+        a.spines["left"].set_visible(False)
+        a.tick_params(axis="y", length=0, pad=12)
+        a.axhline(0.5, color=GRID, lw=1)
+    fig.text(
+        0.055,
+        0.078,
+        "Слева — точные совпадения с ключом среди замен. Справа — все уверенные сохранения по оценке ИИ, включая прежние ответы.",
+        fontsize=9.4,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.041,
+        "Последняя строка использует оба английских обозначения из ключа. Во второй, третьей и четвёртой строках словарь построен на train.",
+        fontsize=9.4,
+        color=SECONDARY,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -1064,6 +1127,7 @@ CHARTS = {
         collisions,
         reserve,
         third,
+        lexicon,
     )
 }
 

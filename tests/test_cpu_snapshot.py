@@ -558,6 +558,29 @@ class PublicResultsTests(unittest.TestCase):
         for r, v in zip(d["repeats"], study("c6e")["all"]["replicates"], strict=True):
             self.assertAlmostEqual(r["methods"]["full"]["error"], v["full"])
 
+    def test_dictionary_and_template_bottlenecks(self):
+        m, n = study("c5m"), study("c5n")
+        self.assertEqual(m["training"]["rows"], 390579)
+        self.assertEqual(m["coverage"]["dice"]["both"], 9)
+        for key, d in m["systems"].items():
+            for k, rec in d.items():
+                self.assertEqual(rec["all"]["terms_correct"]["2"], 0)
+                self.assertEqual(sum(r["term_hits"] for r in rec["events"]), m["coverage"][k]["exact"])
+            relaxed = n["systems"][key]
+            self.assertEqual(relaxed["plurality"]["exact_both"], 9)
+            for k, rec in relaxed.items():
+                a = rec["all"]
+                self.assertEqual(
+                    a["strict"]["preserved"] - a["baseline_strict"]["preserved"], a["gains"] - a["losses"]
+                )
+                self.assertEqual(a["baseline_strict"], d["dice"]["all"]["baseline_strict"])
+                self.assertLessEqual(rec["successful_exact"], a["terms_correct"]["2"])
+            self.assertLessEqual(relaxed["supported"]["all"]["active"], relaxed["plurality"]["all"]["active"])
+        e = n["systems"]["e1"]
+        self.assertEqual(e["plurality"]["all"]["strict"]["preserved"], 3)
+        self.assertEqual(e["supported"]["all"]["losses"], 0)
+        self.assertEqual(e["supplied"]["vs_previous"]["gains"], 5)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
