@@ -60,6 +60,7 @@ STUDIES = {
     "c6h": ("review_collision", "Карточка 03 · Пересекающиеся границы без обучения"),
     "c6i": ("review_concentration", "Карточка 03 · Очередь без четырёх предложений с пересечениями"),
     "c6j": ("review_reserve", "Карточка 03 · Отдельные места для пропусков в очереди"),
+    "c6k": ("review_matched", "Карточка 03 · Нужна ли регрессия при одинаковых квотах"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
     "c7b": ("layout", "Признаки издания и метки каталога"),
     "c8": ("audit", "Близкие места и искусственные искажения"),
@@ -162,6 +163,8 @@ def main():
         plan = "0027-card-tied-scores"
     elif args.study in {"c5l"}:
         plan = "0029-card-isolated-terms"
+    elif args.study in {"c6k"}:
+        plan = "0031-card-transfer"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
     elif args.study in {"c4e", "c5c", "c5d", "c6c"}:

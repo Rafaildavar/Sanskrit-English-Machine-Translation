@@ -205,3 +205,21 @@ class ReserveTests(unittest.TestCase):
         for i, k in enumerate(costs):
             actual = np.repeat(np.arange(len(rows)), copies[i, idx])
             self.assertAlmostEqual(counts[i, 0], weights(scores[actual], k) @ (actual % 2))
+
+
+class MatchedBlockTests(unittest.TestCase):
+    def test_matched_budgets_and_subquotas(self):
+        import numpy as np
+        from sanskrit_mt.cpu.review_matched import METHODS, policies
+
+        offered = np.array([True, False] * 7)
+        simple = np.arange(14)
+        urgent = simple.copy()
+        urgent[12] = -50
+        n, matrix = policies(offered, simple, urgent, -simple, 5)
+        self.assertEqual(n, 3)
+        np.testing.assert_array_equal(matrix.sum(axis=1), [5] * 5)
+        for k in ("protected", "reserved_fit"):
+            self.assertEqual(matrix[METHODS.index(k), ~offered].sum(), 3)
+        self.assertEqual(matrix[METHODS.index("protected"), 12], 1)
+        self.assertEqual(matrix[METHODS.index("ordinary"), 12], 0)
