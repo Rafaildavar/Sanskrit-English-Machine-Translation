@@ -1,0 +1,3020 @@
+{
+  "b0": {
+    "slices": {
+      "all": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 33,
+          "stripped": 26,
+          "exchange": 33
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 33,
+          "stripped": 26,
+          "exchange": 33
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.15217391304347827,
+            "n": 46,
+            "clusters": 10,
+            "ci95": [
+              -0.32693181818181816,
+              0.0
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 10
+          },
+          "exchange": {
+            "delta": 0.0,
+            "n": 46,
+            "clusters": 10,
+            "ci95": [
+              -0.08333333333333333,
+              0.05172413793103448
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 2
+          }
+        }
+      },
+      "object_first": {
+        "n": 12,
+        "eligible": {
+          "stripped": 11,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 4,
+          "stripped": 6,
+          "exchange": 6
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 4,
+          "stripped": 6,
+          "exchange": 6
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.16666666666666666,
+            "n": 12,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.26666666666666666
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          },
+          "exchange": {
+            "delta": 0.16666666666666666,
+            "n": 12,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.26666666666666666
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "subject_first": {
+        "n": 34,
+        "eligible": {
+          "stripped": 34,
+          "exchange": 12
+        },
+        "correct": {
+          "base": 29,
+          "stripped": 20,
+          "exchange": 27
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 29,
+          "stripped": 20,
+          "exchange": 27
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.2647058823529412,
+            "n": 34,
+            "clusters": 10,
+            "ci95": [
+              -0.4074494949494949,
+              -0.0625
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 10
+          },
+          "exchange": {
+            "delta": -0.058823529411764705,
+            "n": 34,
+            "clusters": 10,
+            "ci95": [
+              -0.16666666666666666,
+              0.0
+            ],
+            "draws": 5000,
+            "gains": 0,
+            "losses": 2
+          }
+        }
+      },
+      "unflagged": {
+        "n": 43,
+        "eligible": {
+          "stripped": 42,
+          "exchange": 15
+        },
+        "correct": {
+          "base": 32,
+          "stripped": 24,
+          "exchange": 33
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 32,
+          "stripped": 24,
+          "exchange": 33
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.18604651162790697,
+            "n": 43,
+            "clusters": 10,
+            "ci95": [
+              -0.35135135135135137,
+              0.0
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 10
+          },
+          "exchange": {
+            "delta": 0.023255813953488372,
+            "n": 43,
+            "clusters": 10,
+            "ci95": [
+              -0.07407407407407407,
+              0.08695652173913043
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "unflagged_object_first": {
+        "n": 10,
+        "eligible": {
+          "stripped": 9,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 4,
+          "stripped": 5,
+          "exchange": 6
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 4,
+          "stripped": 5,
+          "exchange": 6
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.1,
+            "n": 10,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.25
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 0
+          },
+          "exchange": {
+            "delta": 0.2,
+            "n": 10,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.36363636363636365
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "no_k10": {
+        "n": 35,
+        "eligible": {
+          "stripped": 34,
+          "exchange": 14
+        },
+        "correct": {
+          "base": 23,
+          "stripped": 20,
+          "exchange": 23
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 23,
+          "stripped": 20,
+          "exchange": 23
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.08571428571428572,
+            "n": 35,
+            "clusters": 9,
+            "ci95": [
+              -0.3157894736842105,
+              0.043478260869565216
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 6
+          },
+          "exchange": {
+            "delta": 0.0,
+            "n": 35,
+            "clusters": 9,
+            "ci95": [
+              -0.1143131868131868,
+              0.0625
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 2
+          }
+        }
+      },
+      "eligible": {
+        "n": 16,
+        "eligible": {
+          "stripped": 16,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 11,
+          "stripped": 10,
+          "exchange": 11
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 11,
+          "stripped": 10,
+          "exchange": 11
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.0625,
+            "n": 16,
+            "clusters": 7,
+            "ci95": [
+              -0.3076923076923077,
+              0.13333333333333333
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 2
+          },
+          "exchange": {
+            "delta": 0.0,
+            "n": 16,
+            "clusters": 7,
+            "ci95": [
+              -0.25,
+              0.14285714285714285
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 2
+          }
+        }
+      },
+      "eligible_object_first": {
+        "n": 4,
+        "eligible": {
+          "stripped": 4,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 0,
+          "stripped": 1,
+          "exchange": 2
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 0,
+          "stripped": 1,
+          "exchange": 2
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.25,
+            "n": 4,
+            "clusters": 3,
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 0
+          },
+          "exchange": {
+            "delta": 0.5,
+            "n": 4,
+            "clusters": 3,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "orders": {
+      "SOV": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 39,
+          "stripped": 30,
+          "exchange": 35
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 39,
+          "stripped": 30,
+          "exchange": 35
+        }
+      },
+      "SVO": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 37,
+          "stripped": 16,
+          "exchange": 31
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 37,
+          "stripped": 16,
+          "exchange": 31
+        }
+      },
+      "OSV": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 15,
+          "stripped": 22,
+          "exchange": 21
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 15,
+          "stripped": 22,
+          "exchange": 21
+        }
+      },
+      "OVS": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 17,
+          "stripped": 31,
+          "exchange": 22
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 17,
+          "stripped": 31,
+          "exchange": 22
+        }
+      },
+      "VSO": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 31,
+          "stripped": 26,
+          "exchange": 27
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 31,
+          "stripped": 26,
+          "exchange": 27
+        }
+      },
+      "VOS": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 23,
+          "stripped": 23,
+          "exchange": 24
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 23,
+          "stripped": 23,
+          "exchange": 24
+        }
+      },
+      "front": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 38,
+          "stripped": 27,
+          "exchange": 34
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 38,
+          "stripped": 27,
+          "exchange": 34
+        }
+      }
+    },
+    "events": [
+      {
+        "row": 210,
+        "order": "SVO",
+        "work": "GE07bhg",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 246,
+        "order": "SVO",
+        "work": "GK19asvbc",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 251,
+        "order": "SOV",
+        "work": "GK19asvbc",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 259,
+        "order": "OVS",
+        "work": "GK19asvbc",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 548,
+        "order": "OSV",
+        "work": "GK19asvbc",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 597,
+        "order": "SVO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 658,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 661,
+        "order": "OSV",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 764,
+        "order": "OVS",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 816,
+        "order": "SVO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 913,
+        "order": "VSO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 914,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1021,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1059,
+        "order": "VOS",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 1195,
+        "order": "SVO",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 1292,
+        "order": "OSV",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1305,
+        "order": "VOS",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1583,
+        "order": "SVO",
+        "work": "GP12skp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 1759,
+        "order": "SOV",
+        "work": "GP12skp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 2565,
+        "order": "SOV",
+        "work": "GSP27yogva",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 2872,
+        "order": "SOV",
+        "work": "GSP27yogva",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 3455,
+        "order": "SVO",
+        "work": "GV01rvh",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 3459,
+        "order": "VOS",
+        "work": "GV01rvh",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 3714,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 3941,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4053,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4138,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4207,
+        "order": "OVS",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "shared_object",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 4292,
+        "order": "OVS",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4365,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4412,
+        "order": "OSV",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "shared_object",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 4444,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4463,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4484,
+        "order": "OSV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4579,
+        "order": "SVO",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "two_mentions",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 4664,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4824,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4834,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4865,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4883,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4913,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4920,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 4932,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4957,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4980,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 5009,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      }
+    ]
+  },
+  "e1": {
+    "slices": {
+      "all": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 39,
+          "stripped": 39,
+          "exchange": 40
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 39,
+          "stripped": 39,
+          "exchange": 40
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.0,
+            "n": 46,
+            "clusters": 10,
+            "ci95": [
+              -0.10869565217391304,
+              0.1724137931034483
+            ],
+            "draws": 5000,
+            "gains": 5,
+            "losses": 5
+          },
+          "exchange": {
+            "delta": 0.021739130434782608,
+            "n": 46,
+            "clusters": 10,
+            "ci95": [
+              -0.045454545454545456,
+              0.1111111111111111
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "object_first": {
+        "n": 12,
+        "eligible": {
+          "stripped": 11,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 8,
+          "stripped": 10,
+          "exchange": 10
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 8,
+          "stripped": 10,
+          "exchange": 10
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.16666666666666666,
+            "n": 12,
+            "clusters": 5,
+            "ci95": [
+              -0.18181818181818182,
+              0.5
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.16666666666666666,
+            "n": 12,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.45454545454545453
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "subject_first": {
+        "n": 34,
+        "eligible": {
+          "stripped": 34,
+          "exchange": 12
+        },
+        "correct": {
+          "base": 31,
+          "stripped": 29,
+          "exchange": 30
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 31,
+          "stripped": 29,
+          "exchange": 30
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.058823529411764705,
+            "n": 34,
+            "clusters": 10,
+            "ci95": [
+              -0.15555555555555556,
+              0.125
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 4
+          },
+          "exchange": {
+            "delta": -0.029411764705882353,
+            "n": 34,
+            "clusters": 10,
+            "ci95": [
+              -0.0967741935483871,
+              0.0
+            ],
+            "draws": 5000,
+            "gains": 0,
+            "losses": 1
+          }
+        }
+      },
+      "unflagged": {
+        "n": 43,
+        "eligible": {
+          "stripped": 42,
+          "exchange": 15
+        },
+        "correct": {
+          "base": 38,
+          "stripped": 38,
+          "exchange": 40
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 38,
+          "stripped": 38,
+          "exchange": 40
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.0,
+            "n": 43,
+            "clusters": 10,
+            "ci95": [
+              -0.11363636363636363,
+              0.1875
+            ],
+            "draws": 5000,
+            "gains": 4,
+            "losses": 4
+          },
+          "exchange": {
+            "delta": 0.046511627906976744,
+            "n": 43,
+            "clusters": 10,
+            "ci95": [
+              0.0,
+              0.125
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "unflagged_object_first": {
+        "n": 10,
+        "eligible": {
+          "stripped": 9,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 8,
+          "stripped": 9,
+          "exchange": 10
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 8,
+          "stripped": 9,
+          "exchange": 10
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.1,
+            "n": 10,
+            "clusters": 5,
+            "ci95": [
+              -0.2222222222222222,
+              0.5
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.2,
+            "n": 10,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "no_k10": {
+        "n": 35,
+        "eligible": {
+          "stripped": 34,
+          "exchange": 14
+        },
+        "correct": {
+          "base": 28,
+          "stripped": 29,
+          "exchange": 29
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 28,
+          "stripped": 29,
+          "exchange": 29
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.02857142857142857,
+            "n": 35,
+            "clusters": 9,
+            "ci95": [
+              -0.1111111111111111,
+              0.23809523809523808
+            ],
+            "draws": 5000,
+            "gains": 5,
+            "losses": 4
+          },
+          "exchange": {
+            "delta": 0.02857142857142857,
+            "n": 35,
+            "clusters": 9,
+            "ci95": [
+              -0.058823529411764705,
+              0.13793103448275862
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "eligible": {
+        "n": 16,
+        "eligible": {
+          "stripped": 16,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 14,
+          "stripped": 15,
+          "exchange": 15
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 14,
+          "stripped": 15,
+          "exchange": 15
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.0625,
+            "n": 16,
+            "clusters": 7,
+            "ci95": [
+              -0.11764705882352941,
+              0.3333333333333333
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.0625,
+            "n": 16,
+            "clusters": 7,
+            "ci95": [
+              -0.11764705882352941,
+              0.3333333333333333
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "eligible_object_first": {
+        "n": 4,
+        "eligible": {
+          "stripped": 4,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 2,
+          "stripped": 4,
+          "exchange": 4
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 2,
+          "stripped": 4,
+          "exchange": 4
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.5,
+            "n": 4,
+            "clusters": 3,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          },
+          "exchange": {
+            "delta": 0.5,
+            "n": 4,
+            "clusters": 3,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "orders": {
+      "SOV": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 43,
+          "stripped": 40,
+          "exchange": 42
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 43,
+          "stripped": 40,
+          "exchange": 42
+        }
+      },
+      "SVO": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 42,
+          "stripped": 32,
+          "exchange": 41
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 42,
+          "stripped": 32,
+          "exchange": 41
+        }
+      },
+      "OSV": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 36,
+          "stripped": 35,
+          "exchange": 40
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 36,
+          "stripped": 35,
+          "exchange": 40
+        }
+      },
+      "OVS": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 31,
+          "stripped": 37,
+          "exchange": 38
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 31,
+          "stripped": 37,
+          "exchange": 38
+        }
+      },
+      "VSO": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 38,
+          "stripped": 33,
+          "exchange": 38
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 38,
+          "stripped": 33,
+          "exchange": 38
+        }
+      },
+      "VOS": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 33,
+          "stripped": 35,
+          "exchange": 38
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 33,
+          "stripped": 35,
+          "exchange": 38
+        }
+      },
+      "front": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 41,
+          "stripped": 36,
+          "exchange": 40
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 41,
+          "stripped": 36,
+          "exchange": 40
+        }
+      }
+    },
+    "events": [
+      {
+        "row": 210,
+        "order": "SVO",
+        "work": "GE07bhg",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 246,
+        "order": "SVO",
+        "work": "GK19asvbc",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 251,
+        "order": "SOV",
+        "work": "GK19asvbc",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 259,
+        "order": "OVS",
+        "work": "GK19asvbc",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 548,
+        "order": "OSV",
+        "work": "GK19asvbc",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 597,
+        "order": "SVO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 658,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 661,
+        "order": "OSV",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 764,
+        "order": "OVS",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 816,
+        "order": "SVO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 913,
+        "order": "VSO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 914,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1021,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1059,
+        "order": "VOS",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1195,
+        "order": "SVO",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 1292,
+        "order": "OSV",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 1305,
+        "order": "VOS",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1583,
+        "order": "SVO",
+        "work": "GP12skp",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 1759,
+        "order": "SOV",
+        "work": "GP12skp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 2565,
+        "order": "SOV",
+        "work": "GSP27yogva",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 2872,
+        "order": "SOV",
+        "work": "GSP27yogva",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3455,
+        "order": "SVO",
+        "work": "GV01rvh",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 3459,
+        "order": "VOS",
+        "work": "GV01rvh",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3714,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3941,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4053,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4138,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4207,
+        "order": "OVS",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "shared_object",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 4292,
+        "order": "OVS",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4365,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4412,
+        "order": "OSV",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "shared_object",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 4444,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4463,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4484,
+        "order": "OSV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4579,
+        "order": "SVO",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "two_mentions",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 4664,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4824,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4834,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4865,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4883,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4913,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4920,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4932,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4957,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4980,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 5009,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      }
+    ]
+  },
+  "e2": {
+    "slices": {
+      "all": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 41,
+          "stripped": 39,
+          "exchange": 42
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 41,
+          "stripped": 39,
+          "exchange": 42
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.043478260869565216,
+            "n": 46,
+            "clusters": 10,
+            "ci95": [
+              -0.13043478260869565,
+              0.08333333333333333
+            ],
+            "draws": 5000,
+            "gains": 4,
+            "losses": 6
+          },
+          "exchange": {
+            "delta": 0.021739130434782608,
+            "n": 46,
+            "clusters": 10,
+            "ci95": [
+              -0.045454545454545456,
+              0.1111111111111111
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "object_first": {
+        "n": 12,
+        "eligible": {
+          "stripped": 11,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 9,
+          "stripped": 10,
+          "exchange": 11
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 9,
+          "stripped": 10,
+          "exchange": 11
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.08333333333333333,
+            "n": 12,
+            "clusters": 5,
+            "ci95": [
+              -0.2222222222222222,
+              0.42857142857142855
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 2
+          },
+          "exchange": {
+            "delta": 0.16666666666666666,
+            "n": 12,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.45454545454545453
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "subject_first": {
+        "n": 34,
+        "eligible": {
+          "stripped": 34,
+          "exchange": 12
+        },
+        "correct": {
+          "base": 32,
+          "stripped": 29,
+          "exchange": 31
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 32,
+          "stripped": 29,
+          "exchange": 31
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.08823529411764706,
+            "n": 34,
+            "clusters": 10,
+            "ci95": [
+              -0.1724137931034483,
+              0.05
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 4
+          },
+          "exchange": {
+            "delta": -0.029411764705882353,
+            "n": 34,
+            "clusters": 10,
+            "ci95": [
+              -0.0967741935483871,
+              0.0
+            ],
+            "draws": 5000,
+            "gains": 0,
+            "losses": 1
+          }
+        }
+      },
+      "unflagged": {
+        "n": 43,
+        "eligible": {
+          "stripped": 42,
+          "exchange": 15
+        },
+        "correct": {
+          "base": 39,
+          "stripped": 38,
+          "exchange": 41
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 39,
+          "stripped": 38,
+          "exchange": 41
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.023255813953488372,
+            "n": 43,
+            "clusters": 10,
+            "ci95": [
+              -0.11764705882352941,
+              0.10344827586206896
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 4
+          },
+          "exchange": {
+            "delta": 0.046511627906976744,
+            "n": 43,
+            "clusters": 10,
+            "ci95": [
+              0.0,
+              0.125
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "unflagged_object_first": {
+        "n": 10,
+        "eligible": {
+          "stripped": 9,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 8,
+          "stripped": 9,
+          "exchange": 10
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 8,
+          "stripped": 9,
+          "exchange": 10
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.1,
+            "n": 10,
+            "clusters": 5,
+            "ci95": [
+              -0.2222222222222222,
+              0.5
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.2,
+            "n": 10,
+            "clusters": 5,
+            "ci95": [
+              0.0,
+              0.5
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      },
+      "no_k10": {
+        "n": 35,
+        "eligible": {
+          "stripped": 34,
+          "exchange": 14
+        },
+        "correct": {
+          "base": 30,
+          "stripped": 29,
+          "exchange": 31
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 30,
+          "stripped": 29,
+          "exchange": 31
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.02857142857142857,
+            "n": 35,
+            "clusters": 9,
+            "ci95": [
+              -0.14285714285714285,
+              0.125
+            ],
+            "draws": 5000,
+            "gains": 4,
+            "losses": 5
+          },
+          "exchange": {
+            "delta": 0.02857142857142857,
+            "n": 35,
+            "clusters": 9,
+            "ci95": [
+              -0.058823529411764705,
+              0.13793103448275862
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "eligible": {
+        "n": 16,
+        "eligible": {
+          "stripped": 16,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 14,
+          "stripped": 15,
+          "exchange": 15
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 14,
+          "stripped": 15,
+          "exchange": 15
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.0625,
+            "n": 16,
+            "clusters": 7,
+            "ci95": [
+              -0.11764705882352941,
+              0.3333333333333333
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.0625,
+            "n": 16,
+            "clusters": 7,
+            "ci95": [
+              -0.11764705882352941,
+              0.3333333333333333
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 1
+          }
+        }
+      },
+      "eligible_object_first": {
+        "n": 4,
+        "eligible": {
+          "stripped": 4,
+          "exchange": 4
+        },
+        "correct": {
+          "base": 2,
+          "stripped": 4,
+          "exchange": 4
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 2,
+          "stripped": 4,
+          "exchange": 4
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.5,
+            "n": 4,
+            "clusters": 3,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          },
+          "exchange": {
+            "delta": 0.5,
+            "n": 4,
+            "clusters": 3,
+            "ci95": [
+              0.0,
+              1.0
+            ],
+            "draws": 5000,
+            "gains": 2,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "orders": {
+      "SOV": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 43,
+          "stripped": 40,
+          "exchange": 42
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 43,
+          "stripped": 40,
+          "exchange": 42
+        }
+      },
+      "SVO": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 43,
+          "stripped": 33,
+          "exchange": 43
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 43,
+          "stripped": 33,
+          "exchange": 43
+        }
+      },
+      "OSV": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 35,
+          "stripped": 34,
+          "exchange": 39
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 35,
+          "stripped": 34,
+          "exchange": 39
+        }
+      },
+      "OVS": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 29,
+          "stripped": 38,
+          "exchange": 36
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 29,
+          "stripped": 38,
+          "exchange": 36
+        }
+      },
+      "VSO": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 38,
+          "stripped": 32,
+          "exchange": 39
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 38,
+          "stripped": 32,
+          "exchange": 39
+        }
+      },
+      "VOS": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 31,
+          "stripped": 34,
+          "exchange": 36
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 31,
+          "stripped": 34,
+          "exchange": 36
+        }
+      },
+      "front": {
+        "n": 46,
+        "eligible": {
+          "stripped": 45,
+          "exchange": 16
+        },
+        "correct": {
+          "base": 42,
+          "stripped": 36,
+          "exchange": 42
+        },
+        "ties": {
+          "base": 0,
+          "stripped": 0,
+          "exchange": 0
+        },
+        "per_token": {
+          "base": 42,
+          "stripped": 36,
+          "exchange": 42
+        }
+      }
+    },
+    "events": [
+      {
+        "row": 210,
+        "order": "SVO",
+        "work": "GE07bhg",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 246,
+        "order": "SVO",
+        "work": "GK19asvbc",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 251,
+        "order": "SOV",
+        "work": "GK19asvbc",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 259,
+        "order": "OVS",
+        "work": "GK19asvbc",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 548,
+        "order": "OSV",
+        "work": "GK19asvbc",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 597,
+        "order": "SVO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 658,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 661,
+        "order": "OSV",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 764,
+        "order": "OVS",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 816,
+        "order": "SVO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 913,
+        "order": "VSO",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 914,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1021,
+        "order": "SOV",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1059,
+        "order": "VOS",
+        "work": "GK21sokss",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1195,
+        "order": "SVO",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 1292,
+        "order": "OSV",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 1305,
+        "order": "VOS",
+        "work": "GP10bhp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 1583,
+        "order": "SVO",
+        "work": "GP12skp",
+        "eligible": false,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 1759,
+        "order": "SOV",
+        "work": "GP12skp",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 2565,
+        "order": "SOV",
+        "work": "GSP27yogva",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 2872,
+        "order": "SOV",
+        "work": "GSP27yogva",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3455,
+        "order": "SVO",
+        "work": "GV01rvh",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3459,
+        "order": "VOS",
+        "work": "GV01rvh",
+        "eligible": true,
+        "check": "ok",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3714,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 3941,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4053,
+        "order": "SOV",
+        "work": "GV03sb",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4138,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4207,
+        "order": "OVS",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "shared_object",
+        "base": 0,
+        "stripped": 1,
+        "exchange": 0
+      },
+      {
+        "row": 4292,
+        "order": "OVS",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4365,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4412,
+        "order": "OSV",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "shared_object",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      },
+      {
+        "row": 4444,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4463,
+        "order": "SOV",
+        "work": "itihasa",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4484,
+        "order": "OSV",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4579,
+        "order": "SVO",
+        "work": "itihasa",
+        "eligible": true,
+        "check": "two_mentions",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 0
+      },
+      {
+        "row": 4664,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4824,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": true,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4834,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4865,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4883,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4913,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4920,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4932,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4957,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 4980,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 1,
+        "exchange": 1
+      },
+      {
+        "row": 5009,
+        "order": "SOV",
+        "work": "K10vimkn_u",
+        "eligible": false,
+        "check": "ok",
+        "base": 1,
+        "stripped": 0,
+        "exchange": 1
+      }
+    ]
+  }
+}

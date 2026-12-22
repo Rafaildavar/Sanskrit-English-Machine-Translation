@@ -234,6 +234,25 @@ class PublicResultsTests(unittest.TestCase):
                 self.assertEqual(sum(r["adaptive"] for r in row["by_chapter"].values()), q["errors"])
                 self.assertEqual(sum(r["pairs"] for r in row["by_chapter"].values()), row["pairs"])
 
+    def test_role_control_coverage(self):
+        for model, x in study("c5g").items():
+            old = study("c5c")["systems"][model]["all"]
+            all_rows = x["slices"]["all"]
+            self.assertEqual(all_rows["correct"]["base"], old["hits"]["observed"])
+            for order, r in x["orders"].items():
+                self.assertEqual(r["correct"]["base"], old["hits"][order])
+            self.assertEqual(len(x["events"]), 46)
+            self.assertEqual(sum(r["eligible"] for r in x["events"]), x["slices"]["eligible"]["n"])
+            for r in x["events"]:
+                if not r["eligible"]:
+                    self.assertEqual(r["exchange"], r["base"])
+            for method in ("exchange", "stripped"):
+                self.assertEqual(sum(r[method] for r in x["events"]), all_rows["correct"][method])
+                diff = all_rows["vs_base"][method]
+                self.assertEqual(
+                    diff["gains"] - diff["losses"], all_rows["correct"][method] - all_rows["correct"]["base"]
+                )
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

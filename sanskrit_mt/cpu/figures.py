@@ -661,6 +661,54 @@ def directions():
     return fig
 
 
+def cases():
+    x, y = data("c5f"), data("c5g")
+    fig = page(
+        "Смена окончаний помогает на шаблонах",
+        "E1, шаг 384  ·  Выбор из двух готовых переводов  ·  В каждом столбце доля верных решений",
+        5.5,
+    )
+    keys = ("base", "stripped", "exchange")
+    colors = (GRAY, BLUE, TEAL)
+    for i, (title, rows, labels) in enumerate(
+        (
+            ("Шаблоны", [x["e1"]["all"][k] for k in ("sov", "osv")], ("Сначала субъект", "Сначала объект")),
+            (
+                "События из корпуса",
+                [y["e1"]["slices"][k] for k in ("all", "object_first")],
+                ("Все", "Объект до субъекта"),
+            ),
+        )
+    ):
+        ax = fig.add_axes((0.075 + 0.485 * i, 0.235, 0.395, 0.485))
+        grid(ax)
+        ax.set_title(title, fontsize=12)
+        for j, (k, c) in enumerate(zip(keys, colors, strict=True)):
+            pos = np.arange(2) + 0.238 * (j - 1)
+            values = [100 * r["correct"][k] / r["n"] for r in rows]
+            ax.bar(pos, values, color=c, width=0.214)
+            for u, v, r in zip(pos, values, rows, strict=True):
+                ax.text(u, v + 2.2, str(r["correct"][k]), ha="center", size=10, weight="bold", color=c)
+        ax.set_ylim(0, 116)
+        ax.set_yticks([0, 25, 50, 75, 100], ["0", "25", "50", "75", "100%"])
+        ax.set_xticks([0, 1], [f"{k}\nиз {r['n']}" for k, r in zip(labels, rows, strict=True)])
+    for u, c, t in zip(
+        (0.055, 0.255, 0.595),
+        colors,
+        ("Исходный выбор", "Вычесть оценку без окончаний", "Сравнить с обменом окончаний"),
+        strict=True,
+    ):
+        fig.text(u, 0.79, "■  " + t, color=c, size=10, weight="bold")
+    fig.text(
+        0.055,
+        0.058,
+        "Числа над столбцами — верные решения. Обмен применим к 16 из 46 событий, в остальных сохранён исходный выбор.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -678,6 +726,7 @@ CHARTS = {
         boundaries,
         unknown,
         directions,
+        cases,
     )
 }
 
