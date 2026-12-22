@@ -1861,6 +1861,55 @@
       "transformers": "5.17.0"
     }
   },
+  "c6f": {
+    "run_id": "2fa185f1164544a69f0b6e7845dd1da6",
+    "summary_sha256": "4cb9e3d95e2a12d8b93d84c0a8149e3bb13fbc7b330a85a43d3e19f6a7dcf89c",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a0901ed1b0ba62cc2ec4ad14c474be1841b4e3a9abeefe26c0efac2e4d0196ca",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "budgets": [
+        67,
+        139
+      ],
+      "prices": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "primary_price": 2,
+      "priority": "C6e full out-of-file risk",
+      "cost": "1 per word plus fixed first opening of sentence within fold"
+    },
+    "inputs": {
+      "c6e/words.jsonl": "b5f3e4b38e6d28f2dfb9b02d13a4f34529d76af2f08f290b523940a99d883dbb",
+      "c6e/all-holdout.jsonl": "9ca58ea91d437dcf5023db7bb4775303e42223989adeef5ea3014554efe6822b"
+    },
+    "implementation": {
+      "git_commit": "ab9b77e0803ceb6008dfc1ff5aad1eb7269cca3b",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_cost.py",
+      "module_sha256": "7a6b55214dd5d6ecb4c59a805e0a0f7cd84eedf0d663b378530002224e793ca7",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c7": {
     "run_id": "ec4cd91027bb4c08bff3df6af49b0b75",
     "summary_sha256": "f0c8a17e24fc35753cc68f78410aaaaa84571cefa6544c9d994c04d46d0e7b36",

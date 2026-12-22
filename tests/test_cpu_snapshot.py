@@ -325,6 +325,22 @@ class PublicResultsTests(unittest.TestCase):
             for approach in ("one", "two"):
                 self.assertAlmostEqual(sum(x["n"] * x[approach] for x in old) / r["n"], r[approach])
 
+    def test_context_cost_budgets(self):
+        for mode, by_budget in study("c6f").items():
+            for b, by_price in by_budget.items():
+                for cost, row in by_price.items():
+                    best = row["methods"]["groups"]
+                    for method, v in row["methods"].items():
+                        self.assertEqual(v["words"] + v["sentences"] * int(cost), v["cost"])
+                        self.assertLessEqual(v["cost"], int(b))
+                        self.assertGreaterEqual(best["predicted"] + 1e-8, v["predicted"])
+                        self.assertEqual(v["error"], sum(r[method] for r in row["folds"]))
+                if mode == "folds":
+                    self.assertEqual(
+                        by_price["0"]["methods"]["groups"]["error"],
+                        study("c6e")["all"]["budgets"][b]["full"]["error"],
+                    )
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
