@@ -31,7 +31,7 @@ def matches(guesses, key):
     )
 
 
-def assess(study, prepared, policies, labels, prior):
+def assess(study, prepared, policies, labels, prior, *, same_template=True):
     events, raw, panel = prepared
     for p in (*prior, labels):
         study.inputs[p.name] = file_sha256(p)
@@ -45,7 +45,7 @@ def assess(study, prepared, policies, labels, prior):
         other = supplied[r["system"], r["id"]]
         if (
             r["baseline"] != other["baseline"]
-            or r["consensus"] != other["active"]
+            or (same_template and r["consensus"] != other["active"])
             or r["baseline_strict"] != other["baseline_strict"]
         ):
             raise ValueError("Check fallback or cross-pair selection")
