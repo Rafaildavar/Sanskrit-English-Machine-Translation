@@ -50,6 +50,7 @@ STUDIES = {
     "c5j": ("restoration", "Карточка 02 · Возврат исходных участников после генерации"),
     "c5k": ("rendered_roles", "Карточка 02 · Восстановление исходных слов без английского словаря"),
     "c5l": ("isolated_roles", "Карточка 02 · Перевод обозначений участников без контекста"),
+    "c5m": ("term_roles", "Карточка 02 · Словарь участников по частотам в train"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
@@ -163,7 +164,7 @@ def main():
         plan = "0027-card-tied-scores"
     elif args.study in {"c5l"}:
         plan = "0029-card-isolated-terms"
-    elif args.study in {"c6k"}:
+    elif args.study in {"c6k", "c5m"}:
         plan = "0031-card-transfer"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
