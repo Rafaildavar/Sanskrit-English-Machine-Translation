@@ -543,6 +543,21 @@ class PublicResultsTests(unittest.TestCase):
                 )
             self.assertEqual(methods["stripped"]["all"]["strict"]["preserved"], 1)
 
+    def test_matched_review_folds(self):
+        d = study("c6k")
+        self.assertEqual(d["refits"]["verified"], 5000)
+        self.assertEqual(
+            d["refits"]["differences"]["full_minus_ordinary"]["error"]["ci95"], study("c6g")["refit"]["ci95"]
+        )
+        for b, r in d["all"].items():
+            self.assertEqual(sum(r["limits"]), int(b))
+            self.assertEqual(sum(r["reserved"]), study("c6j")["all"][b]["empty"])
+            for k, old in [("ordinary", "support_alt"), ("full", "full")]:
+                for field, value in r["methods"][k].items():
+                    self.assertAlmostEqual(value, study("c6e")["all"]["budgets"][b][old][field])
+        for r, v in zip(d["repeats"], study("c6e")["all"]["replicates"], strict=True):
+            self.assertAlmostEqual(r["methods"]["full"]["error"], v["full"])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
