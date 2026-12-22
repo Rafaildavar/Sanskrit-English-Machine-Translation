@@ -106,3 +106,22 @@ class CanonicalInputTests(unittest.TestCase):
         self.assertEqual(x[4]["source_IAST"], "arjunaḥ bhīmam āha")
         self.assertEqual(x[0]["names"], x[2]["names"])
         self.assertFalse(list(substitute(["rājā", "haṃsau"], "dadarśa", 2, PAIRS["original"])))
+
+
+class CanonicalHistoryTests(unittest.TestCase):
+    def test_histogram_counts_events_not_outputs(self):
+        from sanskrit_mt.cpu.canonical_generation import MODES, PAIRS
+        from sanskrit_mt.cpu.canonical_roles import summary
+
+        rows = [
+            {
+                m: [
+                    dict(pair=pair, strict="preserved" if j else "unclear", label="preserved", capped=False)
+                    for pair in PAIRS
+                    for j in (0, 1)
+                ]
+                for m in MODES
+            }
+        ]
+        self.assertEqual(summary(rows)["canonical"]["histogram"], [0, 0, 1, 0, 0])
+        self.assertEqual(summary(rows, "additional")["canonical"]["histogram"], [0, 1, 0])

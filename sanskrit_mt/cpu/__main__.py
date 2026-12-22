@@ -43,6 +43,7 @@ STUDIES = {
     "c5f": ("case_controls", "Карточка 02 · Выбор ролей после вычитания предпочтений модели"),
     "c5g": ("case_transfer", "Карточка 02 · Контроль окончаний на корпусных событиях"),
     "c5h": ("case_decoding", "Карточка 02 · Направление в самостоятельном переводе с подстановкой имён"),
+    "c5i": ("canonical_roles", "Карточка 02 · Нормализация порядка при двух парах имён"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
@@ -143,7 +144,7 @@ def main():
         plan = "0019-card-extension"
     elif args.study in {"c4h", "c6f", "c5h", "c6g"}:
         plan = "0020-card-budgets"
-    elif args.study in {"c4i", "c6h"}:
+    elif args.study in {"c4i", "c6h", "c5i"}:
         plan = "0022-card-improvements"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
