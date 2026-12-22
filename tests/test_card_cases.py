@@ -272,3 +272,29 @@ class TrainCountsTests(unittest.TestCase):
         self.assertFalse(outside(dict(q, work_id=None), {"B"}))
         self.assertFalse(outside(dict(q, sources=[dict(file="itihasa-part.tsv")]), {"B"}))
         self.assertFalse(outside(dict(q, sources=q["sources"] * 2), {"B"}))
+
+
+class RelaxedTemplateTests(unittest.TestCase):
+    def test_shortest_tiebreak_and_most_frequent(self):
+        from sanskrit_mt.cpu.relaxed_templates import vote
+
+        def a(text, capped=False):
+            return "a", ["Rama", "Krishna"], text, capped
+
+        x = a("Rama said to Krishna.")
+        y = a("Krishna saw Rama.")
+        self.assertEqual(vote([x, y]), ("{1} saw {0}.", 1))
+        self.assertEqual(vote([x, y, a("RAMA SAID TO KRISHNA!")]), ("{0} said to {1}.", 2))
+        self.assertEqual(vote([x, a("Krishna saw Rama.", True)]), ("{0} said to {1}.", 1))
+        self.assertEqual(vote([a("Rama.")]), (None, 0))
+
+    def test_confirmation_does_not_read_an_action(self):
+        from sanskrit_mt.cpu.relaxed_templates import eligible, evidence
+
+        self.assertTrue(evidence("Krishna", "kṛṣṇam", ""))
+        self.assertTrue(evidence("the king", "rājā", "King"))
+        self.assertFalse(evidence("the king", "rājā", ""))
+        self.assertFalse(eligible(["A", "B"], 1, "supported", False))
+        self.assertTrue(eligible(["A", "B"], 1, "plurality", False))
+        self.assertFalse(eligible(["A", "B"], 1, "any_two", True))
+        self.assertFalse(eligible(["A", "A"], 3, "plurality", True))
