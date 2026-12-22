@@ -34,6 +34,7 @@ STUDIES = {
     "c4f": ("reference_budget", "Карточка 01 · Когда запрашивать второй эталон"),
     "c4g": ("reference_transfer", "Карточка 01 · Устойчивость выбора между переводами E1 и E2"),
     "c4h": ("reference_reuse", "Карточка 01 · Один второй эталон на четыре сравнения"),
+    "c4i": ("reference_weight", "Карточка 01 · Сколько дают редкие слова при одном эталоне"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c5b": ("voice", "Пассивный залог и порядок упоминаний"),
     "c5c": ("frame_order", "Карточка 02 · Порядок трёх компонентов в корпусных событиях"),
@@ -141,6 +142,8 @@ def main():
         plan = "0019-card-extension"
     elif args.study in {"c4h", "c6f", "c5h", "c6g"}:
         plan = "0020-card-budgets"
+    elif args.study in {"c4i"}:
+        plan = "0022-card-improvements"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
     elif args.study in {"c4e", "c5c", "c5d", "c6c"}:

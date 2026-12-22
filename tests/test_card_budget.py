@@ -103,3 +103,23 @@ class VerseReuseTests(unittest.TestCase):
         active = np.repeat(True, len(x))
         weights = np.ones((1, len(x)))
         np.testing.assert_array_equal(priority(x, active, weights), priority(-x, active, weights))
+
+
+class LexicalMetricTests(unittest.TestCase):
+    def test_tokens_rare_terms_and_ties(self):
+        from sanskrit_mt.cpu.reference_weight import error, lexical, words
+
+        rows = [dict(versions={"a": "Lord ruler", "b": "Lord king"}), dict(versions={"a": "Lord"})]
+        score = lexical(rows)
+        self.assertEqual(words("Śiva's Rāma"), ["siva", "s", "rama"])
+        self.assertGreater(score("lord king", "king"), score("lord king", "lord"))
+        self.assertAlmostEqual(score("Śiva", "siva"), 100.0)
+        self.assertEqual(score("!", "!"), 0)
+        np.testing.assert_array_equal(error(np.array([-1, 0, 2])), [1, 0.5, 0])
+
+    def test_per_verse_document_frequency(self):
+        from sanskrit_mt.cpu.reference_weight import lexical
+
+        a = lexical([dict(versions={"a": "only", "b": "only"})])
+        b = lexical([dict(versions={"a": "only"})])
+        self.assertAlmostEqual(a("only other", "other"), b("only other", "other"))
