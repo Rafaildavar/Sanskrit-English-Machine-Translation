@@ -34,3 +34,31 @@ class ReviewPriorityTests(unittest.TestCase):
         records = [dict(work="a", error=1), dict(work="a", error=0)] * 2
         scores = dict(support_alt=[0, 1, 0, 1], other=[0] * 4)
         self.assertEqual(bootstrap(records, scores, "error", 2, draws=50)["other"]["ci95"], [1, 1])
+
+
+class ReviewFitTests(unittest.TestCase):
+    def test_exact_budget_balanced_by_file(self):
+        from sanskrit_mt.cpu.review_fit import quotas, split, stratified
+
+        raw = [dict(work=f"{j}") for j, n in enumerate([20, 13, 12, 11, 8, 7, 5, 4, 2, 1]) for _ in range(n)]
+        groups = split(raw)
+        for label in {r["work"] for r in raw}:
+            self.assertEqual(len({groups[i] for i, r in enumerate(raw) if r["work"] == label}), 1)
+        for b in (0, 1, 39, 67, len(raw)):
+            self.assertEqual(quotas(groups, b).sum(), b)
+            self.assertAlmostEqual(stratified(np.ones(len(raw)), groups, b).sum(), b)
+
+    def test_withheld_labels_do_not_change_predictions(self):
+        from sanskrit_mt.cpu.review_fit import FEATURES, fit, split
+
+        rows = [dict(work=str(i // 8), error=i % 2, signal=i % 3) for i in range(80)]
+        folds = split(rows)
+        other = [dict(r, error=1 - r["error"]) if folds[i] == 0 else r for i, r in enumerate(rows)]
+        a, b = [fit(x, folds, ["signal"]) for x in (rows, other)]
+        np.testing.assert_array_equal(a[folds == 0], b[folds == 0])
+        self.assertFalse(
+            {"error", "partial", "no_majority", "expert_none", "omission"} & set(FEATURES["full"])
+        )
+        folds[0] = (folds[0] + 1) % 5
+        with self.assertRaises(ValueError):
+            fit(rows, folds, ["signal"])
