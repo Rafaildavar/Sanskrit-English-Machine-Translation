@@ -120,3 +120,22 @@ class ReviewRefitTests(unittest.TestCase):
         self.assertAlmostEqual(b, y.sum() * 15 / 100)
         self.assertGreater(a, b)
         self.assertEqual(n, 100)
+
+
+class ReviewSpanTests(unittest.TestCase):
+    def test_overlap_distinguishes_compounds(self):
+        from sanskrit_mt.cpu.review_collision import conflicts
+
+        spans = {1: {4, 5}, 2: {4}, 3: {5}, 4: set()}
+        self.assertEqual(conflicts(spans, 1, [{1, 2}]), (2, 1))
+        self.assertEqual(conflicts(spans, 2, [{1, 2}]), (1, 0))
+        self.assertEqual(conflicts(spans, 4, []), (0, 0))
+        self.assertEqual(conflicts(spans, 6, []), (0, 0))
+
+    def test_adjusted_support_uses_only_predictions(self):
+        from sanskrit_mt.cpu.review_collision import adjusted
+
+        x = dict(votes=4, alt=1, conflict=2)
+        self.assertEqual(adjusted([x], 2).item(), 11)
+        self.assertEqual(adjusted([dict(x, error=True, conflict=1)], 2).item(), 11)
+        self.assertEqual(adjusted([dict(x, conflict=0)], 2).item(), 23)
