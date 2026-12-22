@@ -83,6 +83,7 @@ def result_files(revision):
     names = [
         "README.md",
         "runs.md",
+        "report.html",
         "source.json",
         "02-moves.csv",
         *public_tables,
@@ -146,6 +147,10 @@ def result_files(revision):
             raise ValueError(f"Uncommitted public result {path}")
         if path.endswith(".md"):
             content = relocate(path, files, content.decode(), revision).encode()
+        if path.endswith(".html"):
+            content = content.replace(b'href="../cpu/', b'href="history/cpu/').replace(
+                b'href="../runs/', b'href="history/runs/'
+            )
         if dest in out:
             raise ValueError("Duplicate destination")
         out[dest] = content
@@ -158,10 +163,14 @@ def result_files(revision):
 
 def verify_links(files):
     for name, content in files.items():
-        if not name.endswith(".md"):
+        if name.endswith(".md"):
+            links = [match[2] for match in LINK.finditer(content.decode())]
+        elif name.endswith(".html"):
+            links = re.findall(r'<a [^>]*?href="([^"]+)"', content.decode())
+        else:
             continue
-        for match in LINK.finditer(content.decode()):
-            link = match[2].split("#")[0]
+        for url in links:
+            link = url.split("#")[0]
             if not link or link.startswith(("https://", "http://", "mailto:")):
                 continue
             path = posixpath.normpath(posixpath.join(posixpath.dirname(name), link))

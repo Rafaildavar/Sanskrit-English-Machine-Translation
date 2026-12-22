@@ -1,5 +1,7 @@
 # Результаты Sanskrit → English
 
+**[Итоги проекта](overview.md)** · [Интерактивный отчёт](report.html) · [Сравнение методов](project-methods.csv) · [12 файлов](project-works.csv) · [Все записи](project-runs.csv)
+
 ## Три эксперимента из ZIP · 21–22 декабря 2026 года
 
 [Три карточки с таблицами](cards/README.md) · [История 35 запусков MLflow](cards/runs.md) · [План](decisions/0015-research-cards.md) · [Исходный архив и SHA-256](cards/source.json)

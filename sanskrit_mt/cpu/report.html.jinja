@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>{% if cards %}Три проверки перевода{% else %}Итоги проекта{% endif %} · Санскрит и английский</title>
+<style>
+@font-face{font-family:ArchiveSerif;font-style:normal;font-weight:700;font-display:swap;src:url(data:font/woff;base64,{{ font|safe }}) format('woff')}
+{{ css|safe }}
+</style>
+</head>
+<body id="top">
+<a class="skip" href="#content">Перейти к результатам</a>
+<header><div class="page mast">
+<a href="#top" class="brand">Санскрит → английский</a>
+<time datetime="2026-12-22">{% if cards %}21–22 декабря 2026{% else %}23 ноября — 22 декабря 2026{% endif %}</time>
+</div></header>
+<main id="content" class="page">
+{% if cards %}
+<h1>Три проверки перевода</h1>
+<p class="intro">Как выбор эталона меняет оценку, что модель понимает о ролях участников и какие слова стоит показать эксперту в первую очередь.</p>
+<p class="meta">35 запусков на CPU по трём вопросам из архива от 18 декабря. У каждого вопроса свой критерий успеха. Официальный тест для оценки не использовали.</p>
+{% else %}
+<h1>Что улучшило перевод</h1>
+<p class="intro">В опытах с переводом с санскрита на английский самый заметный прирост дали выбор ответа и удаление повторов. На 5 587 сегментах валидации оценка выросла с <strong>16,11 до 20,47 chrF2</strong>. Чтобы проверить сохранение смысла, мы отдельно разобрали, кто выполняет действие.</p>
+{% endif %}
+<nav aria-label="Разделы отчёта">
+{% if not cards %}<a href="#translation">Перевод</a><a href="#training">Обучение</a>{% endif %}
+<a href="#references">Эталоны</a><a href="#roles">Роли</a><a href="#review">Проверка экспертом</a>
+{% if not cards %}<a href="#checks">Перенос</a>{% endif %}<a href="#journal">Журнал</a>
+</nav>
+<noscript><p>Для смены условий откройте страницу с JavaScript. Выводы и ссылки доступны ниже. <a href="{% if cards %}README.md{% else %}overview.md{% endif %}">Текстовая версия</a></p></noscript>
+{% if not cards %}
+<section id="translation">
+<div class="two">
+<div>
+<h2>Сколько переводов стоит запросить</h2>
+<p>Мы сравнили восемь ответов для каждой строки. Их дали две версии модели на четырёх шагах обучения. Чем чаще повторяются тройки слов, тем выше риск зацикливания.</p>
+<p>Мы останавливались на первом варианте с долей повторов до 20% и сокращали точные циклы. Если такого ответа не было, брали вариант с наименьшей долей повторов. Для каждой книги мы подбирали порядок запросов на остальных одиннадцати.</p>
+<p class="finding">На всём наборе это дало <strong>+4,36 chrF2</strong> к одиночному E1. Парный 95%-й интервал по 12 файлам составляет от +3,57 до +5,29.</p>
+</div>
+<figure>
+<div class="controls"><label for="metric">Показатель</label>
+<select id="metric"><option value="chrf2">Оценка chrF2</option><option value="calls">Число запросов</option><option value="vs_e1">Прирост к E1</option></select></div>
+<div class="plot" id="methods"></div>
+<figcaption id="methodNote"></figcaption>
+</figure>
+</div>
+<details open class="detail">
+<summary>Сравнение по произведениям</summary>
+<div class="controls"><label for="work">Файл валидации</label>
+<select id="work"><option value="all">Все 12 файлов</option></select></div>
+<div id="workOutput" aria-live="polite"></div>
+</details>
+<p class="source"><a href="project-methods.csv">Способы и баллы</a><a href="project-works.csv">Все произведения</a><a href="cpu/c3e.md">Как подбирали порядок</a></p>
+</section>
+<section id="training">
+<h2>От корпуса к двум адаптерам</h2>
+<p class="lead">Из 391 541 обучающей пары убрали 8 неполных и 954 с исходниками из валидации или теста. Осталось 390 579 пар. Для обучения каждого адаптера NLLB 600M использовали 32 768 предъявлений.</p>
+<div class="two">
+<div>
+<h3>Какие данные изменили</h3>
+<p>В E1 мы заменили 672 пары с необычным отношением длин. В E2 чаще показывали тексты редких жанров. У обоих адаптеров лучшим оказался шаг 384.</p>
+<p>На шаге 512 разница E2 и E1 составила −0,1367. Интервал [−0,3108, +0,0357] включает ноль. Сопоставление с контролем ограничено одной записью в консоли Kaggle.</p>
+</div>
+<figure><table><caption>Оценка по 5 587 строкам, chrF2</caption>
+<thead><tr><th>Шаг</th><th>E1</th><th>E2</th><th>Контроль</th></tr></thead>
+<tbody><tr><td>128</td><td>15,6074</td><td>15,8474</td><td>—</td></tr>
+<tr><td>256</td><td>16,0288</td><td>15,4829</td><td>—</td></tr>
+<tr class="picked"><td>384</td><td>16,1114</td><td>16,0078</td><td>—</td></tr>
+<tr><td>512</td><td>16,1092</td><td>15,9725</td><td>15,9132</td></tr></tbody></table>
+<figcaption>Для E1 и E2 пересчитали оценки по сохранённым выходам. В обеих сессиях повторная генерация после загрузки весов осталась незавершённой.</figcaption></figure>
+</div>
+<details><summary>Что показали первые 32 примера и пилот на 360 строках</summary>
+<p>23 ноября на первых 32 строках исходная модель B0 на CPU получила 15,1759. У B1 в Colab после четырёх обновлений выбрали второй шаг и получили 16,0759. Устройства и точность вычислений отличались.</p>
+<p>В отдельном пилоте на 360 строках деванагари запрет повторных троек токенов поднял балл с 15,9755 до 22,3131. На всей валидации эту проверку не проводили.</p>
+</details>
+<p class="source"><a href="results.md">История обучения</a><a href="runs/132e8411c7fc4955b6b1a46c1b05951f.md">Журнал E1</a><a href="runs/051e74cd9ab943d6829efc9cbaee5a44.md">Журнал E2</a></p>
+</section>
+{% endif %}
+<section id="references">
+<div class="two">
+<div>
+<h2>Когда нужен третий эталон</h2>
+<p>Один переводчик может одинаково оформить разные стихи. На 104 парах доля ошибочных выборов составила 10,05%, если отвлекающая строка и эталон взяты из одной версии. С внешним переводом она снизилась до 4,37%.</p>
+<p>Затем мы взяли 204 другие пары из 11 глав. Каждое решение уже имеет один внешний перевод. На каждые 100 сравнений можно запросить ещё 25 версий. Приоритет получают самые близкие оценки.</p>
+<p class="finding">При схеме «20 вторых и 5 третьих» получилось <strong>на 162 ошибки меньше</strong>. В сравнении переводов E1 и E2 направление эффекта изменилось.</p>
+</div>
+<figure>
+<div class="controls"><label for="panel">Что определяем</label><select id="panel">
+<option value="chrf">Номер стиха по chrF2</option><option value="chrfpp">Номер стиха по chrF++</option><option value="e1_e2">Выбор между E1 и E2</option></select></div>
+<div class="plot" id="verses"></div>
+<figcaption id="verseNote" aria-live="polite"></figcaption>
+</figure>
+</div>
+<details><summary>Почему на переводах моделей эффект изменился</summary>
+<p>На шаге 384 в 216 из 471 случаев третий запрос пришёлся на ничью между двумя контрольными версиями. По таким случаям определить победителя нельзя. Если отложить запрос после двух нулевых оценок, расхождение падает с 11,14% до 10,92%. Все 25 дополнительных запросов на вторые версии дают 10,84%.</p>
+<p>Номер стиха известен. При сравнении моделей мы измеряем расхождение с двумя контрольными версиями. Это разные цели. Интервалы в первой задаче учитывают повторение пар стихов, во второй — повторение стихов.</p>
+</details>
+<p class="source"><a href="{{ local }}01-translator-style.md">Исследование эталонов</a><a href="{{ local }}01-stages.csv">Все схемы</a><a href="{{ root }}cpu/c4l.md">Разбор ничьих</a></p>
+</section>
+<section id="roles">
+<h2>Кто кого видит</h2>
+<p class="lead">В предложении <em lang="sa-Latn">kṛṣṇam rāmaḥ paśyati</em> Рама видит Кришну, хотя Кришна назван первым. Сумеет ли модель распознать направление по окончаниям и сохранить его в своём переводе?</p>
+<div class="controls"><label for="system">Система</label>
+<select id="system"><option value="b0">B0 · исходная NLLB</option><option value="e1" selected>E1 · фильтр по длине</option><option value="e2">E2 · баланс жанров</option></select></div>
+<div class="two paired">
+<figure>
+<h3>Выбор готового ответа</h3>
+<label for="order">Тип входа</label>
+<select id="order"><option value="osv">Объект в начале</option><option value="sov">Подлежащее в начале</option><option value="all">Оба порядка</option><option value="natural">Фразы из корпуса</option></select>
+<div id="cases" class="plot"></div>
+<figcaption id="caseNote" aria-live="polite"></figcaption>
+</figure>
+<figure>
+<h3>Восстановление участников</h3>
+<label for="policy">Способ подстановки</label>
+<select id="policy"><option value="plurality">Частая фраза, возможен один пример</option><option value="supported">Подтвердить оба написания</option><option value="any_two">Два совпадения фразы</option><option value="other_works">Словарь без десяти групп книг</option><option value="supplied">Готовые слова из ключа</option></select>
+<div id="free" class="plot"></div>
+<figcaption id="freeNote" aria-live="polite"></figcaption>
+</figure>
+</div>
+<p class="finding">В шаблонах E1 с обменом окончаний дала 710 верных выборов из 720. На 46 корпусных событиях этот приём применим лишь в 16 случаях. В задаче восстановления английских фраз подтверждение написаний сохранило три успеха при 11 заменах вместо 33.</p>
+<details><summary>Чем ограничена проверка смысла</summary>
+<p>Для выбора из двух вариантов нужны готовые английские фразы и второй санскритский вход. В опыте с восстановлением участников заранее известны границы двух участников и глагола. Вариант с готовыми словами использует английский ключ.</p>
+<p>Направление в новых ответах оценивал ИИ при скрытых системе и ключе. Часть примеров ему уже встречалась. Новые успехи E1 относятся к вопросам, в отдельных фразах появились неподтверждённые подробности. Независимой оценки специалиста пока нет.</p>
+</details>
+<p class="source"><a href="{{ local }}02-semantic-roles.md">Исследование ролей</a><a href="{{ local }}02-cases.csv">Окончания</a><a href="{{ local }}02-restoration.csv">Возврат участников</a></p>
+</section>
+<section id="review">
+<h2>Какие слова проверить в первую очередь</h2>
+<p class="lead">У 400 из 959 санскритских слов модель не предложила английское соответствие. Мы выделили часть мест для пропусков. Среди остальных первыми проверяли слова, которым достались пересекающиеся английские позиции.</p>
+<div class="two">
+<div>
+<div class="controls"><label for="budget">Число проверок</label><select id="budget"><option value="67">67 слов</option><option value="139">139 слов</option></select></div>
+<div class="rangeLabel"><label for="reserve">Мест для пустых ответов</label><output id="reserveNumber" for="reserve">28</output></div>
+<input type="range" min="0" max="67" value="28" id="reserve" step="1" aria-describedby="rangeHint">
+<div class="limits"><span>0</span><button type="button" id="standard">Вернуть исходную квоту</button><span id="max">67</span></div>
+<p class="meta" id="rangeHint">Точки рассчитаны для всех целых значений резерва. Исходная квота задана долей пустых ответов. Изменения ползунка показывают результат на уже размеченных данных.</p>
+</div>
+<figure><h3>Ожидаемое число расхождений</h3>
+<div id="queue" class="plot"></div>
+<figcaption id="queueNote" aria-live="polite"></figcaption>
+</figure>
+</div>
+<p class="finding" id="queueCheck">В конкретной очереди из 67 слов было 36 расхождений, включая 11 пропусков. Ожидание учитывает все способы разрешить ничью.</p>
+<p>В конкретной очереди из 67 слов нашли 36 расхождений, из них 11 пропусков. Эти слова взяты из 41 предложения. После исключения четырёх предложений с пересечениями преимущество при 67 проверках исчезает.</p>
+<details><summary>Как меняется результат после исключения этих предложений</summary>
+<p id="sensitivity"></p>
+<p>Проверка опирается на опубликованные решения трёх разметчиков MITRA для 80 предложений из 26 произведений обучающей части. Новых ответов от людей в бланке нет.</p>
+<p>При раздельных квотах по пяти группам книг и бюджете 67 регрессия нашла 37 расхождений, правило дало в среднем 37,60. При 139 проверках почти всю разницу в числе найденных пропусков объяснило количество мест, выделенных на пустые ответы.</p>
+</details>
+<p class="source"><a href="{{ local }}03-expert-review.md">Исследование очереди</a><a href="{{ local }}03-reserve.csv">208 вариантов</a><a href="{{ local }}03-matched.csv">Сравнение с регрессией</a></p>
+</section>
+{% if not cards %}
+<section id="checks">
+<h2>Что выдержало проверку на перенос</h2>
+<dl>
+<dt>Письменность и повторы</dt><dd>На 360 строках E1 дала 15,96 в деванагари и 6,99 в латинской транслитерации IAST. В отдельном контроле IAST запрет неизвестного токена устранил 85 пустых ответов, но дал лишь 7,60 против 7,00. Запрет повторных троек поднял балл до 15,56. <a href="cpu/c1c.md">C1c</a></dd>
+<dt>Сходство с обучением</dt><dd>У 192 из 5 320 длинных строк нашлись близкие исходники. После их исключения выигрыш выбора из восьми к E1 остался на уровне +4,01 chrF2. <a href="cpu/c8.md">C8</a></dd>
+<dt>Новые произведения</dt><dd>Когда целые книги оставляли для проверки, macro-F1 жанра снизилась с 0,704 до 0,412, периода с 0,717 до 0,405, переводчика с 0,824 до 0,557. Случайные строки одной книги делят общую лексику. <a href="cpu/c7.md">C7</a></dd>
+<dt>Сопоставление фраз</dt><dd>Энкодер multilingual E5 выбрал нужный перевод в 1 713 случаях из 5 587, NLLB в 1 283. На ведических текстах разница исчезла. Обе модели выбирали готовые строки без генерации. <a href="cpu/c2.md">C2</a></dd>
+<dt>Оценка смысла</dt><dd>После изменения залога в 720 шаблонах лексические метрики предпочли фразы с перепутанными ролями. chrF2 измеряет совпадение групп символов и сильнее учитывает полноту. Для проверки смысла нужны отдельные задания. <a href="cpu/c4c.md">C4c</a></dd>
+</dl>
+</section>
+{% endif %}
+<section id="journal">
+<h2>Журнал исследований</h2>
+<p class="lead">{% if cards %}В архиве три темы, 10 первых запусков и 25 продолжений. Время указано в UTC. Ссылки открывают отчёт и запись исходного запуска.{% else %}В 60 записях есть настройка и проверка данных, обучение и 48 запусков серии CPU. Среди них 35 запусков по трём карточкам. Время указано в UTC.{% endif %}</p>
+<div class="filters">
+<div><label for="topic">Этап</label>
+<select id="topic"><option value="">Все этапы</option>{% for g in groups %}<option>{{ g }}</option>{% endfor %}</select></div>
+<div><label for="query">Найти запись</label><input id="query" type="search" placeholder="Например, C5n или словарь"></div>
+<button id="clear" type="button">Сбросить</button>
+</div>
+<p class="meta" role="status" id="matches"></p>
+<ol id="runs">
+{% for r in journal %}<li data-topic="{{ r.series }}" data-run="{{ r.run_id }}">
+<time datetime="{{ r.start_utc }}">{{ r.start_utc[8:10] }}.{{ r.start_utc[5:7] }} · {{ r.start_utc[11:16] }}</time>
+<strong>{{ r.code }}</strong><a href="{{ root }}{{ r.report }}">{{ r.question }}</a>
+<a class="runid" href="{{ root }}{{ r.note }}" title="MLflow {{ r.run_id }}" aria-label="Запуск {{ r.run_id }}">{{ r.run_id[:9] }}</a></li>
+{% endfor %}</ol>
+<button type="button" id="more" hidden>Показать весь журнал</button>
+<p class="source">{% if not cards %}<a href="overview.md">Выводы по проекту</a><a href="project-runs.csv">Журнал CSV</a>{% endif %}<a href="{{ local }}runs.md">35 запусков по карточкам</a><a href="{{ local }}README.md">Все таблицы карточек</a></p>
+</section>
+<footer><p>Официальный тест не использовался для оценки. Интервалы показывают разброс при пересборке указанных групп и не учитывают перебор всех гипотез.</p><a href="#top">В начало</a></footer>
+</main>
+<script type="text/plain" id="font-license">{{ license|safe }}</script>
+<script type="application/json" id="measurements">{{ figures|safe }}</script>
+<script>{{ script|safe }}</script>
+</body>
+</html>
