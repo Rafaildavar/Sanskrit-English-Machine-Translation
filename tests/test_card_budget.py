@@ -43,3 +43,39 @@ class ReferenceBudgetTests(unittest.TestCase):
         self.assertEqual(diff["delta"], result["rate"] - result["random_rate"])
         self.assertEqual(diff["clusters"], 2)
         self.assertEqual(paired_cost(one, two, np.ones(4), np.arange(4))["ci95"], [0, 0])
+
+
+class TransferTests(unittest.TestCase):
+    def test_fractional_allocation(self):
+        from sanskrit_mt.cpu.reference_transfer import allocate
+
+        for frac in [0, 0.25, 0.5, 0.75, 1]:
+            x = allocate([-2, 1, -1, 4], frac)
+            self.assertAlmostEqual(x.sum(), 4 * frac)
+            self.assertEqual(x[1], x[2])
+        np.testing.assert_array_equal(allocate([-2, 1, -1, 4], 0.25), [0, 0.5, 0.5, 0])
+
+    def test_reference_disjointness_and_symmetry(self):
+        from sanskrit_mt.cpu.reference_transfer import VERSIONS, decisions, error
+
+        gap = dict(zip(VERSIONS, (1, 2, -1, -1, -1), strict=True))
+        items = [dict(i=7, chapter=8, identical=False, gaps=gap)]
+        rows = list(decisions(items))
+        self.assertEqual(len(rows), 20)
+        self.assertEqual(rows[0]["target"], -1)
+        self.assertEqual(rows[0]["double"], 1.5)
+        x = np.array([-2, 0, 1])
+        y = np.array([-1, -1, -1])
+        np.testing.assert_array_equal(error(x, y), [0, 0.5, 1])
+        np.testing.assert_array_equal(error(x, y), error(-x, -y))
+
+
+class BootstrapBudgetTests(unittest.TestCase):
+    def test_quota_includes_unevaluable_cases(self):
+        from sanskrit_mt.cpu.reference_transfer import rerank
+
+        # The smallest gap belongs to a held-panel tie. Do not spend its slot twice.
+        gaps = np.array([0, 2, 4, 3])
+        data = rerank([1, 1, 2, 2], gaps, gaps > 0, np.ones(3), np.zeros(3), draws=30)
+        self.assertEqual(data["vs_one"]["delta"], 0)
+        self.assertEqual(data["vs_random"]["delta"], 0.25)
