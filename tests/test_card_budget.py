@@ -123,3 +123,31 @@ class LexicalMetricTests(unittest.TestCase):
         a = lexical([dict(versions={"a": "only", "b": "only"})])
         b = lexical([dict(versions={"a": "only"})])
         self.assertAlmostEqual(a("only other", "other"), b("only other", "other"))
+
+
+class NegationTests(unittest.TestCase):
+    def test_symmetric_positions_and_exclusions(self):
+        from sanskrit_mt.cpu.negation_guard import edit
+
+        for line in ("He is the king.", "She did leave.", "They are here."):
+            insertion = edit(line)
+            self.assertEqual(edit(insertion["negative"])["positive"], line)
+        for line in (
+            "He is not only the king.",
+            "Is she here?",
+            "He will go and she will wait.",
+            "They have no enemies.",
+            "He isn't present.",
+            "He will never know.",
+        ):
+            self.assertIsNone(edit(line))
+
+    def test_marker_rule_never_observes_edit_direction(self):
+        from sanskrit_mt.cpu.negation_guard import decide
+
+        data = decide([-2, 1], [False, True], [False, False])
+        self.assertEqual(data["two"], 0)
+        self.assertEqual(data["one"], 0.5)
+        self.assertEqual(data["any_negative"], 1)
+        self.assertEqual(data["any_not"], 0)
+        self.assertEqual(data["both_negative"], 0)

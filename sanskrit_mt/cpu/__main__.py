@@ -35,6 +35,7 @@ STUDIES = {
     "c4g": ("reference_transfer", "Карточка 01 · Устойчивость выбора между переводами E1 и E2"),
     "c4h": ("reference_reuse", "Карточка 01 · Один второй эталон на четыре сравнения"),
     "c4i": ("reference_weight", "Карточка 01 · Сколько дают редкие слова при одном эталоне"),
+    "c4j": ("negation_guard", "Карточка 01 · Вставка и потеря отрицания"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c5b": ("voice", "Пассивный залог и порядок упоминаний"),
     "c5c": ("frame_order", "Карточка 02 · Порядок трёх компонентов в корпусных событиях"),
@@ -147,7 +148,7 @@ def main():
         plan = "0020-card-budgets"
     elif args.study in {"c4i", "c6h", "c5i"}:
         plan = "0022-card-improvements"
-    elif args.study in {"c5j"}:
+    elif args.study in {"c5j", "c4j"}:
         plan = "0024-card-robustness"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
