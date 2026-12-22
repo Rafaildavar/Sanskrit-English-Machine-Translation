@@ -341,6 +341,23 @@ class PublicResultsTests(unittest.TestCase):
                         study("c6e")["all"]["budgets"][b]["full"]["error"],
                     )
 
+    def test_masked_name_assignments(self):
+        x = study("c5h")
+        self.assertEqual(sum(x["decisions"].values()), x["unique_prompts"])
+        self.assertEqual(x["n"], 540)
+        for k, r in x["systems"].items():
+            old = study("c5e")["systems"][k]["all"]["conditions"]["observed"]
+            self.assertEqual(r["all"]["baseline"]["strict"], old["strict"])
+            for name in ("marked", "bare"):
+                a = r["tested"][name]
+                self.assertEqual(a["n"], 90)
+                self.assertEqual(sum(a["strict"].values()), 90)
+                self.assertEqual(sum(a["preserved_assignments"]), 45)
+                correct = a["strict"]["preserved"]
+                self.assertEqual(sum(i * n for i, n in enumerate(a["preserved_assignments"])), correct)
+                self.assertEqual(sum(e[name].count("preserved") for e in r["events"]), correct)
+                self.assertEqual(sum(v[name]["strict"]["preserved"] for v in r["by_verb"].values()), correct)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
