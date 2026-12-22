@@ -928,6 +928,71 @@ def collisions():
     return fig
 
 
+def reserve():
+    d = data("c6j")
+    chosen = d["all"]["67"]
+    fig = page(
+        "Сколько мест оставить для пропусков",
+        "Карточка 03    ·    67 проверок из 959 слов    ·    28 мест для пустых ответов выделены пропорционально их доле",
+        5.9,
+    )
+    ax = fig.add_axes((0.075, 0.245, 0.48, 0.48))
+    right = fig.add_axes((0.65, 0.244, 0.302, 0.48))
+    grid(ax)
+    xs = np.arange(68)
+    ax.axvline(chosen["empty"], c=GRAY, lw=1.2, ls="--")
+    for k, color, title in (
+        ("error", BLUE, "Все расхождения"),
+        ("offered_error", RUST, "Непустые"),
+        ("omission", TEAL, "Пропуски"),
+    ):
+        ys = np.array([chosen["curve"][str(x)][k] for x in xs])
+        ax.plot(xs, ys, lw=2.3, color=color, label=title)
+        x = chosen["empty"]
+        ax.scatter(x, ys[x], c=color, s=53, zorder=3, edgecolors="white")
+    ax.set_xticks([0, 10, 20, 28, 40, 50, 60, 67])
+    ax.set(xlim=(0, 67), ylim=(0, 41), yticks=[0, 10, 20, 30, 40])
+    ax.set_xlabel("Число мест для пустых ответов")
+    ax.legend(
+        loc="lower center",
+        bbox_to_anchor=(0.5, 1.016),
+        ncol=3,
+        fontsize=9.4,
+        columnspacing=1.1,
+        handlelength=1.6,
+    )
+    grid(right)
+    right.set_title("Расхождения за те же 67 проверок", size=10.6)
+    for i, (k, label, color) in enumerate(
+        (("ordinary", "Голоса", GRAY), ("protected", "С резервом и пересечениями", BLUE))
+    ):
+        x = np.arange(2) + 0.17 * (2 * i - 1)
+        vals = [d[s]["67"][k]["error"] for s in ("all", "without")]
+        right.bar(x, vals, width=0.298, color=color, label=label)
+        for j, y in zip(x, vals, strict=True):
+            right.text(j, y + 0.81, fmt(y), ha="center", size=9.6, color=color, weight="bold")
+    right.set_xticks([0, 1], ["Все слова", "Без четырёх\nпредложений"])
+    right.set(ylim=(0, 47), yticks=[0, 10, 20, 30, 40])
+    right.legend(
+        loc="upper left", ncol=2, fontsize=8.5, handlelength=1.15, columnspacing=0.9, borderaxespad=0.45
+    )
+    fig.text(
+        0.055,
+        0.078,
+        "Из 36,07 ожидаемых расхождений 25,50 относятся к непустым ответам, 10,29 — к подтверждённым пропускам.",
+        fontsize=9.4,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.041,
+        "Ещё 0,29 приходится на пустые ответы без большинства экспертов. При равном приоритете показано среднее по всем порядкам.",
+        fontsize=9.4,
+        color=SECONDARY,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -950,6 +1015,7 @@ CHARTS = {
         triage,
         restored,
         collisions,
+        reserve,
     )
 }
 

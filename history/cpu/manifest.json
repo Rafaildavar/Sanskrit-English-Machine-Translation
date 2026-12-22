@@ -2589,6 +2589,57 @@
       "transformers": "5.17.0"
     }
   },
+  "c6j": {
+    "run_id": "2fb3f19575634e72a33d7a7d84f0bed9",
+    "summary_sha256": "8829344d13da3746c57e980183507e13c05008d4594accb8cadc29925c8435ac",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "29469ef971ce0acb4d4837e2405047e1e3b75067e737a6e44907b368dbf3261b",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "budgets": [
+        67,
+        139
+      ],
+      "primary": 67,
+      "empty": "round(share*budget), half up",
+      "ranking": "C6i within offered + C6d within empty",
+      "draws": 5000,
+      "ties": "uniform, separate hash queue"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "f5e75dafa1dc7e54105d83c6c90ec48292bc8f88",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_reserve.py",
+      "module_sha256": "29515d8df1858bb49f0001bd035edf57cd0e39cb04dd4787e08f0e50b5eb280c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c7": {
     "run_id": "ec4cd91027bb4c08bff3df6af49b0b75",
     "summary_sha256": "f0c8a17e24fc35753cc68f78410aaaaa84571cefa6544c9d994c04d46d0e7b36",

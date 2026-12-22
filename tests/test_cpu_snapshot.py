@@ -514,6 +514,20 @@ class PublicResultsTests(unittest.TestCase):
                 else:
                     self.assertEqual(a["losses"] + a["gains"], 0)
 
+    def test_reserved_queue(self):
+        d = study("c6j")
+        for b, s in d["all"].items():
+            self.assertEqual(s["ordinary"], study("c6d")["budgets"][b]["support_alt"])
+            self.assertEqual(s["curve"][str(s["empty"])], s["protected"])
+            self.assertEqual(len(s["curve"]), int(b) + 1)
+            for i, v in s["curve"].items():
+                self.assertAlmostEqual(v["proposed"], int(b) - int(i))
+                self.assertAlmostEqual(v["error"], v["offered_error"] + v["omission"] + v["unresolved_empty"])
+            self.assertEqual(d["without"][b]["protected"], d["without"][b]["split"])
+        self.assertEqual(d["all"]["67"]["priority"], study("c6i")["annotation"]["all"]["priority"])
+        self.assertEqual(d["observed"]["error"], 36)
+        self.assertEqual(d["observed"]["omission"], 11)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
