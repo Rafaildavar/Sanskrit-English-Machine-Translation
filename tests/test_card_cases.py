@@ -92,3 +92,17 @@ class MaskedDecodingTests(unittest.TestCase):
         self.assertEqual(attach(dict(event, observed="SOV"), row, answers)["strict"], "reversed")
         self.assertEqual(attach(event, dict(row, names=row["names"][::-1]), answers)["strict"], "reversed")
         self.assertEqual(attach(event, row, {key: ("A", True)})["strict"], "unclear")
+
+
+class CanonicalInputTests(unittest.TestCase):
+    def test_surface_names_stay_with_words(self):
+        from sanskrit_mt.cpu.canonical_generation import PAIRS, substitute
+
+        x = list(substitute(["putram", "rājā"], "āha", 1, PAIRS["additional"]))
+        self.assertEqual(len(x), 6)
+        self.assertEqual(x[0]["source_IAST"], "arjunam āha bhīmaḥ")
+        self.assertEqual(x[1]["source_IAST"], "bhīmaḥ arjunam āha")
+        self.assertEqual(x[2]["source_IAST"], "arjunam bhīmaḥ āha")
+        self.assertEqual(x[4]["source_IAST"], "arjunaḥ bhīmam āha")
+        self.assertEqual(x[0]["names"], x[2]["names"])
+        self.assertFalse(list(substitute(["rājā", "haṃsau"], "dadarśa", 2, PAIRS["original"])))
