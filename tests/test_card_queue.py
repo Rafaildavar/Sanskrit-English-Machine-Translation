@@ -139,3 +139,12 @@ class ReviewSpanTests(unittest.TestCase):
         self.assertEqual(adjusted([x], 2).item(), 11)
         self.assertEqual(adjusted([dict(x, error=True, conflict=1)], 2).item(), 11)
         self.assertEqual(adjusted([dict(x, conflict=0)], 2).item(), 23)
+
+
+class ReviewConcentrationTests(unittest.TestCase):
+    def test_components_are_transitive_and_disjoint(self):
+        from sanskrit_mt.cpu.review_concentration import components
+
+        words = {1: {1}, 2: {1, 2}, 3: {2}, 4: set(), 5: {4}, 6: {4}, 7: {9}}
+        self.assertEqual(list(components(words, words)), [[1, 2, 3], [5, 6]])
+        self.assertEqual(list(components(words, [1, 3, 7])), [])
