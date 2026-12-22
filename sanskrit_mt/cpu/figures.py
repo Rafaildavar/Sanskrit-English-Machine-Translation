@@ -1343,6 +1343,217 @@ def ballots():
     return fig
 
 
+def mixed():
+    a, b = [data(k)["systems"] for k in ("c5o", "c5p")]
+    fig = page(
+        "Что помогает выбрать направление действия",
+        "Карточка 02   ·   Одно имя и одно нарицательное   ·   36 пар слов, шесть глаголов и два направления",
+        6.4,
+    )
+    methods = [
+        (a, "active", "Только актив", GRAY),
+        (b, "mixed", "Сумма по двум залогам", BLUE),
+        (a, "exchange", "Обмен окончаниями", TEAL),
+    ]
+    systems = ["b0", "e1", "e2"]
+    for ix, (group, title, sub, ticks) in enumerate(
+        (
+            ("early", "Объект перед субъектом", "Верных выборов из 1 296", [0, 300, 600, 900, 1200]),
+            (
+                "perfect",
+                "Без ошибок в обе стороны",
+                "Групп со всеми 12 верными выборами из 216",
+                [0, 50, 100, 150, 200],
+            ),
+        )
+    ):
+        left = 0.055 + ix * 0.475
+        fig.text(left, 0.744, title, weight="bold", size=11.6)
+        fig.text(left, 0.698, sub, color=SECONDARY, size=9.7)
+        ax = fig.add_axes((left + 0.044, 0.20, 0.36, 0.46))
+        grid(ax, "x")
+        y = np.array([2, 1, 0])
+        for offset, (table, k, label, c) in zip([0.245, 0, -0.245], methods, strict=True):
+            values = [table[s][group]["correct"][k] for s in systems]
+            ax.barh(y + offset, values, height=0.20, label=label, color=c)
+            for h, n in zip(y + offset, values, strict=True):
+                ax.text(
+                    n + ticks[-1] * 0.02,
+                    h,
+                    f"{n:,}".replace(",", " "),
+                    size=9.1,
+                    weight="bold",
+                    va="center",
+                    color=c,
+                )
+        ax.set(
+            yticks=y,
+            yticklabels=[s.upper() for s in systems],
+            xticks=ticks,
+            xlim=(0, ticks[-1] * 1.24),
+            ylim=(-0.50, 2.50),
+        )
+        ax.spines["left"].set_visible(False)
+        ax.tick_params(axis="y", length=0, pad=10)
+        if ix == 0:
+            fig.legend(
+                *ax.get_legend_handles_labels(),
+                loc="center left",
+                bbox_to_anchor=(0.045, 0.82),
+                ncol=3,
+                fontsize=10,
+            )
+    fig.text(
+        0.055,
+        0.073,
+        "Слева считаем три порядка с ранним объектом. Справа для каждой пары слов и глагола проверяем все шесть порядков в обе стороны.",
+        size=9.3,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.033,
+        "Выбор между готовыми фразами. Для проверки окончаний нужен второй вход, для суммы по залогам — две дополнительные фразы.",
+        size=9.3,
+        color=SECONDARY,
+    )
+    return fig
+
+
+def agreement():
+    systems = data("c5q")["systems"]
+    fig = page(
+        "Что меняется при самостоятельном переводе",
+        "Карточка 02   ·   По 1 296 пар входов на систему   ·   Существительные меняются местами, глагол остаётся на месте",
+        6.05,
+    )
+    ax = fig.add_axes((0.226, 0.22, 0.386, 0.487))
+    grid(ax, "x")
+    y = [5.4, 4.4, 3.2, 2.2, 1.0, 0]
+    labels = []
+    cols = ("correct", "reversed", "unknown")
+    colors = (TEAL, RUST, GRAY)
+    positions = [0.714, 0.812, 0.925]
+    for j, k in enumerate(("b0", "e1", "e2")):
+        d = systems[k]["early"]
+        for ix, row in enumerate((d, d["after"])):
+            i = 2 * j + ix
+            left = 0
+            labels.append(k.upper() + ("    O раньше S" if not ix else "    S раньше O"))
+            for key, color, x in zip(cols, colors, positions, strict=True):
+                value = row["strict"][key]
+                ax.barh(y[i], value, left=left, height=0.58, color=color)
+                left += value
+                ax.text(
+                    x,
+                    y[i],
+                    f"{value:,}".replace(",", " "),
+                    va="center",
+                    ha="right",
+                    transform=mpl.transforms.blended_transform_factory(fig.transFigure, ax.transData),
+                    size=11,
+                    color=color,
+                    weight="bold",
+                )
+            if left != 1296:
+                raise ValueError("Missing or repeated role outcome")
+    ax.set(yticks=y, yticklabels=labels, xticks=[0, 300, 600, 900, 1200], xlim=(0, 1296), ylim=(-0.6, 6))
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0, pad=11)
+    fig.text(0.055, 0.76, "Порядок участников в исходнике", weight="bold", size=11.4)
+    for label, color, x in zip(("Верно", "Наоборот", "Вне правил"), colors, positions, strict=True):
+        fig.text(x, 0.76, label, ha="right", weight="bold", size=9.6, color=color)
+    fig.text(
+        0.055,
+        0.078,
+        "O — объект, S — субъект. В каждой паре первая строка показывает исходный порядок, вторая — после перестановки.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.039,
+        "Грамматика распознаёт полный актив или пассив. Допустимые синонимы могут оказаться вне правил. Все выходы входят в расчёт.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    return fig
+
+
+def shortlist():
+    d = data("c5r")
+    fig = page(
+        "Есть ли в списке оба нужных слова",
+        "Карточка 02   ·   46 событий и 92 обозначения участников   ·   Кандидаты по частотам совместной встречаемости в train",
+        6.05,
+    )
+    left = fig.add_axes((0.092, 0.235, 0.347, 0.45))
+    right = fig.add_axes((0.638, 0.235, 0.275, 0.45))
+    grid(left)
+    grid(right, "x")
+    x = np.arange(1, 6)
+    for k, color, marker, shift in (
+        ("oracle_without_article", GRAY, "s", 1.15),
+        ("oracle", BLUE, "o", -1.25),
+    ):
+        counts = [d[k][str(j)]["pairs"] for j in x]
+        left.plot(
+            x,
+            counts,
+            lw=2,
+            marker=marker,
+            color=color,
+            markersize=7,
+            ls="--" if k.endswith("article") else "-",
+        )
+        for a, b in zip(x, counts, strict=True):
+            left.text(a, b + shift, str(b), size=9.6, weight="bold", ha="center", va="center", color=color)
+    y = [3, 2, 1, 0]
+    policies = d["systems"]["e1"]
+    values = [policies[k]["coverage"]["both"] for k in ("dice", "direct", "contrast")] + [
+        d["oracle"]["5"]["pairs"]
+    ]
+    for h, v, c in zip(y, values, [GRAY, RUST, TEAL, BLUE], strict=True):
+        right.barh(h, v, 0.54, color=c)
+        right.text(v + 0.65, h, str(v), size=10.4, va="center", color=c, weight="bold")
+    left.set(
+        xticks=x,
+        xlim=(0.7, 5.3),
+        ylim=(0, 20),
+        yticks=[0, 5, 10, 15, 20],
+        xlabel="Число вариантов на одного участника",
+    )
+    right.set(
+        yticks=y,
+        yticklabels=["По Дайсу", "По вероятности", "С вычитанием", "Предел списка"],
+        xticks=[0, 5, 10, 15, 20],
+        xlim=(0, 20),
+        ylim=(-0.6, 3.6),
+    )
+    right.spines["left"].set_visible(False)
+    right.tick_params(axis="y", length=0, pad=10)
+    fig.text(0.055, 0.782, "Обе формы доступны в списках", weight="bold", size=11.4)
+    fig.text(0.055, 0.73, "Точное совпадение", weight="bold", size=9.4, color=BLUE)
+    fig.text(0.257, 0.73, "Без учёта артикля", weight="bold", size=9.4, color=GRAY)
+    fig.text(0.527, 0.782, "Обе формы выбраны верно у E1", weight="bold", size=11.4)
+    fig.text(0.527, 0.73, "Из 46 событий, до пяти вариантов на слово", size=9.4, color=SECONDARY)
+    fig.text(
+        0.055,
+        0.069,
+        "Предел списка показывает, сколько пар можно было бы восстановить, заранее зная правильные английские формы.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    fig.text(
+        0.055,
+        0.03,
+        "Методы выбора работают без английского ключа. Совпадение обоих слов ещё не гарантирует верной передачи действия.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -1372,6 +1583,9 @@ CHARTS = {
         polarity,
         rotation,
         ballots,
+        mixed,
+        agreement,
+        shortlist,
     )
 }
 

@@ -2392,6 +2392,428 @@
       "transformers": "5.17.0"
     }
   },
+  "c5o": {
+    "run_id": "520b658dfedc435fbe7f03144bddb969",
+    "summary_sha256": "6a38e55f5dbb6fe68372ac0ee78bb64de15fe04c6c95e78ea5a8b6864c50eb27",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "1a38e7aac0672cddafd4ce47f5eaf43bf474fc603d8d834a8c64fd6585aefd28",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "verbs": {
+        "paśyati": [
+          "sees",
+          "seen"
+        ],
+        "rakṣati": [
+          "protects",
+          "protected"
+        ],
+        "jayati": [
+          "defeats",
+          "defeated"
+        ],
+        "tyajati": [
+          "abandons",
+          "abandoned"
+        ],
+        "nayati": [
+          "leads",
+          "led"
+        ],
+        "tāḍayati": [
+          "strikes",
+          "struck"
+        ]
+      },
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "draws": 10000,
+      "batch": 8,
+      "inputs_per_system": 2592,
+      "primary_system": "e1",
+      "primary_orders": [
+        "OSV",
+        "OVS",
+        "VOS"
+      ],
+      "score": "full active log probability, forced tag excluded, EOS included",
+      "intervention": "exchange case endings at fixed stem positions",
+      "tie": "miss",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "mixed-panel": "bbbc55408951b6a392dce6c68941d628e87d00d8d12e5efec4a20830a9254c3e",
+      "b0-queries": "fca7221178cb1ed309afd2d3f15f02845c3ee77b1baf14487b23d646d75419fc",
+      "b0-scores": "b586be767555f331af5e3a4434bcf1671069954010a86875efa18e3c7ef5ca18",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e1-queries": "fca7221178cb1ed309afd2d3f15f02845c3ee77b1baf14487b23d646d75419fc",
+      "e1-scores": "ed7e3afa63249a2b26333ce61127b163cac445b2611670847b736c63aed2e3d4",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "e2-queries": "fca7221178cb1ed309afd2d3f15f02845c3ee77b1baf14487b23d646d75419fc",
+      "e2-scores": "b720449b0b7c65031fa7cdb78456ddf7df8a1988cf0ea1bbfab9aa4a6ed33f9e"
+    },
+    "implementation": {
+      "git_commit": "f9eddcbb560bd1058dd859c4c415783cf929effa",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/mixed_cases.py",
+      "module_sha256": "e1ad4173c173e68d1918315f74dfdf2b58a5394d7637fc162acb7fc1e92d4b44",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5p": {
+    "run_id": "4b75c6c989174d969853bc054ca490c4",
+    "summary_sha256": "a0876b1620aed469bdfac54e19a253b7a7818d6d230010c6e3c4c57de7c7bc1e",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "73198a806a7935a3961d3b4aedbf635ec7c7fd0910ede9af5428c06cc6107bd9",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "verbs": {
+        "paśyati": [
+          "sees",
+          "seen"
+        ],
+        "rakṣati": [
+          "protects",
+          "protected"
+        ],
+        "jayati": [
+          "defeats",
+          "defeated"
+        ],
+        "tyajati": [
+          "abandons",
+          "abandoned"
+        ],
+        "nayati": [
+          "leads",
+          "led"
+        ],
+        "tāḍayati": [
+          "strikes",
+          "struck"
+        ]
+      },
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "draws": 10000,
+      "batch": 8,
+      "inputs_per_system": 2592,
+      "primary_system": "e1",
+      "primary_orders": [
+        "OSV",
+        "OVS",
+        "VOS"
+      ],
+      "score": "logaddexp over voice within each direction",
+      "prior": "C5o active",
+      "tie": "miss",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "mixed-panel": "bbbc55408951b6a392dce6c68941d628e87d00d8d12e5efec4a20830a9254c3e",
+      "b0-active.jsonl": "8427c795c7a6c3acd6f3e0a1a58abfa258faad7d63ec4ce16ce9c1e9f5111b51",
+      "b0-queries": "810f914808bcec405d535b73b21379f17c0a06827b51c0c285844b8f6e477fdd",
+      "b0-scores": "7cd8293c03547bbf7811bfb0857df1135971f76a7c283ad0b73aea5ccf88b38a",
+      "e1-active.jsonl": "b49e2989c68c6045c055f832a32056180774aed65609523ba82c424ce7f4d8d8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e1-queries": "810f914808bcec405d535b73b21379f17c0a06827b51c0c285844b8f6e477fdd",
+      "e1-scores": "eb92e455ffcfb0ba22624805634bf521292a3d9f6585ae03b665c274806d74be",
+      "e2-active.jsonl": "6f292ace373880ecf420d5348cbcdef80ead2d6e85a53c917376369c91396ddf",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "e2-queries": "810f914808bcec405d535b73b21379f17c0a06827b51c0c285844b8f6e477fdd",
+      "e2-scores": "534a40940ad0bb67b697e4bd35c6a932e2e4c8fc6a3413635cb8f817ae6ec4af"
+    },
+    "implementation": {
+      "git_commit": "a55756eb699c6caa683b25bf8071a78f43ae304b",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/mixed_voice.py",
+      "module_sha256": "13d34e2e5a33059a5a962d9a8e00013477e2eb89edce8a0614650825eb7aea42",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5q": {
+    "run_id": "7971fd69faa6469d960dd0cfed48b966",
+    "summary_sha256": "5c17b810585bc13f568932756c2c04612367468f17861cfdce6e94abb994b005",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "63457158ca6a96c7644c817b01efe47898765bf8f01d445bc4e4e826f6628e06",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "verbs": {
+        "paśyati": [
+          "sees",
+          "seen"
+        ],
+        "rakṣati": [
+          "protects",
+          "protected"
+        ],
+        "jayati": [
+          "defeats",
+          "defeated"
+        ],
+        "tyajati": [
+          "abandons",
+          "abandoned"
+        ],
+        "nayati": [
+          "leads",
+          "led"
+        ],
+        "tāḍayati": [
+          "strikes",
+          "struck"
+        ]
+      },
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "draws": 10000,
+      "batch": 24,
+      "inputs_per_system": 2592,
+      "primary_system": "e1",
+      "primary_orders": [
+        "OSV",
+        "OVS",
+        "VOS"
+      ],
+      "limit": 64,
+      "sampling": "greedy",
+      "grammar": "C5b strict with six fixed mixed verb forms",
+      "intervention": "swap O and S when m precedes visarga, preserve verb position",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "mixed-panel": "bbbc55408951b6a392dce6c68941d628e87d00d8d12e5efec4a20830a9254c3e",
+      "b0-active.jsonl": "8427c795c7a6c3acd6f3e0a1a58abfa258faad7d63ec4ce16ce9c1e9f5111b51",
+      "e1-active.jsonl": "b49e2989c68c6045c055f832a32056180774aed65609523ba82c424ce7f4d8d8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e2-active.jsonl": "6f292ace373880ecf420d5348cbcdef80ead2d6e85a53c917376369c91396ddf",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c"
+    },
+    "implementation": {
+      "git_commit": "738dbd740b6e6fb1231e8bbe28a8d618d4a98761",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/mixed_free.py",
+      "module_sha256": "4c07a08a69d922e85f7e2e29427d9dd8c0222a2000bd8fda333f32305ff0d3a0",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5r": {
+    "run_id": "3f5d338918ce43bf88708825b84a2dfe",
+    "summary_sha256": "b43ae3311562539bb8e9672daa49740927b5c2867254210d886750b5af2a3824",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "eaec71dee6d3160d33193b6c030a12a45582e97585cb608fccd313db41938c3e",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "batch": 8,
+      "policies": [
+        "dice",
+        "direct",
+        "contrast"
+      ],
+      "top": 5,
+      "minimum": 3,
+      "null": "।",
+      "primary": "e1 both terms vs dice",
+      "rank": "log probability difference of exact target, include EOS",
+      "role_evaluation": "masked AI, secondary",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "c5m-words": "b546293badf6b9b2342c9da4f108422562120bd784244b9127ad7807935895c8",
+      "shortlist": "0be613f09bb0158528177ba9abd07619156f041b982bef7708dea4d0b2ec7c30",
+      "b0-queries": "a291ea28e24ebc80f6d3e8cb35fe631ea12798222a6d9aaad2aa238b9c43df93",
+      "b0-scores": "c807f70db5c2a73f3325c2ccfb96c987fe3dc3bd1f9b0cce54bfbe59cb421a0f",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e1-queries": "a291ea28e24ebc80f6d3e8cb35fe631ea12798222a6d9aaad2aa238b9c43df93",
+      "e1-scores": "ccf79d8c3d3452cf35e6c543537f7dcdb30c39d2a7ca8cd41786f9bbcd403bdb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "e2-queries": "a291ea28e24ebc80f6d3e8cb35fe631ea12798222a6d9aaad2aa238b9c43df93",
+      "e2-scores": "269c0350a190a53f89910946bf9f214adfd50ff1af041f924ca2afc3d1a064bf",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "cpu-role-isolated-ai.tsv": "c6aa445a4af012474ec0ca9ecfd130e3518e8cbf89c7eb1adc118a06fcb2a680",
+      "cpu-role-counts-ai.tsv": "920bd6d0904b953795d7697a7195ca1f5509d79092b12a2e547a5d45b212bf2c",
+      "cpu-role-relaxed-ai.tsv": "29813fc33c3af7b9734939735b8acc994fd10559c735a73657f495b5d8a4b325",
+      "cpu-role-rerank-ai.tsv": "01b32eabc575ecf0a30d49a61e261bbb0836534e06fb0948591bd9d96a3b9859",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed",
+      "c5n-ratings": "c7699e28460492b86c3028db620884c3fc3c9d3a44bbeb33164aa59e72e67dad"
+    },
+    "implementation": {
+      "git_commit": "738dbd740b6e6fb1231e8bbe28a8d618d4a98761",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/term_rerank.py",
+      "module_sha256": "34c2677d7c36ed5bea2d08650a0513aca2ac17de06cd26462b733f63027ffc10",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c6": {
     "run_id": "090672f350374f4c9c5946b3b555b746",
     "summary_sha256": "d9afd4cafba2ec429882d22d9ba6feda8381cc1430aa095e2a7e1b5fc7acb7ea",
