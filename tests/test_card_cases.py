@@ -67,3 +67,28 @@ class LexicalControlTests(unittest.TestCase):
         self.assertEqual(list(replacements(["rājā", "haṃsau"], "dadarśa", 2)), [])
         self.assertEqual(list(replacements(["kṛṣṇam", "rāmam"], "āha", 0)), [])
         self.assertTrue(all(x["regular"] for x in replacements(["naraḥ", "kṛṣṇam"], "āha", 2)))
+
+
+class MaskedDecodingTests(unittest.TestCase):
+    def test_reverse_mapping_depends_on_position_and_assignment(self):
+        from sanskrit_mt.cpu.case_decoding import attach
+        from sanskrit_mt.cpu.case_generation import question
+        from sanskrit_mt.cpu.role_panel import digest
+
+        event = dict(observed="OVS", a="X", b="Y", right="X saw Y.")
+        row = dict(
+            names=["Rama", "Krishna"],
+            prediction="Krishna saw Rama.",
+            system="e1",
+            id="i",
+            assignment=0,
+            treatment="marked",
+            regular=True,
+            capped=False,
+        )
+        key = digest(question(event, row))
+        answers = {key: ("A", False)}
+        self.assertEqual(attach(event, row, answers)["strict"], "preserved")
+        self.assertEqual(attach(dict(event, observed="SOV"), row, answers)["strict"], "reversed")
+        self.assertEqual(attach(event, dict(row, names=row["names"][::-1]), answers)["strict"], "reversed")
+        self.assertEqual(attach(event, row, {key: ("A", True)})["strict"], "unclear")
