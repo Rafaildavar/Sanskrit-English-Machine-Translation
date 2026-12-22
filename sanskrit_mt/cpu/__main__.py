@@ -70,6 +70,9 @@ STUDIES = {
     "c6j": ("review_reserve", "Карточка 03 · Отдельные места для пропусков в очереди"),
     "c6k": ("review_matched", "Карточка 03 · Нужна ли регрессия при одинаковых квотах"),
     "c6l": ("review_allocation", "Карточка 03 · Число пустых мест и порядок слов в очереди"),
+    "c6m": ("review_rotation", "Карточка 03 · Перенос очереди на другую основную модель"),
+    "c6n": ("review_repair", "Карточка 03 · Совместное решение моделей как предложение исправления"),
+    "c6o": ("review_stages", "Карточка 03 · Когда стоит запрашивать ещё три голоса"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
     "c7b": ("layout", "Признаки издания и метки каталога"),
     "c8": ("audit", "Близкие места и искусственные искажения"),
@@ -176,7 +179,7 @@ def main():
         plan = "0031-card-transfer"
     elif args.study in {"c5n", "c6l"}:
         plan = "0033-card-bottlenecks"
-    elif args.study in {"c5o", "c5p", "c5q", "c4m", "c4n", "c4o"}:
+    elif args.study in {"c5o", "c5p", "c5q", "c4m", "c4n", "c4o", "c6m", "c6n", "c6o"}:
         plan = "0035-card-ten"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
