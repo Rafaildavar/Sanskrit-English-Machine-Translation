@@ -1,0 +1,4691 @@
+{
+  "b0": {
+    "all": {
+      "all": {
+        "n": 1440,
+        "correct": {
+          "base": 800,
+          "bare": 720,
+          "stripped": 1045,
+          "exchange": 1242,
+          "average": 1066,
+          "tuned": 1045
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 800,
+          "bare": 720,
+          "stripped": 1045,
+          "exchange": 1242,
+          "average": 1066,
+          "tuned": 1045
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.1701388888888889,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.13819444444444445,
+              0.20208333333333334
+            ],
+            "draws": 5000,
+            "gains": 391,
+            "losses": 146
+          },
+          "exchange": {
+            "delta": 0.30694444444444446,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.26734375,
+              0.34585069444444416
+            ],
+            "draws": 5000,
+            "gains": 534,
+            "losses": 92
+          },
+          "tuned": {
+            "delta": 0.1701388888888889,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.13819444444444445,
+              0.20208333333333334
+            ],
+            "draws": 5000,
+            "gains": 391,
+            "losses": 146
+          },
+          "average": {
+            "delta": 0.18472222222222223,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.1326388888888889,
+              0.23680555555555555
+            ],
+            "draws": 5000,
+            "gains": 431,
+            "losses": 165
+          }
+        }
+      },
+      "sov": {
+        "n": 720,
+        "correct": {
+          "base": 698,
+          "bare": 664,
+          "stripped": 574,
+          "exchange": 621,
+          "average": 533,
+          "tuned": 574
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 698,
+          "bare": 664,
+          "stripped": 574,
+          "exchange": 621,
+          "average": 533,
+          "tuned": 574
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.17222222222222222,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.22083333333333333,
+              -0.12638888888888888
+            ],
+            "draws": 5000,
+            "gains": 11,
+            "losses": 135
+          },
+          "exchange": {
+            "delta": -0.10694444444444444,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.14444444444444443,
+              -0.07083333333333333
+            ],
+            "draws": 5000,
+            "gains": 12,
+            "losses": 89
+          },
+          "tuned": {
+            "delta": -0.17222222222222222,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.22083333333333333,
+              -0.12638888888888888
+            ],
+            "draws": 5000,
+            "gains": 11,
+            "losses": 135
+          },
+          "average": {
+            "delta": -0.22916666666666666,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.2708333333333333,
+              -0.1860763888888894
+            ],
+            "draws": 5000,
+            "gains": 0,
+            "losses": 165
+          }
+        }
+      },
+      "osv": {
+        "n": 720,
+        "correct": {
+          "base": 102,
+          "bare": 56,
+          "stripped": 471,
+          "exchange": 621,
+          "average": 533,
+          "tuned": 471
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 102,
+          "bare": 56,
+          "stripped": 471,
+          "exchange": 621,
+          "average": 533,
+          "tuned": 471
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.5125,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.4583333333333333,
+              0.5667013888888883
+            ],
+            "draws": 5000,
+            "gains": 380,
+            "losses": 11
+          },
+          "exchange": {
+            "delta": 0.7208333333333333,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.6652777777777777,
+              0.775
+            ],
+            "draws": 5000,
+            "gains": 522,
+            "losses": 3
+          },
+          "tuned": {
+            "delta": 0.5125,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.4583333333333333,
+              0.5667013888888883
+            ],
+            "draws": 5000,
+            "gains": 380,
+            "losses": 11
+          },
+          "average": {
+            "delta": 0.5986111111111111,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.5277777777777778,
+              0.6666666666666666
+            ],
+            "draws": 5000,
+            "gains": 431,
+            "losses": 0
+          }
+        }
+      },
+      "quartets": {
+        "n": 360,
+        "correct": {
+          "base": 3,
+          "bare": 0,
+          "stripped": 102,
+          "exchange": 274,
+          "average": 177,
+          "tuned": 102
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.275,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.21388888888888888,
+              0.3388888888888889
+            ],
+            "draws": 5000,
+            "gains": 100,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.7527777777777778,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.6861111111111111,
+              0.8138888888888889
+            ],
+            "draws": 5000,
+            "gains": 271,
+            "losses": 0
+          },
+          "tuned": {
+            "delta": 0.275,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.21388888888888888,
+              0.3388888888888889
+            ],
+            "draws": 5000,
+            "gains": 100,
+            "losses": 1
+          },
+          "average": {
+            "delta": 0.48333333333333334,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.39444444444444443,
+              0.5722222222222222
+            ],
+            "draws": 5000,
+            "gains": 174,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "weight": 1,
+    "grid": {
+      "initial": {
+        "0": {
+          "sov": 233,
+          "osv": 54
+        },
+        "0.25": {
+          "sov": 231,
+          "osv": 60
+        },
+        "0.5": {
+          "sov": 228,
+          "osv": 89
+        },
+        "0.75": {
+          "sov": 221,
+          "osv": 133
+        },
+        "1": {
+          "sov": 203,
+          "osv": 167
+        },
+        "1.25": {
+          "sov": 169,
+          "osv": 189
+        },
+        "1.5": {
+          "sov": 141,
+          "osv": 200
+        }
+      },
+      "unseen_both": {
+        "0": {
+          "sov": 117,
+          "osv": 5
+        },
+        "0.25": {
+          "sov": 116,
+          "osv": 9
+        },
+        "0.5": {
+          "sov": 113,
+          "osv": 17
+        },
+        "0.75": {
+          "sov": 109,
+          "osv": 40
+        },
+        "1": {
+          "sov": 87,
+          "osv": 65
+        },
+        "1.25": {
+          "sov": 60,
+          "osv": 89
+        },
+        "1.5": {
+          "sov": 42,
+          "osv": 101
+        }
+      },
+      "unseen_verbs": {
+        "0": {
+          "sov": 115,
+          "osv": 16
+        },
+        "0.25": {
+          "sov": 116,
+          "osv": 20
+        },
+        "0.5": {
+          "sov": 115,
+          "osv": 29
+        },
+        "0.75": {
+          "sov": 114,
+          "osv": 49
+        },
+        "1": {
+          "sov": 109,
+          "osv": 87
+        },
+        "1.25": {
+          "sov": 84,
+          "osv": 98
+        },
+        "1.5": {
+          "sov": 56,
+          "osv": 100
+        }
+      },
+      "unseen_nouns": {
+        "0": {
+          "sov": 233,
+          "osv": 27
+        },
+        "0.25": {
+          "sov": 234,
+          "osv": 38
+        },
+        "0.5": {
+          "sov": 231,
+          "osv": 65
+        },
+        "0.75": {
+          "sov": 214,
+          "osv": 111
+        },
+        "1": {
+          "sov": 175,
+          "osv": 152
+        },
+        "1.25": {
+          "sov": 128,
+          "osv": 183
+        },
+        "1.5": {
+          "sov": 92,
+          "osv": 202
+        }
+      }
+    },
+    "blocks": {
+      "initial": {
+        "all": {
+          "n": 480,
+          "correct": {
+            "base": 287,
+            "bare": 240,
+            "stripped": 370,
+            "exchange": 436,
+            "average": 386,
+            "tuned": 370
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 287,
+            "bare": 240,
+            "stripped": 370,
+            "exchange": 436,
+            "average": 386,
+            "tuned": 370
+          }
+        },
+        "sov": {
+          "n": 240,
+          "correct": {
+            "base": 233,
+            "bare": 208,
+            "stripped": 203,
+            "exchange": 218,
+            "average": 193,
+            "tuned": 203
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 233,
+            "bare": 208,
+            "stripped": 203,
+            "exchange": 218,
+            "average": 193,
+            "tuned": 203
+          }
+        },
+        "osv": {
+          "n": 240,
+          "correct": {
+            "base": 54,
+            "bare": 32,
+            "stripped": 167,
+            "exchange": 218,
+            "average": 193,
+            "tuned": 167
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 54,
+            "bare": 32,
+            "stripped": 167,
+            "exchange": 218,
+            "average": 193,
+            "tuned": 167
+          }
+        },
+        "quartets": {
+          "n": 120,
+          "correct": {
+            "base": 3,
+            "bare": 0,
+            "stripped": 41,
+            "exchange": 98,
+            "average": 73,
+            "tuned": 41
+          }
+        }
+      },
+      "unseen_both": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 122,
+            "bare": 120,
+            "stripped": 152,
+            "exchange": 180,
+            "average": 160,
+            "tuned": 152
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 122,
+            "bare": 120,
+            "stripped": 152,
+            "exchange": 180,
+            "average": 160,
+            "tuned": 152
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.125,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.07083333333333333,
+                0.175
+              ],
+              "draws": 5000,
+              "gains": 60,
+              "losses": 30
+            },
+            "exchange": {
+              "delta": 0.24166666666666667,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.16666666666666666,
+                0.31666666666666665
+              ],
+              "draws": 5000,
+              "gains": 86,
+              "losses": 28
+            },
+            "tuned": {
+              "delta": 0.125,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.07083333333333333,
+                0.175
+              ],
+              "draws": 5000,
+              "gains": 60,
+              "losses": 30
+            },
+            "average": {
+              "delta": 0.15833333333333333,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.09583333333333334,
+                0.22083333333333333
+              ],
+              "draws": 5000,
+              "gains": 75,
+              "losses": 37
+            }
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 117,
+            "bare": 119,
+            "stripped": 87,
+            "exchange": 90,
+            "average": 80,
+            "tuned": 87
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 117,
+            "bare": 119,
+            "stripped": 87,
+            "exchange": 90,
+            "average": 80,
+            "tuned": 87
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": -0.25,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.325,
+                -0.18333333333333332
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 30
+            },
+            "exchange": {
+              "delta": -0.225,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.3,
+                -0.15
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 27
+            },
+            "tuned": {
+              "delta": -0.25,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.325,
+                -0.18333333333333332
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 30
+            },
+            "average": {
+              "delta": -0.30833333333333335,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.36666666666666664,
+                -0.24166666666666667
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 37
+            }
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 5,
+            "bare": 1,
+            "stripped": 65,
+            "exchange": 90,
+            "average": 80,
+            "tuned": 65
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 5,
+            "bare": 1,
+            "stripped": 65,
+            "exchange": 90,
+            "average": 80,
+            "tuned": 65
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.5,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.4166666666666667,
+                0.5833333333333334
+              ],
+              "draws": 5000,
+              "gains": 60,
+              "losses": 0
+            },
+            "exchange": {
+              "delta": 0.7083333333333334,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.625,
+                0.7916666666666666
+              ],
+              "draws": 5000,
+              "gains": 86,
+              "losses": 1
+            },
+            "tuned": {
+              "delta": 0.5,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.4166666666666667,
+                0.5833333333333334
+              ],
+              "draws": 5000,
+              "gains": 60,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.625,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.55,
+                0.7
+              ],
+              "draws": 5000,
+              "gains": 75,
+              "losses": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 8,
+            "exchange": 35,
+            "average": 21,
+            "tuned": 8
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.13333333333333333,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.03333333333333333,
+                0.25
+              ],
+              "draws": 5000,
+              "gains": 8,
+              "losses": 0
+            },
+            "exchange": {
+              "delta": 0.5833333333333334,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.43333333333333335,
+                0.7166666666666667
+              ],
+              "draws": 5000,
+              "gains": 35,
+              "losses": 0
+            },
+            "tuned": {
+              "delta": 0.13333333333333333,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.03333333333333333,
+                0.25
+              ],
+              "draws": 5000,
+              "gains": 8,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.35,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.23333333333333334,
+                0.48333333333333334
+              ],
+              "draws": 5000,
+              "gains": 21,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "unseen_verbs": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 131,
+            "bare": 120,
+            "stripped": 196,
+            "exchange": 216,
+            "average": 194,
+            "tuned": 196
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 131,
+            "bare": 120,
+            "stripped": 196,
+            "exchange": 216,
+            "average": 194,
+            "tuned": 196
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 115,
+            "bare": 110,
+            "stripped": 109,
+            "exchange": 108,
+            "average": 97,
+            "tuned": 109
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 115,
+            "bare": 110,
+            "stripped": 109,
+            "exchange": 108,
+            "average": 97,
+            "tuned": 109
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 16,
+            "bare": 10,
+            "stripped": 87,
+            "exchange": 108,
+            "average": 97,
+            "tuned": 87
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 16,
+            "bare": 10,
+            "stripped": 87,
+            "exchange": 108,
+            "average": 97,
+            "tuned": 87
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 26,
+            "exchange": 49,
+            "average": 37,
+            "tuned": 26
+          }
+        }
+      },
+      "unseen_nouns": {
+        "all": {
+          "n": 480,
+          "correct": {
+            "base": 260,
+            "bare": 240,
+            "stripped": 327,
+            "exchange": 410,
+            "average": 326,
+            "tuned": 327
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 260,
+            "bare": 240,
+            "stripped": 327,
+            "exchange": 410,
+            "average": 326,
+            "tuned": 327
+          }
+        },
+        "sov": {
+          "n": 240,
+          "correct": {
+            "base": 233,
+            "bare": 227,
+            "stripped": 175,
+            "exchange": 205,
+            "average": 163,
+            "tuned": 175
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 233,
+            "bare": 227,
+            "stripped": 175,
+            "exchange": 205,
+            "average": 163,
+            "tuned": 175
+          }
+        },
+        "osv": {
+          "n": 240,
+          "correct": {
+            "base": 27,
+            "bare": 13,
+            "stripped": 152,
+            "exchange": 205,
+            "average": 163,
+            "tuned": 152
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 27,
+            "bare": 13,
+            "stripped": 152,
+            "exchange": 205,
+            "average": 163,
+            "tuned": 152
+          }
+        },
+        "quartets": {
+          "n": 120,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 27,
+            "exchange": 92,
+            "average": 46,
+            "tuned": 27
+          }
+        }
+      }
+    },
+    "verbs": {
+      "anugacchati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 127,
+            "bare": 120,
+            "stripped": 178,
+            "exchange": 192,
+            "average": 184,
+            "tuned": 178
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 127,
+            "bare": 120,
+            "stripped": 178,
+            "exchange": 192,
+            "average": 184,
+            "tuned": 178
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 116,
+            "bare": 116,
+            "stripped": 94,
+            "exchange": 96,
+            "average": 92,
+            "tuned": 94
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 116,
+            "bare": 116,
+            "stripped": 94,
+            "exchange": 96,
+            "average": 92,
+            "tuned": 94
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 11,
+            "bare": 4,
+            "stripped": 84,
+            "exchange": 96,
+            "average": 92,
+            "tuned": 84
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 11,
+            "bare": 4,
+            "stripped": 84,
+            "exchange": 96,
+            "average": 92,
+            "tuned": 84
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 20,
+            "exchange": 41,
+            "average": 32,
+            "tuned": 20
+          }
+        }
+      },
+      "paśyati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 131,
+            "bare": 120,
+            "stripped": 186,
+            "exchange": 214,
+            "average": 188,
+            "tuned": 186
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 131,
+            "bare": 120,
+            "stripped": 186,
+            "exchange": 214,
+            "average": 188,
+            "tuned": 186
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 118,
+            "bare": 116,
+            "stripped": 96,
+            "exchange": 107,
+            "average": 94,
+            "tuned": 96
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 118,
+            "bare": 116,
+            "stripped": 96,
+            "exchange": 107,
+            "average": 94,
+            "tuned": 96
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 13,
+            "bare": 4,
+            "stripped": 90,
+            "exchange": 107,
+            "average": 94,
+            "tuned": 90
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 13,
+            "bare": 4,
+            "stripped": 90,
+            "exchange": 107,
+            "average": 94,
+            "tuned": 90
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 24,
+            "exchange": 47,
+            "average": 34,
+            "tuned": 24
+          }
+        }
+      },
+      "pṛcchati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 126,
+            "bare": 120,
+            "stripped": 170,
+            "exchange": 204,
+            "average": 170,
+            "tuned": 170
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 126,
+            "bare": 120,
+            "stripped": 170,
+            "exchange": 204,
+            "average": 170,
+            "tuned": 170
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 116,
+            "bare": 113,
+            "stripped": 102,
+            "exchange": 102,
+            "average": 85,
+            "tuned": 102
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 116,
+            "bare": 113,
+            "stripped": 102,
+            "exchange": 102,
+            "average": 85,
+            "tuned": 102
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 10,
+            "bare": 7,
+            "stripped": 68,
+            "exchange": 102,
+            "average": 85,
+            "tuned": 68
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 10,
+            "bare": 7,
+            "stripped": 68,
+            "exchange": 102,
+            "average": 85,
+            "tuned": 68
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 14,
+            "exchange": 43,
+            "average": 26,
+            "tuned": 14
+          }
+        }
+      },
+      "rakṣati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 154,
+            "bare": 120,
+            "stripped": 194,
+            "exchange": 228,
+            "average": 188,
+            "tuned": 194
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 154,
+            "bare": 120,
+            "stripped": 194,
+            "exchange": 228,
+            "average": 188,
+            "tuned": 194
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 117,
+            "bare": 109,
+            "stripped": 98,
+            "exchange": 114,
+            "average": 94,
+            "tuned": 98
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 117,
+            "bare": 109,
+            "stripped": 98,
+            "exchange": 114,
+            "average": 94,
+            "tuned": 98
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 37,
+            "bare": 11,
+            "stripped": 96,
+            "exchange": 114,
+            "average": 94,
+            "tuned": 96
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 37,
+            "bare": 11,
+            "stripped": 96,
+            "exchange": 114,
+            "average": 94,
+            "tuned": 96
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 2,
+            "bare": 0,
+            "stripped": 27,
+            "exchange": 54,
+            "average": 34,
+            "tuned": 27
+          }
+        }
+      },
+      "smarati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 132,
+            "bare": 120,
+            "stripped": 171,
+            "exchange": 218,
+            "average": 180,
+            "tuned": 171
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 132,
+            "bare": 120,
+            "stripped": 171,
+            "exchange": 218,
+            "average": 180,
+            "tuned": 171
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 118,
+            "bare": 108,
+            "stripped": 94,
+            "exchange": 109,
+            "average": 90,
+            "tuned": 94
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 118,
+            "bare": 108,
+            "stripped": 94,
+            "exchange": 109,
+            "average": 90,
+            "tuned": 94
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 14,
+            "bare": 12,
+            "stripped": 77,
+            "exchange": 109,
+            "average": 90,
+            "tuned": 77
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 14,
+            "bare": 12,
+            "stripped": 77,
+            "exchange": 109,
+            "average": 90,
+            "tuned": 77
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 12,
+            "exchange": 51,
+            "average": 31,
+            "tuned": 12
+          }
+        }
+      },
+      "vandate": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 130,
+            "bare": 120,
+            "stripped": 146,
+            "exchange": 186,
+            "average": 156,
+            "tuned": 146
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 130,
+            "bare": 120,
+            "stripped": 146,
+            "exchange": 186,
+            "average": 156,
+            "tuned": 146
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 113,
+            "bare": 102,
+            "stripped": 90,
+            "exchange": 93,
+            "average": 78,
+            "tuned": 90
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 113,
+            "bare": 102,
+            "stripped": 90,
+            "exchange": 93,
+            "average": 78,
+            "tuned": 90
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 17,
+            "bare": 18,
+            "stripped": 56,
+            "exchange": 93,
+            "average": 78,
+            "tuned": 56
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 17,
+            "bare": 18,
+            "stripped": 56,
+            "exchange": 93,
+            "average": 78,
+            "tuned": 56
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 1,
+            "bare": 0,
+            "stripped": 5,
+            "exchange": 38,
+            "average": 20,
+            "tuned": 5
+          }
+        }
+      }
+    }
+  },
+  "e1": {
+    "all": {
+      "all": {
+        "n": 1440,
+        "correct": {
+          "base": 1109,
+          "bare": 720,
+          "stripped": 1358,
+          "exchange": 1420,
+          "average": 1394,
+          "tuned": 1371
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 1109,
+          "bare": 720,
+          "stripped": 1358,
+          "exchange": 1420,
+          "average": 1394,
+          "tuned": 1371
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.17291666666666666,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.14583333333333334,
+              0.2013888888888889
+            ],
+            "draws": 5000,
+            "gains": 298,
+            "losses": 49
+          },
+          "exchange": {
+            "delta": 0.21597222222222223,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.19026041666666665,
+              0.2423611111111111
+            ],
+            "draws": 5000,
+            "gains": 319,
+            "losses": 8
+          },
+          "tuned": {
+            "delta": 0.18194444444444444,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.15625,
+              0.20694444444444443
+            ],
+            "draws": 5000,
+            "gains": 285,
+            "losses": 23
+          },
+          "average": {
+            "delta": 0.19791666666666666,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.16944444444444445,
+              0.22777777777777777
+            ],
+            "draws": 5000,
+            "gains": 303,
+            "losses": 18
+          }
+        }
+      },
+      "sov": {
+        "n": 720,
+        "correct": {
+          "base": 715,
+          "bare": 670,
+          "stripped": 667,
+          "exchange": 710,
+          "average": 697,
+          "tuned": 693
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 715,
+          "bare": 670,
+          "stripped": 667,
+          "exchange": 710,
+          "average": 697,
+          "tuned": 693
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.06666666666666667,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.1,
+              -0.0375
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 49
+          },
+          "exchange": {
+            "delta": -0.006944444444444444,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.019444444444444445,
+              0.002777777777777778
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 8
+          },
+          "tuned": {
+            "delta": -0.030555555555555555,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.058333333333333334,
+              -0.008333333333333333
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 23
+          },
+          "average": {
+            "delta": -0.025,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.043055555555555555,
+              -0.009722222222222222
+            ],
+            "draws": 5000,
+            "gains": 0,
+            "losses": 18
+          }
+        }
+      },
+      "osv": {
+        "n": 720,
+        "correct": {
+          "base": 394,
+          "bare": 50,
+          "stripped": 691,
+          "exchange": 710,
+          "average": 697,
+          "tuned": 678
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 394,
+          "bare": 50,
+          "stripped": 691,
+          "exchange": 710,
+          "average": 697,
+          "tuned": 678
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.4125,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.36527777777777776,
+              0.4597222222222222
+            ],
+            "draws": 5000,
+            "gains": 297,
+            "losses": 0
+          },
+          "exchange": {
+            "delta": 0.4388888888888889,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.3888888888888889,
+              0.49027777777777776
+            ],
+            "draws": 5000,
+            "gains": 316,
+            "losses": 0
+          },
+          "tuned": {
+            "delta": 0.39444444444444443,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.35,
+              0.4375
+            ],
+            "draws": 5000,
+            "gains": 284,
+            "losses": 0
+          },
+          "average": {
+            "delta": 0.42083333333333334,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.36944444444444446,
+              0.475
+            ],
+            "draws": 5000,
+            "gains": 303,
+            "losses": 0
+          }
+        }
+      },
+      "quartets": {
+        "n": 360,
+        "correct": {
+          "base": 101,
+          "bare": 0,
+          "stripped": 294,
+          "exchange": 351,
+          "average": 338,
+          "tuned": 300
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.5361111111111111,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.4527083333333334,
+              0.6194444444444445
+            ],
+            "draws": 5000,
+            "gains": 201,
+            "losses": 8
+          },
+          "exchange": {
+            "delta": 0.6944444444444444,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.6277777777777778,
+              0.755624999999999
+            ],
+            "draws": 5000,
+            "gains": 250,
+            "losses": 0
+          },
+          "tuned": {
+            "delta": 0.5527777777777778,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.475,
+              0.6277777777777778
+            ],
+            "draws": 5000,
+            "gains": 204,
+            "losses": 5
+          },
+          "average": {
+            "delta": 0.6583333333333333,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.5888888888888889,
+              0.7277777777777777
+            ],
+            "draws": 5000,
+            "gains": 237,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "weight": 0.75,
+    "grid": {
+      "initial": {
+        "0": {
+          "sov": 235,
+          "osv": 128
+        },
+        "0.25": {
+          "sov": 234,
+          "osv": 167
+        },
+        "0.5": {
+          "sov": 233,
+          "osv": 195
+        },
+        "0.75": {
+          "sov": 223,
+          "osv": 218
+        },
+        "1": {
+          "sov": 210,
+          "osv": 224
+        },
+        "1.25": {
+          "sov": 176,
+          "osv": 223
+        },
+        "1.5": {
+          "sov": 149,
+          "osv": 223
+        }
+      },
+      "unseen_both": {
+        "0": {
+          "sov": 120,
+          "osv": 60
+        },
+        "0.25": {
+          "sov": 120,
+          "osv": 87
+        },
+        "0.5": {
+          "sov": 120,
+          "osv": 108
+        },
+        "0.75": {
+          "sov": 120,
+          "osv": 115
+        },
+        "1": {
+          "sov": 119,
+          "osv": 118
+        },
+        "1.25": {
+          "sov": 109,
+          "osv": 118
+        },
+        "1.5": {
+          "sov": 87,
+          "osv": 119
+        }
+      },
+      "unseen_verbs": {
+        "0": {
+          "sov": 120,
+          "osv": 59
+        },
+        "0.25": {
+          "sov": 118,
+          "osv": 83
+        },
+        "0.5": {
+          "sov": 114,
+          "osv": 103
+        },
+        "0.75": {
+          "sov": 112,
+          "osv": 113
+        },
+        "1": {
+          "sov": 107,
+          "osv": 114
+        },
+        "1.25": {
+          "sov": 99,
+          "osv": 114
+        },
+        "1.5": {
+          "sov": 86,
+          "osv": 110
+        }
+      },
+      "unseen_nouns": {
+        "0": {
+          "sov": 240,
+          "osv": 147
+        },
+        "0.25": {
+          "sov": 240,
+          "osv": 183
+        },
+        "0.5": {
+          "sov": 239,
+          "osv": 210
+        },
+        "0.75": {
+          "sov": 238,
+          "osv": 232
+        },
+        "1": {
+          "sov": 231,
+          "osv": 235
+        },
+        "1.25": {
+          "sov": 187,
+          "osv": 236
+        },
+        "1.5": {
+          "sov": 134,
+          "osv": 236
+        }
+      }
+    },
+    "blocks": {
+      "initial": {
+        "all": {
+          "n": 480,
+          "correct": {
+            "base": 363,
+            "bare": 240,
+            "stripped": 434,
+            "exchange": 472,
+            "average": 456,
+            "tuned": 441
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 363,
+            "bare": 240,
+            "stripped": 434,
+            "exchange": 472,
+            "average": 456,
+            "tuned": 441
+          }
+        },
+        "sov": {
+          "n": 240,
+          "correct": {
+            "base": 235,
+            "bare": 215,
+            "stripped": 210,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 223
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 235,
+            "bare": 215,
+            "stripped": 210,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 223
+          }
+        },
+        "osv": {
+          "n": 240,
+          "correct": {
+            "base": 128,
+            "bare": 25,
+            "stripped": 224,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 218
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 128,
+            "bare": 25,
+            "stripped": 224,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 218
+          }
+        },
+        "quartets": {
+          "n": 120,
+          "correct": {
+            "base": 31,
+            "bare": 0,
+            "stripped": 85,
+            "exchange": 117,
+            "average": 109,
+            "tuned": 88
+          }
+        }
+      },
+      "unseen_both": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 180,
+            "bare": 120,
+            "stripped": 237,
+            "exchange": 238,
+            "average": 238,
+            "tuned": 235
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 180,
+            "bare": 120,
+            "stripped": 237,
+            "exchange": 238,
+            "average": 238,
+            "tuned": 235
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.2375,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.2,
+                0.275
+              ],
+              "draws": 5000,
+              "gains": 58,
+              "losses": 1
+            },
+            "exchange": {
+              "delta": 0.24166666666666667,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.20416666666666666,
+                0.2791666666666667
+              ],
+              "draws": 5000,
+              "gains": 59,
+              "losses": 1
+            },
+            "tuned": {
+              "delta": 0.22916666666666666,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.19166666666666668,
+                0.26666666666666666
+              ],
+              "draws": 5000,
+              "gains": 55,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.24166666666666667,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.20416666666666666,
+                0.2791666666666667
+              ],
+              "draws": 5000,
+              "gains": 59,
+              "losses": 1
+            }
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 120,
+            "stripped": 119,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 120
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 120,
+            "stripped": 119,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 120
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": -0.008333333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.025,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 1
+            },
+            "exchange": {
+              "delta": -0.008333333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.025,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 1
+            },
+            "tuned": {
+              "delta": 0.0,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 0
+            },
+            "average": {
+              "delta": -0.008333333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.025,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 1
+            }
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 60,
+            "bare": 0,
+            "stripped": 118,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 115
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 60,
+            "bare": 0,
+            "stripped": 118,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 115
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.48333333333333334,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.4083333333333333,
+                0.5583333333333333
+              ],
+              "draws": 5000,
+              "gains": 58,
+              "losses": 0
+            },
+            "exchange": {
+              "delta": 0.49166666666666664,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.4166666666666667,
+                0.5666666666666667
+              ],
+              "draws": 5000,
+              "gains": 59,
+              "losses": 0
+            },
+            "tuned": {
+              "delta": 0.4583333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.38333333333333336,
+                0.5333333333333333
+              ],
+              "draws": 5000,
+              "gains": 55,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.49166666666666664,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.4166666666666667,
+                0.5666666666666667
+              ],
+              "draws": 5000,
+              "gains": 59,
+              "losses": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 12,
+            "bare": 0,
+            "stripped": 57,
+            "exchange": 59,
+            "average": 59,
+            "tuned": 55
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.75,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.65,
+                0.85
+              ],
+              "draws": 5000,
+              "gains": 45,
+              "losses": 0
+            },
+            "exchange": {
+              "delta": 0.7833333333333333,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.6833333333333333,
+                0.8833333333333333
+              ],
+              "draws": 5000,
+              "gains": 47,
+              "losses": 0
+            },
+            "tuned": {
+              "delta": 0.7166666666666667,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.6,
+                0.8166666666666667
+              ],
+              "draws": 5000,
+              "gains": 43,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.7833333333333333,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.6833333333333333,
+                0.8833333333333333
+              ],
+              "draws": 5000,
+              "gains": 47,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "unseen_verbs": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 179,
+            "bare": 120,
+            "stripped": 221,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 225
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 179,
+            "bare": 120,
+            "stripped": 221,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 225
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 108,
+            "stripped": 107,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 112
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 108,
+            "stripped": 107,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 112
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 59,
+            "bare": 12,
+            "stripped": 114,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 113
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 59,
+            "bare": 12,
+            "stripped": 114,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 113
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 13,
+            "bare": 0,
+            "stripped": 44,
+            "exchange": 58,
+            "average": 54,
+            "tuned": 47
+          }
+        }
+      },
+      "unseen_nouns": {
+        "all": {
+          "n": 480,
+          "correct": {
+            "base": 387,
+            "bare": 240,
+            "stripped": 466,
+            "exchange": 474,
+            "average": 472,
+            "tuned": 470
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 387,
+            "bare": 240,
+            "stripped": 466,
+            "exchange": 474,
+            "average": 472,
+            "tuned": 470
+          }
+        },
+        "sov": {
+          "n": 240,
+          "correct": {
+            "base": 240,
+            "bare": 227,
+            "stripped": 231,
+            "exchange": 237,
+            "average": 236,
+            "tuned": 238
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 240,
+            "bare": 227,
+            "stripped": 231,
+            "exchange": 237,
+            "average": 236,
+            "tuned": 238
+          }
+        },
+        "osv": {
+          "n": 240,
+          "correct": {
+            "base": 147,
+            "bare": 13,
+            "stripped": 235,
+            "exchange": 237,
+            "average": 236,
+            "tuned": 232
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 147,
+            "bare": 13,
+            "stripped": 235,
+            "exchange": 237,
+            "average": 236,
+            "tuned": 232
+          }
+        },
+        "quartets": {
+          "n": 120,
+          "correct": {
+            "base": 45,
+            "bare": 0,
+            "stripped": 108,
+            "exchange": 117,
+            "average": 116,
+            "tuned": 110
+          }
+        }
+      }
+    },
+    "verbs": {
+      "anugacchati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 194,
+            "bare": 120,
+            "stripped": 229,
+            "exchange": 238,
+            "average": 234,
+            "tuned": 230
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 194,
+            "bare": 120,
+            "stripped": 229,
+            "exchange": 238,
+            "average": 234,
+            "tuned": 230
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 111,
+            "stripped": 112,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 114
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 111,
+            "stripped": 112,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 114
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 74,
+            "bare": 9,
+            "stripped": 117,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 116
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 74,
+            "bare": 9,
+            "stripped": 117,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 116
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 20,
+            "bare": 0,
+            "stripped": 51,
+            "exchange": 59,
+            "average": 57,
+            "tuned": 51
+          }
+        }
+      },
+      "paśyati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 197,
+            "bare": 120,
+            "stripped": 230,
+            "exchange": 236,
+            "average": 234,
+            "tuned": 233
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 197,
+            "bare": 120,
+            "stripped": 230,
+            "exchange": 236,
+            "average": 234,
+            "tuned": 233
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 119,
+            "bare": 118,
+            "stripped": 113,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 117
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 119,
+            "bare": 118,
+            "stripped": 113,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 117
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 78,
+            "bare": 2,
+            "stripped": 117,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 116
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 78,
+            "bare": 2,
+            "stripped": 117,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 116
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 23,
+            "bare": 0,
+            "stripped": 52,
+            "exchange": 58,
+            "average": 57,
+            "tuned": 54
+          }
+        }
+      },
+      "pṛcchati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 165,
+            "bare": 120,
+            "stripped": 229,
+            "exchange": 236,
+            "average": 232,
+            "tuned": 230
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 165,
+            "bare": 120,
+            "stripped": 229,
+            "exchange": 236,
+            "average": 232,
+            "tuned": 230
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 117,
+            "stripped": 114,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 118
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 117,
+            "stripped": 114,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 118
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 45,
+            "bare": 3,
+            "stripped": 115,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 112
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 45,
+            "bare": 3,
+            "stripped": 115,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 112
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 5,
+            "bare": 0,
+            "stripped": 50,
+            "exchange": 58,
+            "average": 56,
+            "tuned": 51
+          }
+        }
+      },
+      "rakṣati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 221,
+            "bare": 120,
+            "stripped": 233,
+            "exchange": 240,
+            "average": 236,
+            "tuned": 235
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 221,
+            "bare": 120,
+            "stripped": 233,
+            "exchange": 240,
+            "average": 236,
+            "tuned": 235
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 119,
+            "bare": 107,
+            "stripped": 114,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 117
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 119,
+            "bare": 107,
+            "stripped": 114,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 117
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 102,
+            "bare": 13,
+            "stripped": 119,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 118
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 102,
+            "bare": 13,
+            "stripped": 119,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 118
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 42,
+            "bare": 0,
+            "stripped": 54,
+            "exchange": 60,
+            "average": 58,
+            "tuned": 56
+          }
+        }
+      },
+      "smarati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 171,
+            "bare": 120,
+            "stripped": 225,
+            "exchange": 238,
+            "average": 232,
+            "tuned": 222
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 171,
+            "bare": 120,
+            "stripped": 225,
+            "exchange": 238,
+            "average": 232,
+            "tuned": 222
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 113,
+            "stripped": 112,
+            "exchange": 119,
+            "average": 116,
+            "tuned": 114
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 113,
+            "stripped": 112,
+            "exchange": 119,
+            "average": 116,
+            "tuned": 114
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 51,
+            "bare": 7,
+            "stripped": 113,
+            "exchange": 119,
+            "average": 116,
+            "tuned": 108
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 51,
+            "bare": 7,
+            "stripped": 113,
+            "exchange": 119,
+            "average": 116,
+            "tuned": 108
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 7,
+            "bare": 0,
+            "stripped": 47,
+            "exchange": 59,
+            "average": 56,
+            "tuned": 44
+          }
+        }
+      },
+      "vandate": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 161,
+            "bare": 120,
+            "stripped": 212,
+            "exchange": 232,
+            "average": 226,
+            "tuned": 221
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 161,
+            "bare": 120,
+            "stripped": 212,
+            "exchange": 232,
+            "average": 226,
+            "tuned": 221
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 117,
+            "bare": 104,
+            "stripped": 102,
+            "exchange": 116,
+            "average": 113,
+            "tuned": 113
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 117,
+            "bare": 104,
+            "stripped": 102,
+            "exchange": 116,
+            "average": 113,
+            "tuned": 113
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 44,
+            "bare": 16,
+            "stripped": 110,
+            "exchange": 116,
+            "average": 113,
+            "tuned": 108
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 44,
+            "bare": 16,
+            "stripped": 110,
+            "exchange": 116,
+            "average": 113,
+            "tuned": 108
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 4,
+            "bare": 0,
+            "stripped": 40,
+            "exchange": 57,
+            "average": 54,
+            "tuned": 44
+          }
+        }
+      }
+    }
+  },
+  "e2": {
+    "all": {
+      "all": {
+        "n": 1440,
+        "correct": {
+          "base": 1101,
+          "bare": 720,
+          "stripped": 1355,
+          "exchange": 1422,
+          "average": 1396,
+          "tuned": 1358
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 1101,
+          "bare": 720,
+          "stripped": 1355,
+          "exchange": 1422,
+          "average": 1396,
+          "tuned": 1358
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.1763888888888889,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.14652777777777778,
+              0.20555555555555555
+            ],
+            "draws": 5000,
+            "gains": 302,
+            "losses": 48
+          },
+          "exchange": {
+            "delta": 0.22291666666666668,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.19581597222222222,
+              0.25069444444444444
+            ],
+            "draws": 5000,
+            "gains": 328,
+            "losses": 7
+          },
+          "tuned": {
+            "delta": 0.17847222222222223,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.15137152777777776,
+              0.2048611111111111
+            ],
+            "draws": 5000,
+            "gains": 281,
+            "losses": 24
+          },
+          "average": {
+            "delta": 0.2048611111111111,
+            "n": 1440,
+            "clusters": 60,
+            "ci95": [
+              0.17569444444444443,
+              0.23541666666666666
+            ],
+            "draws": 5000,
+            "gains": 312,
+            "losses": 17
+          }
+        }
+      },
+      "sov": {
+        "n": 720,
+        "correct": {
+          "base": 715,
+          "bare": 664,
+          "stripped": 669,
+          "exchange": 711,
+          "average": 698,
+          "tuned": 693
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 715,
+          "bare": 664,
+          "stripped": 669,
+          "exchange": 711,
+          "average": 698,
+          "tuned": 693
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": -0.06388888888888888,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.09583333333333334,
+              -0.03611111111111111
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 47
+          },
+          "exchange": {
+            "delta": -0.005555555555555556,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.016666666666666666,
+              0.004166666666666667
+            ],
+            "draws": 5000,
+            "gains": 3,
+            "losses": 7
+          },
+          "tuned": {
+            "delta": -0.030555555555555555,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.058333333333333334,
+              -0.008333333333333333
+            ],
+            "draws": 5000,
+            "gains": 1,
+            "losses": 23
+          },
+          "average": {
+            "delta": -0.02361111111111111,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              -0.03888888888888889,
+              -0.009722222222222222
+            ],
+            "draws": 5000,
+            "gains": 0,
+            "losses": 17
+          }
+        }
+      },
+      "osv": {
+        "n": 720,
+        "correct": {
+          "base": 386,
+          "bare": 56,
+          "stripped": 686,
+          "exchange": 711,
+          "average": 698,
+          "tuned": 665
+        },
+        "ties": {
+          "base": 0,
+          "bare": 0,
+          "stripped": 0,
+          "exchange": 0,
+          "average": 0,
+          "tuned": 0
+        },
+        "per_token": {
+          "base": 386,
+          "bare": 56,
+          "stripped": 686,
+          "exchange": 711,
+          "average": 698,
+          "tuned": 665
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.4166666666666667,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.36527777777777776,
+              0.4666666666666667
+            ],
+            "draws": 5000,
+            "gains": 301,
+            "losses": 1
+          },
+          "exchange": {
+            "delta": 0.4513888888888889,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.3972222222222222,
+              0.5055555555555555
+            ],
+            "draws": 5000,
+            "gains": 325,
+            "losses": 0
+          },
+          "tuned": {
+            "delta": 0.3875,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.3402777777777778,
+              0.43472222222222223
+            ],
+            "draws": 5000,
+            "gains": 280,
+            "losses": 1
+          },
+          "average": {
+            "delta": 0.43333333333333335,
+            "n": 720,
+            "clusters": 60,
+            "ci95": [
+              0.37777777777777777,
+              0.4888888888888889
+            ],
+            "draws": 5000,
+            "gains": 312,
+            "losses": 0
+          }
+        }
+      },
+      "quartets": {
+        "n": 360,
+        "correct": {
+          "base": 102,
+          "bare": 0,
+          "stripped": 289,
+          "exchange": 352,
+          "average": 339,
+          "tuned": 289
+        },
+        "vs_base": {
+          "stripped": {
+            "delta": 0.5194444444444445,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.4304861111111112,
+              0.6055555555555555
+            ],
+            "draws": 5000,
+            "gains": 197,
+            "losses": 10
+          },
+          "exchange": {
+            "delta": 0.6944444444444444,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.625,
+              0.7611111111111111
+            ],
+            "draws": 5000,
+            "gains": 250,
+            "losses": 0
+          },
+          "tuned": {
+            "delta": 0.5194444444444445,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.4361111111111111,
+              0.5972222222222222
+            ],
+            "draws": 5000,
+            "gains": 192,
+            "losses": 5
+          },
+          "average": {
+            "delta": 0.6583333333333333,
+            "n": 360,
+            "clusters": 60,
+            "ci95": [
+              0.5861111111111111,
+              0.7277777777777777
+            ],
+            "draws": 5000,
+            "gains": 237,
+            "losses": 0
+          }
+        }
+      }
+    },
+    "weight": 0.75,
+    "grid": {
+      "initial": {
+        "0": {
+          "sov": 235,
+          "osv": 130
+        },
+        "0.25": {
+          "sov": 236,
+          "osv": 165
+        },
+        "0.5": {
+          "sov": 232,
+          "osv": 199
+        },
+        "0.75": {
+          "sov": 224,
+          "osv": 216
+        },
+        "1": {
+          "sov": 213,
+          "osv": 222
+        },
+        "1.25": {
+          "sov": 178,
+          "osv": 220
+        },
+        "1.5": {
+          "sov": 159,
+          "osv": 220
+        }
+      },
+      "unseen_both": {
+        "0": {
+          "sov": 120,
+          "osv": 57
+        },
+        "0.25": {
+          "sov": 120,
+          "osv": 81
+        },
+        "0.5": {
+          "sov": 120,
+          "osv": 104
+        },
+        "0.75": {
+          "sov": 120,
+          "osv": 111
+        },
+        "1": {
+          "sov": 119,
+          "osv": 118
+        },
+        "1.25": {
+          "sov": 114,
+          "osv": 118
+        },
+        "1.5": {
+          "sov": 91,
+          "osv": 118
+        }
+      },
+      "unseen_verbs": {
+        "0": {
+          "sov": 120,
+          "osv": 57
+        },
+        "0.25": {
+          "sov": 118,
+          "osv": 81
+        },
+        "0.5": {
+          "sov": 114,
+          "osv": 100
+        },
+        "0.75": {
+          "sov": 111,
+          "osv": 110
+        },
+        "1": {
+          "sov": 107,
+          "osv": 113
+        },
+        "1.25": {
+          "sov": 98,
+          "osv": 113
+        },
+        "1.5": {
+          "sov": 87,
+          "osv": 112
+        }
+      },
+      "unseen_nouns": {
+        "0": {
+          "sov": 240,
+          "osv": 142
+        },
+        "0.25": {
+          "sov": 240,
+          "osv": 179
+        },
+        "0.5": {
+          "sov": 240,
+          "osv": 208
+        },
+        "0.75": {
+          "sov": 238,
+          "osv": 228
+        },
+        "1": {
+          "sov": 230,
+          "osv": 233
+        },
+        "1.25": {
+          "sov": 192,
+          "osv": 233
+        },
+        "1.5": {
+          "sov": 149,
+          "osv": 234
+        }
+      }
+    },
+    "blocks": {
+      "initial": {
+        "all": {
+          "n": 480,
+          "correct": {
+            "base": 365,
+            "bare": 240,
+            "stripped": 435,
+            "exchange": 472,
+            "average": 460,
+            "tuned": 440
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 365,
+            "bare": 240,
+            "stripped": 435,
+            "exchange": 472,
+            "average": 460,
+            "tuned": 440
+          }
+        },
+        "sov": {
+          "n": 240,
+          "correct": {
+            "base": 235,
+            "bare": 214,
+            "stripped": 213,
+            "exchange": 236,
+            "average": 230,
+            "tuned": 224
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 235,
+            "bare": 214,
+            "stripped": 213,
+            "exchange": 236,
+            "average": 230,
+            "tuned": 224
+          }
+        },
+        "osv": {
+          "n": 240,
+          "correct": {
+            "base": 130,
+            "bare": 26,
+            "stripped": 222,
+            "exchange": 236,
+            "average": 230,
+            "tuned": 216
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 130,
+            "bare": 26,
+            "stripped": 222,
+            "exchange": 236,
+            "average": 230,
+            "tuned": 216
+          }
+        },
+        "quartets": {
+          "n": 120,
+          "correct": {
+            "base": 35,
+            "bare": 0,
+            "stripped": 85,
+            "exchange": 117,
+            "average": 111,
+            "tuned": 87
+          }
+        }
+      },
+      "unseen_both": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 177,
+            "bare": 120,
+            "stripped": 237,
+            "exchange": 238,
+            "average": 238,
+            "tuned": 231
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 177,
+            "bare": 120,
+            "stripped": 237,
+            "exchange": 238,
+            "average": 238,
+            "tuned": 231
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.25,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.2125,
+                0.2875
+              ],
+              "draws": 5000,
+              "gains": 61,
+              "losses": 1
+            },
+            "exchange": {
+              "delta": 0.25416666666666665,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.2125,
+                0.2916666666666667
+              ],
+              "draws": 5000,
+              "gains": 62,
+              "losses": 1
+            },
+            "tuned": {
+              "delta": 0.225,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.1875,
+                0.2625
+              ],
+              "draws": 5000,
+              "gains": 54,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.25416666666666665,
+              "n": 240,
+              "clusters": 30,
+              "ci95": [
+                0.2125,
+                0.2916666666666667
+              ],
+              "draws": 5000,
+              "gains": 62,
+              "losses": 1
+            }
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 118,
+            "stripped": 119,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 120
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 118,
+            "stripped": 119,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 120
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": -0.008333333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.025,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 1
+            },
+            "exchange": {
+              "delta": -0.008333333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.025,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 1
+            },
+            "tuned": {
+              "delta": 0.0,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.0,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 0
+            },
+            "average": {
+              "delta": -0.008333333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                -0.025,
+                0.0
+              ],
+              "draws": 5000,
+              "gains": 0,
+              "losses": 1
+            }
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 57,
+            "bare": 2,
+            "stripped": 118,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 111
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 57,
+            "bare": 2,
+            "stripped": 118,
+            "exchange": 119,
+            "average": 119,
+            "tuned": 111
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.5083333333333333,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.425,
+                0.5833333333333334
+              ],
+              "draws": 5000,
+              "gains": 61,
+              "losses": 0
+            },
+            "exchange": {
+              "delta": 0.5166666666666667,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.43333333333333335,
+                0.5916666666666667
+              ],
+              "draws": 5000,
+              "gains": 62,
+              "losses": 0
+            },
+            "tuned": {
+              "delta": 0.45,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.375,
+                0.525
+              ],
+              "draws": 5000,
+              "gains": 54,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.5166666666666667,
+              "n": 120,
+              "clusters": 30,
+              "ci95": [
+                0.43333333333333335,
+                0.5916666666666667
+              ],
+              "draws": 5000,
+              "gains": 62,
+              "losses": 0
+            }
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 11,
+            "bare": 0,
+            "stripped": 57,
+            "exchange": 59,
+            "average": 59,
+            "tuned": 51
+          },
+          "vs_base": {
+            "stripped": {
+              "delta": 0.7666666666666667,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.6666666666666666,
+                0.8666666666666667
+              ],
+              "draws": 5000,
+              "gains": 46,
+              "losses": 0
+            },
+            "exchange": {
+              "delta": 0.8,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.7,
+                0.9
+              ],
+              "draws": 5000,
+              "gains": 48,
+              "losses": 0
+            },
+            "tuned": {
+              "delta": 0.6666666666666666,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.55,
+                0.7833333333333333
+              ],
+              "draws": 5000,
+              "gains": 40,
+              "losses": 0
+            },
+            "average": {
+              "delta": 0.8,
+              "n": 60,
+              "clusters": 30,
+              "ci95": [
+                0.7,
+                0.9
+              ],
+              "draws": 5000,
+              "gains": 48,
+              "losses": 0
+            }
+          }
+        }
+      },
+      "unseen_verbs": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 177,
+            "bare": 120,
+            "stripped": 220,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 221
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 177,
+            "bare": 120,
+            "stripped": 220,
+            "exchange": 236,
+            "average": 228,
+            "tuned": 221
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 108,
+            "stripped": 107,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 111
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 108,
+            "stripped": 107,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 111
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 57,
+            "bare": 12,
+            "stripped": 113,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 110
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 57,
+            "bare": 12,
+            "stripped": 113,
+            "exchange": 118,
+            "average": 114,
+            "tuned": 110
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 13,
+            "bare": 0,
+            "stripped": 43,
+            "exchange": 58,
+            "average": 54,
+            "tuned": 45
+          }
+        }
+      },
+      "unseen_nouns": {
+        "all": {
+          "n": 480,
+          "correct": {
+            "base": 382,
+            "bare": 240,
+            "stripped": 463,
+            "exchange": 476,
+            "average": 470,
+            "tuned": 466
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 382,
+            "bare": 240,
+            "stripped": 463,
+            "exchange": 476,
+            "average": 470,
+            "tuned": 466
+          }
+        },
+        "sov": {
+          "n": 240,
+          "correct": {
+            "base": 240,
+            "bare": 224,
+            "stripped": 230,
+            "exchange": 238,
+            "average": 235,
+            "tuned": 238
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 240,
+            "bare": 224,
+            "stripped": 230,
+            "exchange": 238,
+            "average": 235,
+            "tuned": 238
+          }
+        },
+        "osv": {
+          "n": 240,
+          "correct": {
+            "base": 142,
+            "bare": 16,
+            "stripped": 233,
+            "exchange": 238,
+            "average": 235,
+            "tuned": 228
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 142,
+            "bare": 16,
+            "stripped": 233,
+            "exchange": 238,
+            "average": 235,
+            "tuned": 228
+          }
+        },
+        "quartets": {
+          "n": 120,
+          "correct": {
+            "base": 43,
+            "bare": 0,
+            "stripped": 104,
+            "exchange": 118,
+            "average": 115,
+            "tuned": 106
+          }
+        }
+      }
+    },
+    "verbs": {
+      "anugacchati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 191,
+            "bare": 120,
+            "stripped": 228,
+            "exchange": 238,
+            "average": 234,
+            "tuned": 227
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 191,
+            "bare": 120,
+            "stripped": 228,
+            "exchange": 238,
+            "average": 234,
+            "tuned": 227
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 111,
+            "stripped": 111,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 115
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 111,
+            "stripped": 111,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 115
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 71,
+            "bare": 9,
+            "stripped": 117,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 112
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 71,
+            "bare": 9,
+            "stripped": 117,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 112
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 19,
+            "bare": 0,
+            "stripped": 50,
+            "exchange": 59,
+            "average": 57,
+            "tuned": 48
+          }
+        }
+      },
+      "paśyati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 197,
+            "bare": 120,
+            "stripped": 228,
+            "exchange": 236,
+            "average": 234,
+            "tuned": 234
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 197,
+            "bare": 120,
+            "stripped": 228,
+            "exchange": 236,
+            "average": 234,
+            "tuned": 234
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 119,
+            "bare": 117,
+            "stripped": 111,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 117
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 119,
+            "bare": 117,
+            "stripped": 111,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 117
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 78,
+            "bare": 3,
+            "stripped": 117,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 117
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 78,
+            "bare": 3,
+            "stripped": 117,
+            "exchange": 118,
+            "average": 117,
+            "tuned": 117
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 25,
+            "bare": 0,
+            "stripped": 50,
+            "exchange": 58,
+            "average": 57,
+            "tuned": 55
+          }
+        }
+      },
+      "pṛcchati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 163,
+            "bare": 120,
+            "stripped": 229,
+            "exchange": 236,
+            "average": 232,
+            "tuned": 225
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 163,
+            "bare": 120,
+            "stripped": 229,
+            "exchange": 236,
+            "average": 232,
+            "tuned": 225
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 115,
+            "stripped": 115,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 116
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 115,
+            "stripped": 115,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 116
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 43,
+            "bare": 5,
+            "stripped": 114,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 109
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 43,
+            "bare": 5,
+            "stripped": 114,
+            "exchange": 118,
+            "average": 116,
+            "tuned": 109
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 5,
+            "bare": 0,
+            "stripped": 50,
+            "exchange": 58,
+            "average": 56,
+            "tuned": 48
+          }
+        }
+      },
+      "rakṣati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 219,
+            "bare": 120,
+            "stripped": 233,
+            "exchange": 240,
+            "average": 236,
+            "tuned": 235
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 219,
+            "bare": 120,
+            "stripped": 233,
+            "exchange": 240,
+            "average": 236,
+            "tuned": 235
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 119,
+            "bare": 107,
+            "stripped": 114,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 117
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 119,
+            "bare": 107,
+            "stripped": 114,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 117
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 100,
+            "bare": 13,
+            "stripped": 119,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 118
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 100,
+            "bare": 13,
+            "stripped": 119,
+            "exchange": 120,
+            "average": 118,
+            "tuned": 118
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 40,
+            "bare": 0,
+            "stripped": 54,
+            "exchange": 60,
+            "average": 58,
+            "tuned": 56
+          }
+        }
+      },
+      "smarati": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 171,
+            "bare": 120,
+            "stripped": 225,
+            "exchange": 238,
+            "average": 234,
+            "tuned": 221
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 171,
+            "bare": 120,
+            "stripped": 225,
+            "exchange": 238,
+            "average": 234,
+            "tuned": 221
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 120,
+            "bare": 113,
+            "stripped": 114,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 115
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 120,
+            "bare": 113,
+            "stripped": 114,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 115
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 51,
+            "bare": 7,
+            "stripped": 111,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 106
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 51,
+            "bare": 7,
+            "stripped": 111,
+            "exchange": 119,
+            "average": 117,
+            "tuned": 106
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 7,
+            "bare": 0,
+            "stripped": 47,
+            "exchange": 59,
+            "average": 57,
+            "tuned": 43
+          }
+        }
+      },
+      "vandate": {
+        "all": {
+          "n": 240,
+          "correct": {
+            "base": 160,
+            "bare": 120,
+            "stripped": 212,
+            "exchange": 234,
+            "average": 226,
+            "tuned": 216
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 160,
+            "bare": 120,
+            "stripped": 212,
+            "exchange": 234,
+            "average": 226,
+            "tuned": 216
+          }
+        },
+        "sov": {
+          "n": 120,
+          "correct": {
+            "base": 117,
+            "bare": 101,
+            "stripped": 104,
+            "exchange": 117,
+            "average": 113,
+            "tuned": 113
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 117,
+            "bare": 101,
+            "stripped": 104,
+            "exchange": 117,
+            "average": 113,
+            "tuned": 113
+          }
+        },
+        "osv": {
+          "n": 120,
+          "correct": {
+            "base": 43,
+            "bare": 19,
+            "stripped": 108,
+            "exchange": 117,
+            "average": 113,
+            "tuned": 103
+          },
+          "ties": {
+            "base": 0,
+            "bare": 0,
+            "stripped": 0,
+            "exchange": 0,
+            "average": 0,
+            "tuned": 0
+          },
+          "per_token": {
+            "base": 43,
+            "bare": 19,
+            "stripped": 108,
+            "exchange": 117,
+            "average": 113,
+            "tuned": 103
+          }
+        },
+        "quartets": {
+          "n": 60,
+          "correct": {
+            "base": 6,
+            "bare": 0,
+            "stripped": 38,
+            "exchange": 58,
+            "average": 54,
+            "tuned": 39
+          }
+        }
+      }
+    }
+  }
+}

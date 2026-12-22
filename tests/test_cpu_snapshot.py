@@ -191,6 +191,28 @@ class PublicResultsTests(unittest.TestCase):
             self.assertLessEqual(sum(int(r["worst_delta"]) for r in group), 0)
             self.assertGreaterEqual(sum(int(r["best_delta"]) for r in group), 0)
 
+    def test_case_corrected_quartets(self):
+        for model, x in study("c5f").items():
+            old = study("c5")[model]["transfer"]["all"]
+            a = x["all"]
+            for order in ("sov", "osv"):
+                self.assertEqual(a[order]["correct"]["base"], old[order])
+                self.assertEqual(a[order]["correct"]["average"], old["average"])
+            for name in ("exchange", "average"):
+                self.assertEqual(a["sov"]["correct"][name], a["osv"]["correct"][name])
+            self.assertEqual(4 * a["quartets"]["n"], a["all"]["n"])
+            self.assertEqual(a["quartets"]["correct"]["bare"], 0)
+            for k, row in a.items():
+                for name, comp in row["vs_base"].items():
+                    self.assertEqual(
+                        comp["gains"] - comp["losses"], row["correct"][name] - row["correct"]["base"]
+                    )
+                    self.assertEqual(
+                        sum(block[k]["correct"][name] for block in x["blocks"].values()), row["correct"][name]
+                    )
+                    self.assertEqual(comp["clusters"], 60)
+                    self.assertEqual(comp["draws"], 5000)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
