@@ -43,6 +43,7 @@ STUDIES = {
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
+    "c6d": ("review_empty", "Карточка 03 · Как находить пропуски в той же очереди"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
     "c7b": ("layout", "Признаки издания и метки каталога"),
     "c8": ("audit", "Близкие места и искусственные искажения"),
@@ -131,7 +132,7 @@ def main():
         plan = "0013-cpu-interaction"
     elif args.study in {"c3f", "c3g", "c4d"}:
         plan = "0014-cpu-transfer"
-    elif args.study in {"c5f", "c5g", "c4f", "c4g"}:
+    elif args.study in {"c5f", "c5g", "c4f", "c4g", "c6d"}:
         plan = "0019-card-extension"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
