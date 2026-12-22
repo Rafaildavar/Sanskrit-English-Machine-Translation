@@ -1126,6 +1126,52 @@
       "transformers": "5.17.0"
     }
   },
+  "c4j": {
+    "run_id": "a4d25bb6c6954354aa099b89f1669546",
+    "summary_sha256": "12f45caab72fbd80467a9143210f63c2ff22b18cb4044bc0ac11fc48bfb45630",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "43ff6dea16aefc1a59293b263e8f8481f99fa7838316e41565465c0eaf313555",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "versions": [
+        "16",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "split": "other 11 chapters as in C4f",
+      "draws": 5000,
+      "cost": "two disjoint reference versions",
+      "metric": "mean of insertion and deletion error"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "7b83555aa57b8d7ac294e9b1f48cac903e75574d",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/negation_guard.py",
+      "module_sha256": "75f108135242e0b82d5ef5d0219c57265fb1cd8597182fe077cd40f4b32fe703",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c5": {
     "run_id": "f71c8fa1def94b06954d141a444ed771",
     "summary_sha256": "24e6bf92faf655485b9b373259c99881dd250722996839a65b1560985a7e1b15",

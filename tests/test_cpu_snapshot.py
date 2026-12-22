@@ -439,6 +439,17 @@ class PublicResultsTests(unittest.TestCase):
                     self.assertEqual(a["dictionary"], 0)
                     self.assertEqual(a["chrf2"]["baseline"], a["chrf2"]["prediction"])
 
+    def test_symmetric_negation_denominators(self):
+        z = study("c4j")
+        for r in z["directions"].values():
+            self.assertEqual(r["n"], 6 * r["candidates"])
+            self.assertEqual(r["n"], sum(r["signals"]))
+        for r in z["methods"].values():
+            self.assertAlmostEqual(r["balanced"], (r["delete"] + r["insert"]) / 2)
+        self.assertEqual(z["methods"]["always_negative"]["balanced"], 0.5)
+        for group in z["paired"].values():
+            self.assertEqual(group["valid"], 5000)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
