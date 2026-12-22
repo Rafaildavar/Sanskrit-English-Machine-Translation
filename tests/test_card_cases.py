@@ -51,3 +51,19 @@ class NaturalControlsTests(unittest.TestCase):
         data = summarize([dict(scores=scores, observed="VSO", exchange=False, stripped=True)])
         self.assertEqual(data["eligible"]["exchange"], 0)
         self.assertEqual(data["correct"], dict(base=1, exchange=1, stripped=0))
+
+
+class LexicalControlTests(unittest.TestCase):
+    def test_substitute_in_surface_order(self):
+        from sanskrit_mt.cpu.case_generation import replacements
+
+        rows = list(replacements(["putram", "rājā"], "āha", 1))
+        self.assertEqual(len(rows), 4)
+        self.assertEqual(
+            [x["source_IAST"] for x in rows],
+            ["rāmam āha kṛṣṇaḥ", "rāma āha kṛṣṇa", "kṛṣṇam āha rāmaḥ", "kṛṣṇa āha rāma"],
+        )
+        self.assertFalse(any(x["regular"] for x in rows))
+        self.assertEqual(list(replacements(["rājā", "haṃsau"], "dadarśa", 2)), [])
+        self.assertEqual(list(replacements(["kṛṣṇam", "rāmam"], "āha", 0)), [])
+        self.assertTrue(all(x["regular"] for x in replacements(["naraḥ", "kṛṣṇam"], "āha", 2)))
