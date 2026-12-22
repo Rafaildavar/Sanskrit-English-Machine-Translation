@@ -106,3 +106,45 @@ class FreeTests(unittest.TestCase):
                 self.assertEqual(parse("Not " + correct, r, forms=FORMS)[1], "unknown")
         with self.assertRaises(ValueError):
             natural_order("rudra naram jayati", "jayati")
+
+
+class LexicalTests(unittest.TestCase):
+    def test_shortlist_matches_dice_and_minimum(self):
+        from sanskrit_mt.cpu.term_candidates import shortlist
+        from sanskrit_mt.cpu.term_counts import Associations
+
+        x = Associations()
+        for i in range(6):
+            x.update(
+                {"word"},
+                {"saint", "sage", "poet", "lord", "man", "king"} | ({"prince"} if i < 2 else set()),
+                {"sage"},
+            )
+        self.assertEqual(len(shortlist(x, "word")), 5)
+        self.assertEqual(
+            [r["term"] for r in shortlist(x, "word")], ["the king", "the lord", "the man", "the poet", "Sage"]
+        )
+        self.assertEqual(shortlist(x, "word")[0]["term"], x.estimate("word", 3)["term"])
+        self.assertFalse(shortlist(x, "absent"))
+
+    def test_selector_does_not_consult_the_glossary(self):
+        from sanskrit_mt.cpu.term_candidates import queries, rerank, NULL, source_word
+
+        table = {"rāmam": [dict(term="the king"), dict(term="Rama")], "rudraḥ": []}
+        src = source_word("rāmam")
+        self.assertEqual(src, "राम")
+        self.assertEqual(len(queries(table)), 4)
+        scores = {
+            (src, "the king"): (-1, 2),
+            (NULL, "the king"): (-1.5, 2),
+            (src, "Rama"): (-2, 3),
+            (NULL, "Rama"): (-9, 3),
+        }
+        x, y = list(rerank(table, scores))
+        self.assertEqual(x["selected"], dict(dice="the king", direct="the king", contrast="Rama"))
+        self.assertEqual(y["selected"]["contrast"], "")
+        scores[NULL, "Rama"] = (-2.5, 3)
+        self.assertEqual(next(rerank(table, scores))["selected"]["contrast"], "the king")
+        scores[NULL, "Rama"] = (-2.5, 4)
+        with self.assertRaises(ValueError):
+            next(rerank(table, scores))

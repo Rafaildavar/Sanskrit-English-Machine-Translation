@@ -58,6 +58,7 @@ STUDIES = {
     "c5o": ("mixed_cases", "Карточка 02 · Падежи в шести порядках с именем и нарицательным"),
     "c5p": ("mixed_voice", "Карточка 02 · Два английских залога при выборе направления действия"),
     "c5q": ("mixed_free", "Карточка 02 · Самостоятельный перевод при перестановке участников"),
+    "c5r": ("term_rerank", "Карточка 02 · Выбор английского слова из пяти вариантов по оценкам NLLB"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
@@ -179,7 +180,7 @@ def main():
         plan = "0031-card-transfer"
     elif args.study in {"c5n", "c6l"}:
         plan = "0033-card-bottlenecks"
-    elif args.study in {"c5o", "c5p", "c5q", "c4m", "c4n", "c4o", "c6m", "c6n", "c6o"}:
+    elif args.study in {"c4m", "c4n", "c4o", "c5o", "c5p", "c5q", "c5r", "c6m", "c6n", "c6o"}:
         plan = "0035-card-ten"
     elif args.study == "c5e":
         plan = "0017-card-short-input"
