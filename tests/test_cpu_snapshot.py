@@ -403,6 +403,28 @@ class PublicResultsTests(unittest.TestCase):
                 c[name]["quota"]["support_alt"], study("c6e")[name]["budgets"]["67"]["support_alt"]
             )
 
+    def test_canonical_name_assignments(self):
+        x = study("c5i")
+        self.assertEqual(x["unique_prompts"], sum(x["decisions"].values()))
+        self.assertEqual(x["n"], 45 * 4 * 3 * 3)
+        for k, r in x["systems"].items():
+            old = study("c5h")["systems"][k]["tested"]["marked"]
+            self.assertEqual(r["by_pair"]["original"]["all"]["observed"]["strict"], old["strict"])
+            for scope in ("all", "object_first", "subject_first", "regular"):
+                a = r[scope]
+                for mode in ("canonical", "observed", "reverse"):
+                    s = a[mode]
+                    self.assertEqual(sum(s["histogram"]), a["events"])
+                    self.assertEqual(
+                        sum(i * n for i, n in enumerate(s["histogram"])), s["strict"]["preserved"]
+                    )
+                    self.assertEqual(sum(s["strict"].values()), 4 * a["events"])
+            for mode in ("observed", "canonical", "reverse"):
+                self.assertEqual(
+                    r["all"][mode]["strict"]["preserved"],
+                    sum(e[mode].count("preserved") for e in r["events"]),
+                )
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
