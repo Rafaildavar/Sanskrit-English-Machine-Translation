@@ -63,6 +63,7 @@ STUDIES = {
     "c6i": ("review_concentration", "Карточка 03 · Очередь без четырёх предложений с пересечениями"),
     "c6j": ("review_reserve", "Карточка 03 · Отдельные места для пропусков в очереди"),
     "c6k": ("review_matched", "Карточка 03 · Нужна ли регрессия при одинаковых квотах"),
+    "c6l": ("review_allocation", "Карточка 03 · Число пустых мест и порядок слов в очереди"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
     "c7b": ("layout", "Признаки издания и метки каталога"),
     "c8": ("audit", "Близкие места и искусственные искажения"),
@@ -167,7 +168,7 @@ def main():
         plan = "0029-card-isolated-terms"
     elif args.study in {"c6k", "c5m"}:
         plan = "0031-card-transfer"
-    elif args.study in {"c5n"}:
+    elif args.study in {"c5n", "c6l"}:
         plan = "0033-card-bottlenecks"
     elif args.study == "c5e":
         plan = "0017-card-short-input"

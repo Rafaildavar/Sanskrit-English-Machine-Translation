@@ -223,3 +223,26 @@ class MatchedBlockTests(unittest.TestCase):
             self.assertEqual(matrix[METHODS.index(k), ~offered].sum(), 3)
         self.assertEqual(matrix[METHODS.index("protected"), 12], 1)
         self.assertEqual(matrix[METHODS.index("ordinary"), 12], 0)
+
+
+class ModelShareTests(unittest.TestCase):
+    def test_interpolation_and_limits(self):
+        import numpy as np
+        from sanskrit_mt.cpu.review_allocation import shares
+
+        mask = np.array([True, True, False, False])
+        base = np.arange(4)
+        np.testing.assert_array_equal(shares(base, mask, 2, 1.5), [0.5, 0, 1, 0.5])
+        np.testing.assert_array_equal(shares(base, mask, 3, 0), [1, 1, 1, 0])
+        np.testing.assert_array_equal(shares(base, mask, 3, 3), [1, 0, 1, 1])
+
+    def test_only_model_allocation_transfers(self):
+        import numpy as np
+        from sanskrit_mt.cpu.review_allocation import allocation
+
+        mask = np.array([True, True, False, False])
+        base = np.arange(4)
+        m = allocation(base, mask, np.array([0, 2, 0, 2]), 2)
+        np.testing.assert_array_equal(m[0], [0, 1, 0, 1])
+        np.testing.assert_array_equal(m[2], [1, 0, 1, 0])
+        np.testing.assert_array_equal(m.sum(1), [2] * 5)
