@@ -34,7 +34,7 @@ def attach(study, events, rows, answers):
         strict = "unclear" if flag else label
         if not r["active"] and strict != base["strict"]:
             raise ValueError("Fallback answer was re-rated")
-        terms = lookup(event, events, exclude=r["policy"] == "other_events")
+        terms = r["terms"] if "terms" in r else lookup(event, events, exclude=r["policy"] == "other_events")
         plain = " ".join(terms) + "." if r["active"] else r["baseline"]
         yield dict(
             r,

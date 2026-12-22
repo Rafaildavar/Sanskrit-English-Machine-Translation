@@ -190,3 +190,12 @@ class RomanizationTests(unittest.TestCase):
         self.assertEqual(
             [r["prediction"] for r in rows], ["Rama saw Sugriva.", "Original.", "Rama saw Sugriva."]
         )
+
+
+class TermAuditTests(unittest.TestCase):
+    def test_exact_match_is_sensitive_to_role_and_english_head(self):
+        from sanskrit_mt.cpu.rendered_roles import matches
+
+        self.assertEqual(matches(["Rāma", "Rajana"], ["Rama", "the king"]), 1)
+        self.assertEqual(matches(["Rama", "Krishna"], ["Krishna", "Rama"]), 0)
+        self.assertEqual(matches(["RAma", "the King"], ["Rama", "the king"]), 2)

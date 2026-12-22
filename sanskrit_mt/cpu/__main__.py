@@ -48,6 +48,7 @@ STUDIES = {
     "c5h": ("case_decoding", "Карточка 02 · Направление в самостоятельном переводе с подстановкой имён"),
     "c5i": ("canonical_roles", "Карточка 02 · Нормализация порядка при двух парах имён"),
     "c5j": ("restoration", "Карточка 02 · Возврат исходных участников после генерации"),
+    "c5k": ("rendered_roles", "Карточка 02 · Восстановление исходных слов без английского словаря"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c6c": ("expert_cases", "Карточка 03 · Устойчивость очереди и расхождения при единогласии"),
@@ -153,7 +154,7 @@ def main():
         plan = "0022-card-improvements"
     elif args.study in {"c5j", "c4j", "c6i"}:
         plan = "0024-card-robustness"
-    elif args.study in {"c4k"}:
+    elif args.study in {"c4k", "c5k"}:
         plan = "0026-card-tradeoffs"
     elif args.study in {"c4l"}:
         plan = "0027-card-tied-scores"
