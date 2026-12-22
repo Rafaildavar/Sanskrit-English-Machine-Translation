@@ -190,3 +190,26 @@ class MultiStageTests(unittest.TestCase):
         for _, _, a, b, c, t in panel:
             self.assertEqual(a + b + c + 2 * t, 15)
             self.assertEqual(len({a, b, c}), 3)
+
+
+class TieControlTests(unittest.TestCase):
+    def test_strict_double_zero_is_different_from_disagreement(self):
+        from sanskrit_mt.cpu.reference_ties import TieControl
+
+        records = [(0, 0, 0, 0, 1, 1), (1, 0, 1, -1, 1, -1)]
+        records.extend((i, 1, i, 2, 1, 1) for i in range(2, 20))
+        d = TieControl(records)
+        self.assertEqual(d.guarded[1], 0)
+        self.assertGreater(d.guarded[0], max(d.guarded[1:]))
+        self.assertEqual(d.zero.sum(), 1)
+        out = d.changes(np.ones(20), details=True)
+        self.assertEqual(out["deferred"]["requests"], 0.5)
+        self.assertEqual(out["deferred"]["fixed"], 0.25)
+        self.assertEqual(out["promoted"]["introduced"], 0.25)
+        self.assertAlmostEqual(out["after"] - out["before"], 0.5 / 20)
+        # When every first and second gap is zero, all third requests are still spent.
+        repeat = TieControl((i, i // 5, 0, 0, 1, -1) for i in range(20))
+        result = repeat.test_change(draws=50)
+        self.assertEqual(result["before"], result["after"])
+        self.assertEqual(result["third"], 1)
+        self.assertEqual(result["deferred"]["requests"], 0)
