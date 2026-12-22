@@ -390,6 +390,19 @@ class PublicResultsTests(unittest.TestCase):
                 sum(x[j]["methods"][k]["prefer_deletion"] for j in ("same", "different")),
             )
 
+    def test_conflict_controls(self):
+        c = study("c6h")
+        groups = c["offered_groups"]
+        self.assertEqual(sum(r["n"] for r in groups.values()), 559)
+        self.assertEqual(sum(r["errors"] for r in groups.values()), 53)
+        self.assertEqual(sum(r["unanimous_errors"] for r in groups.values()), 11)
+        for k, r in c["all"]["budgets"].items():
+            self.assertEqual(r["support_alt"], study("c6d")["budgets"][k]["support_alt"])
+        for name in ("all", "offered"):
+            self.assertEqual(
+                c[name]["quota"]["support_alt"], study("c6e")[name]["budgets"]["67"]["support_alt"]
+            )
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
