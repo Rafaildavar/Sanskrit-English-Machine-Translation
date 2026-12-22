@@ -993,6 +993,53 @@ def reserve():
     return fig
 
 
+def third():
+    d = data("c4k")
+    g = data("c4l")["steps"]
+    fig = page(
+        "Когда стоит запросить третий перевод",
+        "Карточка 01   ·   Разница доли ошибок в процентных пунктах   ·   Слева от нуля лучше   ·   95%-е интервалы по парам и стихам",
+        5.5,
+    )
+    ax = fig.add_axes((0.275, 0.226, 0.565, 0.532))
+    left = ["Номер стиха, chrF2", "Номер стиха, chrF++", "Выходы E1 и E2, шаг 384"]
+    rows = [d[v]["paired"]["unit"]["staged_minus"]["flat"] for v in ("chrf", "chrfpp", "e1_e2")]
+    rows += [g["384"]["paired"]["unit"][v] for v in ("vs_staged", "vs_flat")]
+    y = [4, 3, 2, 0.48, -0.52]
+    labels = [*left, "С отсрочкой к 20 + 5", "С отсрочкой к 25 + 0"]
+    grid(ax, "x")
+    ax.axvline(0, color=SECONDARY, lw=1.2)
+    ax.axhline(1.24, color=GRID, lw=1)
+    for i, (r, h) in enumerate(zip(rows, y, strict=True)):
+        lo, hi = np.array(r["ci95"]) * 100
+        x = r["delta"] * 100
+        color = TEAL if hi < 0 else RUST if lo > 0 else BLUE
+        ax.hlines(h, lo, hi, color=color, lw=2.2)
+        ax.scatter(x, h, c=color, s=64, edgecolors="white", zorder=3)
+        ax.text(1.10, h, ("+" if x > 0 else "") + fmt(x) + " п. п.", weight="bold", va="center", color=color)
+    ax.set_yticks(y, labels)
+    ax.set_xticks(np.arange(-0.75, 1.01, 0.25))
+    ax.set(xlim=(-0.825, 1.04), ylim=(-1.05, 4.52))
+    ax.tick_params(axis="y", length=0, pad=12)
+    ax.spines["left"].set_visible(False)
+    fig.text(0.055, 0.820, "20 вторых и 5 третьих вместо 25 вторых на 100 решений", weight="bold", size=11.4)
+    fig.text(
+        0.055,
+        0.080,
+        "В двух нижних строках третий запрос отложен, если обе предыдущие разницы E1 и E2 равны нулю. Использован шаг 384.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.040,
+        "Выбор стиха проверен по его номеру. На переводах E1 и E2 проверено согласие с двумя другими версиями.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -1016,6 +1063,7 @@ CHARTS = {
         restored,
         collisions,
         reserve,
+        third,
     )
 }
 
