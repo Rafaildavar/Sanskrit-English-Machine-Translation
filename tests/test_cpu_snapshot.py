@@ -358,6 +358,19 @@ class PublicResultsTests(unittest.TestCase):
                 self.assertEqual(sum(e[name].count("preserved") for e in r["events"]), correct)
                 self.assertEqual(sum(v[name]["strict"]["preserved"] for v in r["by_verb"].values()), correct)
 
+    def test_complete_retraining_uncertainty(self):
+        full = study("c6g")
+        refit = full["refit"]
+        before = study("c6e")["all"]["budgets"]["67"]
+        self.assertAlmostEqual(refit["full"], before["full"]["error"])
+        self.assertAlmostEqual(refit["rule"], before["support_alt"]["error"])
+        self.assertEqual(refit["wins"] + refit["ties"] + refit["losses"], 5000)
+        self.assertLess(refit["ci95"][0], 0)
+        self.assertGreater(refit["ci95"][1], 0)
+        self.assertEqual(len(full["leave_one_out"]), 26)
+        self.assertEqual(sum(refit["n"] - v["n"] for v in full["leave_one_out"].values()), refit["n"])
+        self.assertAlmostEqual(full["remove_feature"]["conf"]["full"], before["structure"]["error"])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
