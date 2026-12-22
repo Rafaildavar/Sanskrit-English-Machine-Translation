@@ -289,6 +289,28 @@ class PublicResultsTests(unittest.TestCase):
                 )
                 self.assertLessEqual(record["partial"], record["error"] + 1e-8)
 
+    def test_file_heldout_review(self):
+        for name, x in study("c6e").items():
+            files = [file for f in x["folds"] for file in f["works"]]
+            self.assertEqual(len(files), len(set(files)))
+            self.assertEqual(sum(f["budget"] for f in x["folds"]), 67)
+            self.assertEqual(sum(f["words"] for f in x["folds"]), x["n"])
+            self.assertEqual(len(x["replicates"]), 20)
+            for k, rec in x["budgets"]["67"].items():
+                self.assertAlmostEqual(sum(f["hits"][k] for f in x["folds"]), rec["error"])
+                self.assertAlmostEqual(
+                    sum(t[k] for t in x["replicates"]) / 20, x["repeat_summary"][k]["mean"]
+                )
+                self.assertAlmostEqual(
+                    rec["offered_error"] + rec["omission"] + rec["unresolved_empty"], rec["error"]
+                )
+            if name == "all":
+                self.assertAlmostEqual(
+                    x["pooled"]["support_alt"]["error"], study("c6d")["budgets"]["67"]["support_alt"]["error"]
+                )
+            else:
+                self.assertAlmostEqual(x["pooled"]["votes"]["error"], study("c6")["main"]["hits"]["votes"])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

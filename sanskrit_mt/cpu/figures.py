@@ -753,6 +753,68 @@ def refcost():
     return fig
 
 
+def triage():
+    r = data("c6e")["all"]
+    fig = page(
+        "Что находит очередь из 67 слов",
+        "959 слов из 26 произведений  ·  125 строгих расхождений  ·  В каждом блоке методы получают одинаковое число мест",
+        5.65,
+    )
+    left = fig.add_axes((0.20, 0.255, 0.33, 0.47))
+    grid(left, "x")
+    names = ("conf", "c6", "support_alt", "vote_fit", "structure", "full")
+    vals = [r["budgets"]["67"][k]["error"] for k in names]
+    left.barh(range(6), vals, color=[GRAY, GRAY, BLUE, BLUE, TEAL, TEAL], height=0.62)
+    for i, x in enumerate(vals):
+        left.text(x + 0.6, i, fmt(x, 0 if x.is_integer() else 2), va="center", size=9.7, weight="bold")
+    left.set_yticks(
+        range(6),
+        (
+            "Уверенность",
+            "Только непустые",
+            "Голоса и альтернатива",
+            "Модель по голосам",
+            "+ структура разметки",
+            "+ уверенность",
+        ),
+    )
+    left.set(xlim=(0, 43), ylim=(5.6, -0.6), xlabel="Найдено расхождений из 125")
+    left.set_title("Основное разбиение", fontsize=11.6)
+    right = fig.add_axes((0.625, 0.255, 0.31, 0.47))
+    grid(right)
+    a = np.array([v["support_alt"] for v in r["replicates"]])
+    b = np.array([v["full"] for v in r["replicates"]])
+    for x, y in zip(a, b, strict=True):
+        right.plot([0, 1], [x, y], color=GRAY, alpha=0.45, lw=1.3)
+    for i, v, c in ((0, a, BLUE), (1, b, TEAL)):
+        right.scatter(np.repeat(i, len(v)), v, s=24, color=c, zorder=3)
+        right.text(
+            i + (0.045 if i else -0.045),
+            v.mean(),
+            fmt(v.mean()),
+            ha="left" if i else "right",
+            va="center",
+            color=c,
+            weight="bold",
+        )
+    right.set(
+        xticks=[0, 1],
+        xticklabels=["Правило", "Модель"],
+        xlim=(-0.43, 1.43),
+        ylim=(23, 41),
+        xlabel="Средние отмечены цветом",
+    )
+    right.set_title("20 повторных разбиений", fontsize=11.6)
+    fig.text(
+        0.055,
+        0.058,
+        "Каждая линия соединяет два результата на одном разбиении. Все повторы используют те же произведения.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -772,6 +834,7 @@ CHARTS = {
         directions,
         cases,
         refcost,
+        triage,
     )
 }
 
