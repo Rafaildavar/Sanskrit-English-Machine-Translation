@@ -500,6 +500,20 @@ class PublicResultsTests(unittest.TestCase):
             )
             self.assertAlmostEqual(effect, r["n"] * (r["after"] - r["before"]))
 
+    def test_pure_romanization_does_not_restore_roles(self):
+        for system, methods in study("c5k")["systems"].items():
+            supplied = study("c5j")["systems"][system]["cross_pair"]["all"]
+            for name, r in methods.items():
+                a = r["all"]
+                self.assertEqual(a["terms_correct"]["2"], 0)
+                self.assertEqual(sum(a["terms_correct"].values()), a["active"])
+                self.assertEqual(a["supplied_preserved"], supplied["strict"]["preserved"])
+                self.assertEqual(a["baseline_strict"], supplied["baseline_strict"])
+                if name == "all":
+                    self.assertEqual(a["active"], supplied["active"])
+                else:
+                    self.assertEqual(a["losses"] + a["gains"], 0)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
