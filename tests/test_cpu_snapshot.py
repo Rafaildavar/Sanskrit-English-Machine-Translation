@@ -213,6 +213,27 @@ class PublicResultsTests(unittest.TestCase):
                     self.assertEqual(comp["clusters"], 60)
                     self.assertEqual(comp["draws"], 5000)
 
+    def test_selective_reference_budgets(self):
+        x = study("c4f")
+        self.assertEqual(len([r for r in x["audit"]["excluded_verses"].values() if r["placeholder"]]), 5)
+        self.assertFalse(set(x["evaluation"]["by_chapter"]).intersection(map(str, range(5, 12))))
+        for k in ("calibration", "evaluation", "matched", "raw_audit", "with_duplicates"):
+            row = x[k]
+            self.assertEqual(row["orders"], 6 * row["comparisons"])
+            o, t = (row["fixed"][j] for j in ("one", "two"))
+            for s in row["selective"].values():
+                self.assertEqual(s["errors"], o["errors"] - s["fixed"] + s["introduced"])
+                self.assertAlmostEqual(
+                    s["random_rate"], o["rate"] * (1 - s["extra"]) + s["extra"] * t["rate"]
+                )
+            if "paired" in row:
+                q = row["selective"]["25"]
+                self.assertAlmostEqual(
+                    q["rate"] - q["random_rate"], row["paired"]["unit"]["selective_minus_random"]["delta"]
+                )
+                self.assertEqual(sum(r["adaptive"] for r in row["by_chapter"].values()), q["errors"])
+                self.assertEqual(sum(r["pairs"] for r in row["by_chapter"].values()), row["pairs"])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

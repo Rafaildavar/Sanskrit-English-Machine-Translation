@@ -884,6 +884,66 @@
       "transformers": "5.17.0"
     }
   },
+  "c4f": {
+    "run_id": "8953a90d19fd430cb6f1522b73625d8d",
+    "summary_sha256": "51c3de77febaf732d58e38e482f5e4f01c3806f595ba3ac710fd41616c78644b",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "9c3dc23a48158ebd0e8c9c3e5b2ffc6834bbbd6025891dda869dccdcbdddb8fe",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "metric": "chrF2",
+      "panel": [
+        "16",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "calibration": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "quantiles": [
+        10,
+        25,
+        50
+      ],
+      "draws": 5000,
+      "similarity_max_exclusive": 0.8,
+      "ties": "C4: first loses strictly"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "14095337e6fa33464818d49b5dfabcc38c05da84",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_budget.py",
+      "module_sha256": "57ec607154bd50cb70a7ac34dd5d50ea0d77f1829fdb39ae6b599e75e37add13",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c5": {
     "run_id": "f71c8fa1def94b06954d141a444ed771",
     "summary_sha256": "24e6bf92faf655485b9b373259c99881dd250722996839a65b1560985a7e1b15",

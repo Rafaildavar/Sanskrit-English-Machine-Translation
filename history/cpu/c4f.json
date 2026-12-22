@@ -1,0 +1,3850 @@
+{
+  "calibration": {
+    "pairs": 110,
+    "chapters": 7,
+    "comparisons": 4400,
+    "orders": 26400,
+    "fixed": {
+      "same": {
+        "errors": 1452,
+        "rate": 0.055,
+        "ties": 0
+      },
+      "one": {
+        "errors": 792,
+        "rate": 0.03,
+        "ties": 0
+      },
+      "two": {
+        "errors": 478,
+        "rate": 0.018106060606060605,
+        "ties": 0
+      },
+      "three": {
+        "errors": 414,
+        "rate": 0.015681818181818182,
+        "ties": 0
+      }
+    },
+    "selective": {
+      "10": {
+        "n": 26400,
+        "extra": 0.1,
+        "errors": 492.0,
+        "rate": 0.018636363636363635,
+        "random_rate": 0.028810606060606064,
+        "fixed": 382.0,
+        "introduced": 82.0
+      },
+      "25": {
+        "n": 26400,
+        "extra": 0.25,
+        "errors": 478.0,
+        "rate": 0.018106060606060605,
+        "random_rate": 0.027026515151515152,
+        "fixed": 414.0,
+        "introduced": 100.0
+      },
+      "50": {
+        "n": 26400,
+        "extra": 0.5,
+        "errors": 478.0,
+        "rate": 0.018106060606060605,
+        "random_rate": 0.024053030303030302,
+        "fixed": 417.0,
+        "introduced": 103.0
+      }
+    },
+    "third": {
+      "n": 26400,
+      "extra": 0.03939393939393939,
+      "errors": 412.0,
+      "rate": 0.015606060606060606,
+      "random_rate": 0.018010560146923784,
+      "fixed": 110.0,
+      "introduced": 44.0
+    },
+    "discarded_third_fixes": 24
+  },
+  "evaluation": {
+    "pairs": 204,
+    "chapters": 11,
+    "comparisons": 8160,
+    "orders": 48960,
+    "fixed": {
+      "same": {
+        "errors": 4620,
+        "rate": 0.09436274509803921,
+        "ties": 0
+      },
+      "one": {
+        "errors": 2286,
+        "rate": 0.046691176470588236,
+        "ties": 0
+      },
+      "two": {
+        "errors": 1448,
+        "rate": 0.02957516339869281,
+        "ties": 0
+      },
+      "three": {
+        "errors": 1224,
+        "rate": 0.025,
+        "ties": 0
+      }
+    },
+    "selective": {
+      "10": {
+        "n": 48960,
+        "extra": 0.12806372549019607,
+        "errors": 1512.0,
+        "rate": 0.030882352941176472,
+        "random_rate": 0.04449923607106242,
+        "fixed": 1034.0,
+        "introduced": 260.0
+      },
+      "25": {
+        "n": 48960,
+        "extra": 0.2861928104575163,
+        "errors": 1446.0,
+        "rate": 0.029534313725490195,
+        "random_rate": 0.0417926965857149,
+        "fixed": 1125.0,
+        "introduced": 285.0
+      },
+      "50": {
+        "n": 48960,
+        "extra": 0.5370915032679738,
+        "errors": 1442.0,
+        "rate": 0.029452614379084967,
+        "random_rate": 0.037498311279849636,
+        "fixed": 1132.0,
+        "introduced": 288.0
+      }
+    },
+    "third": {
+      "n": 48960,
+      "extra": 0.058251633986928106,
+      "errors": 1312.0,
+      "rate": 0.02679738562091503,
+      "random_rate": 0.02930865265496177,
+      "fixed": 290.0,
+      "introduced": 154.0
+    },
+    "discarded_third_fixes": 106,
+    "paired": {
+      "unit": {
+        "selective_minus_random": {
+          "n": 48960,
+          "clusters": 204,
+          "draws": 5000,
+          "delta": -0.012258382860224702,
+          "ci95": [
+            -0.014291490702694478,
+            -0.010317827102756954
+          ]
+        },
+        "selective_minus_one": {
+          "n": 48960,
+          "clusters": 204,
+          "draws": 5000,
+          "delta": -0.01715686274509804,
+          "ci95": [
+            -0.020364072712418302,
+            -0.01417483660130719
+          ]
+        },
+        "selective_minus_two": {
+          "n": 48960,
+          "clusters": 204,
+          "draws": 5000,
+          "delta": -4.0849673202614376e-05,
+          "ci95": [
+            -0.00030637254901960784,
+            0.00014297385620915033
+          ]
+        },
+        "two_minus_one": {
+          "n": 48960,
+          "clusters": 204,
+          "draws": 5000,
+          "delta": -0.017116013071895426,
+          "ci95": [
+            -0.020302287581699347,
+            -0.014133986928104575
+          ]
+        },
+        "third_minus_random": {
+          "n": 48960,
+          "clusters": 204,
+          "draws": 5000,
+          "delta": -0.0025112670340467344,
+          "ci95": [
+            -0.003983208581635269,
+            -0.001143780837498398
+          ]
+        }
+      },
+      "chapter": {
+        "selective_minus_random": {
+          "n": 48960,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.012258382860224702,
+          "ci95": [
+            -0.013563827427588106,
+            -0.010678202514369092
+          ]
+        },
+        "selective_minus_one": {
+          "n": 48960,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.01715686274509804,
+          "ci95": [
+            -0.01957016312749166,
+            -0.014475807475496422
+          ]
+        },
+        "selective_minus_two": {
+          "n": 48960,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -4.0849673202614376e-05,
+          "ci95": [
+            -0.0002845662173727,
+            0.00010869565217391305
+          ]
+        },
+        "two_minus_one": {
+          "n": 48960,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.017116013071895426,
+          "ci95": [
+            -0.01953246890153911,
+            -0.014412268718243701
+          ]
+        },
+        "third_minus_random": {
+          "n": 48960,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.0025112670340467344,
+          "ci95": [
+            -0.0038012854956492024,
+            -0.0011156785200075881
+          ]
+        }
+      }
+    },
+    "by_chapter": {
+      "1": {
+        "pairs": 16,
+        "n": 3840,
+        "one": 392,
+        "two": 320,
+        "three": 288,
+        "adaptive": 316,
+        "queries": 990
+      },
+      "2": {
+        "pairs": 33,
+        "n": 7920,
+        "one": 180,
+        "two": 60,
+        "three": 36,
+        "adaptive": 60,
+        "queries": 1950
+      },
+      "3": {
+        "pairs": 21,
+        "n": 5040,
+        "one": 140,
+        "two": 88,
+        "three": 78,
+        "adaptive": 88,
+        "queries": 1244
+      },
+      "4": {
+        "pairs": 21,
+        "n": 5040,
+        "one": 232,
+        "two": 150,
+        "three": 126,
+        "adaptive": 151,
+        "queries": 1338
+      },
+      "12": {
+        "pairs": 10,
+        "n": 2400,
+        "one": 72,
+        "two": 46,
+        "three": 36,
+        "adaptive": 46,
+        "queries": 624
+      },
+      "13": {
+        "pairs": 16,
+        "n": 3840,
+        "one": 196,
+        "two": 132,
+        "three": 114,
+        "adaptive": 132,
+        "queries": 1168
+      },
+      "14": {
+        "pairs": 13,
+        "n": 3120,
+        "one": 188,
+        "two": 114,
+        "three": 102,
+        "adaptive": 113,
+        "queries": 1052
+      },
+      "15": {
+        "pairs": 10,
+        "n": 2400,
+        "one": 78,
+        "two": 34,
+        "three": 24,
+        "adaptive": 34,
+        "queries": 596
+      },
+      "16": {
+        "pairs": 11,
+        "n": 2640,
+        "one": 44,
+        "two": 14,
+        "three": 12,
+        "adaptive": 14,
+        "queries": 594
+      },
+      "17": {
+        "pairs": 14,
+        "n": 3360,
+        "one": 130,
+        "two": 56,
+        "three": 48,
+        "adaptive": 56,
+        "queries": 1102
+      },
+      "18": {
+        "pairs": 39,
+        "n": 9360,
+        "one": 634,
+        "two": 434,
+        "three": 360,
+        "adaptive": 436,
+        "queries": 3354
+      }
+    },
+    "omit": {
+      "1": {
+        "n": 45120,
+        "extra": 0.2886081560283688,
+        "errors": 1130.0,
+        "rate": 0.025044326241134753,
+        "random_rate": 0.03707726401778079,
+        "fixed": 1000.0,
+        "introduced": 236.0
+      },
+      "2": {
+        "n": 41040,
+        "extra": 0.2939083820662768,
+        "errors": 1386.0,
+        "rate": 0.033771929824561404,
+        "random_rate": 0.04617382508958122,
+        "fixed": 996.0,
+        "introduced": 276.0
+      },
+      "3": {
+        "n": 43920,
+        "extra": 0.2907103825136612,
+        "errors": 1358.0,
+        "rate": 0.030919854280510018,
+        "random_rate": 0.04365896264445042,
+        "fixed": 1052.0,
+        "introduced": 264.0
+      },
+      "4": {
+        "n": 43920,
+        "extra": 0.28857012750455374,
+        "errors": 1295.0,
+        "rate": 0.029485428051001822,
+        "random_rate": 0.041799658096688466,
+        "fixed": 1015.0,
+        "introduced": 256.0
+      },
+      "12": {
+        "n": 46560,
+        "extra": 0.28754295532646046,
+        "errors": 1400.0,
+        "rate": 0.03006872852233677,
+        "random_rate": 0.042536836775663965,
+        "fixed": 1082.0,
+        "introduced": 268.0
+      },
+      "13": {
+        "n": 45120,
+        "extra": 0.28466312056737586,
+        "errors": 1314.0,
+        "rate": 0.029122340425531915,
+        "random_rate": 0.041437738135657154,
+        "fixed": 1038.0,
+        "introduced": 262.0
+      },
+      "14": {
+        "n": 45840,
+        "extra": 0.28272251308900526,
+        "errors": 1333.0,
+        "rate": 0.02907940663176265,
+        "random_rate": 0.04105584642233857,
+        "fixed": 1022.0,
+        "introduced": 257.0
+      },
+      "15": {
+        "n": 46560,
+        "extra": 0.2881443298969072,
+        "errors": 1412.0,
+        "rate": 0.030326460481099656,
+        "random_rate": 0.042508878910263226,
+        "fixed": 1073.0,
+        "introduced": 277.0
+      },
+      "16": {
+        "n": 46320,
+        "extra": 0.2896804835924007,
+        "errors": 1432.0,
+        "rate": 0.0309153713298791,
+        "random_rate": 0.04334926962990804,
+        "fixed": 1091.0,
+        "introduced": 281.0
+      },
+      "17": {
+        "n": 45600,
+        "extra": 0.2831140350877193,
+        "errors": 1390.0,
+        "rate": 0.03048245614035088,
+        "random_rate": 0.042537299938442595,
+        "fixed": 1038.0,
+        "introduced": 272.0
+      },
+      "18": {
+        "n": 39600,
+        "extra": 0.2691414141414141,
+        "errors": 1010.0,
+        "rate": 0.025505050505050506,
+        "random_rate": 0.03738100448933782,
+        "fixed": 843.0,
+        "introduced": 201.0
+      }
+    }
+  },
+  "with_duplicates": {
+    "pairs": 213,
+    "chapters": 11,
+    "comparisons": 8520,
+    "orders": 51120,
+    "fixed": {
+      "same": {
+        "errors": 5142,
+        "rate": 0.1005868544600939,
+        "ties": 0
+      },
+      "one": {
+        "errors": 2688,
+        "rate": 0.05258215962441314,
+        "ties": 0
+      },
+      "two": {
+        "errors": 1740,
+        "rate": 0.03403755868544601,
+        "ties": 0
+      },
+      "three": {
+        "errors": 1482,
+        "rate": 0.0289906103286385,
+        "ties": 0
+      }
+    },
+    "selective": {
+      "10": {
+        "n": 51120,
+        "extra": 0.1334115805946792,
+        "errors": 1833.0,
+        "rate": 0.03585680751173709,
+        "random_rate": 0.050108095101647966,
+        "fixed": 1163.0,
+        "introduced": 308.0
+      },
+      "25": {
+        "n": 51120,
+        "extra": 0.29577464788732394,
+        "errors": 1742.0,
+        "rate": 0.034076682316118934,
+        "random_rate": 0.047097136811479194,
+        "fixed": 1292.0,
+        "introduced": 346.0
+      },
+      "50": {
+        "n": 51120,
+        "extra": 0.5453834115805947,
+        "errors": 1737.0,
+        "rate": 0.03397887323943662,
+        "random_rate": 0.04246824189791855,
+        "fixed": 1301.0,
+        "introduced": 350.0
+      }
+    },
+    "third": {
+      "n": 51120,
+      "extra": 0.0649452269170579,
+      "errors": 1576.0,
+      "rate": 0.03082942097026604,
+      "random_rate": 0.03370978347917447,
+      "fixed": 354.0,
+      "introduced": 190.0
+    },
+    "discarded_third_fixes": 124
+  },
+  "raw_audit": {
+    "pairs": 216,
+    "chapters": 11,
+    "comparisons": 8640,
+    "orders": 51840,
+    "fixed": {
+      "same": {
+        "errors": 5430,
+        "rate": 0.10474537037037036,
+        "ties": 0
+      },
+      "one": {
+        "errors": 2940,
+        "rate": 0.056712962962962965,
+        "ties": 0
+      },
+      "two": {
+        "errors": 1948,
+        "rate": 0.03757716049382716,
+        "ties": 0
+      },
+      "three": {
+        "errors": 1686,
+        "rate": 0.03252314814814815,
+        "ties": 0
+      }
+    },
+    "selective": {
+      "10": {
+        "n": 51840,
+        "extra": 0.1361111111111111,
+        "errors": 2041.0,
+        "rate": 0.039371141975308645,
+        "random_rate": 0.05410836762688615,
+        "fixed": 1222.0,
+        "introduced": 323.0
+      },
+      "25": {
+        "n": 51840,
+        "extra": 0.29857253086419755,
+        "errors": 1950.0,
+        "rate": 0.03761574074074074,
+        "random_rate": 0.050999537989635725,
+        "fixed": 1351.0,
+        "introduced": 361.0
+      },
+      "50": {
+        "n": 51840,
+        "extra": 0.5466820987654321,
+        "errors": 1945.0,
+        "rate": 0.03751929012345679,
+        "random_rate": 0.046251762307575064,
+        "fixed": 1360.0,
+        "introduced": 365.0
+      }
+    },
+    "third": {
+      "n": 51840,
+      "extra": 0.06689814814814815,
+      "errors": 1786.0,
+      "rate": 0.03445216049382716,
+      "random_rate": 0.03723905642718336,
+      "fixed": 364.0,
+      "introduced": 202.0
+    },
+    "discarded_third_fixes": 130
+  },
+  "matched": {
+    "pairs": 175,
+    "chapters": 11,
+    "comparisons": 3028,
+    "orders": 18168,
+    "fixed": {
+      "same": {
+        "errors": 1380,
+        "rate": 0.07595772787318363,
+        "ties": 0
+      },
+      "one": {
+        "errors": 564,
+        "rate": 0.031043593130779392,
+        "ties": 0
+      },
+      "two": {
+        "errors": 286,
+        "rate": 0.015741963892558344,
+        "ties": 0
+      },
+      "three": {
+        "errors": 234,
+        "rate": 0.012879788639365918,
+        "ties": 0
+      }
+    },
+    "selective": {
+      "10": {
+        "n": 18168,
+        "extra": 0.11239542051959489,
+        "errors": 301.0,
+        "rate": 0.016567591369440776,
+        "random_rate": 0.02932376007791461,
+        "fixed": 324.0,
+        "introduced": 61.0
+      },
+      "25": {
+        "n": 18168,
+        "extra": 0.26695288419198593,
+        "errors": 287.0,
+        "rate": 0.015797005724350506,
+        "random_rate": 0.026958779072799862,
+        "fixed": 343.0,
+        "introduced": 66.0
+      },
+      "50": {
+        "n": 18168,
+        "extra": 0.5368780273007485,
+        "errors": 286.0,
+        "rate": 0.015741963892558344,
+        "random_rate": 0.022828484610875825,
+        "fixed": 344.0,
+        "introduced": 66.0
+      }
+    },
+    "third": {
+      "n": 18168,
+      "extra": 0.045134302069572876,
+      "errors": 258.0,
+      "rate": 0.014200792602377808,
+      "random_rate": 0.015612781610104702,
+      "fixed": 78.0,
+      "introduced": 50.0
+    },
+    "discarded_third_fixes": 24,
+    "paired": {
+      "unit": {
+        "selective_minus_random": {
+          "n": 18168,
+          "clusters": 175,
+          "draws": 5000,
+          "delta": -0.011161773348449356,
+          "ci95": [
+            -0.013946022107995752,
+            -0.008423963684320123
+          ]
+        },
+        "selective_minus_one": {
+          "n": 18168,
+          "clusters": 175,
+          "draws": 5000,
+          "delta": -0.015246587406428886,
+          "ci95": [
+            -0.01951453666055436,
+            -0.01126906585086886
+          ]
+        },
+        "selective_minus_two": {
+          "n": 18168,
+          "clusters": 175,
+          "draws": 5000,
+          "delta": 5.504183179216204e-05,
+          "ci95": [
+            0.0,
+            0.00017507002801120448
+          ]
+        },
+        "two_minus_one": {
+          "n": 18168,
+          "clusters": 175,
+          "draws": 5000,
+          "delta": -0.015301629238221048,
+          "ci95": [
+            -0.019567327291908493,
+            -0.011372320350241553
+          ]
+        },
+        "third_minus_random": {
+          "n": 18168,
+          "clusters": 175,
+          "draws": 5000,
+          "delta": -0.001411989007726894,
+          "ci95": [
+            -0.0033737771059267467,
+            0.0004268653333575578
+          ]
+        }
+      },
+      "chapter": {
+        "selective_minus_random": {
+          "n": 18168,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.011161773348449356,
+          "ci95": [
+            -0.013071094498722811,
+            -0.008858514133080005
+          ]
+        },
+        "selective_minus_one": {
+          "n": 18168,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.015246587406428886,
+          "ci95": [
+            -0.01817952206450108,
+            -0.01187865914042385
+          ]
+        },
+        "selective_minus_two": {
+          "n": 18168,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": 5.504183179216204e-05,
+          "ci95": [
+            0.0,
+            0.00014510209005385406
+          ]
+        },
+        "two_minus_one": {
+          "n": 18168,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.015301629238221048,
+          "ci95": [
+            -0.01830787676845353,
+            -0.01187865914042385
+          ]
+        },
+        "third_minus_random": {
+          "n": 18168,
+          "clusters": 11,
+          "draws": 5000,
+          "delta": -0.001411989007726894,
+          "ci95": [
+            -0.0036433869581292315,
+            0.0005061034798684023
+          ]
+        }
+      }
+    },
+    "by_chapter": {
+      "1": {
+        "pairs": 13,
+        "n": 1512,
+        "one": 72,
+        "two": 48,
+        "three": 30,
+        "adaptive": 48,
+        "queries": 286
+      },
+      "2": {
+        "pairs": 25,
+        "n": 2448,
+        "one": 30,
+        "two": 6,
+        "three": 6,
+        "adaptive": 6,
+        "queries": 600
+      },
+      "3": {
+        "pairs": 15,
+        "n": 1548,
+        "one": 36,
+        "two": 18,
+        "three": 18,
+        "adaptive": 18,
+        "queries": 358
+      },
+      "4": {
+        "pairs": 19,
+        "n": 2136,
+        "one": 64,
+        "two": 20,
+        "three": 24,
+        "adaptive": 20,
+        "queries": 514
+      },
+      "12": {
+        "pairs": 10,
+        "n": 972,
+        "one": 6,
+        "two": 0,
+        "three": 0,
+        "adaptive": 0,
+        "queries": 238
+      },
+      "13": {
+        "pairs": 14,
+        "n": 1836,
+        "one": 70,
+        "two": 38,
+        "three": 36,
+        "adaptive": 38,
+        "queries": 574
+      },
+      "14": {
+        "pairs": 11,
+        "n": 708,
+        "one": 40,
+        "two": 36,
+        "three": 30,
+        "adaptive": 36,
+        "queries": 226
+      },
+      "15": {
+        "pairs": 10,
+        "n": 1080,
+        "one": 44,
+        "two": 22,
+        "three": 12,
+        "adaptive": 22,
+        "queries": 268
+      },
+      "16": {
+        "pairs": 10,
+        "n": 1308,
+        "one": 18,
+        "two": 2,
+        "three": 0,
+        "adaptive": 2,
+        "queries": 288
+      },
+      "17": {
+        "pairs": 14,
+        "n": 1200,
+        "one": 28,
+        "two": 12,
+        "three": 12,
+        "adaptive": 12,
+        "queries": 350
+      },
+      "18": {
+        "pairs": 34,
+        "n": 3420,
+        "one": 156,
+        "two": 84,
+        "three": 66,
+        "adaptive": 85,
+        "queries": 1148
+      }
+    },
+    "omit": {
+      "1": {
+        "n": 16656,
+        "extra": 0.2740153698366955,
+        "errors": 239.0,
+        "rate": 0.014349183477425552,
+        "random_rate": 0.025360236314930316,
+        "fixed": 310.0,
+        "introduced": 57.0
+      },
+      "2": {
+        "n": 15720,
+        "extra": 0.2703562340966921,
+        "errors": 281.0,
+        "rate": 0.01787531806615776,
+        "random_rate": 0.029601114283679404,
+        "fixed": 317.0,
+        "introduced": 64.0
+      },
+      "3": {
+        "n": 16620,
+        "extra": 0.27027677496991576,
+        "errors": 269.0,
+        "rate": 0.01618531889290012,
+        "random_rate": 0.027540796540783504,
+        "fixed": 321.0,
+        "introduced": 62.0
+      },
+      "4": {
+        "n": 16032,
+        "extra": 0.27045908183632733,
+        "errors": 267.0,
+        "rate": 0.016654191616766467,
+        "random_rate": 0.02724005581651069,
+        "fixed": 296.0,
+        "introduced": 63.0
+      },
+      "12": {
+        "n": 17196,
+        "extra": 0.2682019074203303,
+        "errors": 287.0,
+        "rate": 0.016689927890207026,
+        "random_rate": 0.02820708776353048,
+        "fixed": 337.0,
+        "introduced": 66.0
+      },
+      "13": {
+        "n": 16332,
+        "extra": 0.2618172912074455,
+        "errors": 249.0,
+        "rate": 0.015246142542248348,
+        "random_rate": 0.026303756206402674,
+        "fixed": 303.0,
+        "introduced": 58.0
+      },
+      "14": {
+        "n": 17460,
+        "extra": 0.2648339060710195,
+        "errors": 251.0,
+        "rate": 0.014375715922107674,
+        "random_rate": 0.0258554129287824,
+        "fixed": 331.0,
+        "introduced": 58.0
+      },
+      "15": {
+        "n": 17088,
+        "extra": 0.2681413857677903,
+        "errors": 265.0,
+        "rate": 0.015507958801498127,
+        "random_rate": 0.02641361219823535,
+        "fixed": 315.0,
+        "introduced": 60.0
+      },
+      "16": {
+        "n": 16860,
+        "extra": 0.27058125741399763,
+        "errors": 285.0,
+        "rate": 0.016903914590747332,
+        "random_rate": 0.028179579511122932,
+        "fixed": 326.0,
+        "introduced": 65.0
+      },
+      "17": {
+        "n": 16968,
+        "extra": 0.2652050919377652,
+        "errors": 275.0,
+        "rate": 0.016206977840641207,
+        "random_rate": 0.027493886487052425,
+        "fixed": 324.0,
+        "introduced": 63.0
+      },
+      "18": {
+        "n": 14748,
+        "extra": 0.2510170870626526,
+        "errors": 202.0,
+        "rate": 0.013696772443721182,
+        "random_rate": 0.02415856252136517,
+        "fixed": 250.0,
+        "introduced": 44.0
+      }
+    }
+  },
+  "thresholds": {
+    "10": 5.76754297362207,
+    "25": 11.363349193634676,
+    "50": 18.791369722494686
+  },
+  "audit": {
+    "verses": 701,
+    "pairs": 347,
+    "excluded_verses": {
+      "7": {
+        "chapter": 1,
+        "verse": 7,
+        "placeholder": [
+          "21"
+        ],
+        "repeated": [],
+        "near": false
+      },
+      "21": {
+        "chapter": 1,
+        "verse": 21,
+        "placeholder": [],
+        "repeated": [
+          "16"
+        ],
+        "near": false
+      },
+      "22": {
+        "chapter": 1,
+        "verse": 22,
+        "placeholder": [],
+        "repeated": [
+          "16"
+        ],
+        "near": false
+      },
+      "24": {
+        "chapter": 1,
+        "verse": 24,
+        "placeholder": [],
+        "repeated": [
+          "18"
+        ],
+        "near": false
+      },
+      "25": {
+        "chapter": 1,
+        "verse": 25,
+        "placeholder": [],
+        "repeated": [
+          "18"
+        ],
+        "near": false
+      },
+      "33": {
+        "chapter": 1,
+        "verse": 33,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "34": {
+        "chapter": 1,
+        "verse": 34,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "38": {
+        "chapter": 1,
+        "verse": 38,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "39": {
+        "chapter": 1,
+        "verse": 39,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "89": {
+        "chapter": 2,
+        "verse": 42,
+        "placeholder": [],
+        "repeated": [
+          "18",
+          "19",
+          "20"
+        ],
+        "near": false
+      },
+      "90": {
+        "chapter": 2,
+        "verse": 43,
+        "placeholder": [],
+        "repeated": [
+          "19",
+          "20"
+        ],
+        "near": false
+      },
+      "91": {
+        "chapter": 2,
+        "verse": 44,
+        "placeholder": [],
+        "repeated": [
+          "18"
+        ],
+        "near": false
+      },
+      "212": {
+        "chapter": 5,
+        "verse": 8,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "213": {
+        "chapter": 5,
+        "verse": 9,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "231": {
+        "chapter": 5,
+        "verse": 27,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "232": {
+        "chapter": 5,
+        "verse": 28,
+        "placeholder": [],
+        "repeated": [
+          "19"
+        ],
+        "near": false
+      },
+      "233": {
+        "chapter": 5,
+        "verse": 29,
+        "placeholder": [
+          "20"
+        ],
+        "repeated": [],
+        "near": false
+      },
+      "311": {
+        "chapter": 8,
+        "verse": 1,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "312": {
+        "chapter": 8,
+        "verse": 2,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "313": {
+        "chapter": 8,
+        "verse": 3,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "314": {
+        "chapter": 8,
+        "verse": 4,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "315": {
+        "chapter": 8,
+        "verse": 5,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "316": {
+        "chapter": 8,
+        "verse": 6,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "317": {
+        "chapter": 8,
+        "verse": 7,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "318": {
+        "chapter": 8,
+        "verse": 8,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "319": {
+        "chapter": 8,
+        "verse": 9,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "320": {
+        "chapter": 8,
+        "verse": 10,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "322": {
+        "chapter": 8,
+        "verse": 12,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "323": {
+        "chapter": 8,
+        "verse": 13,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "324": {
+        "chapter": 8,
+        "verse": 14,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "325": {
+        "chapter": 8,
+        "verse": 15,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "326": {
+        "chapter": 8,
+        "verse": 16,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "328": {
+        "chapter": 8,
+        "verse": 18,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "329": {
+        "chapter": 8,
+        "verse": 19,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "330": {
+        "chapter": 8,
+        "verse": 20,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "331": {
+        "chapter": 8,
+        "verse": 21,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "332": {
+        "chapter": 8,
+        "verse": 22,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "333": {
+        "chapter": 8,
+        "verse": 23,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "334": {
+        "chapter": 8,
+        "verse": 24,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "335": {
+        "chapter": 8,
+        "verse": 25,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "336": {
+        "chapter": 8,
+        "verse": 26,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "337": {
+        "chapter": 8,
+        "verse": 27,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "338": {
+        "chapter": 8,
+        "verse": 28,
+        "placeholder": [],
+        "repeated": [],
+        "near": true
+      },
+      "384": {
+        "chapter": 10,
+        "verse": 12,
+        "placeholder": [],
+        "repeated": [
+          "18",
+          "19",
+          "20"
+        ],
+        "near": false
+      },
+      "385": {
+        "chapter": 10,
+        "verse": 13,
+        "placeholder": [],
+        "repeated": [
+          "18",
+          "19",
+          "20"
+        ],
+        "near": false
+      },
+      "402": {
+        "chapter": 10,
+        "verse": 30,
+        "placeholder": [
+          "20"
+        ],
+        "repeated": [],
+        "near": false
+      },
+      "490": {
+        "chapter": 13,
+        "verse": 1,
+        "placeholder": [
+          "18",
+          "20"
+        ],
+        "repeated": [],
+        "near": false
+      },
+      "577": {
+        "chapter": 16,
+        "verse": 6,
+        "placeholder": [
+          "21"
+        ],
+        "repeated": [],
+        "near": true
+      }
+    },
+    "matched": [
+      {
+        "chapter": 2,
+        "left": 58,
+        "right": 68,
+        "similarity": 0.47959183673469385,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 37,
+        "right": 38,
+        "similarity": 0.2830188679245283,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 3,
+        "right": 5,
+        "similarity": 0.2826086956521739,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 12,
+        "right": 13,
+        "similarity": 0.27450980392156865,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 20,
+        "right": 21,
+        "similarity": 0.2523364485981308,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 15,
+        "right": 28,
+        "similarity": 0.25225225225225223,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 18,
+        "right": 38,
+        "similarity": 0.2366412213740458,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 26,
+        "right": 34,
+        "similarity": 0.22522522522522523,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 18,
+        "left": 76,
+        "right": 77,
+        "similarity": 0.22115384615384615,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 21,
+        "right": 24,
+        "similarity": 0.21929824561403508,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 8,
+        "left": 18,
+        "right": 19,
+        "similarity": 0.21359223300970873,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 3,
+        "left": 6,
+        "right": 7,
+        "similarity": 0.20175438596491227,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 57,
+        "right": 61,
+        "similarity": 0.20168067226890757,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 36,
+        "right": 37,
+        "similarity": 0.19672131147540983,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 8,
+        "right": 9,
+        "similarity": 0.19642857142857142,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 16,
+        "right": 19,
+        "similarity": 0.19444444444444445,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 7,
+        "right": 13,
+        "similarity": 0.19298245614035087,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 11,
+        "right": 17,
+        "similarity": 0.19166666666666668,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 30,
+        "right": 31,
+        "similarity": 0.18867924528301888,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 14,
+        "right": 22,
+        "similarity": 0.1875,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 41,
+        "right": 44,
+        "similarity": 0.18518518518518517,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 18,
+        "left": 33,
+        "right": 34,
+        "similarity": 0.18487394957983194,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 6,
+        "right": 18,
+        "similarity": 0.1834862385321101,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 25,
+        "right": 45,
+        "similarity": 0.18181818181818182,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 25,
+        "right": 30,
+        "similarity": 0.18018018018018017,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 5,
+        "right": 6,
+        "similarity": 0.17346938775510204,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 16,
+        "right": 19,
+        "similarity": 0.17037037037037037,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 15,
+        "right": 20,
+        "similarity": 0.16806722689075632,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 1,
+        "right": 19,
+        "similarity": 0.16806722689075632,
+        "excluded": [
+          "placeholder"
+        ]
+      },
+      {
+        "chapter": 13,
+        "left": 4,
+        "right": 7,
+        "similarity": 0.16666666666666666,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 15,
+        "right": 16,
+        "similarity": 0.1623931623931624,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 17,
+        "left": 20,
+        "right": 21,
+        "similarity": 0.1623931623931624,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 13,
+        "right": 25,
+        "similarity": 0.16216216216216217,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 9,
+        "right": 50,
+        "similarity": 0.1619718309859155,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 14,
+        "right": 16,
+        "similarity": 0.16101694915254236,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 1,
+        "right": 3,
+        "similarity": 0.15873015873015872,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 7,
+        "right": 8,
+        "similarity": 0.15833333333333333,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 28,
+        "right": 29,
+        "similarity": 0.15714285714285714,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 26,
+        "right": 27,
+        "similarity": 0.1559633027522936,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 32,
+        "right": 33,
+        "similarity": 0.1557377049180328,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 3,
+        "left": 31,
+        "right": 32,
+        "similarity": 0.1557377049180328,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 4,
+        "right": 17,
+        "similarity": 0.15454545454545454,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 43,
+        "right": 44,
+        "similarity": 0.15384615384615385,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 53,
+        "right": 54,
+        "similarity": 0.15315315315315314,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 24,
+        "right": 25,
+        "similarity": 0.15254237288135594,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 22,
+        "right": 28,
+        "similarity": 0.1523809523809524,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 47,
+        "right": 52,
+        "similarity": 0.1518987341772152,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 20,
+        "right": 27,
+        "similarity": 0.14912280701754385,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 1,
+        "left": 38,
+        "right": 39,
+        "similarity": 0.14782608695652175,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 8,
+        "left": 5,
+        "right": 6,
+        "similarity": 0.14678899082568808,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 13,
+        "left": 3,
+        "right": 35,
+        "similarity": 0.14678899082568808,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 26,
+        "right": 27,
+        "similarity": 0.14545454545454545,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 3,
+        "right": 4,
+        "similarity": 0.1452991452991453,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 19,
+        "right": 22,
+        "similarity": 0.14414414414414414,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 5,
+        "right": 27,
+        "similarity": 0.1440677966101695,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 20,
+        "right": 22,
+        "similarity": 0.1440677966101695,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 57,
+        "right": 58,
+        "similarity": 0.1440677966101695,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 16,
+        "right": 32,
+        "similarity": 0.14285714285714285,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 17,
+        "right": 46,
+        "similarity": 0.14285714285714285,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 45,
+        "right": 46,
+        "similarity": 0.1415929203539823,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 3,
+        "right": 5,
+        "similarity": 0.14150943396226415,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 9,
+        "right": 17,
+        "similarity": 0.1414141414141414,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 6,
+        "right": 22,
+        "similarity": 0.14093959731543623,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 29,
+        "right": 33,
+        "similarity": 0.1391304347826087,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 1,
+        "right": 3,
+        "similarity": 0.1386861313868613,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 2,
+        "left": 37,
+        "right": 38,
+        "similarity": 0.13821138211382114,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 23,
+        "right": 30,
+        "similarity": 0.13821138211382114,
+        "excluded": [
+          "placeholder"
+        ]
+      },
+      {
+        "chapter": 3,
+        "left": 40,
+        "right": 42,
+        "similarity": 0.13793103448275862,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 6,
+        "right": 24,
+        "similarity": 0.13675213675213677,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 7,
+        "right": 27,
+        "similarity": 0.13675213675213677,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 20,
+        "right": 32,
+        "similarity": 0.13592233009708737,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 23,
+        "right": 46,
+        "similarity": 0.1349206349206349,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 11,
+        "right": 55,
+        "similarity": 0.1347517730496454,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 26,
+        "right": 28,
+        "similarity": 0.13274336283185842,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 52,
+        "right": 53,
+        "similarity": 0.13157894736842105,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 24,
+        "right": 25,
+        "similarity": 0.13076923076923078,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 18,
+        "left": 23,
+        "right": 24,
+        "similarity": 0.13043478260869565,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 7,
+        "right": 8,
+        "similarity": 0.12931034482758622,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 7,
+        "right": 11,
+        "similarity": 0.12903225806451613,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 4,
+        "right": 36,
+        "similarity": 0.1282051282051282,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 21,
+        "right": 22,
+        "similarity": 0.12727272727272726,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 65,
+        "right": 68,
+        "similarity": 0.1271186440677966,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 10,
+        "right": 17,
+        "similarity": 0.12698412698412698,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 17,
+        "right": 31,
+        "similarity": 0.125,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 1,
+        "right": 4,
+        "similarity": 0.125,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 20,
+        "right": 24,
+        "similarity": 0.12429378531073447,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 8,
+        "right": 18,
+        "similarity": 0.12403100775193798,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 12,
+        "right": 19,
+        "similarity": 0.12396694214876033,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 56,
+        "right": 62,
+        "similarity": 0.12396694214876033,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 5,
+        "right": 10,
+        "similarity": 0.12371134020618557,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 3,
+        "right": 26,
+        "similarity": 0.12318840579710146,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 2,
+        "right": 20,
+        "similarity": 0.12307692307692308,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 2,
+        "right": 12,
+        "similarity": 0.12307692307692308,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 4,
+        "right": 6,
+        "similarity": 0.12280701754385964,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 1,
+        "right": 35,
+        "similarity": 0.12213740458015267,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 2,
+        "right": 4,
+        "similarity": 0.12213740458015267,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 19,
+        "right": 37,
+        "similarity": 0.12195121951219512,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 1,
+        "right": 10,
+        "similarity": 0.12173913043478261,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 1,
+        "right": 22,
+        "similarity": 0.12142857142857143,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 11,
+        "right": 14,
+        "similarity": 0.12096774193548387,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 17,
+        "right": 19,
+        "similarity": 0.11904761904761904,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 31,
+        "right": 36,
+        "similarity": 0.1188118811881188,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 25,
+        "right": 26,
+        "similarity": 0.11764705882352941,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 8,
+        "right": 22,
+        "similarity": 0.11764705882352941,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 9,
+        "left": 28,
+        "right": 34,
+        "similarity": 0.11764705882352941,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 14,
+        "right": 35,
+        "similarity": 0.11764705882352941,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 22,
+        "right": 39,
+        "similarity": 0.11764705882352941,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 20,
+        "right": 21,
+        "similarity": 0.1171875,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 18,
+        "right": 19,
+        "similarity": 0.11570247933884298,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 2,
+        "right": 20,
+        "similarity": 0.11428571428571428,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 40,
+        "right": 41,
+        "similarity": 0.11382113821138211,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 16,
+        "right": 23,
+        "similarity": 0.11304347826086956,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 30,
+        "right": 32,
+        "similarity": 0.11224489795918367,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 20,
+        "right": 24,
+        "similarity": 0.11214953271028037,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 32,
+        "right": 35,
+        "similarity": 0.11206896551724138,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 39,
+        "right": 51,
+        "similarity": 0.11194029850746269,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 31,
+        "right": 40,
+        "similarity": 0.1111111111111111,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 2,
+        "right": 27,
+        "similarity": 0.11029411764705882,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 10,
+        "right": 14,
+        "similarity": 0.11016949152542373,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 11,
+        "right": 13,
+        "similarity": 0.11016949152542373,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 11,
+        "right": 16,
+        "similarity": 0.11009174311926606,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 4,
+        "right": 24,
+        "similarity": 0.109375,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 37,
+        "right": 45,
+        "similarity": 0.109375,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 42,
+        "right": 43,
+        "similarity": 0.1092436974789916,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 5,
+        "right": 10,
+        "similarity": 0.1092436974789916,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 20,
+        "right": 21,
+        "similarity": 0.10919540229885058,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 21,
+        "right": 22,
+        "similarity": 0.10909090909090909,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 13,
+        "right": 21,
+        "similarity": 0.10833333333333334,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 6,
+        "left": 29,
+        "right": 31,
+        "similarity": 0.10784313725490197,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 29,
+        "right": 30,
+        "similarity": 0.10714285714285714,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 32,
+        "right": 36,
+        "similarity": 0.10714285714285714,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 6,
+        "right": 16,
+        "similarity": 0.10714285714285714,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 20,
+        "right": 21,
+        "similarity": 0.10606060606060606,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 23,
+        "right": 27,
+        "similarity": 0.10588235294117647,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 24,
+        "right": 29,
+        "similarity": 0.10569105691056911,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 14,
+        "right": 33,
+        "similarity": 0.10526315789473684,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 17,
+        "right": 18,
+        "similarity": 0.10526315789473684,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 10,
+        "right": 12,
+        "similarity": 0.104,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 6,
+        "right": 10,
+        "similarity": 0.10344827586206896,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 13,
+        "right": 50,
+        "similarity": 0.10317460317460317,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 1,
+        "right": 2,
+        "similarity": 0.10218978102189781,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 14,
+        "right": 18,
+        "similarity": 0.10185185185185185,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 6,
+        "right": 9,
+        "similarity": 0.1016949152542373,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 6,
+        "right": 11,
+        "similarity": 0.1016949152542373,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 19,
+        "right": 20,
+        "similarity": 0.1015625,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 23,
+        "right": 24,
+        "similarity": 0.1015625,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 60,
+        "right": 67,
+        "similarity": 0.10084033613445378,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 41,
+        "right": 42,
+        "similarity": 0.10084033613445378,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 5,
+        "right": 33,
+        "similarity": 0.10077519379844961,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 26,
+        "right": 51,
+        "similarity": 0.10071942446043165,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 1,
+        "right": 5,
+        "similarity": 0.09929078014184398,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 20,
+        "right": 25,
+        "similarity": 0.09917355371900827,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 16,
+        "right": 17,
+        "similarity": 0.09917355371900827,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 26,
+        "right": 31,
+        "similarity": 0.09917355371900827,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 19,
+        "right": 29,
+        "similarity": 0.0975609756097561,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 11,
+        "right": 25,
+        "similarity": 0.09734513274336283,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 6,
+        "left": 26,
+        "right": 34,
+        "similarity": 0.09734513274336283,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 2,
+        "right": 26,
+        "similarity": 0.09734513274336283,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 2,
+        "right": 4,
+        "similarity": 0.09649122807017543,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 9,
+        "left": 3,
+        "right": 32,
+        "similarity": 0.0962962962962963,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 12,
+        "right": 18,
+        "similarity": 0.09565217391304348,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 14,
+        "right": 18,
+        "similarity": 0.09523809523809523,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 11,
+        "right": 12,
+        "similarity": 0.09448818897637795,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 16,
+        "right": 49,
+        "similarity": 0.09448818897637795,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 10,
+        "right": 15,
+        "similarity": 0.09401709401709402,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 13,
+        "right": 16,
+        "similarity": 0.09375,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 29,
+        "right": 38,
+        "similarity": 0.09345794392523364,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 3,
+        "right": 4,
+        "similarity": 0.09322033898305085,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 6,
+        "right": 13,
+        "similarity": 0.09243697478991597,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 15,
+        "left": 10,
+        "right": 11,
+        "similarity": 0.09243697478991597,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 7,
+        "right": 18,
+        "similarity": 0.09166666666666666,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 39,
+        "right": 40,
+        "similarity": 0.0915032679738562,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 3,
+        "right": 13,
+        "similarity": 0.09090909090909091,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 13,
+        "right": 72,
+        "similarity": 0.09022556390977443,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 1,
+        "right": 36,
+        "similarity": 0.09022556390977443,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 34,
+        "right": 69,
+        "similarity": 0.09009009009009009,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 9,
+        "right": 19,
+        "similarity": 0.09009009009009009,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 49,
+        "right": 50,
+        "similarity": 0.08928571428571429,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 12,
+        "right": 18,
+        "similarity": 0.08771929824561403,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 4,
+        "right": 18,
+        "similarity": 0.0873015873015873,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 10,
+        "right": 12,
+        "similarity": 0.08609271523178808,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 10,
+        "left": 39,
+        "right": 40,
+        "similarity": 0.08547008547008547,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 17,
+        "right": 18,
+        "similarity": 0.08547008547008547,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 3,
+        "right": 7,
+        "similarity": 0.08547008547008547,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 22,
+        "right": 39,
+        "similarity": 0.08527131782945736,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 75,
+        "right": 78,
+        "similarity": 0.08527131782945736,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 28,
+        "right": 30,
+        "similarity": 0.08490566037735849,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 11,
+        "right": 35,
+        "similarity": 0.08333333333333333,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 5,
+        "right": 7,
+        "similarity": 0.08333333333333333,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 15,
+        "right": 23,
+        "similarity": 0.08264462809917356,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 22,
+        "right": 27,
+        "similarity": 0.08196721311475409,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 2,
+        "left": 45,
+        "right": 64,
+        "similarity": 0.08148148148148149,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 2,
+        "right": 23,
+        "similarity": 0.08130081300813008,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 11,
+        "right": 15,
+        "similarity": 0.08108108108108109,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 23,
+        "right": 28,
+        "similarity": 0.08064516129032258,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 7,
+        "left": 14,
+        "right": 24,
+        "similarity": 0.08035714285714286,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 7,
+        "right": 33,
+        "similarity": 0.07975460122699386,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 2,
+        "right": 18,
+        "similarity": 0.07936507936507936,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 40,
+        "right": 41,
+        "similarity": 0.07913669064748201,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 9,
+        "right": 35,
+        "similarity": 0.07874015748031496,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 13,
+        "right": 16,
+        "similarity": 0.0782608695652174,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 6,
+        "right": 8,
+        "similarity": 0.07758620689655173,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 16,
+        "right": 46,
+        "similarity": 0.07758620689655173,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 34,
+        "right": 41,
+        "similarity": 0.07751937984496124,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 4,
+        "right": 54,
+        "similarity": 0.07692307692307693,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 36,
+        "right": 42,
+        "similarity": 0.07692307692307693,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 6,
+        "left": 20,
+        "right": 21,
+        "similarity": 0.07692307692307693,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 15,
+        "right": 17,
+        "similarity": 0.07575757575757576,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 18,
+        "right": 21,
+        "similarity": 0.07575757575757576,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 24,
+        "right": 25,
+        "similarity": 0.07476635514018691,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 3,
+        "right": 12,
+        "similarity": 0.0743801652892562,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 23,
+        "right": 26,
+        "similarity": 0.0743801652892562,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 18,
+        "left": 64,
+        "right": 70,
+        "similarity": 0.0743801652892562,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 2,
+        "right": 6,
+        "similarity": 0.07407407407407407,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 7,
+        "right": 11,
+        "similarity": 0.07377049180327869,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 27,
+        "right": 28,
+        "similarity": 0.07377049180327869,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 4,
+        "right": 6,
+        "similarity": 0.07352941176470588,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 26,
+        "right": 34,
+        "similarity": 0.07344632768361582,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 18,
+        "right": 22,
+        "similarity": 0.07339449541284404,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 7,
+        "right": 9,
+        "similarity": 0.07246376811594203,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 8,
+        "left": 11,
+        "right": 17,
+        "similarity": 0.07246376811594203,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 24,
+        "right": 27,
+        "similarity": 0.072,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 1,
+        "right": 14,
+        "similarity": 0.07142857142857142,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 34,
+        "right": 38,
+        "similarity": 0.07086614173228346,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 42,
+        "right": 47,
+        "similarity": 0.0703125,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 1,
+        "right": 3,
+        "similarity": 0.06962025316455696,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 52,
+        "right": 59,
+        "similarity": 0.06923076923076923,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 15,
+        "right": 41,
+        "similarity": 0.06896551724137931,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 1,
+        "right": 51,
+        "similarity": 0.06896551724137931,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 37,
+        "right": 43,
+        "similarity": 0.06857142857142857,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 28,
+        "right": 29,
+        "similarity": 0.06779661016949153,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 13,
+        "right": 17,
+        "similarity": 0.06766917293233082,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 15,
+        "right": 37,
+        "similarity": 0.06766917293233082,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 17,
+        "right": 71,
+        "similarity": 0.06766917293233082,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 47,
+        "right": 48,
+        "similarity": 0.06722689075630252,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 4,
+        "right": 8,
+        "similarity": 0.06722689075630252,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 15,
+        "right": 36,
+        "similarity": 0.06722689075630252,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 42,
+        "right": 44,
+        "similarity": 0.06707317073170732,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 12,
+        "right": 30,
+        "similarity": 0.06666666666666667,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 14,
+        "right": 26,
+        "similarity": 0.06666666666666667,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 2,
+        "right": 20,
+        "similarity": 0.06622516556291391,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 43,
+        "right": 70,
+        "similarity": 0.0661764705882353,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 1,
+        "left": 13,
+        "right": 19,
+        "similarity": 0.06611570247933884,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 16,
+        "right": 66,
+        "similarity": 0.0660377358490566,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 21,
+        "right": 27,
+        "similarity": 0.06569343065693431,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 1,
+        "left": 35,
+        "right": 45,
+        "similarity": 0.06504065040650407,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 7,
+        "right": 11,
+        "similarity": 0.06451612903225806,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 25,
+        "right": 33,
+        "similarity": 0.06451612903225806,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 8,
+        "right": 32,
+        "similarity": 0.06299212598425197,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 2,
+        "right": 12,
+        "similarity": 0.06299212598425197,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 3,
+        "right": 21,
+        "similarity": 0.0625,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 8,
+        "right": 48,
+        "similarity": 0.06164383561643835,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 19,
+        "right": 20,
+        "similarity": 0.06153846153846154,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 4,
+        "right": 15,
+        "similarity": 0.061068702290076333,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 1,
+        "right": 73,
+        "similarity": 0.06040268456375839,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 5,
+        "right": 15,
+        "similarity": 0.060109289617486336,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 23,
+        "right": 25,
+        "similarity": 0.05982905982905983,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 9,
+        "right": 11,
+        "similarity": 0.059322033898305086,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 14,
+        "right": 17,
+        "similarity": 0.059322033898305086,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 24,
+        "right": 71,
+        "similarity": 0.058823529411764705,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 3,
+        "right": 17,
+        "similarity": 0.058823529411764705,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 21,
+        "right": 34,
+        "similarity": 0.058823529411764705,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 2,
+        "right": 27,
+        "similarity": 0.058333333333333334,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 10,
+        "right": 48,
+        "similarity": 0.05737704918032787,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 24,
+        "right": 30,
+        "similarity": 0.056451612903225805,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 25,
+        "right": 28,
+        "similarity": 0.056451612903225805,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 40,
+        "right": 63,
+        "similarity": 0.056,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 9,
+        "right": 43,
+        "similarity": 0.056,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 6,
+        "right": 29,
+        "similarity": 0.05511811023622047,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 13,
+        "right": 23,
+        "similarity": 0.0546875,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 23,
+        "right": 28,
+        "similarity": 0.05454545454545454,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 55,
+        "right": 66,
+        "similarity": 0.05426356589147287,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 12,
+        "right": 15,
+        "similarity": 0.05384615384615385,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 53,
+        "right": 54,
+        "similarity": 0.05384615384615385,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 8,
+        "right": 14,
+        "similarity": 0.05303030303030303,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 10,
+        "right": 11,
+        "similarity": 0.05263157894736842,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 22,
+        "right": 28,
+        "similarity": 0.05172413793103448,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 42,
+        "right": 47,
+        "similarity": 0.05128205128205128,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 8,
+        "right": 9,
+        "similarity": 0.05128205128205128,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 12,
+        "right": 19,
+        "similarity": 0.05128205128205128,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 33,
+        "right": 36,
+        "similarity": 0.051094890510948905,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 35,
+        "right": 59,
+        "similarity": 0.05042016806722689,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 16,
+        "right": 27,
+        "similarity": 0.05042016806722689,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 1,
+        "right": 12,
+        "similarity": 0.04964539007092199,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 5,
+        "right": 31,
+        "similarity": 0.049586776859504134,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 12,
+        "right": 25,
+        "similarity": 0.049586776859504134,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 13,
+        "right": 17,
+        "similarity": 0.04950495049504951,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 27,
+        "right": 44,
+        "similarity": 0.04838709677419355,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 4,
+        "right": 13,
+        "similarity": 0.04838709677419355,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 7,
+        "right": 28,
+        "similarity": 0.04827586206896552,
+        "excluded": [
+          "placeholder"
+        ]
+      },
+      {
+        "chapter": 11,
+        "left": 21,
+        "right": 33,
+        "similarity": 0.047619047619047616,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 18,
+        "right": 19,
+        "similarity": 0.047244094488188976,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 1,
+        "right": 11,
+        "similarity": 0.046511627906976744,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 72,
+        "right": 74,
+        "similarity": 0.046511627906976744,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 26,
+        "right": 30,
+        "similarity": 0.045454545454545456,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 8,
+        "right": 9,
+        "similarity": 0.04477611940298507,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 8,
+        "right": 32,
+        "similarity": 0.044585987261146494,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 5,
+        "right": 25,
+        "similarity": 0.04424778761061947,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 7,
+        "right": 8,
+        "similarity": 0.043859649122807015,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 10,
+        "right": 12,
+        "similarity": 0.043795620437956206,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 12,
+        "right": 65,
+        "similarity": 0.0423728813559322,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 10,
+        "right": 27,
+        "similarity": 0.0423728813559322,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 39,
+        "right": 43,
+        "similarity": 0.04201680672268908,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 5,
+        "right": 10,
+        "similarity": 0.041666666666666664,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 15,
+        "right": 69,
+        "similarity": 0.04132231404958678,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 5,
+        "right": 29,
+        "similarity": 0.04065040650406504,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 16,
+        "right": 29,
+        "similarity": 0.04065040650406504,
+        "excluded": [
+          "placeholder"
+        ]
+      },
+      {
+        "chapter": 10,
+        "left": 5,
+        "right": 10,
+        "similarity": 0.04,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 60,
+        "right": 61,
+        "similarity": 0.03968253968253968,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 22,
+        "right": 25,
+        "similarity": 0.038461538461538464,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 31,
+        "right": 41,
+        "similarity": 0.0375,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 23,
+        "right": 29,
+        "similarity": 0.036231884057971016,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 38,
+        "right": 41,
+        "similarity": 0.036231884057971016,
+        "excluded": []
+      },
+      {
+        "chapter": 6,
+        "left": 39,
+        "right": 40,
+        "similarity": 0.03571428571428571,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 17,
+        "right": 30,
+        "similarity": 0.03508771929824561,
+        "excluded": []
+      },
+      {
+        "chapter": 14,
+        "left": 15,
+        "right": 24,
+        "similarity": 0.034482758620689655,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 30,
+        "right": 31,
+        "similarity": 0.03361344537815126,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 13,
+        "right": 14,
+        "similarity": 0.03361344537815126,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 15,
+        "right": 56,
+        "similarity": 0.03278688524590164,
+        "excluded": []
+      },
+      {
+        "chapter": 3,
+        "left": 2,
+        "right": 21,
+        "similarity": 0.03278688524590164,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 9,
+        "right": 14,
+        "similarity": 0.03278688524590164,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 7,
+        "left": 2,
+        "right": 7,
+        "similarity": 0.03225806451612903,
+        "excluded": []
+      },
+      {
+        "chapter": 1,
+        "left": 3,
+        "right": 16,
+        "similarity": 0.032,
+        "excluded": []
+      },
+      {
+        "chapter": 13,
+        "left": 15,
+        "right": 23,
+        "similarity": 0.031746031746031744,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 5,
+        "right": 9,
+        "similarity": 0.03125,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 12,
+        "right": 37,
+        "similarity": 0.030303030303030304,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 1,
+        "left": 9,
+        "right": 47,
+        "similarity": 0.029197080291970802,
+        "excluded": []
+      },
+      {
+        "chapter": 5,
+        "left": 8,
+        "right": 22,
+        "similarity": 0.028985507246376812,
+        "excluded": [
+          "repeated"
+        ]
+      },
+      {
+        "chapter": 1,
+        "left": 8,
+        "right": 10,
+        "similarity": 0.02830188679245283,
+        "excluded": []
+      },
+      {
+        "chapter": 8,
+        "left": 14,
+        "right": 28,
+        "similarity": 0.02666666666666667,
+        "excluded": [
+          "near"
+        ]
+      },
+      {
+        "chapter": 16,
+        "left": 1,
+        "right": 9,
+        "similarity": 0.026490066225165563,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 2,
+        "right": 3,
+        "similarity": 0.024793388429752067,
+        "excluded": []
+      },
+      {
+        "chapter": 17,
+        "left": 6,
+        "right": 14,
+        "similarity": 0.024793388429752067,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 4,
+        "right": 42,
+        "similarity": 0.024,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 19,
+        "right": 33,
+        "similarity": 0.023076923076923078,
+        "excluded": []
+      },
+      {
+        "chapter": 11,
+        "left": 2,
+        "right": 49,
+        "similarity": 0.01935483870967742,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 8,
+        "right": 9,
+        "similarity": 0.017094017094017096,
+        "excluded": []
+      },
+      {
+        "chapter": 2,
+        "left": 46,
+        "right": 62,
+        "similarity": 0.01680672268907563,
+        "excluded": []
+      },
+      {
+        "chapter": 15,
+        "left": 7,
+        "right": 9,
+        "similarity": 0.016,
+        "excluded": []
+      },
+      {
+        "chapter": 16,
+        "left": 6,
+        "right": 19,
+        "similarity": 0.015267175572519083,
+        "excluded": [
+          "placeholder",
+          "near"
+        ]
+      },
+      {
+        "chapter": 7,
+        "left": 1,
+        "right": 23,
+        "similarity": 0.014492753623188406,
+        "excluded": []
+      },
+      {
+        "chapter": 12,
+        "left": 15,
+        "right": 18,
+        "similarity": 0.008547008547008548,
+        "excluded": []
+      },
+      {
+        "chapter": 7,
+        "left": 4,
+        "right": 8,
+        "similarity": 0.007751937984496124,
+        "excluded": []
+      },
+      {
+        "chapter": 10,
+        "left": 3,
+        "right": 35,
+        "similarity": 0.007751937984496124,
+        "excluded": []
+      },
+      {
+        "chapter": 4,
+        "left": 10,
+        "right": 14,
+        "similarity": 0.0,
+        "excluded": []
+      },
+      {
+        "chapter": 9,
+        "left": 9,
+        "right": 16,
+        "similarity": 0.0,
+        "excluded": []
+      },
+      {
+        "chapter": 18,
+        "left": 63,
+        "right": 67,
+        "similarity": 0.0,
+        "excluded": []
+      }
+    ]
+  }
+}
