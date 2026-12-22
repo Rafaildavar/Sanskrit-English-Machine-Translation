@@ -1103,6 +1103,246 @@ def lexicon():
     return fig
 
 
+def priorities():
+    d = data("c4m")["evaluation"]["rates"]
+    g = data("c4n")["steps"]
+    fig = page(
+        "Как выбрать один перевод и когда запросить второй",
+        "Карточка 01   ·   Слева ошибка определения стиха   ·   Справа изменение расхождений с тремя контрольными версиями",
+        5.9,
+    )
+    ax = fig.add_axes((0.225, 0.22, 0.256, 0.50))
+    other = fig.add_axes((0.64, 0.22, 0.245, 0.50))
+    grid(ax, "x")
+    grid(other, "x")
+    y = [4.2, 3.2, 2.2, 0.8, -0.2]
+    items = ["last", "random", "first", "random_two", "first_two"]
+    names = ["Последний в списке", "Один случайный", "Первый в списке", "Два случайных", "Два первых"]
+    points = [100 * d[k] for k in items]
+    colors = [RUST, GRAY, TEAL, GRAY, TEAL]
+    ax.barh(y, points, height=0.53, color=colors)
+    ax.set_yticks(y, names)
+    ax.set(xlim=(0, 7.85), xticks=[0, 2, 4, 6], ylim=(-0.82, 4.85))
+    ax.axhline(1.5, color=GRID, lw=1)
+    for h, v, c in zip(y, points, colors, strict=True):
+        ax.text(v + 0.15, h, fmt(v) + "%", va="center", weight="bold", color=c, fontsize=9.4)
+    other.axvline(0, color=SECONDARY, lw=1.2)
+    steps = ["128", "256", "384", "512"]
+    for h, k in zip(range(3, -1, -1), steps, strict=True):
+        row = g[k]["paired"]["i"]
+        lo, hi = np.array(row["ci95"]) * 100
+        x = row["delta"] * 100
+        c = RUST if k == "384" else BLUE
+        other.hlines(h, lo, hi, color=c, lw=2.2)
+        other.scatter(x, h, c=c, s=62, edgecolors="white", zorder=3)
+        other.text(1.14, h, ("+" if x > 0 else "") + fmt(x), va="center", weight="bold", color=c)
+    other.set(
+        yticks=[3, 2, 1, 0],
+        yticklabels=["Шаг " + k for k in steps],
+        xlim=(-2, 1),
+        ylim=(-0.5, 3.5),
+        xticks=[-2, -1, 0, 1],
+    )
+    other.get_yticklabels()[2].set_weight("bold")
+    for a in ax, other:
+        a.spines["left"].set_visible(False)
+        a.tick_params(axis="y", length=0, pad=10)
+    fig.text(0.055, 0.784, "Выбор версии по другим главам", weight="bold", size=11.4)
+    fig.text(0.551, 0.784, "Поправка на сходство E1 и E2, п. п.", weight="bold", size=11.4)
+    fig.text(
+        0.055,
+        0.08,
+        "Первый и последний — доступные эталоны по рейтингу глав 5–11. Их проверили на 204 парах стихов в 11 других главах.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.041,
+        "Справа сравниваем две очереди при 25 вторых эталонах на 100 решений. 95%-е интервалы получены при пересборке стихов.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    return fig
+
+
+def polarity():
+    d = data("c4o")
+    fig = page(
+        "Вставку отрицания стало легче заметить, потерю — сложнее",
+        "Карточка 01   ·   Ошибочный выбор изменённой фразы, %   ·   Те же варианты при двух внешних эталонах",
+        5.55,
+    )
+    names = ["Два chrF2", "Два сигнала в английском", "С учётом санскрита"]
+    methods = ["two", "english", "joint"]
+    labels = ["Вставка not", "Удаление not", "Среднее поровну"]
+    stats = [d["insert"]["rates"], d["delete"]["rates"], d["balanced"]]
+    colors = [GRAY, BLUE, TEAL]
+    for i, (label, values) in enumerate(zip(labels, stats, strict=True)):
+        ax = fig.add_axes((0.267 + 0.246 * i, 0.234, 0.191, 0.47))
+        grid(ax, "x")
+        ax.set_title(label, size=11.2)
+        y = [2, 1, 0]
+        rates = [values[k] * 100 for k in methods]
+        ax.barh(y, rates, height=0.47, color=colors)
+        for h, x, c in zip(y, rates, colors, strict=True):
+            ax.text(x + 0.75, h, fmt(x) + "%", color=c, weight="bold", va="center", size=9.6)
+        ax.set(
+            yticks=y,
+            yticklabels=names if i == 0 else [""] * 3,
+            xlim=(0, 43.5),
+            xticks=[0, 10, 20, 30, 40],
+            ylim=(-0.53, 2.54),
+        )
+        ax.spines["left"].set_visible(False)
+        ax.tick_params(axis="y", length=0, pad=12)
+    fig.text(
+        0.055,
+        0.078,
+        "Из 2 178 вставок правило с санскритом исправило 641 выбор и испортило 3. Из 300 удалений оно добавило 9 ошибок.",
+        color=SECONDARY,
+        size=9.6,
+    )
+    fig.text(
+        0.055,
+        0.037,
+        "Две стороны имеют равный вес. В 193 стихах использовано 413 исходных фраз, каждую сравнили с шестью парами версий.",
+        color=SECONDARY,
+        size=9.6,
+    )
+    return fig
+
+
+def rotation():
+    d = data("c6m")["models"]
+    names = [
+        "Gemma 2 9B",
+        "Qwen 9B · 1 эпоха",
+        "Qwen 9B · 3 эпохи",
+        "Qwen 2B · 1 эпоха",
+        "Qwen 2B · 3 эпохи",
+        "Qwen 9B · без MITRA",
+    ]
+    keys = [
+        "gemma2-9b-mitra",
+        "qwen35-9b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-9b-vanilla",
+    ]
+    fig = page(
+        "Пересечения помогают очереди по-разному",
+        "Карточка 03   ·   Изменение числа находок за 67 проверок при переходе от голосов к резерву и приоритету пересечений",
+        6.2,
+    )
+    ax = fig.add_axes((0.257, 0.205, 0.48, 0.54))
+    grid(ax, "x")
+    ax.axvline(0, color=SECONDARY, lw=1.1)
+    y = list(range(5, -1, -1))
+    for j, key in zip(y, keys, strict=True):
+        row = d[key]["all"]["budgets"]["67"]["paired"]["error"]
+        smaller = d[key]["without"]["budgets"]["67"]
+        v = smaller["protected"]["error"] - smaller["ordinary"]["error"]
+        x = row["delta"]
+        c = TEAL if row["ci95"][0] > 0 else BLUE
+        ax.hlines(j, *row["ci95"], color=c, lw=2.3)
+        ax.scatter(x, j, c=c, s=62, edgecolors="white", zorder=3)
+        for h, tx, color in ((x, 18.3, c), (v, 25.7, RUST if v < 0 else SECONDARY)):
+            ax.text(
+                tx, j, ("+" if h > 0 else "") + fmt(h), va="center", ha="right", weight="bold", color=color
+            )
+    ax.set(yticks=y, yticklabels=names, xlim=(-5, 16), xticks=[-4, 0, 4, 8, 12, 16], ylim=(-0.45, 5.55))
+    ax.get_yticklabels()[0].set_weight("bold")
+    ax.spines["left"].set_visible(False)
+    ax.tick_params(axis="y", length=0, pad=10)
+    fig.text(0.055, 0.788, "Основная система", weight="bold")
+    fig.text(0.258, 0.788, "Разность и 95%-й интервал", weight="bold")
+    fig.text(0.79, 0.788, "Все", ha="right", weight="bold")
+    fig.text(0.96, 0.788, "Без пересечений", ha="right", weight="bold")
+    fig.text(
+        0.055,
+        0.075,
+        "В последней колонке очередь составлена заново после исключения целых предложений с пересечениями у основной системы.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    fig.text(
+        0.055,
+        0.036,
+        "Основное сравнение выбрано для Gemma. У разных систем различаются доступные предложения и исходное число расхождений.",
+        size=9.4,
+        color=SECONDARY,
+    )
+    return fig
+
+
+def ballots():
+    d = data("c6n")["thresholds"]
+    g = data("c6o")["budgets"]["67"]
+    fig = page(
+        "Чем различаются отбор для эксперта и автозамена",
+        "Карточка 03   ·   959 слов MITRA из 80 предложений train   ·   Qwen 9B MITRA после одной эпохи",
+        5.9,
+    )
+    ax = fig.add_axes((0.206, 0.23, 0.277, 0.46))
+    other = fig.add_axes((0.68, 0.23, 0.245, 0.46))
+    grid(ax, "x")
+    grid(other, "x")
+    keys = ["two", "staged", "five"]
+    y = [2, 1, 0]
+    for h, k, c in zip(y, keys, [GRAY, TEAL, BLUE], strict=True):
+        v = g[k]["error"]
+        ax.barh(h, v, 0.47, color=c)
+        ax.text(v + 0.75, h, fmt(v), va="center", weight="bold", color=c, size=9.7)
+    ax.set(
+        yticks=y,
+        yticklabels=["2 голоса", "2 или 5", "5 голосов"],
+        xticks=[0, 10, 20, 30, 40],
+        xlim=(0, 49),
+        ylim=(-0.55, 2.55),
+    )
+    for h, k in zip(y, ("3", "4", "5"), strict=True):
+        r = d[k]["all"]
+        x, z = r["fixed"], r["damaged"]
+        other.barh(h, -z, 0.47, color=RUST)
+        other.barh(h, x, 0.47, color=TEAL)
+        other.text(-z - 1.6, h, str(z), color=RUST, va="center", ha="right", weight="bold")
+        other.text(x + 1.6, h, str(x), color=TEAL, va="center", weight="bold")
+    other.set(
+        yticks=y,
+        yticklabels=["≥ 3 из 5", "≥ 4 из 5", "5 из 5"],
+        xticks=[-30, -20, -10, 0, 10, 20],
+        xlim=(-42, 30),
+        ylim=(-0.55, 2.55),
+    )
+    other.set_xticklabels(["30", "20", "10", "0", "10", "20"])
+    other.axvline(0, color=SECONDARY, lw=1)
+    for a in ax, other:
+        a.spines["left"].set_visible(False)
+        a.tick_params(axis="y", length=0, pad=11)
+    fig.text(0.055, 0.788, "Находки за 67 проверок", size=11.4, weight="bold")
+    fig.text(0.055, 0.733, "160, 220 или 400 ответов других моделей", size=9.5, color=SECONDARY)
+    fig.text(0.553, 0.788, "Итог автоматических замен", size=11.4, weight="bold")
+    fig.text(0.681, 0.733, "Потери", size=9.8, color=RUST, weight="bold")
+    fig.text(0.926, 0.733, "Исправления", size=9.8, color=TEAL, weight="bold", ha="right")
+    fig.text(
+        0.055,
+        0.078,
+        "Слева три дополнительных голоса запрошены для 20 из 80 предложений. Выигрыш к двум голосам неустойчив по произведениям.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    fig.text(
+        0.055,
+        0.039,
+        "Справа при пороге 3 из 5 ещё пять замен оставили ответ неподтверждённым. Реальные исправления в корпус не вносились.",
+        color=SECONDARY,
+        size=9.4,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -1128,6 +1368,10 @@ CHARTS = {
         reserve,
         third,
         lexicon,
+        priorities,
+        polarity,
+        rotation,
+        ballots,
     )
 }
 

@@ -1,0 +1,889 @@
+{
+  "sentences": 80,
+  "expanded": 20,
+  "requested": {
+    "two": 160,
+    "staged": 220,
+    "five": 400
+  },
+  "budgets": {
+    "67": {
+      "empty": 28,
+      "paired": {
+        "works": 26,
+        "draws": 10000,
+        "two": {
+          "error": {
+            "draws": 10000,
+            "ci95": [
+              -1.0038767020845025,
+              8.11727273747027
+            ],
+            "ci995": [
+              -2.4243893467994657,
+              10.903712763409965
+            ],
+            "delta": 3.723684210526315
+          },
+          "omission": {
+            "draws": 10000,
+            "ci95": [
+              -1.0666666666666664,
+              5.022401960784311
+            ],
+            "ci995": [
+              -2.460583333333333,
+              6.666875000000044
+            ],
+            "delta": 2.5
+          },
+          "offered_error": {
+            "draws": 10000,
+            "ci95": [
+              -0.7579374110953047,
+              5.481174242424236
+            ],
+            "ci995": [
+              -1.6000797317436675,
+              7.562237998647766
+            ],
+            "delta": 2.473684210526315
+          },
+          "partial": {
+            "draws": 10000,
+            "ci95": [
+              -1.3154761904761898,
+              7.026854700854699
+            ],
+            "ci995": [
+              -2.554819397993313,
+              9.81528162055337
+            ],
+            "delta": 1.9868421052631646
+          }
+        },
+        "five": {
+          "error": {
+            "draws": 10000,
+            "ci95": [
+              -2.621824866310164,
+              8.285777310924368
+            ],
+            "ci995": [
+              -4.6734783653846135,
+              11.83350000000003
+            ],
+            "delta": 3.9285714285714306
+          },
+          "omission": {
+            "draws": 10000,
+            "ci95": [
+              -1.0,
+              6.6
+            ],
+            "ci995": [
+              -2.2598051948051943,
+              9.090994318181837
+            ],
+            "delta": 2.7142857142857153
+          },
+          "offered_error": {
+            "draws": 10000,
+            "ci95": [
+              -4.5,
+              2.0715659340659336
+            ],
+            "ci995": [
+              -6.5,
+              3.23530112044818
+            ],
+            "delta": 0.5
+          },
+          "partial": {
+            "draws": 10000,
+            "ci95": [
+              -3.26936274509804,
+              8.166666666666664
+            ],
+            "ci995": [
+              -5.579542464114835,
+              11.69648819930071
+            ],
+            "delta": 2.9285714285714306
+          }
+        },
+        "random": {
+          "error": {
+            "mean": 35.99174494656315,
+            "draws": 10000,
+            "ci95": [
+              32.908863636363634,
+              39.14285714285714
+            ],
+            "ci995": [
+              31.809444444444445,
+              40.538479020979025
+            ]
+          },
+          "omission": {
+            "mean": 9.908914513819512,
+            "draws": 10000,
+            "ci95": [
+              7.846153846153847,
+              12.0
+            ],
+            "ci995": [
+              7.0,
+              12.333333333333334
+            ]
+          },
+          "offered_error": {
+            "mean": 23.855167792883503,
+            "draws": 10000,
+            "ci95": [
+              22.0,
+              25.714285714285715
+            ],
+            "ci995": [
+              21.333,
+              26.571428571428573
+            ]
+          },
+          "partial": {
+            "mean": 33.56359008284113,
+            "draws": 10000,
+            "ci95": [
+              30.666666666666664,
+              36.318315508021385
+            ],
+            "ci995": [
+              29.499802631578948,
+              37.307923076923124
+            ]
+          }
+        }
+      },
+      "two": {
+        "error": 36.276315789473685,
+        "partial": 34.013157894736835,
+        "offered_error": 23.526315789473685,
+        "omission": 10.5,
+        "unresolved_empty": 2.25,
+        "no_majority": 3.6710526315789473,
+        "proposed": 39.0
+      },
+      "staged": {
+        "error": 40.0,
+        "partial": 36.0,
+        "offered_error": 26.0,
+        "omission": 13.0,
+        "unresolved_empty": 1.0,
+        "no_majority": 3.0,
+        "proposed": 39.0
+      },
+      "five": {
+        "error": 36.07142857142857,
+        "partial": 33.07142857142857,
+        "offered_error": 25.5,
+        "omission": 10.285714285714285,
+        "unresolved_empty": 0.2857142857142857,
+        "no_majority": 2.2857142857142856,
+        "proposed": 39.0
+      }
+    },
+    "139": {
+      "empty": 58,
+      "paired": {
+        "works": 26,
+        "draws": 10000,
+        "two": {
+          "error": {
+            "draws": 10000,
+            "ci95": [
+              -2.370775699481008,
+              6.2794471215947345
+            ],
+            "ci995": [
+              -3.8028976038983946,
+              8.193745895872484
+            ],
+            "delta": 1.8711436547174713
+          },
+          "omission": {
+            "draws": 10000,
+            "ci95": [
+              -3.670529916512059,
+              2.724924885048357
+            ],
+            "ci995": [
+              -5.5345187353629965,
+              3.7417181603773693
+            ],
+            "delta": 0.444743935309976
+          },
+          "offered_error": {
+            "draws": 10000,
+            "ci95": [
+              -1.9724177753141159,
+              4.889080459770109
+            ],
+            "ci995": [
+              -2.958343424331386,
+              6.828471533289247
+            ],
+            "delta": 0.9034886681945551
+          },
+          "partial": {
+            "draws": 10000,
+            "ci95": [
+              -1.9571736573417247,
+              5.036456921624949
+            ],
+            "ci995": [
+              -3.2729263356562153,
+              6.815648742825231
+            ],
+            "delta": 1.676338459912273
+          }
+        },
+        "five": {
+          "error": {
+            "draws": 10000,
+            "ci95": [
+              -7.241379008588318,
+              3.615301134287705
+            ],
+            "ci995": [
+              -9.699550038483855,
+              7.135402655933712
+            ],
+            "delta": -1.4136941489882702
+          },
+          "omission": {
+            "draws": 10000,
+            "ci95": [
+              -5.0,
+              2.51626928471248
+            ],
+            "ci995": [
+              -7.910637266731017,
+              4.53151171998735
+            ],
+            "delta": -0.4480519480519476
+          },
+          "offered_error": {
+            "draws": 10000,
+            "ci95": [
+              -4.8412721727939125,
+              1.984222191116089
+            ],
+            "ci995": [
+              -7.116819098143238,
+              3.75
+            ],
+            "delta": -1.4396681749622928
+          },
+          "partial": {
+            "draws": 10000,
+            "ci95": [
+              -6.824610331312012,
+              2.877961956521732
+            ],
+            "ci995": [
+              -9.345429919908469,
+              5.246894531938652
+            ],
+            "delta": -1.2983095336036499
+          }
+        },
+        "random": {
+          "error": {
+            "mean": 56.11983187284111,
+            "draws": 10000,
+            "ci95": [
+              53.61548819392698,
+              58.69346610447947
+            ],
+            "ci995": [
+              52.701101010101006,
+              59.92131558665842
+            ]
+          },
+          "omission": {
+            "mean": 19.460239632440796,
+            "draws": 10000,
+            "ci95": [
+              17.45945945945946,
+              21.305555555555554
+            ],
+            "ci995": [
+              16.53846153846154,
+              22.078952702702704
+            ]
+          },
+          "offered_error": {
+            "mean": 32.77904641403976,
+            "draws": 10000,
+            "ci95": [
+              31.15,
+              34.528301886792455
+            ],
+            "ci995": [
+              30.566011530398324,
+              35.38597457627119
+            ]
+          },
+          "partial": {
+            "mean": 51.25524352661378,
+            "draws": 10000,
+            "ci95": [
+              48.9370484425613,
+              53.56174517418548
+            ],
+            "ci995": [
+              47.98752330776808,
+              54.51940262876023
+            ]
+          }
+        }
+      },
+      "two": {
+        "error": 55.837539818671885,
+        "partial": 51.032345013477084,
+        "offered_error": 32.23376623376623,
+        "omission": 19.69811320754717,
+        "unresolved_empty": 3.9056603773584904,
+        "no_majority": 7.113452585150698,
+        "proposed": 81.0
+      },
+      "staged": {
+        "error": 57.70868347338936,
+        "partial": 52.70868347338936,
+        "offered_error": 33.13725490196079,
+        "omission": 20.142857142857146,
+        "unresolved_empty": 4.428571428571429,
+        "no_majority": 8.428571428571429,
+        "proposed": 81.0
+      },
+      "five": {
+        "error": 59.12237762237763,
+        "partial": 54.00699300699301,
+        "offered_error": 34.57692307692308,
+        "omission": 20.590909090909093,
+        "unresolved_empty": 3.9545454545454546,
+        "no_majority": 8.185314685314685,
+        "proposed": 81.0
+      }
+    }
+  },
+  "observed": {
+    "error": 40.0,
+    "partial": 36.0,
+    "offered_error": 26.0,
+    "omission": 13.0,
+    "unresolved_empty": 1.0,
+    "no_majority": 3.0,
+    "proposed": 39.0
+  },
+  "contexts": 40,
+  "expanded_words": 241,
+  "by_rank": [
+    {
+      "rank": 1,
+      "escalate": true,
+      "words": 19,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 2,
+      "escalate": true,
+      "words": 20,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 3,
+      "escalate": true,
+      "words": 8,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 4,
+      "escalate": true,
+      "words": 13,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 5,
+      "escalate": true,
+      "words": 9,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 6,
+      "escalate": true,
+      "words": 9,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 7,
+      "escalate": true,
+      "words": 11,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 8,
+      "escalate": true,
+      "words": 10,
+      "disagreement": 1.0
+    },
+    {
+      "rank": 9,
+      "escalate": true,
+      "words": 15,
+      "disagreement": 0.6666666666666666
+    },
+    {
+      "rank": 10,
+      "escalate": true,
+      "words": 7,
+      "disagreement": 0.5714285714285714
+    },
+    {
+      "rank": 11,
+      "escalate": true,
+      "words": 7,
+      "disagreement": 0.5714285714285714
+    },
+    {
+      "rank": 12,
+      "escalate": true,
+      "words": 13,
+      "disagreement": 0.5384615384615384
+    },
+    {
+      "rank": 13,
+      "escalate": true,
+      "words": 11,
+      "disagreement": 0.45454545454545453
+    },
+    {
+      "rank": 14,
+      "escalate": true,
+      "words": 7,
+      "disagreement": 0.42857142857142855
+    },
+    {
+      "rank": 15,
+      "escalate": true,
+      "words": 19,
+      "disagreement": 0.42105263157894735
+    },
+    {
+      "rank": 16,
+      "escalate": true,
+      "words": 19,
+      "disagreement": 0.42105263157894735
+    },
+    {
+      "rank": 17,
+      "escalate": true,
+      "words": 10,
+      "disagreement": 0.4
+    },
+    {
+      "rank": 18,
+      "escalate": true,
+      "words": 10,
+      "disagreement": 0.4
+    },
+    {
+      "rank": 19,
+      "escalate": true,
+      "words": 13,
+      "disagreement": 0.38461538461538464
+    },
+    {
+      "rank": 20,
+      "escalate": true,
+      "words": 11,
+      "disagreement": 0.36363636363636365
+    },
+    {
+      "rank": 21,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.35714285714285715
+    },
+    {
+      "rank": 22,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.35714285714285715
+    },
+    {
+      "rank": 23,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.35714285714285715
+    },
+    {
+      "rank": 24,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.3333333333333333
+    },
+    {
+      "rank": 25,
+      "escalate": false,
+      "words": 18,
+      "disagreement": 0.3333333333333333
+    },
+    {
+      "rank": 26,
+      "escalate": false,
+      "words": 18,
+      "disagreement": 0.3333333333333333
+    },
+    {
+      "rank": 27,
+      "escalate": false,
+      "words": 13,
+      "disagreement": 0.3076923076923077
+    },
+    {
+      "rank": 28,
+      "escalate": false,
+      "words": 7,
+      "disagreement": 0.2857142857142857
+    },
+    {
+      "rank": 29,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.2857142857142857
+    },
+    {
+      "rank": 30,
+      "escalate": false,
+      "words": 7,
+      "disagreement": 0.2857142857142857
+    },
+    {
+      "rank": 31,
+      "escalate": false,
+      "words": 21,
+      "disagreement": 0.2857142857142857
+    },
+    {
+      "rank": 32,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.2857142857142857
+    },
+    {
+      "rank": 33,
+      "escalate": false,
+      "words": 7,
+      "disagreement": 0.2857142857142857
+    },
+    {
+      "rank": 34,
+      "escalate": false,
+      "words": 15,
+      "disagreement": 0.26666666666666666
+    },
+    {
+      "rank": 35,
+      "escalate": false,
+      "words": 12,
+      "disagreement": 0.25
+    },
+    {
+      "rank": 36,
+      "escalate": false,
+      "words": 8,
+      "disagreement": 0.25
+    },
+    {
+      "rank": 37,
+      "escalate": false,
+      "words": 8,
+      "disagreement": 0.25
+    },
+    {
+      "rank": 38,
+      "escalate": false,
+      "words": 17,
+      "disagreement": 0.23529411764705882
+    },
+    {
+      "rank": 39,
+      "escalate": false,
+      "words": 13,
+      "disagreement": 0.23076923076923078
+    },
+    {
+      "rank": 40,
+      "escalate": false,
+      "words": 9,
+      "disagreement": 0.2222222222222222
+    },
+    {
+      "rank": 41,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.21428571428571427
+    },
+    {
+      "rank": 42,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.21428571428571427
+    },
+    {
+      "rank": 43,
+      "escalate": false,
+      "words": 19,
+      "disagreement": 0.21052631578947367
+    },
+    {
+      "rank": 44,
+      "escalate": false,
+      "words": 10,
+      "disagreement": 0.2
+    },
+    {
+      "rank": 45,
+      "escalate": false,
+      "words": 15,
+      "disagreement": 0.2
+    },
+    {
+      "rank": 46,
+      "escalate": false,
+      "words": 16,
+      "disagreement": 0.1875
+    },
+    {
+      "rank": 47,
+      "escalate": false,
+      "words": 11,
+      "disagreement": 0.18181818181818182
+    },
+    {
+      "rank": 48,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.16666666666666666
+    },
+    {
+      "rank": 49,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.16666666666666666
+    },
+    {
+      "rank": 50,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.16666666666666666
+    },
+    {
+      "rank": 51,
+      "escalate": false,
+      "words": 12,
+      "disagreement": 0.16666666666666666
+    },
+    {
+      "rank": 52,
+      "escalate": false,
+      "words": 12,
+      "disagreement": 0.16666666666666666
+    },
+    {
+      "rank": 53,
+      "escalate": false,
+      "words": 12,
+      "disagreement": 0.16666666666666666
+    },
+    {
+      "rank": 54,
+      "escalate": false,
+      "words": 19,
+      "disagreement": 0.15789473684210525
+    },
+    {
+      "rank": 55,
+      "escalate": false,
+      "words": 13,
+      "disagreement": 0.15384615384615385
+    },
+    {
+      "rank": 56,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.14285714285714285
+    },
+    {
+      "rank": 57,
+      "escalate": false,
+      "words": 7,
+      "disagreement": 0.14285714285714285
+    },
+    {
+      "rank": 58,
+      "escalate": false,
+      "words": 7,
+      "disagreement": 0.14285714285714285
+    },
+    {
+      "rank": 59,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.14285714285714285
+    },
+    {
+      "rank": 60,
+      "escalate": false,
+      "words": 7,
+      "disagreement": 0.14285714285714285
+    },
+    {
+      "rank": 61,
+      "escalate": false,
+      "words": 15,
+      "disagreement": 0.13333333333333333
+    },
+    {
+      "rank": 62,
+      "escalate": false,
+      "words": 8,
+      "disagreement": 0.125
+    },
+    {
+      "rank": 63,
+      "escalate": false,
+      "words": 20,
+      "disagreement": 0.1
+    },
+    {
+      "rank": 64,
+      "escalate": false,
+      "words": 10,
+      "disagreement": 0.1
+    },
+    {
+      "rank": 65,
+      "escalate": false,
+      "words": 12,
+      "disagreement": 0.08333333333333333
+    },
+    {
+      "rank": 66,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.07142857142857142
+    },
+    {
+      "rank": 67,
+      "escalate": false,
+      "words": 14,
+      "disagreement": 0.07142857142857142
+    },
+    {
+      "rank": 68,
+      "escalate": false,
+      "words": 16,
+      "disagreement": 0.0625
+    },
+    {
+      "rank": 69,
+      "escalate": false,
+      "words": 19,
+      "disagreement": 0.05263157894736842
+    },
+    {
+      "rank": 70,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 71,
+      "escalate": false,
+      "words": 9,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 72,
+      "escalate": false,
+      "words": 19,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 73,
+      "escalate": false,
+      "words": 17,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 74,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 75,
+      "escalate": false,
+      "words": 13,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 76,
+      "escalate": false,
+      "words": 8,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 77,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 78,
+      "escalate": false,
+      "words": 8,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 79,
+      "escalate": false,
+      "words": 6,
+      "disagreement": 0.0
+    },
+    {
+      "rank": 80,
+      "escalate": false,
+      "words": 9,
+      "disagreement": 0.0
+    }
+  ],
+  "primary": {
+    "before": 36.276315789473685,
+    "after": 40.0,
+    "higher": true,
+    "unit": "count",
+    "scale": 1,
+    "delta": 3.723684210526315,
+    "ci95": [
+      -1.0038767020845025,
+      8.11727273747027
+    ],
+    "ci995": [
+      -2.4243893467994657,
+      10.903712763409965
+    ],
+    "draws": 10000
+  }
+}
