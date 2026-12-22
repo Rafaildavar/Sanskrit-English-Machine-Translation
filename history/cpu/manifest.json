@@ -1645,6 +1645,63 @@
       "transformers": "5.17.0"
     }
   },
+  "c6d": {
+    "run_id": "fc1cb3591f1648c7b87ce25e7b181971",
+    "summary_sha256": "8e32faa0f864686e885d02e0cf53df72152f9cac422b9c82dafde2da9590a779",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ffe1452b6a964b5ab9d66c84b98ac14791f9955b96e8408904903e2a3f5f500c",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "main": "qwen35-9b-mitra",
+      "others": [
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "dataset": "train",
+      "gold_minimum": 2,
+      "main_rule": "support_alt",
+      "budget": 67,
+      "draws": 5000,
+      "tokenization": "en_tokens, skip punctuation",
+      "ties": "uniform expectation"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "172b2c93a9d9b378f47729bc5c40bd95a0e7e1c1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_empty.py",
+      "module_sha256": "1b6e798c8f1005c0a8a8b58b953210a38be619c8a8c2b138e4a328bfa792bbff",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c7": {
     "run_id": "ec4cd91027bb4c08bff3df6af49b0b75",
     "summary_sha256": "f0c8a17e24fc35753cc68f78410aaaaa84571cefa6544c9d994c04d46d0e7b36",

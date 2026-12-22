@@ -1,0 +1,1379 @@
+{
+  "n": 959,
+  "sentences": 80,
+  "works": 26,
+  "totals": {
+    "error": 125,
+    "partial": 113,
+    "offered_error": 53,
+    "omission": 57,
+    "unresolved_empty": 15,
+    "no_majority": 22,
+    "proposed": 559
+  },
+  "by_votes": {
+    "offered0": {
+      "n": 8,
+      "errors": 7,
+      "omission": 0,
+      "alternative_3": 7
+    },
+    "offered1": {
+      "n": 21,
+      "errors": 8,
+      "omission": 0,
+      "alternative_3": 17
+    },
+    "offered2": {
+      "n": 38,
+      "errors": 9,
+      "omission": 0,
+      "alternative_3": 18
+    },
+    "offered3": {
+      "n": 72,
+      "errors": 7,
+      "omission": 0,
+      "alternative_3": 0
+    },
+    "offered4": {
+      "n": 97,
+      "errors": 11,
+      "omission": 0,
+      "alternative_3": 0
+    },
+    "offered5": {
+      "n": 323,
+      "errors": 11,
+      "omission": 0,
+      "alternative_3": 0
+    },
+    "empty0": {
+      "n": 1,
+      "errors": 1,
+      "omission": 1,
+      "alternative_3": 1
+    },
+    "empty1": {
+      "n": 15,
+      "errors": 4,
+      "omission": 4,
+      "alternative_3": 9
+    },
+    "empty2": {
+      "n": 21,
+      "errors": 10,
+      "omission": 7,
+      "alternative_3": 10
+    },
+    "empty3": {
+      "n": 39,
+      "errors": 17,
+      "omission": 15,
+      "alternative_3": 0
+    },
+    "empty4": {
+      "n": 77,
+      "errors": 15,
+      "omission": 13,
+      "alternative_3": 0
+    },
+    "empty5": {
+      "n": 247,
+      "errors": 25,
+      "omission": 17,
+      "alternative_3": 0
+    }
+  },
+  "budgets": {
+    "8": {
+      "random": {
+        "error": 1.0427528675703859,
+        "partial": 0.942648592283629,
+        "offered_error": 0.4421272158498437,
+        "omission": 0.475495307612096,
+        "unresolved_empty": 0.1251303441084463,
+        "no_majority": 0.1835245046923879,
+        "proposed": 4.6631908237747615
+      },
+      "conf": {
+        "error": 1.263157894736842,
+        "partial": 0.8421052631578947,
+        "offered_error": 1.263157894736842,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.0,
+        "proposed": 2.9473684210526314
+      },
+      "c6": {
+        "error": 7.0,
+        "partial": 6.0,
+        "offered_error": 7.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 1.0,
+        "proposed": 8.0
+      },
+      "votes": {
+        "error": 7.111111111111111,
+        "partial": 6.222222222222221,
+        "offered_error": 6.222222222222222,
+        "omission": 0.8888888888888888,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.8888888888888888,
+        "proposed": 7.111111111111111
+      },
+      "fraction": {
+        "error": 7.111111111111111,
+        "partial": 6.222222222222221,
+        "offered_error": 6.222222222222222,
+        "omission": 0.8888888888888888,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.8888888888888888,
+        "proposed": 7.111111111111111
+      },
+      "support_alt": {
+        "error": 7.0,
+        "partial": 7.0,
+        "offered_error": 6.0,
+        "omission": 1.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.0,
+        "proposed": 7.0
+      },
+      "alt_first": {
+        "error": 6.466666666666667,
+        "partial": 6.4,
+        "offered_error": 5.4,
+        "omission": 1.0666666666666667,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.06666666666666667,
+        "proposed": 6.666666666666667
+      }
+    },
+    "29": {
+      "random": {
+        "error": 3.7799791449426494,
+        "partial": 3.4171011470281547,
+        "offered_error": 1.602711157455683,
+        "omission": 1.723670490093848,
+        "unresolved_empty": 0.45359749739311783,
+        "no_majority": 0.6652763295099062,
+        "proposed": 16.90406673618354
+      },
+      "conf": {
+        "error": 4.333333333333333,
+        "partial": 3.333333333333333,
+        "offered_error": 4.333333333333333,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.0,
+        "proposed": 11.666666666666666
+      },
+      "c6": {
+        "error": 15.0,
+        "partial": 12.0,
+        "offered_error": 15.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.0,
+        "proposed": 29.0
+      },
+      "votes": {
+        "error": 14.666666666666664,
+        "partial": 12.555555555555555,
+        "offered_error": 11.444444444444443,
+        "omission": 3.2222222222222223,
+        "unresolved_empty": 0.0,
+        "no_majority": 1.5555555555555556,
+        "proposed": 19.666666666666668
+      },
+      "fraction": {
+        "error": 15.2,
+        "partial": 12.600000000000001,
+        "offered_error": 12.6,
+        "omission": 2.6,
+        "unresolved_empty": 0.0,
+        "no_majority": 1.8,
+        "proposed": 20.799999999999997
+      },
+      "support_alt": {
+        "error": 15.90909090909091,
+        "partial": 13.454545454545455,
+        "offered_error": 13.454545454545455,
+        "omission": 2.4545454545454546,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.0,
+        "proposed": 21.181818181818183
+      },
+      "alt_first": {
+        "error": 15.09090909090909,
+        "partial": 13.545454545454545,
+        "offered_error": 12.545454545454545,
+        "omission": 2.5454545454545454,
+        "unresolved_empty": 0.0,
+        "no_majority": 1.0,
+        "proposed": 20.818181818181817
+      }
+    },
+    "48": {
+      "random": {
+        "error": 6.256517205422317,
+        "partial": 5.655891553701775,
+        "offered_error": 2.652763295099062,
+        "omission": 2.852971845672576,
+        "unresolved_empty": 0.7507820646506778,
+        "no_majority": 1.1011470281543274,
+        "proposed": 27.979144942648574
+      },
+      "conf": {
+        "error": 6.511627906976744,
+        "partial": 5.511627906976744,
+        "offered_error": 5.302325581395349,
+        "omission": 1.2093023255813953,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.0,
+        "proposed": 21.348837209302328
+      },
+      "c6": {
+        "error": 19.5,
+        "partial": 15.5,
+        "offered_error": 19.5,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 48.0
+      },
+      "votes": {
+        "error": 20.966101694915253,
+        "partial": 17.864406779661017,
+        "offered_error": 15.457627118644067,
+        "omission": 5.355932203389831,
+        "unresolved_empty": 0.15254237288135594,
+        "no_majority": 2.254237288135593,
+        "proposed": 30.932203389830505
+      },
+      "fraction": {
+        "error": 21.05,
+        "partial": 17.975,
+        "offered_error": 15.524999999999999,
+        "omission": 5.45,
+        "unresolved_empty": 0.075,
+        "no_majority": 2.1500000000000004,
+        "proposed": 30.950000000000006
+      },
+      "support_alt": {
+        "error": 21.17857142857143,
+        "partial": 18.17857142857143,
+        "offered_error": 15.642857142857144,
+        "omission": 5.5357142857142865,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.107142857142857,
+        "proposed": 30.92857142857143
+      },
+      "alt_first": {
+        "error": 21.5,
+        "partial": 19.5,
+        "offered_error": 16.0,
+        "omission": 5.5,
+        "unresolved_empty": 0.0,
+        "no_majority": 1.5,
+        "proposed": 33.0
+      }
+    },
+    "67": {
+      "random": {
+        "error": 8.733055265901983,
+        "partial": 7.894681960375392,
+        "offered_error": 3.7028154327424407,
+        "omission": 3.982273201251304,
+        "unresolved_empty": 1.047966631908238,
+        "no_majority": 1.5370177267987488,
+        "proposed": 39.0542231491136
+      },
+      "conf": {
+        "error": 8.720930232558139,
+        "partial": 7.72093023255814,
+        "offered_error": 5.7441860465116275,
+        "omission": 2.9767441860465116,
+        "unresolved_empty": 0.0,
+        "no_majority": 0.0,
+        "proposed": 30.627906976744185
+      },
+      "c6": {
+        "error": 24.0,
+        "partial": 19.0,
+        "offered_error": 24.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 4.0,
+        "proposed": 67.0
+      },
+      "votes": {
+        "error": 27.08474576271186,
+        "partial": 23.338983050847457,
+        "offered_error": 18.35593220338983,
+        "omission": 7.610169491525423,
+        "unresolved_empty": 1.1186440677966103,
+        "no_majority": 3.864406779661017,
+        "proposed": 43.16949152542372
+      },
+      "fraction": {
+        "error": 27.7,
+        "partial": 24.15,
+        "offered_error": 18.85,
+        "omission": 8.3,
+        "unresolved_empty": 0.55,
+        "no_majority": 3.0999999999999996,
+        "proposed": 43.3
+      },
+      "support_alt": {
+        "error": 28.64285714285714,
+        "partial": 25.642857142857142,
+        "offered_error": 19.71428571428571,
+        "omission": 8.928571428571427,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.7857142857142856,
+        "proposed": 43.14285714285714
+      },
+      "alt_first": {
+        "error": 29.200000000000003,
+        "partial": 26.200000000000003,
+        "offered_error": 20.4,
+        "omission": 8.8,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 44.6
+      }
+    },
+    "96": {
+      "random": {
+        "error": 12.513034410844634,
+        "partial": 11.31178310740355,
+        "offered_error": 5.305526590198124,
+        "omission": 5.705943691345152,
+        "unresolved_empty": 1.5015641293013555,
+        "no_majority": 2.202294056308655,
+        "proposed": 55.95828988529715
+      },
+      "conf": {
+        "error": 12.727272727272727,
+        "partial": 11.727272727272727,
+        "offered_error": 6.0,
+        "omission": 4.7272727272727275,
+        "unresolved_empty": 2.0,
+        "no_majority": 2.0,
+        "proposed": 45.54545454545455
+      },
+      "c6": {
+        "error": 26.819444444444443,
+        "partial": 20.61111111111111,
+        "offered_error": 26.819444444444443,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 5.208333333333333,
+        "proposed": 96.00000000000003
+      },
+      "votes": {
+        "error": 36.42372881355932,
+        "partial": 31.69491525423729,
+        "offered_error": 22.779661016949152,
+        "omission": 11.050847457627118,
+        "unresolved_empty": 2.593220338983051,
+        "no_majority": 6.322033898305085,
+        "proposed": 61.847457627118644
+      },
+      "fraction": {
+        "error": 36.53846153846154,
+        "partial": 32.53846153846154,
+        "offered_error": 22.846153846153847,
+        "omission": 11.846153846153847,
+        "unresolved_empty": 1.8461538461538463,
+        "no_majority": 4.846153846153847,
+        "proposed": 60.92307692307693
+      },
+      "support_alt": {
+        "error": 36.33333333333333,
+        "partial": 32.0,
+        "offered_error": 23.333333333333332,
+        "omission": 11.333333333333334,
+        "unresolved_empty": 1.6666666666666665,
+        "no_majority": 5.0,
+        "proposed": 61.66666666666666
+      },
+      "alt_first": {
+        "error": 36.25,
+        "partial": 32.16666666666667,
+        "offered_error": 23.41666666666667,
+        "omission": 11.749999999999998,
+        "unresolved_empty": 1.0833333333333333,
+        "no_majority": 4.25,
+        "proposed": 61.16666666666666
+      }
+    },
+    "139": {
+      "random": {
+        "error": 18.11783107403545,
+        "partial": 16.378519290928047,
+        "offered_error": 7.681960375391031,
+        "omission": 8.261730969760166,
+        "unresolved_empty": 2.174139728884254,
+        "no_majority": 3.1887382690302397,
+        "proposed": 81.02294056308656
+      },
+      "conf": {
+        "error": 21.611111111111114,
+        "partial": 20.611111111111114,
+        "offered_error": 8.833333333333334,
+        "omission": 9.777777777777779,
+        "unresolved_empty": 3.0,
+        "no_majority": 3.0,
+        "proposed": 67.11111111111111
+      },
+      "c6": {
+        "error": 31.0,
+        "partial": 23.0,
+        "offered_error": 31.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 7.0,
+        "proposed": 139.0
+      },
+      "votes": {
+        "error": 46.567567567567565,
+        "partial": 40.621621621621614,
+        "offered_error": 26.207207207207205,
+        "omission": 16.72972972972973,
+        "unresolved_empty": 3.6306306306306304,
+        "no_majority": 8.576576576576576,
+        "proposed": 89.7027027027027
+      },
+      "fraction": {
+        "error": 49.564516129032256,
+        "partial": 44.24193548387096,
+        "offered_error": 26.967741935483872,
+        "omission": 19.274193548387096,
+        "unresolved_empty": 3.32258064516129,
+        "no_majority": 8.306451612903224,
+        "proposed": 86.46774193548387
+      },
+      "support_alt": {
+        "error": 49.9375,
+        "partial": 44.20833333333333,
+        "offered_error": 27.64583333333333,
+        "omission": 18.5625,
+        "unresolved_empty": 3.7291666666666665,
+        "no_majority": 9.1875,
+        "proposed": 85.95833333333333
+      },
+      "alt_first": {
+        "error": 49.6875,
+        "partial": 44.70833333333333,
+        "offered_error": 27.89583333333333,
+        "omission": 19.8125,
+        "unresolved_empty": 1.9791666666666665,
+        "no_majority": 6.9375,
+        "proposed": 84.45833333333334
+      }
+    },
+    "192": {
+      "random": {
+        "error": 25.026068821689268,
+        "partial": 22.6235662148071,
+        "offered_error": 10.611053180396247,
+        "omission": 11.411887382690304,
+        "unresolved_empty": 3.003128258602711,
+        "no_majority": 4.40458811261731,
+        "proposed": 111.9165797705943
+      },
+      "conf": {
+        "error": 30.63076923076923,
+        "partial": 29.63076923076923,
+        "offered_error": 10.569230769230769,
+        "omission": 14.707692307692307,
+        "unresolved_empty": 5.3538461538461535,
+        "no_majority": 5.3538461538461535,
+        "proposed": 93.8923076923077
+      },
+      "c6": {
+        "error": 37.01030927835052,
+        "partial": 28.463917525773194,
+        "offered_error": 37.01030927835052,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 7.0,
+        "proposed": 192.00000000000006
+      },
+      "votes": {
+        "error": 58.02702702702703,
+        "partial": 50.648648648648646,
+        "offered_error": 29.54954954954955,
+        "omission": 23.89189189189189,
+        "unresolved_empty": 4.585585585585585,
+        "no_majority": 10.963963963963963,
+        "proposed": 124.0810810810811
+      },
+      "fraction": {
+        "error": 62.48275862068965,
+        "partial": 54.58620689655172,
+        "offered_error": 30.89655172413793,
+        "omission": 26.586206896551722,
+        "unresolved_empty": 5.0,
+        "no_majority": 12.0,
+        "proposed": 120.13793103448276
+      },
+      "support_alt": {
+        "error": 62.37209302325581,
+        "partial": 54.51162790697674,
+        "offered_error": 30.86046511627907,
+        "omission": 26.58139534883721,
+        "unresolved_empty": 4.930232558139535,
+        "no_majority": 11.86046511627907,
+        "proposed": 119.97674418604652
+      },
+      "alt_first": {
+        "error": 62.37209302325581,
+        "partial": 54.51162790697674,
+        "offered_error": 30.86046511627907,
+        "omission": 26.58139534883721,
+        "unresolved_empty": 4.930232558139535,
+        "no_majority": 11.86046511627907,
+        "proposed": 119.97674418604652
+      }
+    },
+    "240": {
+      "random": {
+        "error": 31.282586027111584,
+        "partial": 28.27945776850887,
+        "offered_error": 13.263816475495311,
+        "omission": 14.264859228362882,
+        "unresolved_empty": 3.7539103232533897,
+        "no_majority": 5.5057351407716375,
+        "proposed": 139.89572471324294
+      },
+      "conf": {
+        "error": 39.272727272727266,
+        "partial": 36.272727272727266,
+        "offered_error": 16.18181818181818,
+        "omission": 17.09090909090909,
+        "unresolved_empty": 6.0,
+        "no_majority": 8.09090909090909,
+        "proposed": 120.27272727272728
+      },
+      "c6": {
+        "error": 42.136222910216716,
+        "partial": 33.09907120743034,
+        "offered_error": 42.136222910216716,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 7.0,
+        "proposed": 240.0
+      },
+      "votes": {
+        "error": 66.73563218390805,
+        "partial": 58.5919540229885,
+        "offered_error": 32.58045977011494,
+        "omission": 28.867816091954026,
+        "unresolved_empty": 5.287356321839081,
+        "no_majority": 12.28735632183908,
+        "proposed": 152.93678160919538
+      },
+      "fraction": {
+        "error": 71.37209302325581,
+        "partial": 62.84883720930233,
+        "offered_error": 34.139534883720934,
+        "omission": 31.186046511627907,
+        "unresolved_empty": 6.046511627906977,
+        "no_majority": 13.046511627906977,
+        "proposed": 146.06976744186048
+      },
+      "support_alt": {
+        "error": 67.65116279069767,
+        "partial": 59.36046511627906,
+        "offered_error": 32.74418604651163,
+        "omission": 29.325581395348838,
+        "unresolved_empty": 5.5813953488372094,
+        "no_majority": 12.581395348837209,
+        "proposed": 152.37209302325581
+      },
+      "alt_first": {
+        "error": 71.37209302325581,
+        "partial": 62.84883720930233,
+        "offered_error": 34.139534883720934,
+        "omission": 31.186046511627907,
+        "unresolved_empty": 6.046511627906977,
+        "no_majority": 13.046511627906977,
+        "proposed": 146.06976744186048
+      }
+    },
+    "360": {
+      "random": {
+        "error": 46.92387904066737,
+        "partial": 42.4191866527633,
+        "offered_error": 19.895724713242963,
+        "omission": 21.397288842544317,
+        "unresolved_empty": 5.630865484880083,
+        "no_majority": 8.258602711157454,
+        "proposed": 209.8435870698646
+      },
+      "conf": {
+        "error": 59.526315789473685,
+        "partial": 54.36842105263158,
+        "offered_error": 26.157894736842106,
+        "omission": 25.789473684210527,
+        "unresolved_empty": 7.578947368421053,
+        "no_majority": 11.578947368421053,
+        "proposed": 189.26315789473685
+      },
+      "c6": {
+        "error": 46.22291021671826,
+        "partial": 36.07120743034056,
+        "offered_error": 46.22291021671826,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 7.0,
+        "proposed": 360.0000000000002
+      },
+      "votes": {
+        "error": 84.66666666666667,
+        "partial": 75.83333333333334,
+        "offered_error": 40.16666666666667,
+        "omission": 37.833333333333336,
+        "unresolved_empty": 6.666666666666667,
+        "no_majority": 13.666666666666668,
+        "proposed": 219.83333333333331
+      },
+      "fraction": {
+        "error": 84.35988200589969,
+        "partial": 75.0103244837758,
+        "offered_error": 38.86430678466077,
+        "omission": 37.56342182890856,
+        "unresolved_empty": 7.932153392330383,
+        "no_majority": 14.932153392330385,
+        "proposed": 213.5589970501473
+      },
+      "support_alt": {
+        "error": 85.70454545454544,
+        "partial": 76.70454545454544,
+        "offered_error": 40.35227272727273,
+        "omission": 38.35227272727273,
+        "unresolved_empty": 7.0,
+        "no_majority": 14.0,
+        "proposed": 219.19318181818184
+      },
+      "alt_first": {
+        "error": 85.70454545454544,
+        "partial": 76.70454545454544,
+        "offered_error": 40.35227272727273,
+        "omission": 38.35227272727273,
+        "unresolved_empty": 7.0,
+        "no_majority": 14.0,
+        "proposed": 219.19318181818184
+      }
+    },
+    "480": {
+      "random": {
+        "error": 62.56517205422317,
+        "partial": 56.55891553701774,
+        "offered_error": 26.527632950990622,
+        "omission": 28.529718456725764,
+        "unresolved_empty": 7.507820646506779,
+        "no_majority": 11.011470281543275,
+        "proposed": 279.7914494264859
+      },
+      "conf": {
+        "error": 79.66666666666667,
+        "partial": 73.66666666666667,
+        "offered_error": 30.666666666666664,
+        "omission": 39.0,
+        "unresolved_empty": 10.0,
+        "no_majority": 14.0,
+        "proposed": 250.33333333333334
+      },
+      "c6": {
+        "error": 50.309597523219814,
+        "partial": 39.04334365325077,
+        "offered_error": 50.309597523219814,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 7.0,
+        "proposed": 479.9999999999998
+      },
+      "votes": {
+        "error": 94.74736842105264,
+        "partial": 85.26842105263158,
+        "offered_error": 43.756140350877196,
+        "omission": 42.7140350877193,
+        "unresolved_empty": 8.27719298245614,
+        "no_majority": 15.277192982456143,
+        "proposed": 287.5666666666667
+      },
+      "fraction": {
+        "error": 92.50147492625369,
+        "partial": 82.62094395280238,
+        "offered_error": 41.69616519174041,
+        "omission": 41.45722713864306,
+        "unresolved_empty": 9.348082595870206,
+        "no_majority": 16.348082595870206,
+        "proposed": 282.7625368731565
+      },
+      "support_alt": {
+        "error": 94.74736842105264,
+        "partial": 85.26842105263158,
+        "offered_error": 43.756140350877196,
+        "omission": 42.7140350877193,
+        "unresolved_empty": 8.27719298245614,
+        "no_majority": 15.277192982456143,
+        "proposed": 287.5666666666667
+      },
+      "alt_first": {
+        "error": 94.74736842105264,
+        "partial": 85.26842105263158,
+        "offered_error": 43.756140350877196,
+        "omission": 42.7140350877193,
+        "unresolved_empty": 8.27719298245614,
+        "no_majority": 15.277192982456143,
+        "proposed": 287.5666666666667
+      }
+    },
+    "559": {
+      "random": {
+        "error": 72.8623566214807,
+        "partial": 65.86757038581857,
+        "offered_error": 30.893639207507817,
+        "omission": 33.22523461939521,
+        "unresolved_empty": 8.743482794577684,
+        "no_majority": 12.823774765380604,
+        "proposed": 325.8404588112614
+      },
+      "conf": {
+        "error": 89.75,
+        "partial": 83.25,
+        "offered_error": 33.75,
+        "omission": 45.5,
+        "unresolved_empty": 10.5,
+        "no_majority": 15.0,
+        "proposed": 296.75
+      },
+      "c6": {
+        "error": 53.0,
+        "partial": 41.0,
+        "offered_error": 53.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 7.0,
+        "proposed": 559.0
+      },
+      "votes": {
+        "error": 99.73684210526315,
+        "partial": 89.8421052631579,
+        "offered_error": 45.280701754385966,
+        "omission": 45.07017543859649,
+        "unresolved_empty": 9.385964912280702,
+        "no_majority": 16.385964912280702,
+        "proposed": 332.3333333333336
+      },
+      "fraction": {
+        "error": 97.8613569321534,
+        "partial": 87.63126843657817,
+        "offered_error": 43.560471976401175,
+        "omission": 44.02064896755162,
+        "unresolved_empty": 10.280235988200591,
+        "no_majority": 17.28023598820059,
+        "proposed": 328.32153392330406
+      },
+      "support_alt": {
+        "error": 99.73684210526315,
+        "partial": 89.8421052631579,
+        "offered_error": 45.280701754385966,
+        "omission": 45.07017543859649,
+        "unresolved_empty": 9.385964912280702,
+        "no_majority": 16.385964912280702,
+        "proposed": 332.3333333333336
+      },
+      "alt_first": {
+        "error": 99.73684210526315,
+        "partial": 89.8421052631579,
+        "offered_error": 45.280701754385966,
+        "omission": 45.07017543859649,
+        "unresolved_empty": 9.385964912280702,
+        "no_majority": 16.385964912280702,
+        "proposed": 332.3333333333336
+      }
+    }
+  },
+  "observed": {
+    "error": 28.0,
+    "partial": 25.0,
+    "offered_error": 20.0,
+    "omission": 8.0,
+    "unresolved_empty": 0.0,
+    "no_majority": 3.0,
+    "proposed": 43.0
+  },
+  "no_majority_removed": {
+    "random": {
+      "error": 7.3649946638207044,
+      "partial": 6.864461045891141,
+      "offered_error": 3.2892209178228384,
+      "omission": 4.075773745997865,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 39.47065101387408
+    },
+    "conf": {
+      "error": 8.720930232558139,
+      "partial": 7.720930232558139,
+      "offered_error": 5.7441860465116275,
+      "omission": 2.9767441860465116,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 30.62790697674419
+    },
+    "c6": {
+      "error": 20.231884057971016,
+      "partial": 18.17391304347826,
+      "offered_error": 20.231884057971016,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 67.00000000000001
+    },
+    "votes": {
+      "error": 24.22222222222222,
+      "partial": 22.77777777777778,
+      "offered_error": 16.111111111111114,
+      "omission": 8.11111111111111,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 43.0
+    },
+    "fraction": {
+      "error": 25.578947368421055,
+      "partial": 23.947368421052634,
+      "offered_error": 16.789473684210527,
+      "omission": 8.789473684210527,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 42.789473684210535
+    },
+    "support_alt": {
+      "error": 26.888888888888886,
+      "partial": 25.888888888888886,
+      "offered_error": 17.444444444444446,
+      "omission": 9.444444444444443,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 42.111111111111114
+    },
+    "alt_first": {
+      "error": 27.1,
+      "partial": 26.1,
+      "offered_error": 17.7,
+      "omission": 9.4,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 42.8
+    }
+  },
+  "offered_only": {
+    "random": {
+      "error": 6.352415026833631,
+      "partial": 4.914132379248658,
+      "offered_error": 6.352415026833631,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.8389982110912343,
+      "proposed": 66.99999999999997
+    },
+    "conf": {
+      "error": 8.8125,
+      "partial": 7.8125,
+      "offered_error": 8.8125,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 67.0
+    },
+    "c6": {
+      "error": 24.0,
+      "partial": 19.0,
+      "offered_error": 24.0,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 4.0,
+      "proposed": 67.0
+    },
+    "votes": {
+      "error": 24.0,
+      "partial": 19.0,
+      "offered_error": 24.0,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 4.0,
+      "proposed": 67.0
+    },
+    "fraction": {
+      "error": 23.81081081081081,
+      "partial": 19.54054054054054,
+      "offered_error": 23.81081081081081,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 3.4054054054054053,
+      "proposed": 67.0
+    },
+    "support_alt": {
+      "error": 24.0,
+      "partial": 19.0,
+      "offered_error": 24.0,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 4.0,
+      "proposed": 67.0
+    },
+    "alt_first": {
+      "error": 24.53846153846154,
+      "partial": 20.23076923076923,
+      "offered_error": 24.53846153846154,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 3.615384615384615,
+      "proposed": 67.0
+    }
+  },
+  "all_available": {
+    "random": {
+      "error": 8.628787878787877,
+      "partial": 7.782828282828281,
+      "offered_error": 3.722222222222222,
+      "omission": 3.8068181818181817,
+      "unresolved_empty": 1.099747474747475,
+      "no_majority": 1.6073232323232323,
+      "proposed": 38.57575757575759
+    },
+    "conf": {
+      "error": 8.767441860465116,
+      "partial": 7.767441860465116,
+      "offered_error": 4.953488372093023,
+      "omission": 3.813953488372093,
+      "unresolved_empty": 0.0,
+      "no_majority": 0.0,
+      "proposed": 30.023255813953487
+    },
+    "c6": {
+      "error": 23.756756756756758,
+      "partial": 18.83783783783784,
+      "offered_error": 23.756756756756758,
+      "omission": 0.0,
+      "unresolved_empty": 0.0,
+      "no_majority": 4.378378378378378,
+      "proposed": 67.0
+    },
+    "votes": {
+      "error": 28.550000000000004,
+      "partial": 24.725,
+      "offered_error": 19.775000000000002,
+      "omission": 7.95,
+      "unresolved_empty": 0.825,
+      "no_majority": 3.6500000000000004,
+      "proposed": 45.45
+    },
+    "fraction": {
+      "error": 28.550000000000004,
+      "partial": 24.725,
+      "offered_error": 19.775000000000002,
+      "omission": 7.95,
+      "unresolved_empty": 0.825,
+      "no_majority": 3.6500000000000004,
+      "proposed": 45.45
+    },
+    "support_alt": {
+      "error": 29.5,
+      "partial": 26.0,
+      "offered_error": 20.5,
+      "omission": 8.5,
+      "unresolved_empty": 0.5,
+      "no_majority": 3.5,
+      "proposed": 45.0
+    },
+    "alt_first": {
+      "error": 29.5,
+      "partial": 26.0,
+      "offered_error": 20.5,
+      "omission": 8.5,
+      "unresolved_empty": 0.5,
+      "no_majority": 3.5,
+      "proposed": 45.0
+    }
+  },
+  "paired": {
+    "error": {
+      "random": {
+        "ci95": [
+          11.737314981138883,
+          26.76435097241463
+        ],
+        "draws": 5000
+      },
+      "conf": {
+        "ci95": [
+          10.142610837438424,
+          26.70194057587149
+        ],
+        "draws": 5000
+      },
+      "c6": {
+        "ci95": [
+          -0.5587454445291976,
+          10.734765624999994
+        ],
+        "draws": 5000
+      },
+      "votes": {
+        "ci95": [
+          -1.0834198113207536,
+          3.933835546635652
+        ],
+        "draws": 5000
+      },
+      "fraction": {
+        "ci95": [
+          -0.8000000000000007,
+          2.5657293483431105
+        ],
+        "draws": 5000
+      },
+      "alt_first": {
+        "ci95": [
+          -2.9336206896551724,
+          3.1538888888888876
+        ],
+        "draws": 5000
+      }
+    },
+    "partial": {
+      "random": {
+        "ci95": [
+          9.3986359396469,
+          24.47666403485672
+        ],
+        "draws": 5000
+      },
+      "conf": {
+        "ci95": [
+          7.025155279503106,
+          24.94887194519463
+        ],
+        "draws": 5000
+      },
+      "c6": {
+        "ci95": [
+          1.5565340909090926,
+          12.490958236610405
+        ],
+        "draws": 5000
+      },
+      "votes": {
+        "ci95": [
+          -0.23285494041020094,
+          4.747321428571425
+        ],
+        "draws": 5000
+      },
+      "fraction": {
+        "ci95": [
+          -0.7395351890756312,
+          3.3125332446808504
+        ],
+        "draws": 5000
+      },
+      "alt_first": {
+        "ci95": [
+          -3.564285714285716,
+          2.046598837209301
+        ],
+        "draws": 5000
+      }
+    },
+    "omission": {
+      "random": {
+        "ci95": [
+          -0.443489203778677,
+          9.843602285467203
+        ],
+        "draws": 5000
+      },
+      "conf": {
+        "ci95": [
+          -0.23095238095238096,
+          12.118530701754384
+        ],
+        "draws": 5000
+      },
+      "c6": {
+        "ci95": [
+          3.0,
+          14.193709677419353
+        ],
+        "draws": 5000
+      },
+      "votes": {
+        "ci95": [
+          -0.2571757518796992,
+          2.781609949123798
+        ],
+        "draws": 5000
+      },
+      "fraction": {
+        "ci95": [
+          -0.9230837789661321,
+          1.4545963840081484
+        ],
+        "draws": 5000
+      },
+      "alt_first": {
+        "ci95": [
+          -2.057142857142857,
+          2.052786377708976
+        ],
+        "draws": 5000
+      }
+    }
+  },
+  "leave_one_out": {
+    "G14garsa-eng": {
+      "random": 8.98162162162162,
+      "conf": 8.720930232558139,
+      "c6": 24.098591549295776,
+      "votes": 27.406779661016948,
+      "fraction": 28.050000000000004,
+      "support_alt": 29.035714285714285,
+      "alt_first": 29.333333333333336
+    },
+    "GE07hv_conpu": {
+      "random": 8.683798882681565,
+      "conf": 9.36111111111111,
+      "c6": 19.731343283582092,
+      "votes": 25.150943396226417,
+      "fraction": 25.735294117647058,
+      "support_alt": 26.375,
+      "alt_first": 26.375
+    },
+    "GK16dkavy": {
+      "random": 8.366137566137564,
+      "conf": 8.720930232558139,
+      "c6": 23.291666666666664,
+      "votes": 26.666666666666664,
+      "fraction": 27.473684210526315,
+      "support_alt": 28.370370370370374,
+      "alt_first": 28.799999999999997
+    },
+    "GP12visnup": {
+      "random": 8.637892376681611,
+      "conf": 8.720930232558139,
+      "c6": 24.299999999999997,
+      "votes": 27.529411764705884,
+      "fraction": 27.542857142857144,
+      "support_alt": 28.64,
+      "alt_first": 28.700000000000003
+    },
+    "GS38kautil": {
+      "random": 8.677946324387396,
+      "conf": 8.720930232558139,
+      "c6": 22.5,
+      "votes": 25.678571428571427,
+      "fraction": 26.236842105263158,
+      "support_alt": 27.210526315789473,
+      "alt_first": 27.210526315789473
+    },
+    "GSD36manu_train": {
+      "random": 8.86243386243386,
+      "conf": 8.720930232558139,
+      "c6": 24.0,
+      "votes": 27.08474576271186,
+      "fraction": 27.7,
+      "support_alt": 28.64285714285714,
+      "alt_first": 29.200000000000003
+    },
+    "GSD36visnu": {
+      "random": 8.560718057022175,
+      "conf": 8.720930232558139,
+      "c6": 23.097222222222225,
+      "votes": 26.827586206896555,
+      "fraction": 27.33333333333333,
+      "support_alt": 28.14814814814815,
+      "alt_first": 28.5
+    },
+    "GSD37gautdh_u": {
+      "random": 8.871822033898304,
+      "conf": 8.720930232558139,
+      "c6": 24.1,
+      "votes": 27.20689655172414,
+      "fraction": 27.897435897435898,
+      "support_alt": 28.642857142857142,
+      "alt_first": 29.200000000000003
+    },
+    "GSP28tantrava": {
+      "random": 8.767021276595745,
+      "conf": 8.720930232558139,
+      "c6": 22.2,
+      "votes": 25.72881355932203,
+      "fraction": 26.400000000000002,
+      "support_alt": 27.42857142857143,
+      "alt_first": 27.799999999999997
+    },
+    "GSP29nyamanu": {
+      "random": 8.875135722041263,
+      "conf": 8.878787878787879,
+      "c6": 24.388888888888886,
+      "votes": 28.189655172413794,
+      "fraction": 28.97435897435897,
+      "support_alt": 29.821428571428577,
+      "alt_first": 30.0
+    },
+    "GSP30tantralu2": {
+      "random": 8.51890034364261,
+      "conf": 9.6,
+      "c6": 23.193548387096776,
+      "votes": 25.14545454545454,
+      "fraction": 26.081081081081084,
+      "support_alt": 27.333333333333332,
+      "alt_first": 27.333333333333332
+    },
+    "GSP31iskamatu": {
+      "random": 8.806519453207152,
+      "conf": 8.720930232558139,
+      "c6": 24.0,
+      "votes": 27.08474576271186,
+      "fraction": 27.7,
+      "support_alt": 28.64285714285714,
+      "alt_first": 29.200000000000003
+    },
+    "GSP33jimuvi": {
+      "random": 8.977124183006538,
+      "conf": 8.720930232558139,
+      "c6": 23.086956521739133,
+      "votes": 27.13793103448276,
+      "fraction": 27.666666666666668,
+      "support_alt": 28.51851851851852,
+      "alt_first": 28.8
+    },
+    "GSP33vacbhamu": {
+      "random": 8.782241014799155,
+      "conf": 8.720930232558139,
+      "c6": 24.0,
+      "votes": 27.08474576271186,
+      "fraction": 27.699999999999996,
+      "support_alt": 28.642857142857142,
+      "alt_first": 29.200000000000003
+    },
+    "GSP36sadha": {
+      "random": 8.656512605042014,
+      "conf": 8.720930232558139,
+      "c6": 24.0,
+      "votes": 27.08474576271186,
+      "fraction": 27.7,
+      "support_alt": 28.642857142857146,
+      "alt_first": 29.200000000000003
+    },
+    "GV03sb_train": {
+      "random": 8.755260243632337,
+      "conf": 8.720930232558139,
+      "c6": 23.194444444444443,
+      "votes": 26.86206896551724,
+      "fraction": 27.615384615384613,
+      "support_alt": 28.77777777777778,
+      "alt_first": 29.1
+    },
+    "GV05chupsau": {
+      "random": 8.713004484304928,
+      "conf": 8.767441860465116,
+      "c6": 22.1,
+      "votes": 27.46938775510204,
+      "fraction": 28.454545454545457,
+      "support_alt": 29.11111111111111,
+      "alt_first": 29.11111111111111
+    },
+    "GVKyajurvedu": {
+      "random": 8.86659551760939,
+      "conf": 8.720930232558139,
+      "c6": 23.225806451612904,
+      "votes": 27.13793103448276,
+      "fraction": 28.05,
+      "support_alt": 29.035714285714285,
+      "alt_first": 29.5
+    },
+    "GVsyajurvedu": {
+      "random": 8.98162162162162,
+      "conf": 8.720930232558139,
+      "c6": 24.17142857142857,
+      "votes": 27.666666666666664,
+      "fraction": 28.473684210526315,
+      "support_alt": 29.73076923076923,
+      "alt_first": 30.1
+    },
+    "Kv": {
+      "random": 8.75568181818182,
+      "conf": 8.720930232558139,
+      "c6": 23.52238805970149,
+      "votes": 26.96153846153846,
+      "fraction": 27.08108108108108,
+      "support_alt": 28.2,
+      "alt_first": 28.4
+    },
+    "T06sthmavt1": {
+      "random": 8.739130434782606,
+      "conf": 8.720930232558139,
+      "c6": 24.0,
+      "votes": 27.08474576271186,
+      "fraction": 27.7,
+      "support_alt": 28.64285714285714,
+      "alt_first": 29.200000000000003
+    },
+    "T06sthmavt_u": {
+      "random": 8.683877766069548,
+      "conf": 8.720930232558139,
+      "c6": 23.194444444444443,
+      "votes": 26.728813559322035,
+      "fraction": 27.4,
+      "support_alt": 28.42857142857143,
+      "alt_first": 28.799999999999997
+    },
+    "T06sthtvbh": {
+      "random": 8.50907150480256,
+      "conf": 8.720930232558139,
+      "c6": 24.26086956521739,
+      "votes": 28.666666666666664,
+      "fraction": 29.1,
+      "support_alt": 30.21428571428572,
+      "alt_first": 30.333333333333336
+    },
+    "T06vmvkbh_u": {
+      "random": 8.674736842105261,
+      "conf": 8.720930232558139,
+      "c6": 23.21212121212121,
+      "votes": 26.678571428571427,
+      "fraction": 27.7,
+      "support_alt": 28.64285714285714,
+      "alt_first": 29.200000000000003
+    },
+    "T07vakobhku": {
+      "random": 8.79153439153439,
+      "conf": 8.720930232558139,
+      "c6": 23.09722222222222,
+      "votes": 26.82758620689655,
+      "fraction": 27.333333333333332,
+      "support_alt": 28.14814814814815,
+      "alt_first": 28.5
+    },
+    "T09hjatm": {
+      "random": 8.53997682502897,
+      "conf": 8.720930232558139,
+      "c6": 22.626865671641788,
+      "votes": 25.870370370370367,
+      "fraction": 27.02777777777778,
+      "support_alt": 27.615384615384617,
+      "alt_first": 27.75
+    }
+  }
+}

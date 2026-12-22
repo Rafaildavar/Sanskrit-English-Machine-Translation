@@ -272,6 +272,23 @@ class PublicResultsTests(unittest.TestCase):
                     self.assertAlmostEqual(estimates["vs_one"]["delta"], rec["rate"] - sample["one"])
                     self.assertEqual(estimates["draws"], 5000)
 
+    def test_expanded_review_partitions(self):
+        old = study("c6")
+        data = study("c6d")
+        t = data["totals"]
+        self.assertEqual(t["error"], t["offered_error"] + t["omission"] + t["unresolved_empty"])
+        self.assertEqual(old["main"]["errors"], t["offered_error"])
+        self.assertEqual(old["unproposed_majority_alignment"], t["omission"])
+        self.assertEqual(sum(r["n"] for r in data["by_votes"].values()), data["n"])
+        self.assertEqual(data["budgets"]["67"]["c6"]["error"], old["main"]["hits"]["votes"])
+        for b, methods in data["budgets"].items():
+            for record in methods.values():
+                self.assertLessEqual(record["error"], int(b) + 1e-8)
+                self.assertAlmostEqual(
+                    record["error"], record["offered_error"] + record["omission"] + record["unresolved_empty"]
+                )
+                self.assertLessEqual(record["partial"], record["error"] + 1e-8)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
