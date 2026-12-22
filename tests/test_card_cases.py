@@ -243,3 +243,32 @@ class IsolatedCoverageTests(unittest.TestCase):
         self.assertEqual(result["exact"], 1)
         self.assertEqual(result["both"], 0)
         self.assertEqual(result["both_without_article"], 1)
+
+
+class TrainCountsTests(unittest.TestCase):
+    def test_once_per_segment_and_dice(self):
+        from sanskrit_mt.cpu.term_counts import Associations, english, root
+
+        model = Associations()
+        for i in range(10):
+            src = {"rāma"} if i < 4 else set()
+            words = english("Rāma Rama and the sea" if i < 3 else "Sea sea!")
+            model.update(src, *words)
+        rec = model.estimate("rāma", 3)
+        self.assertEqual(rec["term"], "Rama")
+        self.assertEqual(rec["joint"], 3)
+        self.assertAlmostEqual(rec["score"], 6 / 7)
+        self.assertEqual(root("rāmaḥ"), root("rāmaṃ"))
+        self.assertEqual(root("kṛṣṇam"), "kṛṣṇa")
+        self.assertEqual(model.estimate("rāma", 5)["term"], "")
+        self.assertNotIn("the", model.en)
+
+    def test_other_works_control(self):
+        from sanskrit_mt.cpu.term_counts import outside
+
+        q = dict(work_id="A", sources=[dict(file="corpus/A.tsv")])
+        self.assertFalse(outside(q, {"A"}))
+        self.assertTrue(outside(q, {"B"}))
+        self.assertFalse(outside(dict(q, work_id=None), {"B"}))
+        self.assertFalse(outside(dict(q, sources=[dict(file="itihasa-part.tsv")]), {"B"}))
+        self.assertFalse(outside(dict(q, sources=q["sources"] * 2), {"B"}))
