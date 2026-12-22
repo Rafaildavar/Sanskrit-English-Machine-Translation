@@ -466,6 +466,27 @@ class PublicResultsTests(unittest.TestCase):
         self.assertEqual(r["regression"]["full"], study("c6e")["all"]["budgets"]["67"]["full"]["error"])
         self.assertEqual(result["changed"], {"conflict": 4, "error": 1, "votes": 1})
 
+    def test_equal_reference_cost(self):
+        for name, result in study("c4k").items():
+            policies = result["policies"]
+            n = result["decisions"]
+            self.assertEqual(result["target_ties"] + result["n"], n)
+            for rec in policies.values():
+                self.assertAlmostEqual(rec["spent"], n / 4)
+                self.assertLessEqual(rec["third"], rec["second"])
+                delta = rec["introduced2"] + rec["introduced3"] - rec["fixed2"] - rec["fixed3"]
+                self.assertAlmostEqual(result["fixed"]["one"] * result["n"] + delta, rec["errors"])
+            pair = result["paired"]["unit"]["staged_minus"]["flat"]
+            self.assertAlmostEqual(pair["delta"], policies["staged"]["rate"] - policies["flat"]["rate"])
+            if name != "e1_e2":
+                self.assertLess(pair["ci95"][1], 0)
+                self.assertAlmostEqual(
+                    study("c4i")["main"]["methods"][name]["one"]["rate"], result["fixed"]["one"]
+                )
+            else:
+                self.assertEqual(policies["staged"]["target_tie_cost"], 432)
+                self.assertGreater(pair["delta"], 0)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

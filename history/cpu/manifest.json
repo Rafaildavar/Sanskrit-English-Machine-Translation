@@ -1172,6 +1172,60 @@
       "transformers": "5.17.0"
     }
   },
+  "c4k": {
+    "run_id": "0e5ef178f3094ff48d93739ce9832f40",
+    "summary_sha256": "822a437b58b8ea003e82dd6b868aac17b912372713a35a08cc4d32ef82db6dd2",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "0f1c1b53da21af26f31fb4e45ac1bb06aa50aedea150a865080b3216ae6dc5d6",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "plans": {
+        "flat": [
+          25,
+          0
+        ],
+        "staged": [
+          20,
+          5
+        ],
+        "deeper": [
+          15,
+          10
+        ]
+      },
+      "primary": "chrf, 20+5 vs 25+0",
+      "extras_per_100": 25,
+      "ties": "half, held ties excluded after spend",
+      "draws": 5000,
+      "step": 384
+    },
+    "inputs": {
+      "c4i-contrasts": "c54eb9a6d26cd426114cbb0868214143907720fdf8483d6529544733b36605b6",
+      "c4g-gaps-384": "81e15626e2d9e1da0f80e368d5da214c5de0f6e1587adb82d0f5d4df8a55c868"
+    },
+    "implementation": {
+      "git_commit": "0f70e4ee6ca910dd4840d243c8c24bae92d40357",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_stages.py",
+      "module_sha256": "700d5e6d568e85f16557ffc7446139bb8be4a43e18e68ece313aebbbe934defc",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c5": {
     "run_id": "f71c8fa1def94b06954d141a444ed771",
     "summary_sha256": "24e6bf92faf655485b9b373259c99881dd250722996839a65b1560985a7e1b15",
