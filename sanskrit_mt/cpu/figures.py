@@ -709,6 +709,50 @@ def cases():
     return fig
 
 
+def refcost():
+    source = data("c4f")["evaluation"]
+    transfer = data("c4g")
+    fig = page(
+        "Кому нужен второй эталон",
+        "Слева проверяем номер стиха. Справа сравниваем выбор E1 или E2 с решением по трём остальным версиям.",
+        5.5,
+    )
+    ax = fig.add_axes((0.075, 0.238, 0.37, 0.46))
+    grid(ax)
+    ax.set_title("204 пары стихов  ·  доля ошибок, %", fontsize=11.5)
+    f = source["fixed"]
+    rows = list(source["selective"].values())
+    pos = [0] + [r["extra"] * 100 for r in rows] + [100]
+    for k, c, caption in (("random_rate", GRAY, "Случайно"), ("rate", TEAL, "По разнице баллов")):
+        values = [f["one"]["rate"] * 100] + [r[k] * 100 for r in rows] + [f["two"]["rate"] * 100]
+        ax.plot(pos, values, color=c, label=caption, marker="o", lw=2, ms=5)
+        ax.text(pos[2] + 3.5, values[2] + 0.08, fmt(values[2]) + "%", color=c, weight="bold")
+    ax.set(xlim=(-2, 102), ylim=(2.65, 4.92), xlabel="Вторая версия запрошена, % решений")
+    ax.legend(loc="upper center", bbox_to_anchor=(0.50, 1.03), ncol=1)
+    ax = fig.add_axes((0.57, 0.238, 0.365, 0.46))
+    grid(ax, "x")
+    ax.set_title("E1 и E2  ·  разница со случайным отбором", fontsize=11.5)
+    ax.axvline(0, color=INK, lw=1)
+    for i, (k, r) in enumerate(transfer.items()):
+        s = r["clean"]["policies"]["rank25"]["reranked"]["i"]["vs_random"]
+        lo, hi = np.array(s["ci95"]) * 100
+        x = 100 * s["delta"]
+        c = TEAL if k == "384" else BLUE
+        ax.plot([lo, hi], [i, i], color=c, lw=2.4, solid_capstyle="round")
+        ax.scatter(x, i, color=c, s=45, zorder=3)
+        ax.text(x, i - 0.18, fmt(x), ha="center", va="bottom", fontsize=9.6, color=c, weight="bold")
+    ax.set_yticks(range(4), ["Шаг " + k for k in transfer])
+    ax.set(ylim=(3.45, -0.75), xlim=(-2.65, 0.6), xlabel="Изменение доли расхождений, п. п.")
+    fig.text(
+        0.055,
+        0.058,
+        "Справа второй эталон получают 25% сравнений. Отрезки показывают 95%-е интервалы при пересборке стихов и новом отборе.",
+        color=SECONDARY,
+        size=9.2,
+    )
+    return fig
+
+
 CHARTS = {
     fn.__name__: fn
     for fn in (
@@ -727,6 +771,7 @@ CHARTS = {
         unknown,
         directions,
         cases,
+        refcost,
     )
 }
 

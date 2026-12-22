@@ -253,6 +253,25 @@ class PublicResultsTests(unittest.TestCase):
                     diff["gains"] - diff["losses"], all_rows["correct"][method] - all_rows["correct"]["base"]
                 )
 
+    def test_real_reference_quota_precedes_target_ties(self):
+        for step in study("c4g").values():
+            for sample in step.values():
+                self.assertEqual(sample["decisions"], 20 * (sample["verses"] - sample["identical"]))
+                self.assertEqual(sample["n"] + sample["target_ties"], sample["decisions"])
+                for q in (10, 25, 50):
+                    rec = sample["policies"]["rank" + str(q)]
+                    self.assertAlmostEqual(rec["all_extra"], q / 100)
+                    self.assertAlmostEqual(
+                        rec["random_all_rate"], sample["one"] + (sample["two"] - sample["one"]) * q / 100
+                    )
+                rec = sample["policies"]["rank25"]
+                for estimates in rec["reranked"].values():
+                    self.assertAlmostEqual(
+                        estimates["vs_random"]["delta"], rec["rate"] - rec["random_all_rate"]
+                    )
+                    self.assertAlmostEqual(estimates["vs_one"]["delta"], rec["rate"] - sample["one"])
+                    self.assertEqual(estimates["draws"], 5000)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
