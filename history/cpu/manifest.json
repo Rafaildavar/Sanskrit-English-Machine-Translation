@@ -2930,6 +2930,71 @@
       "transformers": "5.17.0"
     }
   },
+  "c6l": {
+    "run_id": "490a3f443a10453a87450b339f32983f",
+    "summary_sha256": "3f72c7bad3af64fd43a00283a28678740d42f51f471e289e12a2bb7fc322c27a",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "59684e3538e344e6d30623fed6979048c55358b1dc525b6a7893d4cf43da8138",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "folds": 5,
+      "budgets": [
+        67,
+        139
+      ],
+      "primary": 139,
+      "methods": [
+        "full",
+        "protected",
+        "as_model",
+        "half",
+        "two_thirds"
+      ],
+      "measures": [
+        "error",
+        "omission",
+        "offered_error",
+        "partial",
+        "empty"
+      ],
+      "draws": 5000
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650",
+      "c6k-point": "ce0a3ccce20c37d66b6cc422827cfdf11f55e6ec7530f4f8c32ac54347e2d645",
+      "c6k-draws": "c8c7615f3ff1612289c7a68bddbf3c7e9153fb473d805dfd65a1a17d2ec0a628"
+    },
+    "implementation": {
+      "git_commit": "398d5211e2058169981f8de97cbd78d18c3112a4",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_allocation.py",
+      "module_sha256": "e3f89b5e9b00dfed8142123970cde42a7ff557583f805dbba987b090a697bee4",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
   "c7": {
     "run_id": "ec4cd91027bb4c08bff3df6af49b0b75",
     "summary_sha256": "f0c8a17e24fc35753cc68f78410aaaaa84571cefa6544c9d994c04d46d0e7b36",

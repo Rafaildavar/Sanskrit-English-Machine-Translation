@@ -581,6 +581,22 @@ class PublicResultsTests(unittest.TestCase):
         self.assertEqual(e["supported"]["all"]["losses"], 0)
         self.assertEqual(e["supplied"]["vs_previous"]["gains"], 5)
 
+    def test_isolate_allocation_from_ranking(self):
+        d = study("c6l")
+        self.assertEqual(d["models"], 25000)
+        for k, r in d["budgets"].items():
+            m = r["methods"]
+            for method in ("protected", "full"):
+                for name, val in study("c6k")["all"][k]["methods"][method].items():
+                    self.assertAlmostEqual(m[method][name], val)
+            self.assertEqual(m["as_model"]["empty"], m["full"]["empty"])
+            for pair in r["differences"].values():
+                for stats in pair.values():
+                    self.assertEqual(stats["wins"] + stats["ties"] + stats["losses"], d["draws"])
+        large = d["budgets"]["139"]["methods"]
+        self.assertEqual(large["full"]["empty"], 84)
+        self.assertAlmostEqual(large["full"]["omission"] - large["as_model"]["omission"], 1 / 3)
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
