@@ -32,6 +32,7 @@ STUDIES = {
     "c4d": ("quality", "Сопоставление трёх моделей после запрета повторов"),
     "c5": ("roles", "Порядок слов и роли участников"),
     "c5b": ("voice", "Пассивный залог и порядок упоминаний"),
+    "c5c": ("frame_order", "Карточка 02 · Порядок трёх компонентов в корпусных событиях"),
     "c6": ("review", "Очередь эксперта и проекция имён"),
     "c6b": ("entities", "Имена и перенос выравниваний"),
     "c7": ("genres", "Период, жанр, переводчик и темы"),
@@ -122,6 +123,8 @@ def main():
         plan = "0013-cpu-interaction"
     elif args.study in {"c3f", "c3g", "c4d"}:
         plan = "0014-cpu-transfer"
+    elif args.study in {"c4e", "c5c", "c5d", "c6c"}:
+        plan = "0015-research-cards"
     else:
         plan = "0006-cpu"
     with tracked_run(
