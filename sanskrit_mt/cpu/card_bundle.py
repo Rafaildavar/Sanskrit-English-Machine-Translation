@@ -12,14 +12,22 @@ import subprocess
 from zipfile import ZipFile, ZIP_DEFLATED, ZipInfo
 
 from ..config import PROJECT, file_sha256, read_json
+from .card_index import CODES
 from .card_tables import CARDS, ROOT, table, tables
 
-CODES = ("c4", "c4b", "c4e", "c5", "c5b", "c5c", "c5d", "c5e", "c6", "c6c")
 GRAPHICS = {
     "references": "01-translator-style",
     "roles": "02-semantic-roles",
     "directions": "02-directions",
+    "refcost": "01-reference-budget",
+    "third": "01-third",
+    "cases": "02-cases",
+    "restored": "02-restored",
+    "lexicon": "02-lexicon",
     "review": "03-expert-review",
+    "triage": "03-triage",
+    "collisions": "03-overlaps",
+    "reserve": "03-reserve",
 }
 GITHUB = "https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/"
 LINK = re.compile(r"(\]\()([^)]+)(\))")
@@ -78,7 +86,7 @@ def result_files(revision):
         "source.json",
         "02-moves.csv",
         *public_tables,
-        *(k + ".md" for k in GRAPHICS.values() if k != "02-directions"),
+        *(k for k in read_json(CARDS / "source.json")["files_sha256"] if k.endswith(".md")),
     ]
     for name in names:
         files["history/cards/" + name] = name
@@ -97,19 +105,22 @@ def result_files(revision):
         files[note] = note
         files[document] = document
         files[numbers] = numbers
-    for n in (
-        "0015-research-cards",
-        "0016-card-role-reading",
-        "0017-card-short-input",
-        "0018-card-short-reading",
-    ):
-        doc = "history/decisions/" + n + ".md"
-        files[doc] = doc
+    protocols = sorted((ROOT / "decisions").glob("00*-*card*.md"))
+    if [int(d.name[:4]) for d in protocols if 15 <= int(d.name[:4]) <= 34] != list(range(15, 35)):
+        raise ValueError("Missing or repeated research protocol in decisions 15 to 34")
+    for d in protocols:
+        if 15 <= int(d.name[:4]) <= 34:
+            doc = "history/decisions/" + d.name
+            files[doc] = doc
     for chart, name in GRAPHICS.items():
         files[f"history/figures/cpu-{chart}.png"] = name + ".png"
-    for name in ("cpu-role-order", "cpu-role-frames", "cpu-role-ai", "cpu-role-short-ai"):
-        path = f"configs/{name}.tsv"
-        files[path] = path
+    for record in runs.values():
+        for name, digest in record["inputs"].items():
+            if re.fullmatch(r"cpu-role-[a-z-]+\.tsv", name):
+                path = "configs/" + name
+                if file_sha256(PROJECT / path) != digest:
+                    raise ValueError(f"Annotation file changed: {name}")
+                files[path] = path
     files["history/cpu/manifest.json"] = "history/cpu/manifest.json"
     if git("show", f"{revision}:history/cpu/manifest.json") != (ROOT / "cpu" / "manifest.json").read_bytes():
         raise ValueError("Uncommitted run manifest")
@@ -188,6 +199,7 @@ def review_files(revision):
     from ..config import read_jsonl
     from .annotations import indexed, validate
     from .common import SEED
+    from .card_review import extended
     from .frame_order import ANCHORS, ORDERS
     from .roles import FRAMES
 
@@ -292,7 +304,7 @@ def review_files(revision):
         "--reviewer R1 --output R1-c5.jsonl\n~~~\n"
     ).encode()
     result["README.md"] = (
-        "# Локальный комплект координатора · карточка 02\n\n"
+        "# Локальный комплект координатора · карточки 02 и 03\n\n"
         "Комплект содержит исходные тексты. Ключи и бланки лежат отдельно. "
         "Разметчику предназначена только папка [reviewer](reviewer/README.md). "
         "До получения ответов не показывайте ключи и результаты моделей. Оценки ИИ не включены. "
@@ -305,6 +317,8 @@ def review_files(revision):
         "--key coordinator/c5-key.jsonl\n.venv/bin/python -m sanskrit_mt.cpu.annotations score c5 "
         "--blank reviewer/c5.jsonl --key coordinator/c5-key.jsonl --labels R1-c5.jsonl --output scores-c5.json\n~~~\n"
     ).encode()
+    for path, body in extended(original, events, manifest).items():
+        result[path] = result.get(path, b"") + body
     return result
 
 
