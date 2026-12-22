@@ -9,6 +9,7 @@ from ..config import read_json
 from .card_index import TITLES, CODES
 from .card_tables import CARDS, ROOT, table
 from .outcomes import OBSERVATIONS
+from .ten_results import amount, range_text, signed, summary
 
 ORIGINAL = {
     "ff90d9": ("MLflow", "Проверка локального журнала"),
@@ -183,6 +184,45 @@ def card_data():
     return dict(stages=stages, cases=cases, restore=restore, review=review)
 
 
+def current_panels():
+    polarity = study("c4o")
+    budgets = study("c6o")["budgets"]
+    panels = {}
+    for budget, d in budgets.items():
+        panels[budget] = {
+            k: dict(
+                counts=[d["two"][k], d["paired"]["random"][k]["mean"], d["staged"][k], d["five"][k]],
+                interval=d["paired"]["two"][k]["ci95"],
+            )
+            for k in ("error", "omission")
+        }
+    a, b, c = (study(k)["systems"] for k in ("c5o", "c5p", "c5q"))
+    mixed = {}
+    for s, d in c.items():
+        mixed[s] = {}
+        for key, row in d.items():
+            if "after" not in row:
+                continue
+            original, voice = a[s][key]["correct"], b[s][key]["correct"]
+            if (
+                row["forced"] != original["active"]
+                or row["forced"] != voice["active"]
+                or row["n"] != row["after"]["n"]
+            ):
+                raise ValueError("Mixed inputs or reference labels changed")
+            mixed[s][key] = dict(
+                n=row["n"],
+                ready=[original["active"], voice["mixed"], original["exchange"]],
+                generated=[x["strict"] for x in (row, row["after"])],
+                both=row["forced_and_generated"],
+            )
+    return dict(
+        polarity={key: polarity[key]["rates"] for key in ("insert", "delete")},
+        panels=panels,
+        mixed=mixed,
+    )
+
+
 def inline_font():
     import base64
     from io import BytesIO
@@ -213,6 +253,8 @@ def render(cards, font):
     env = Environment(autoescape=True, undefined=StrictUndefined)
     tpl = env.from_string((HERE / "report.html.jinja").read_text(encoding="utf-8"))
     data = card_data()
+    data["ten"] = summary()
+    data.update(current_panels())
     if not cards:
         data.update(works=comparisons(), translation=translation())
     rows = journal(cards)
@@ -222,6 +264,11 @@ def render(cards, font):
             local="" if cards else "cards/",
             root="../" if cards else "",
             journal=rows,
+            ten=data["ten"],
+            amount=amount,
+            signed=signed,
+            range_text=range_text,
+            labels=dict(gain="Улучшение", loss="Ухудшение", uncertain="Неясно"),
             groups=list(dict.fromkeys(r["series"] for r in rows)),
             figures=json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c"),
             font=font[0],

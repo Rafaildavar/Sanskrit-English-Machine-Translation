@@ -102,6 +102,49 @@ li time {color:var(--muted);font-size:.88rem}
 .runid {font-family:ui-monospace,Menlo,monospace;font-size:.84rem}
 li[hidden],[hidden] {display:none}
 footer {padding:2rem 0 3rem}
+.extension {margin:2.1rem 0 1.3rem;padding-top:1.75rem;border-top:1px solid var(--rule);scroll-margin-top:1rem}
+.extension .pairedControls {margin:1rem 0;grid-template-columns:repeat(2,minmax(0,1fr));max-width:37rem}
+.extension h3 {text-wrap:balance}
+.extension .bar strong {white-space:nowrap}
+#polarityHint {margin-top:.65rem}
+.tau {grid-template-columns:1fr 1.28fr auto;align-items:end;margin:0 0 1.3rem}
+#tenSummary {padding:.6rem 0;color:var(--ink);font-weight:620;font-size:.88rem;line-height:1.55}
+.trials {font-size:.875rem;line-height:1.43}
+.trials th,.trials td {padding:.75rem .45rem}
+.trials td {white-space:nowrap}
+.trials th:first-child {padding-left:0;max-width:22rem}
+.trials th:last-child,.trials td:last-child {padding-right:0}
+.trials th small,.trials td small {display:block;margin-top:.18rem;font-size:.95em;color:var(--muted);font-weight:400}
+.trials thead th {color:var(--muted);font-weight:600;white-space:nowrap;border-bottom:1px solid var(--ink)}
+.trials tr:hover {background:#f0f3f5}
+.trials .interpretation {font-weight:650;color:var(--muted)}
+.trials [data-status=gain] {color:var(--sea)}
+.trials [data-status=loss] {color:var(--rust)}
+.trials .tiny {display:none}
+#tenHint {margin-top:1rem;max-width:94ch}
+@media (max-width:1030px) {
+    .tau {grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:.5rem 1rem}
+    #tenSummary {grid-column:1/-1}
+    .trials {font-size:.83rem}
+}
+@media screen and (max-width:930px) {
+    .trials,.trials tbody {display:block}
+    .trials {font-size:.94rem}
+    .trials thead {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+    .trials tbody tr:not([hidden]) {display:grid;grid-template-columns:1fr auto;gap:.45rem 1rem;padding:1rem 0;border-top:1px solid var(--rule)}
+    .trials tr th:first-child {grid-column:1/-1;max-width:none}
+    .trials td,.trials th {border:0;padding:0;text-align:left;white-space:normal}
+    .trials td:nth-child(3),.trials td:last-child {text-align:right}
+    .trials td:nth-child(3) {align-self:end}
+    .trials .tiny {display:block;font-size:.88em;color:var(--muted)}
+    .trials .trial-ci {white-space:nowrap}
+    .trials td small {font-size:.88em}
+    .trials tr:last-child {border-bottom:1px solid var(--rule)}
+}
+@media (max-width:390px) {
+    .trials {font-size:.85rem}
+    .trials tbody tr:not([hidden]) {column-gap:.32rem}
+}
 @media (max-width:850px) {
     .two,.paired {grid-template-columns:minmax(0,1fr);gap:1.6rem}
     .page {width:min(92%,700px)}
@@ -158,7 +201,7 @@ footer {padding:2rem 0 3rem}
 
 <nav aria-label="Разделы отчёта">
 <a href="#translation">Перевод</a><a href="#training">Обучение</a>
-<a href="#references">Эталоны</a><a href="#roles">Роли</a><a href="#review">Проверка экспертом</a>
+<a href="#ten">10 гипотез</a><a href="#references">Эталоны</a><a href="#roles">Роли</a><a href="#review">Проверка экспертом</a>
 <a href="#checks">Перенос</a><a href="#journal">Журнал</a>
 </nav>
 <noscript><p>Для смены условий откройте страницу с JavaScript. Выводы и ссылки доступны ниже. <a href="overview.md">Текстовая версия</a></p></noscript>
@@ -210,6 +253,99 @@ footer {padding:2rem 0 3rem}
 <p class="source"><a href="results.md">История обучения</a><a href="runs/132e8411c7fc4955b6b1a46c1b05951f.md">Журнал E1</a><a href="runs/051e74cd9ab943d6829efc9cbaee5a44.md">Журнал E2</a></p>
 </section>
 
+<section id="ten">
+<h2>Десять новых гипотез</h2>
+<p class="lead">Для каждой проверки заранее выбрали одно главное сравнение. Для эталонов лучше меньшая ошибка, для ролей и очереди эксперта — больше верных ответов или находок. Выберите тему и проверьте, как вывод зависит от ширины интервала.</p>
+<div class="filters tau">
+<div><label for="tenGroup">Тема</label><select id="tenGroup">
+<option value="">Все три темы</option><option value="4">Эталоны и отрицание</option>
+<option value="5">Роли участников</option><option value="6">Проверка экспертом</option>
+</select></div>
+<div><label for="tenLevel">Парный интервал</label><select id="tenLevel">
+<option value="ci95">95% для одной гипотезы</option><option value="ci995">99,5% для серии из десяти</option>
+</select></div>
+<p id="tenSummary" role="status" aria-live="polite"></p>
+</div>
+<table class="trials">
+<thead><tr><th scope="col">Что изменили</th><th scope="col">Контроль → опыт</th>
+<th scope="col">Разница</th><th scope="col" id="tenBand">Интервал 95%</th><th scope="col">Вывод</th></tr></thead>
+<tbody>
+<tr data-endpoint="c4m">
+<th scope="row"><a href="cpu/c4m.md">C4m · Выбор одного эталона по другим главам</a>
+<small>Ошибка выбора стиха · 8 160 решений</small></th>
+<td><span class="tiny">Контроль → опыт</span>4,67% → <b>3,03%</b></td>
+<td>−1,64 п. п.</td>
+<td><span class="trial-ci">[−2,03, −0,45]</span><small>110 + 204 пары</small></td>
+<td class="interpretation">Улучшение</td>
+</tr><tr data-endpoint="c4n">
+<th scope="row"><a href="cpu/c4n.md">C4n · Поправка на сходство E1 и E2</a>
+<small>Расхождение с контролем · 3 072 решения</small></th>
+<td><span class="tiny">Контроль → опыт</span>10,29% → <b>10,59%</b></td>
+<td>+0,30 п. п.</td>
+<td><span class="trial-ci">[−0,63, +0,71]</span><small>157 стихов</small></td>
+<td class="interpretation">Неясно</td>
+</tr><tr data-endpoint="c4o">
+<th scope="row"><a href="cpu/c4o.md">C4o · Согласие оригинала и двух переводов</a>
+<small>Средняя ошибка двух правок · 413 фраз</small></th>
+<td><span class="tiny">Контроль → опыт</span>18,29% → <b>5,15%</b></td>
+<td>−13,15 п. п.</td>
+<td><span class="trial-ci">[−15,87, −9,80]</span><small>193 стиха</small></td>
+<td class="interpretation">Улучшение</td>
+</tr><tr data-endpoint="c5o">
+<th scope="row"><a href="cpu/c5o.md">C5o · Обмен падежными окончаниями</a>
+<small>Верный выбор E1 · 1 296 входов</small></th>
+<td><span class="tiny">Контроль → опыт</span>78,16% → <b>97,92%</b></td>
+<td>+19,75 п. п.</td>
+<td><span class="trial-ci">[+17,13, +22,46]</span><small>36 пар</small></td>
+<td class="interpretation">Улучшение</td>
+</tr><tr data-endpoint="c5p">
+<th scope="row"><a href="cpu/c5p.md">C5p · Сумма вероятностей двух залогов</a>
+<small>Верный выбор E1 · 1 296 входов</small></th>
+<td><span class="tiny">Контроль → опыт</span>78,16% → <b>83,49%</b></td>
+<td>+5,32 п. п.</td>
+<td><span class="trial-ci">[+3,70, +7,02]</span><small>36 пар</small></td>
+<td class="interpretation">Улучшение</td>
+</tr><tr data-endpoint="c5q">
+<th scope="row"><a href="cpu/c5q.md">C5q · Перестановка перед генерацией</a>
+<small>Строгое сохранение роли E1 · 1 296 входов</small></th>
+<td><span class="tiny">Контроль → опыт</span>3,70% → <b>4,71%</b></td>
+<td>+1,00 п. п.</td>
+<td><span class="trial-ci">[+0,31, +1,77]</span><small>36 пар</small></td>
+<td class="interpretation">Улучшение</td>
+</tr><tr data-endpoint="c5r">
+<th scope="row"><a href="cpu/c5r.md">C5r · Выбор названий из пяти кандидатов</a>
+<small>Оба слова точны у E1 · 46 событий</small></th>
+<td><span class="tiny">Контроль → опыт</span>19,57% → <b>15,22%</b></td>
+<td>−4,35 п. п.</td>
+<td><span class="trial-ci">[−14,29, +4,17]</span><small>10 групп</small></td>
+<td class="interpretation">Неясно</td>
+</tr><tr data-endpoint="c6m">
+<th scope="row"><a href="cpu/c6m.md">C6m · Резерв при основной Gemma</a>
+<small>Найдено расхождений · 67 проверок</small></th>
+<td><span class="tiny">Контроль → опыт</span>51,43 → <b>55,57</b></td>
+<td>+4,14</td>
+<td><span class="trial-ci">[−0,40, +7,71]</span><small>26 файлов</small></td>
+<td class="interpretation">Неясно</td>
+</tr><tr data-endpoint="c6n">
+<th scope="row"><a href="cpu/c6n.md">C6n · Замена тремя голосами из пяти</a>
+<small>Подтверждено слов · 959 слов</small></th>
+<td><span class="tiny">Контроль → опыт</span>834 → <b>821</b></td>
+<td>−13,00</td>
+<td><span class="trial-ci">[−29,00, +1,08]</span><small>26 файлов</small></td>
+<td class="interpretation">Неясно</td>
+</tr><tr data-endpoint="c6o">
+<th scope="row"><a href="cpu/c6o.md">C6o · Ещё три голоса для четверти фраз</a>
+<small>Найдено расхождений · 67 проверок</small></th>
+<td><span class="tiny">Контроль → опыт</span>36,28 → <b>40,00</b></td>
+<td>+3,72</td>
+<td><span class="trial-ci">[−1,00, +8,12]</span><small>26 файлов</small></td>
+<td class="interpretation">Неясно</td>
+</tr>
+</tbody></table>
+<p class="meta" id="tenHint">Для каждой разницы выполнено 10 000 парных пересборок. Интервал, включающий ноль, оставляет направление эффекта открытым.</p>
+<p class="finding"><strong>Где меняется вывод?</strong> У E1 строгих совпадений стало 61 вместо 48, но <a href="#mixed">на четырёх новых глаголах</a> их стало три вместо четырёх. Для <a href="#polarity">отрицаний</a> стало меньше ошибок при вставке лишнего <i>not</i> и больше при удалении нужного. На выбор числа голосов влияет <a href="#votes">бюджет ручной проверки</a>.</p>
+<p class="source"><a href="cards/ten.md">Выводы по десяти проверкам</a><a href="cards/10-hypotheses.csv">Сравнения и Run ID в CSV</a><a href="cards/02-mixed-decisions.csv">Решения на новых фразах</a></p>
+</section>
 <section id="references">
 <div class="two">
 <div>
@@ -229,7 +365,21 @@ footer {padding:2rem 0 3rem}
 <p>На шаге 384 в 216 из 471 случаев третий запрос пришёлся на ничью между двумя контрольными версиями. По таким случаям определить победителя нельзя. Если отложить запрос после двух нулевых оценок, расхождение падает с 11,14% до 10,92%. Все 25 дополнительных запросов на вторые версии дают 10,84%.</p>
 <p>Номер стиха известен. При сравнении моделей мы измеряем расхождение с двумя контрольными версиями. Это разные цели. Интервалы в первой задаче учитывают повторение пар стихов, во второй — повторение стихов.</p>
 </details>
-<p class="source"><a href="cards/01-translator-style.md">Исследование эталонов</a><a href="cards/01-stages.csv">Все схемы</a><a href="cpu/c4l.md">Разбор ничьих</a></p>
+<div class="extension two" id="polarity">
+<div>
+<h3>Лишнее или пропущенное отрицание</h3>
+<p>Какой риск для нас важнее? Из 2 178 сравнений с лишним <em lang="en">not</em> правило трёх сигналов ошиблось в 108 случаях вместо 746. Из 300 сравнений с потерей отрицания ошибок стало 16 вместо 7.</p>
+<div class="rangeLabel"><label for="deleteWeight">Вес потери отрицания</label><output id="share" for="deleteWeight">50%</output></div>
+<input type="range" min="0" max="100" step="1" value="50" id="deleteWeight" aria-describedby="polarityHint">
+<div class="limits"><span>0%</span><button type="button" id="equalWeight">Вернуть равные веса</button><span>100%</span></div>
+<p class="meta" id="polarityHint">Остальной вес приходится на вставку. Основное сравнение даёт обеим правкам по 50%. Ползунок меняет только способ подсчёта на тех же искусственных парах.</p>
+</div>
+<figure><h3>Взвешенная доля ошибок</h3>
+<div id="errorsByEdit" class="plot"></div>
+<figcaption id="editNote" aria-live="polite"></figcaption>
+</figure>
+</div>
+<p class="source"><a href="cards/01-translator-style.md">Исследование эталонов</a><a href="cards/01-stages.csv">Все схемы</a><a href="cpu/c4l.md">Разбор ничьих</a><a href="cards/01-polarity.csv">Вставка и потеря отрицания</a></p>
 </section>
 <section id="roles">
 <h2>Кто кого видит</h2>
@@ -257,7 +407,31 @@ footer {padding:2rem 0 3rem}
 <p>Для выбора из двух вариантов нужны готовые английские фразы и второй санскритский вход. В опыте с восстановлением участников заранее известны границы двух участников и глагола. Вариант с готовыми словами использует английский ключ.</p>
 <p>Направление в новых ответах оценивал ИИ при скрытых системе и ключе. Часть примеров ему уже встречалась. Новые успехи E1 относятся к вопросам, в отдельных фразах появились неподтверждённые подробности. Независимой оценки специалиста пока нет.</p>
 </details>
-<p class="source"><a href="cards/02-semantic-roles.md">Исследование ролей</a><a href="cards/02-cases.csv">Окончания</a><a href="cards/02-restoration.csv">Возврат участников</a></p>
+<div class="extension" id="mixed">
+<h3>Одинаковые входы для двух задач</h3>
+<p>Что происходит, если соединить имя и нарицательное? В каждом примере объект стоит раньше субъекта. В первой задаче выбираем между готовыми фразами. Во второй просим модель перевести самостоятельно и меняем порядок слов в исходнике.</p>
+<div class="filters pairedControls">
+<div><label for="mixedSystem">Система</label><select id="mixedSystem">
+<option value="b0">B0 · исходная NLLB</option><option value="e1" selected>E1 · фильтр по длине</option><option value="e2">E2 · баланс жанров</option>
+</select></div>
+<div><label for="mixedSample">Примеры с ранним объектом</label><select id="mixedSample">
+<option value="early">Все 1 296 примеров</option>
+<optgroup label="Порядок слов"><option value="OSV">Объект, субъект, глагол</option><option value="OVS">Объект, глагол, субъект</option><option value="VOS">Глагол, объект, субъект</option></optgroup>
+<optgroup label="Действие"><option value="paśyati">paśyati · видит</option><option value="rakṣati">rakṣati · защищает</option><option value="jayati">jayati · побеждает</option>
+<option value="tyajati">tyajati · оставляет</option><option value="nayati">nayati · ведёт</option><option value="tāḍayati">tāḍayati · бьёт</option></optgroup>
+<optgroup label="Состав"><option value="fresh">Четыре новых глагола</option><option value="familiar">Два прежних глагола</option><option value="name_agent">Имя в роли субъекта</option><option value="name_patient">Имя в роли объекта</option></optgroup>
+</select></div></div>
+<div class="two paired">
+<figure><h3>Верно выбранное направление</h3>
+<div class="plot" id="mixedChoice"></div>
+<figcaption id="choiceNote" aria-live="polite"></figcaption></figure>
+<figure><h3>Роли в свободном переводе</h3>
+<div class="plot" id="mixedGenerated"></div>
+<figcaption id="mixedNote" aria-live="polite"></figcaption></figure>
+</div>
+<p class="meta">Распознаём полные активные и пассивные конструкции. Все случаи остаются в знаменателе. Среди 72 нераспознанных переводов в небольшой выборке ИИ определил верное действие в восьми. Все восемь относятся к одной паре слов и глаголу «защищает». Эта <a href="cpu/c5q.md">дополнительная оценка</a> не меняет основную метрику.</p>
+</div>
+<p class="source"><a href="cards/02-semantic-roles.md">Исследование ролей</a><a href="cards/02-cases.csv">Окончания</a><a href="cards/02-restoration.csv">Возврат участников</a><a href="cards/02-mixed-inputs.csv">2 592 исходные фразы</a><a href="cards/02-mixed-free.csv">Генерация</a></p>
 </section>
 <section id="review">
 <h2>Какие слова проверить в первую очередь</h2>
@@ -282,7 +456,21 @@ footer {padding:2rem 0 3rem}
 <p>Проверка опирается на опубликованные решения трёх разметчиков MITRA для 80 предложений из 26 произведений обучающей части. Новых ответов от людей в бланке нет.</p>
 <p>При раздельных квотах по пяти группам книг и бюджете 67 регрессия нашла 37 расхождений, правило дало в среднем 37,60. При 139 проверках почти всю разницу в числе найденных пропусков объяснило количество мест, выделенных на пустые ответы.</p>
 </details>
-<p class="source"><a href="cards/03-expert-review.md">Исследование очереди</a><a href="cards/03-reserve.csv">208 вариантов</a><a href="cards/03-matched.csv">Сравнение с регрессией</a></p>
+<div class="extension two" id="votes">
+<div>
+<h3>Сколько голосов запросить</h3>
+<p>Сравним четыре способа проверки при исходной доле пустых ответов. Для 20 из 80 предложений можно добавить к двум голосам ещё три. Выбираем их случайно или по доле разногласий.</p>
+<div class="filters pairedControls">
+<div><label for="voteBudget">Число проверок</label><select id="voteBudget"><option value="67">67 слов</option><option value="139">139 слов</option></select></div>
+<div><label for="voteMeasure">Что ищем</label><select id="voteMeasure"><option value="error">Все расхождения</option><option value="omission">Только пропуски</option></select></div>
+</div>
+<p class="meta">Расход указан в ответах дополнительных моделей на все 80 предложений. Основную модель в сумму не включаем. Использовали готовые ответы MITRA. Время человека и моделей не измеряли.</p>
+</div>
+<figure><h3>Сколько находок ожидаем</h3>
+<div id="extraVotes" class="plot"></div>
+<figcaption id="voteNote" aria-live="polite"></figcaption></figure>
+</div>
+<p class="source"><a href="cards/03-expert-review.md">Исследование очереди</a><a href="cards/03-reserve.csv">208 вариантов</a><a href="cards/03-matched.csv">Сравнение с регрессией</a><a href="cards/03-panels.csv">Бюджет голосов</a></p>
 </section>
 
 <section id="checks">
@@ -298,7 +486,7 @@ footer {padding:2rem 0 3rem}
 
 <section id="journal">
 <h2>Журнал исследований</h2>
-<p class="lead">В 60 записях есть настройка и проверка данных, обучение и 48 запусков серии CPU. Среди них 35 запусков по трём карточкам. Время указано в UTC.</p>
+<p class="lead">В 70 записях есть настройка и проверка данных, обучение и 58 запусков серии CPU. Среди них 45 запусков по трём карточкам. Время указано в UTC.</p>
 <div class="filters">
 <div><label for="topic">Этап</label>
 <select id="topic"><option value="">Все этапы</option><option>Начало и обучение</option><option>Остальные CPU</option><option>Эталоны</option><option>Эксперт</option><option>Роли</option></select></div>
@@ -547,11 +735,51 @@ footer {padding:2rem 0 3rem}
 <time datetime="2026-12-22T07:11:41+00:00">22.12 · 07:11</time>
 <strong>C6l</strong><div><a href="cpu/c6l.md">Разделение размера резерва и порядка проверки</a><p class="observation">При 139 проверках с теми же квотами правило нашло 28,67 пропуска вместо 19. У регрессии 29.</p></div>
 <a class="runid" href="runs/490a3f443a10453a87450b339f32983f.md" title="MLflow 490a3f443a10453a87450b339f32983f" aria-label="Запуск 490a3f443a10453a87450b339f32983f">490a3f443</a></li>
+<li data-topic="Роли" data-run="520b658dfedc435fbe7f03144bddb969">
+<time datetime="2026-12-22T08:07:17+00:00">22.12 · 08:07</time>
+<strong>C5o</strong><div><a href="cpu/c5o.md">Падежи в шести порядках с именем и нарицательным</a><p class="observation">E1 при раннем объекте, 1 013 → 1 269 из 1 296. После обмена окончаниями все 27 ошибок при глаголе в начале.</p></div>
+<a class="runid" href="runs/520b658dfedc435fbe7f03144bddb969.md" title="MLflow 520b658dfedc435fbe7f03144bddb969" aria-label="Запуск 520b658dfedc435fbe7f03144bddb969">520b658df</a></li>
+<li data-topic="Эталоны" data-run="e9a4d5638f594a93ba7a50bbf45e87ce">
+<time datetime="2026-12-22T08:11:19+00:00">22.12 · 08:11</time>
+<strong>C4m</strong><div><a href="cpu/c4m.md">Выбор одной версии по другим главам</a><p class="observation">Один эталон по порядку других глав дал 247 ошибок против ожидаемых 381 из 8 160. Доля снизилась с 4,67% до 3,03%.</p></div>
+<a class="runid" href="runs/e9a4d5638f594a93ba7a50bbf45e87ce.md" title="MLflow e9a4d5638f594a93ba7a50bbf45e87ce" aria-label="Запуск e9a4d5638f594a93ba7a50bbf45e87ce">e9a4d5638</a></li>
+<li data-topic="Эталоны" data-run="bf91e6a777684bd9b64b133c6661cd09">
+<time datetime="2026-12-22T08:11:23+00:00">22.12 · 08:11</time>
+<strong>C4n</strong><div><a href="cpu/c4n.md">Повторная оценка с поправкой на сходство E1 и E2</a><p class="observation">При тех же 785 запросах расхождения выросли с 10,29% до 10,59%. Поправка на сходство E1 и E2 не помогла.</p></div>
+<a class="runid" href="runs/bf91e6a777684bd9b64b133c6661cd09.md" title="MLflow bf91e6a777684bd9b64b133c6661cd09" aria-label="Запуск bf91e6a777684bd9b64b133c6661cd09">bf91e6a77</a></li>
+<li data-topic="Эталоны" data-run="ac1ef34f33074842abd3723bd7dadd1d">
+<time datetime="2026-12-22T08:11:39+00:00">22.12 · 08:11</time>
+<strong>C4o</strong><div><a href="cpu/c4o.md">Отрицание в санскрите и согласие двух эталонов</a><p class="observation">Средняя ошибка снизилась с 18,29% до 5,15%. Для вставки not ошибок 108 вместо 746, для удаления 16 вместо 7.</p></div>
+<a class="runid" href="runs/ac1ef34f33074842abd3723bd7dadd1d.md" title="MLflow ac1ef34f33074842abd3723bd7dadd1d" aria-label="Запуск ac1ef34f33074842abd3723bd7dadd1d">ac1ef34f3</a></li>
+<li data-topic="Эксперт" data-run="a2d2bd4720764b05ab319b0b50f1cb1c">
+<time datetime="2026-12-22T08:15:03+00:00">22.12 · 08:15</time>
+<strong>C6m</strong><div><a href="cpu/c6m.md">Перенос очереди на другую основную модель</a><p class="observation">У Gemma на 67 мест ожидается 55,57 расхождения вместо 51,43. Без пяти предложений с пересечениями выигрыш исчез.</p></div>
+<a class="runid" href="runs/a2d2bd4720764b05ab319b0b50f1cb1c.md" title="MLflow a2d2bd4720764b05ab319b0b50f1cb1c" aria-label="Запуск a2d2bd4720764b05ab319b0b50f1cb1c">a2d2bd472</a></li>
+<li data-topic="Эксперт" data-run="89353d4fe016467ba11f442bafee9c31">
+<time datetime="2026-12-22T08:15:18+00:00">22.12 · 08:15</time>
+<strong>C6n</strong><div><a href="cpu/c6n.md">Совместное решение моделей как предложение исправления</a><p class="observation">По большинству заменили бы 62 ответа. Исправились 22, испортились 35. Осталось 821 совпадение вместо 834.</p></div>
+<a class="runid" href="runs/89353d4fe016467ba11f442bafee9c31.md" title="MLflow 89353d4fe016467ba11f442bafee9c31" aria-label="Запуск 89353d4fe016467ba11f442bafee9c31">89353d4fe</a></li>
+<li data-topic="Эксперт" data-run="202ad369951149a9bd40c05c091f5721">
+<time datetime="2026-12-22T08:15:27+00:00">22.12 · 08:15</time>
+<strong>C6o</strong><div><a href="cpu/c6o.md">Когда стоит запрашивать ещё три голоса</a><p class="observation">За 220 голосов получили 40 находок из 67, включая 13 пропусков. За 160 голосов ожидали 36,28. Интервал включает ноль.</p></div>
+<a class="runid" href="runs/202ad369951149a9bd40c05c091f5721.md" title="MLflow 202ad369951149a9bd40c05c091f5721" aria-label="Запуск 202ad369951149a9bd40c05c091f5721">202ad3699</a></li>
+<li data-topic="Роли" data-run="4b75c6c989174d969853bc054ca490c4">
+<time datetime="2026-12-22T08:45:27+00:00">22.12 · 08:45</time>
+<strong>C5p</strong><div><a href="cpu/c5p.md">Два английских залога при выборе направления действия</a><p class="observation">Сумма по залогам дала E1 1 082 вместо 1 013 из 1 296 при раннем объекте. При позднем объекте 1 190 → 1 176.</p></div>
+<a class="runid" href="runs/4b75c6c989174d969853bc054ca490c4.md" title="MLflow 4b75c6c989174d969853bc054ca490c4" aria-label="Запуск 4b75c6c989174d969853bc054ca490c4">4b75c6c98</a></li>
+<li data-topic="Роли" data-run="3f5d338918ce43bf88708825b84a2dfe">
+<time datetime="2026-12-22T09:39:45+00:00">22.12 · 09:39</time>
+<strong>C5r</strong><div><a href="cpu/c5r.md">Выбор английского слова из пяти вариантов по оценкам NLLB</a><p class="observation">У E1 точных пар стало 7 вместо 9 из 46. Обе нужные формы доступны в 13 случаях, верное действие осталось в трёх.</p></div>
+<a class="runid" href="runs/3f5d338918ce43bf88708825b84a2dfe.md" title="MLflow 3f5d338918ce43bf88708825b84a2dfe" aria-label="Запуск 3f5d338918ce43bf88708825b84a2dfe">3f5d33891</a></li>
+<li data-topic="Роли" data-run="7971fd69faa6469d960dd0cfed48b966">
+<time datetime="2026-12-22T09:40:16+00:00">22.12 · 09:40</time>
+<strong>C5q</strong><div><a href="cpu/c5q.md">Самостоятельный перевод при перестановке участников</a><p class="observation">У E1 при перестановке 48 → 61 из 1 296. На четырёх новых глаголах 4 → 3 из 864. Охват грамматики низок.</p></div>
+<a class="runid" href="runs/7971fd69faa6469d960dd0cfed48b966.md" title="MLflow 7971fd69faa6469d960dd0cfed48b966" aria-label="Запуск 7971fd69faa6469d960dd0cfed48b966">7971fd69f</a></li>
 </ol>
 <button type="button" id="more" hidden>Показать весь журнал</button>
-<p class="source"><a href="overview.md">Выводы по проекту</a><a href="project-runs.csv">Журнал CSV</a><a href="cards/runs.md">35 запусков по карточкам</a><a href="cards/README.md">Все таблицы карточек</a></p>
+<p class="source"><a href="overview.md">Выводы по проекту</a><a href="project-runs.csv">Журнал CSV</a><a href="cards/runs.md">45 запусков по карточкам</a><a href="cards/README.md">Все таблицы карточек</a></p>
 </section>
-<footer><p>Официальный тест не использовался для оценки. Интервалы показывают разброс при пересборке указанных групп и не учитывают перебор всех гипотез.</p><a href="#top">В начало</a></footer>
+<footer><p>Официальный тест не использовался для оценки. Интервалы показывают разброс при пересборке указанных групп. Поправка для последних десяти проверок не охватывает все прежние эксперименты.</p><a href="#top">В начало</a></footer>
 </main>
 <script type="text/plain" id="font-license">Fonts are (c) Bitstream (see below). DejaVu changes are in public domain.
 Glyphs imported from Arev fonts are (c) Tavmjong Bah (see below)
@@ -652,7 +880,7 @@ from Tavmjong Bah. For further information, contact: tavmjong @ free
 . fr.
 
 $Id: LICENSE 2133 2007-11-28 02:46:28Z lechimp $</script>
-<script type="application/json" id="measurements">{"stages":{"chrf":{"n":48960,"ties":0,"one":0.046691176470588236,"two":0.02957516339869281,"three":0.025,"cost":12240.0,"policies":[[1449.0,0.029595588235294117],[1287.0,0.026286764705882353],[1321.0,0.0269812091503268]],"interval":[-0.004738562091503268,-0.001940359477124183]},"chrfpp":{"n":48960,"ties":0,"one":0.041380718954248365,"two":0.028799019607843136,"three":0.02536764705882353,"cost":12240.0,"policies":[[1410.0,0.028799019607843136],[1285.0,0.02624591503267974],[1306.0,0.02667483660130719]],"interval":[-0.003962928921568627,-0.0012254901960784314]},"e1_e2":{"n":9204,"ties":216,"one":0.12255541069100391,"two":0.10821382007822686,"three":0.10365058670143416,"cost":2355.0,"policies":[[998.0,0.10843111690569318],[1025.0,0.11136462407648848],[1037.0,0.1126684050412864]],"interval":[-0.005349788440514247,0.00943243953825271]}},"cases":{"b0":{"osv":{"n":720,"correct":[102,471,621]},"sov":{"n":720,"correct":[698,574,621]},"all":{"n":1440,"correct":[800,1045,1242]},"natural":{"n":46,"correct":[33,26,33]}},"e1":{"osv":{"n":720,"correct":[394,691,710]},"sov":{"n":720,"correct":[715,667,710]},"all":{"n":1440,"correct":[1109,1358,1420]},"natural":{"n":46,"correct":[39,39,40]}},"e2":{"osv":{"n":720,"correct":[386,686,711]},"sov":{"n":720,"correct":[715,669,711]},"all":{"n":1440,"correct":[1101,1355,1422]},"natural":{"n":46,"correct":[41,39,42]}}},"restore":{"b0":{"plurality":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":27,"unclear":19,"changes":26,"gains":0,"losses":0,"interval":[0.0,0.0]},"any_two":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":32,"unclear":14,"changes":7,"gains":0,"losses":0,"interval":[0.0,0.0]},"other_works":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":27,"unclear":19,"changes":23,"gains":0,"losses":0,"interval":[0.0,0.0]},"supported":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":27,"unclear":19,"changes":9,"gains":0,"losses":0,"interval":[0.0,0.0]},"supplied":{"n":46,"base":0,"preserved":4,"reversed":0,"missing":7,"unclear":35,"changes":35,"gains":4,"losses":0,"interval":[0.0,0.16216216216216217]}},"e1":{"plurality":{"n":46,"base":1,"preserved":3,"reversed":0,"missing":25,"unclear":18,"changes":33,"gains":3,"losses":1,"interval":[-0.06670454545454545,0.125]},"any_two":{"n":46,"base":1,"preserved":0,"reversed":0,"missing":25,"unclear":21,"changes":15,"gains":0,"losses":1,"interval":[-0.08823529411764706,0.0]},"other_works":{"n":46,"base":1,"preserved":3,"reversed":0,"missing":23,"unclear":20,"changes":29,"gains":3,"losses":1,"interval":[-0.06670454545454545,0.125]},"supported":{"n":46,"base":1,"preserved":3,"reversed":0,"missing":22,"unclear":21,"changes":11,"gains":2,"losses":0,"interval":[0.0,0.08333333333333333]},"supplied":{"n":46,"base":1,"preserved":15,"reversed":0,"missing":1,"unclear":30,"changes":45,"gains":14,"losses":0,"interval":[0.16363636363636364,0.4230769230769231]}},"e2":{"plurality":{"n":46,"base":1,"preserved":1,"reversed":0,"missing":27,"unclear":18,"changes":33,"gains":1,"losses":1,"interval":[-0.08108108108108109,0.05357142857142857]},"any_two":{"n":46,"base":1,"preserved":1,"reversed":0,"missing":29,"unclear":16,"changes":18,"gains":1,"losses":1,"interval":[-0.08108108108108109,0.05357142857142857]},"other_works":{"n":46,"base":1,"preserved":1,"reversed":0,"missing":25,"unclear":20,"changes":29,"gains":1,"losses":1,"interval":[-0.08108108108108109,0.05357142857142857]},"supported":{"n":46,"base":1,"preserved":2,"reversed":0,"missing":26,"unclear":18,"changes":11,"gains":1,"losses":0,"interval":[0.0,0.061224489795918366]},"supplied":{"n":46,"base":1,"preserved":16,"reversed":0,"missing":1,"unclear":29,"changes":45,"gains":15,"losses":0,"interval":[0.1724137931034483,0.5002272727272694]}}},"review":{"67":{"q":28,"base":[28.642857,19.714286,8.928571,0.0],"priority":[34.703704,27.851852,6.851852,0.0],"curve":[[32.5,32.5,0.0,0.0],[33.333333,32.333333,1.0,0.0],[33.366667,32.166667,1.2,0.0],[33.4,32.0,1.4,0.0],[33.433333,31.833333,1.6,0.0],[33.466667,31.666667,1.8,0.0],[33.5,31.5,2.0,0.0],[33.583333,31.333333,2.25,0.0],[33.666667,31.166667,2.5,0.0],[33.75,31.0,2.75,0.0],[33.705882,30.705882,3.0,0.0],[33.745098,30.411765,3.333333,0.0],[33.784314,30.117647,3.666667,0.0],[33.823529,29.823529,4.0,0.0],[33.862745,29.529412,4.333333,0.0],[33.901961,29.235294,4.666667,0.0],[33.941176,28.941176,5.0,0.0],[34.147059,28.647059,5.5,0.0],[34.352941,28.352941,6.0,0.0],[34.558824,28.058824,6.5,0.0],[34.764706,27.764706,7.0,0.0],[34.970588,27.470588,7.5,0.0],[35.176471,27.176471,8.0,0.0],[35.382353,26.882353,8.5,0.0],[35.588235,26.588235,9.0,0.0],[35.794118,26.294118,9.5,0.0],[36.0,26.0,10.0,0.0],[36.035714,25.75,10.142857,0.142857],[36.071429,25.5,10.285714,0.285714],[36.107143,25.25,10.428571,0.428571],[36.142857,25.0,10.571429,0.571429],[36.285714,24.857143,10.714286,0.714286],[36.428571,24.714286,10.857143,0.857143],[36.571429,24.571429,11.0,1.0],[37.178571,24.428571,11.25,1.5],[37.785714,24.285714,11.5,2.0],[38.392857,24.142857,11.75,2.5],[39.0,24.0,12.0,3.0],[38.954545,23.5,12.409091,3.045455],[38.909091,23.0,12.818182,3.090909],[38.863636,22.5,13.227273,3.136364],[38.818182,22.0,13.636364,3.181818],[38.772727,21.5,14.045455,3.227273],[38.727273,21.0,14.454545,3.272727],[38.681818,20.5,14.863636,3.318182],[38.636364,20.0,15.272727,3.363636],[38.090909,19.0,15.681818,3.409091],[37.545455,18.0,16.090909,3.454545],[37.2,17.2,16.5,3.5],[36.854545,16.4,16.909091,3.545455],[36.509091,15.6,17.318182,3.590909],[36.163636,14.8,17.727273,3.636364],[35.818182,14.0,18.136364,3.681818],[35.272727,13.0,18.545455,3.727273],[34.727273,12.0,18.954545,3.772727],[34.181818,11.0,19.363636,3.818182],[33.636364,10.0,19.772727,3.863636],[33.090909,9.0,20.181818,3.909091],[32.795455,8.25,20.590909,3.954545],[32.5,7.5,21.0,4.0],[32.25,6.75,21.428571,4.071429],[32.0,6.0,21.857143,4.142857],[31.5,5.0,22.285714,4.214286],[31.0,4.0,22.714286,4.285714],[30.5,3.0,23.142857,4.357143],[30.0,2.0,23.571429,4.428571],[29.5,1.0,24.0,4.5],[29.0,0.0,24.428571,4.571429]],"removed":[[28.0,18.0,10.0,0.0],[27.919643,17.0625,10.428571,0.428571]],"interval":[0.8333333333333321,15.129482922201133]},"139":{"q":58,"base":[49.9375,27.645833,18.5625,3.729167],"priority":[56.5,36.5,16.5,3.5],"curve":[[41.0,41.0,0.0,0.0],[42.0,41.0,1.0,0.0],[42.2,41.0,1.2,0.0],[42.4,41.0,1.4,0.0],[42.6,41.0,1.6,0.0],[42.8,41.0,1.8,0.0],[43.0,41.0,2.0,0.0],[43.181034,40.931034,2.25,0.0],[43.362069,40.862069,2.5,0.0],[43.543103,40.793103,2.75,0.0],[43.724138,40.724138,3.0,0.0],[43.988506,40.655172,3.333333,0.0],[44.252874,40.586207,3.666667,0.0],[44.517241,40.517241,4.0,0.0],[44.781609,40.448276,4.333333,0.0],[45.045977,40.37931,4.666667,0.0],[45.310345,40.310345,5.0,0.0],[45.741379,40.241379,5.5,0.0],[46.172414,40.172414,6.0,0.0],[46.603448,40.103448,6.5,0.0],[47.034483,40.034483,7.0,0.0],[47.465517,39.965517,7.5,0.0],[47.896552,39.896552,8.0,0.0],[48.327586,39.827586,8.5,0.0],[48.758621,39.758621,9.0,0.0],[49.189655,39.689655,9.5,0.0],[49.62069,39.62069,10.0,0.0],[49.837438,39.551724,10.142857,0.142857],[50.054187,39.482759,10.285714,0.285714],[50.270936,39.413793,10.428571,0.428571],[50.487685,39.344828,10.571429,0.571429],[50.704433,39.275862,10.714286,0.714286],[50.921182,39.206897,10.857143,0.857143],[51.137931,39.137931,11.0,1.0],[51.818966,39.068966,11.25,1.5],[52.5,39.0,11.5,2.0],[53.057692,38.807692,11.75,2.5],[53.615385,38.615385,12.0,3.0],[53.877622,38.423077,12.409091,3.045455],[54.13986,38.230769,12.818182,3.090909],[54.402098,38.038462,13.227273,3.136364],[54.664336,37.846154,13.636364,3.181818],[54.926573,37.653846,14.045455,3.227273],[55.188811,37.461538,14.454545,3.272727],[55.451049,37.269231,14.863636,3.318182],[55.713287,37.076923,15.272727,3.363636],[55.975524,36.884615,15.681818,3.409091],[56.237762,36.692308,16.090909,3.454545],[56.5,36.5,16.5,3.5],[56.762238,36.307692,16.909091,3.545455],[57.024476,36.115385,17.318182,3.590909],[57.286713,35.923077,17.727273,3.636364],[57.548951,35.730769,18.136364,3.681818],[57.811189,35.538462,18.545455,3.727273],[58.073427,35.346154,18.954545,3.772727],[58.335664,35.153846,19.363636,3.818182],[58.597902,34.961538,19.772727,3.863636],[58.86014,34.769231,20.181818,3.909091],[59.122378,34.576923,20.590909,3.954545],[59.384615,34.384615,21.0,4.0],[59.692308,34.192308,21.428571,4.071429],[60.0,34.0,21.857143,4.142857],[60.375,33.875,22.285714,4.214286],[60.75,33.75,22.714286,4.285714],[61.125,33.625,23.142857,4.357143],[61.5,33.5,23.571429,4.428571],[61.875,33.375,24.0,4.5],[62.25,33.25,24.428571,4.571429],[62.625,33.125,24.857143,4.642857],[63.0,33.0,25.285714,4.714286],[63.333333,32.833333,25.714286,4.785714],[63.666667,32.666667,26.142857,4.857143],[64.0,32.5,26.571429,4.928571],[64.333333,32.333333,27.0,5.0],[64.166667,32.166667,27.0,5.0],[64.0,32.0,27.0,5.0],[63.833333,31.833333,27.0,5.0],[63.916667,31.666667,27.2,5.05],[64.0,31.5,27.4,5.1],[64.083333,31.333333,27.6,5.15],[64.166667,31.166667,27.8,5.2],[64.25,31.0,28.0,5.25],[64.205882,30.705882,28.2,5.3],[64.161765,30.411765,28.4,5.35],[64.117647,30.117647,28.6,5.4],[64.073529,29.823529,28.8,5.45],[64.029412,29.529412,29.0,5.5],[63.985294,29.235294,29.2,5.55],[63.941176,28.941176,29.4,5.6],[63.897059,28.647059,29.6,5.65],[63.852941,28.352941,29.8,5.7],[63.808824,28.058824,30.0,5.75],[63.764706,27.764706,30.2,5.8],[63.720588,27.470588,30.4,5.85],[63.676471,27.176471,30.6,5.9],[63.632353,26.882353,30.8,5.95],[63.588235,26.588235,31.0,6.0],[63.544118,26.294118,31.2,6.05],[63.5,26.0,31.4,6.1],[63.5,25.75,31.6,6.15],[63.5,25.5,31.8,6.2],[63.5,25.25,32.0,6.25],[63.5,25.0,32.2,6.3],[63.607143,24.857143,32.4,6.35],[63.714286,24.714286,32.6,6.4],[63.821429,24.571429,32.8,6.45],[63.928571,24.428571,33.0,6.5],[64.035714,24.285714,33.2,6.55],[64.142857,24.142857,33.4,6.6],[64.25,24.0,33.6,6.65],[64.0,23.5,33.8,6.7],[63.75,23.0,34.0,6.75],[63.5,22.5,34.2,6.8],[63.25,22.0,34.4,6.85],[63.0,21.5,34.6,6.9],[62.75,21.0,34.8,6.95],[62.5,20.5,35.0,7.0],[62.135135,20.0,35.135135,7.0],[61.27027,19.0,35.27027,7.0],[60.405405,18.0,35.405405,7.0],[59.740541,17.2,35.540541,7.0],[59.075676,16.4,35.675676,7.0],[58.410811,15.6,35.810811,7.0],[57.745946,14.8,35.945946,7.0],[57.081081,14.0,36.081081,7.0],[56.216216,13.0,36.216216,7.0],[55.351351,12.0,36.351351,7.0],[54.486486,11.0,36.486486,7.0],[53.621622,10.0,36.621622,7.0],[52.756757,9.0,36.756757,7.0],[52.141892,8.25,36.891892,7.0],[51.527027,7.5,37.027027,7.0],[50.912162,6.75,37.162162,7.0],[50.297297,6.0,37.297297,7.0],[49.432432,5.0,37.432432,7.0],[48.567568,4.0,37.567568,7.0],[47.702703,3.0,37.702703,7.0],[46.837838,2.0,37.837838,7.0],[45.972973,1.0,37.972973,7.0],[45.108108,0.0,38.108108,7.0]],"removed":[[49.369565,25.456522,20.021739,3.891304],[50.3,24.8,21.428571,4.071429]],"interval":[0.9386173142526119,23.839869691119628]}},"works":[{"work":"GE07bhg","n":219,"e1_384":15.95296,"fixed":20.740944,"selected":20.948855,"vs_e1":4.995894,"vs_fixed":0.207911,"fixed_calls":848,"selected_calls":821,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GK19asvbc","n":344,"e1_384":16.016271,"fixed":20.924157,"selected":20.979045,"vs_e1":4.962774,"vs_fixed":0.054888,"fixed_calls":1132,"selected_calls":1093,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GK21sokss","n":500,"e1_384":19.070613,"fixed":23.065599,"selected":23.240146,"vs_e1":4.169533,"vs_fixed":0.174548,"fixed_calls":1317,"selected_calls":1250,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GP10bhp","n":500,"e1_384":14.540914,"fixed":18.362518,"selected":18.548205,"vs_e1":4.007291,"vs_fixed":0.185687,"fixed_calls":1699,"selected_calls":1649,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GP12skp","n":500,"e1_384":17.588094,"fixed":21.493855,"selected":22.012935,"vs_e1":4.424841,"vs_fixed":0.51908,"fixed_calls":1237,"selected_calls":1186,"threshold":0.2,"order":"e2_512 e1_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GSD36manu","n":499,"e1_384":16.450139,"fixed":20.566098,"selected":20.856226,"vs_e1":4.406087,"vs_fixed":0.290129,"fixed_calls":1681,"selected_calls":1712,"threshold":0.2,"order":"e2_512 e1_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GSP27yogva","n":525,"e1_384":14.910163,"fixed":19.969029,"selected":20.117652,"vs_e1":5.207489,"vs_fixed":0.148623,"fixed_calls":1755,"selected_calls":1773,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e1_256 e2_256 e1_384 e1_128 e2_128"},{"work":"GV01rvh","n":500,"e1_384":10.818495,"fixed":18.451793,"selected":18.477694,"vs_e1":7.659199,"vs_fixed":0.025901,"fixed_calls":2163,"selected_calls":2124,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e1_256 e2_256 e1_128 e1_384 e2_128"},{"work":"GV03sb","n":500,"e1_384":14.898858,"fixed":17.093168,"selected":17.070981,"vs_e1":2.172122,"vs_fixed":-0.022187,"fixed_calls":2686,"selected_calls":2719,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"K10vimkn_u","n":500,"e1_384":15.502379,"fixed":20.625165,"selected":20.750341,"vs_e1":5.247962,"vs_fixed":0.125176,"fixed_calls":1559,"selected_calls":1562,"threshold":0.2,"order":"e2_512 e1_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"T04tat","n":500,"e1_384":19.074586,"fixed":21.191277,"selected":21.538916,"vs_e1":2.46433,"vs_fixed":0.347639,"fixed_calls":1453,"selected_calls":1415,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e2_128 e1_384 e1_256 e1_128"},{"work":"itihasa","n":500,"e1_384":17.098525,"fixed":21.290077,"selected":21.60666,"vs_e1":4.508136,"vs_fixed":0.316584,"fixed_calls":1222,"selected_calls":1226,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"}],"translation":[{"method":"Один перевод E1","chrf2":16.111369,"vs_e1":0.0,"calls":5587,"n":5587},{"method":"E1 без циклов","chrf2":17.966439,"vs_e1":1.85507,"calls":5587,"n":5587},{"method":"Выбор из двух","chrf2":18.80401,"vs_e1":2.692641,"calls":11174,"n":5587},{"method":"Все восемь","chrf2":20.138223,"vs_e1":4.026854,"calls":44696,"n":5587},{"method":"Ранняя остановка","chrf2":20.258573,"vs_e1":4.147204,"calls":18752,"n":5587},{"method":"Подбор на других книгах","chrf2":20.467891,"vs_e1":4.356522,"calls":18530,"n":5587}]}</script>
+<script type="application/json" id="measurements">{"stages":{"chrf":{"n":48960,"ties":0,"one":0.046691176470588236,"two":0.02957516339869281,"three":0.025,"cost":12240.0,"policies":[[1449.0,0.029595588235294117],[1287.0,0.026286764705882353],[1321.0,0.0269812091503268]],"interval":[-0.004738562091503268,-0.001940359477124183]},"chrfpp":{"n":48960,"ties":0,"one":0.041380718954248365,"two":0.028799019607843136,"three":0.02536764705882353,"cost":12240.0,"policies":[[1410.0,0.028799019607843136],[1285.0,0.02624591503267974],[1306.0,0.02667483660130719]],"interval":[-0.003962928921568627,-0.0012254901960784314]},"e1_e2":{"n":9204,"ties":216,"one":0.12255541069100391,"two":0.10821382007822686,"three":0.10365058670143416,"cost":2355.0,"policies":[[998.0,0.10843111690569318],[1025.0,0.11136462407648848],[1037.0,0.1126684050412864]],"interval":[-0.005349788440514247,0.00943243953825271]}},"cases":{"b0":{"osv":{"n":720,"correct":[102,471,621]},"sov":{"n":720,"correct":[698,574,621]},"all":{"n":1440,"correct":[800,1045,1242]},"natural":{"n":46,"correct":[33,26,33]}},"e1":{"osv":{"n":720,"correct":[394,691,710]},"sov":{"n":720,"correct":[715,667,710]},"all":{"n":1440,"correct":[1109,1358,1420]},"natural":{"n":46,"correct":[39,39,40]}},"e2":{"osv":{"n":720,"correct":[386,686,711]},"sov":{"n":720,"correct":[715,669,711]},"all":{"n":1440,"correct":[1101,1355,1422]},"natural":{"n":46,"correct":[41,39,42]}}},"restore":{"b0":{"plurality":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":27,"unclear":19,"changes":26,"gains":0,"losses":0,"interval":[0.0,0.0]},"any_two":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":32,"unclear":14,"changes":7,"gains":0,"losses":0,"interval":[0.0,0.0]},"other_works":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":27,"unclear":19,"changes":23,"gains":0,"losses":0,"interval":[0.0,0.0]},"supported":{"n":46,"base":0,"preserved":0,"reversed":0,"missing":27,"unclear":19,"changes":9,"gains":0,"losses":0,"interval":[0.0,0.0]},"supplied":{"n":46,"base":0,"preserved":4,"reversed":0,"missing":7,"unclear":35,"changes":35,"gains":4,"losses":0,"interval":[0.0,0.16216216216216217]}},"e1":{"plurality":{"n":46,"base":1,"preserved":3,"reversed":0,"missing":25,"unclear":18,"changes":33,"gains":3,"losses":1,"interval":[-0.06670454545454545,0.125]},"any_two":{"n":46,"base":1,"preserved":0,"reversed":0,"missing":25,"unclear":21,"changes":15,"gains":0,"losses":1,"interval":[-0.08823529411764706,0.0]},"other_works":{"n":46,"base":1,"preserved":3,"reversed":0,"missing":23,"unclear":20,"changes":29,"gains":3,"losses":1,"interval":[-0.06670454545454545,0.125]},"supported":{"n":46,"base":1,"preserved":3,"reversed":0,"missing":22,"unclear":21,"changes":11,"gains":2,"losses":0,"interval":[0.0,0.08333333333333333]},"supplied":{"n":46,"base":1,"preserved":15,"reversed":0,"missing":1,"unclear":30,"changes":45,"gains":14,"losses":0,"interval":[0.16363636363636364,0.4230769230769231]}},"e2":{"plurality":{"n":46,"base":1,"preserved":1,"reversed":0,"missing":27,"unclear":18,"changes":33,"gains":1,"losses":1,"interval":[-0.08108108108108109,0.05357142857142857]},"any_two":{"n":46,"base":1,"preserved":1,"reversed":0,"missing":29,"unclear":16,"changes":18,"gains":1,"losses":1,"interval":[-0.08108108108108109,0.05357142857142857]},"other_works":{"n":46,"base":1,"preserved":1,"reversed":0,"missing":25,"unclear":20,"changes":29,"gains":1,"losses":1,"interval":[-0.08108108108108109,0.05357142857142857]},"supported":{"n":46,"base":1,"preserved":2,"reversed":0,"missing":26,"unclear":18,"changes":11,"gains":1,"losses":0,"interval":[0.0,0.061224489795918366]},"supplied":{"n":46,"base":1,"preserved":16,"reversed":0,"missing":1,"unclear":29,"changes":45,"gains":15,"losses":0,"interval":[0.1724137931034483,0.5002272727272694]}}},"review":{"67":{"q":28,"base":[28.642857,19.714286,8.928571,0.0],"priority":[34.703704,27.851852,6.851852,0.0],"curve":[[32.5,32.5,0.0,0.0],[33.333333,32.333333,1.0,0.0],[33.366667,32.166667,1.2,0.0],[33.4,32.0,1.4,0.0],[33.433333,31.833333,1.6,0.0],[33.466667,31.666667,1.8,0.0],[33.5,31.5,2.0,0.0],[33.583333,31.333333,2.25,0.0],[33.666667,31.166667,2.5,0.0],[33.75,31.0,2.75,0.0],[33.705882,30.705882,3.0,0.0],[33.745098,30.411765,3.333333,0.0],[33.784314,30.117647,3.666667,0.0],[33.823529,29.823529,4.0,0.0],[33.862745,29.529412,4.333333,0.0],[33.901961,29.235294,4.666667,0.0],[33.941176,28.941176,5.0,0.0],[34.147059,28.647059,5.5,0.0],[34.352941,28.352941,6.0,0.0],[34.558824,28.058824,6.5,0.0],[34.764706,27.764706,7.0,0.0],[34.970588,27.470588,7.5,0.0],[35.176471,27.176471,8.0,0.0],[35.382353,26.882353,8.5,0.0],[35.588235,26.588235,9.0,0.0],[35.794118,26.294118,9.5,0.0],[36.0,26.0,10.0,0.0],[36.035714,25.75,10.142857,0.142857],[36.071429,25.5,10.285714,0.285714],[36.107143,25.25,10.428571,0.428571],[36.142857,25.0,10.571429,0.571429],[36.285714,24.857143,10.714286,0.714286],[36.428571,24.714286,10.857143,0.857143],[36.571429,24.571429,11.0,1.0],[37.178571,24.428571,11.25,1.5],[37.785714,24.285714,11.5,2.0],[38.392857,24.142857,11.75,2.5],[39.0,24.0,12.0,3.0],[38.954545,23.5,12.409091,3.045455],[38.909091,23.0,12.818182,3.090909],[38.863636,22.5,13.227273,3.136364],[38.818182,22.0,13.636364,3.181818],[38.772727,21.5,14.045455,3.227273],[38.727273,21.0,14.454545,3.272727],[38.681818,20.5,14.863636,3.318182],[38.636364,20.0,15.272727,3.363636],[38.090909,19.0,15.681818,3.409091],[37.545455,18.0,16.090909,3.454545],[37.2,17.2,16.5,3.5],[36.854545,16.4,16.909091,3.545455],[36.509091,15.6,17.318182,3.590909],[36.163636,14.8,17.727273,3.636364],[35.818182,14.0,18.136364,3.681818],[35.272727,13.0,18.545455,3.727273],[34.727273,12.0,18.954545,3.772727],[34.181818,11.0,19.363636,3.818182],[33.636364,10.0,19.772727,3.863636],[33.090909,9.0,20.181818,3.909091],[32.795455,8.25,20.590909,3.954545],[32.5,7.5,21.0,4.0],[32.25,6.75,21.428571,4.071429],[32.0,6.0,21.857143,4.142857],[31.5,5.0,22.285714,4.214286],[31.0,4.0,22.714286,4.285714],[30.5,3.0,23.142857,4.357143],[30.0,2.0,23.571429,4.428571],[29.5,1.0,24.0,4.5],[29.0,0.0,24.428571,4.571429]],"removed":[[28.0,18.0,10.0,0.0],[27.919643,17.0625,10.428571,0.428571]],"interval":[0.8333333333333321,15.129482922201133]},"139":{"q":58,"base":[49.9375,27.645833,18.5625,3.729167],"priority":[56.5,36.5,16.5,3.5],"curve":[[41.0,41.0,0.0,0.0],[42.0,41.0,1.0,0.0],[42.2,41.0,1.2,0.0],[42.4,41.0,1.4,0.0],[42.6,41.0,1.6,0.0],[42.8,41.0,1.8,0.0],[43.0,41.0,2.0,0.0],[43.181034,40.931034,2.25,0.0],[43.362069,40.862069,2.5,0.0],[43.543103,40.793103,2.75,0.0],[43.724138,40.724138,3.0,0.0],[43.988506,40.655172,3.333333,0.0],[44.252874,40.586207,3.666667,0.0],[44.517241,40.517241,4.0,0.0],[44.781609,40.448276,4.333333,0.0],[45.045977,40.37931,4.666667,0.0],[45.310345,40.310345,5.0,0.0],[45.741379,40.241379,5.5,0.0],[46.172414,40.172414,6.0,0.0],[46.603448,40.103448,6.5,0.0],[47.034483,40.034483,7.0,0.0],[47.465517,39.965517,7.5,0.0],[47.896552,39.896552,8.0,0.0],[48.327586,39.827586,8.5,0.0],[48.758621,39.758621,9.0,0.0],[49.189655,39.689655,9.5,0.0],[49.62069,39.62069,10.0,0.0],[49.837438,39.551724,10.142857,0.142857],[50.054187,39.482759,10.285714,0.285714],[50.270936,39.413793,10.428571,0.428571],[50.487685,39.344828,10.571429,0.571429],[50.704433,39.275862,10.714286,0.714286],[50.921182,39.206897,10.857143,0.857143],[51.137931,39.137931,11.0,1.0],[51.818966,39.068966,11.25,1.5],[52.5,39.0,11.5,2.0],[53.057692,38.807692,11.75,2.5],[53.615385,38.615385,12.0,3.0],[53.877622,38.423077,12.409091,3.045455],[54.13986,38.230769,12.818182,3.090909],[54.402098,38.038462,13.227273,3.136364],[54.664336,37.846154,13.636364,3.181818],[54.926573,37.653846,14.045455,3.227273],[55.188811,37.461538,14.454545,3.272727],[55.451049,37.269231,14.863636,3.318182],[55.713287,37.076923,15.272727,3.363636],[55.975524,36.884615,15.681818,3.409091],[56.237762,36.692308,16.090909,3.454545],[56.5,36.5,16.5,3.5],[56.762238,36.307692,16.909091,3.545455],[57.024476,36.115385,17.318182,3.590909],[57.286713,35.923077,17.727273,3.636364],[57.548951,35.730769,18.136364,3.681818],[57.811189,35.538462,18.545455,3.727273],[58.073427,35.346154,18.954545,3.772727],[58.335664,35.153846,19.363636,3.818182],[58.597902,34.961538,19.772727,3.863636],[58.86014,34.769231,20.181818,3.909091],[59.122378,34.576923,20.590909,3.954545],[59.384615,34.384615,21.0,4.0],[59.692308,34.192308,21.428571,4.071429],[60.0,34.0,21.857143,4.142857],[60.375,33.875,22.285714,4.214286],[60.75,33.75,22.714286,4.285714],[61.125,33.625,23.142857,4.357143],[61.5,33.5,23.571429,4.428571],[61.875,33.375,24.0,4.5],[62.25,33.25,24.428571,4.571429],[62.625,33.125,24.857143,4.642857],[63.0,33.0,25.285714,4.714286],[63.333333,32.833333,25.714286,4.785714],[63.666667,32.666667,26.142857,4.857143],[64.0,32.5,26.571429,4.928571],[64.333333,32.333333,27.0,5.0],[64.166667,32.166667,27.0,5.0],[64.0,32.0,27.0,5.0],[63.833333,31.833333,27.0,5.0],[63.916667,31.666667,27.2,5.05],[64.0,31.5,27.4,5.1],[64.083333,31.333333,27.6,5.15],[64.166667,31.166667,27.8,5.2],[64.25,31.0,28.0,5.25],[64.205882,30.705882,28.2,5.3],[64.161765,30.411765,28.4,5.35],[64.117647,30.117647,28.6,5.4],[64.073529,29.823529,28.8,5.45],[64.029412,29.529412,29.0,5.5],[63.985294,29.235294,29.2,5.55],[63.941176,28.941176,29.4,5.6],[63.897059,28.647059,29.6,5.65],[63.852941,28.352941,29.8,5.7],[63.808824,28.058824,30.0,5.75],[63.764706,27.764706,30.2,5.8],[63.720588,27.470588,30.4,5.85],[63.676471,27.176471,30.6,5.9],[63.632353,26.882353,30.8,5.95],[63.588235,26.588235,31.0,6.0],[63.544118,26.294118,31.2,6.05],[63.5,26.0,31.4,6.1],[63.5,25.75,31.6,6.15],[63.5,25.5,31.8,6.2],[63.5,25.25,32.0,6.25],[63.5,25.0,32.2,6.3],[63.607143,24.857143,32.4,6.35],[63.714286,24.714286,32.6,6.4],[63.821429,24.571429,32.8,6.45],[63.928571,24.428571,33.0,6.5],[64.035714,24.285714,33.2,6.55],[64.142857,24.142857,33.4,6.6],[64.25,24.0,33.6,6.65],[64.0,23.5,33.8,6.7],[63.75,23.0,34.0,6.75],[63.5,22.5,34.2,6.8],[63.25,22.0,34.4,6.85],[63.0,21.5,34.6,6.9],[62.75,21.0,34.8,6.95],[62.5,20.5,35.0,7.0],[62.135135,20.0,35.135135,7.0],[61.27027,19.0,35.27027,7.0],[60.405405,18.0,35.405405,7.0],[59.740541,17.2,35.540541,7.0],[59.075676,16.4,35.675676,7.0],[58.410811,15.6,35.810811,7.0],[57.745946,14.8,35.945946,7.0],[57.081081,14.0,36.081081,7.0],[56.216216,13.0,36.216216,7.0],[55.351351,12.0,36.351351,7.0],[54.486486,11.0,36.486486,7.0],[53.621622,10.0,36.621622,7.0],[52.756757,9.0,36.756757,7.0],[52.141892,8.25,36.891892,7.0],[51.527027,7.5,37.027027,7.0],[50.912162,6.75,37.162162,7.0],[50.297297,6.0,37.297297,7.0],[49.432432,5.0,37.432432,7.0],[48.567568,4.0,37.567568,7.0],[47.702703,3.0,37.702703,7.0],[46.837838,2.0,37.837838,7.0],[45.972973,1.0,37.972973,7.0],[45.108108,0.0,38.108108,7.0]],"removed":[[49.369565,25.456522,20.021739,3.891304],[50.3,24.8,21.428571,4.071429]],"interval":[0.9386173142526119,23.839869691119628]}},"ten":[{"code":"C4m","key":"c4m","title":"Выбор одного эталона по другим главам","metric":"Ошибка выбора стиха","sample":"8 160 решений","clusters":"110 + 204 пары","run_id":"e9a4d5638f594a93ba7a50bbf45e87ce","before":0.046691176470588236,"after":0.030269607843137255,"higher":false,"unit":"rate","scale":100,"delta":-0.016421568627450978,"ci95":[-0.02026143790849673,-0.0044526143790849645],"ci995":[-0.02246742238562091,-0.0010620915032679714],"draws":10000,"verdict95":"gain","verdict995":"gain"},{"code":"C4n","key":"c4n","title":"Поправка на сходство E1 и E2","metric":"Расхождение с контролем","sample":"3 072 решения","clusters":"157 стихов","run_id":"bf91e6a777684bd9b64b133c6661cd09","before":0.10286458333333333,"after":0.10587565104166667,"higher":false,"unit":"rate","scale":100,"delta":0.0030110677083333335,"ci95":[-0.006250406901041667,0.00714974293059126],"ci995":[-0.009702552460476134,0.009692541953982557],"draws":10000,"verdict95":"uncertain","verdict995":"uncertain"},{"code":"C4o","key":"c4o","title":"Согласие оригинала и двух переводов","metric":"Средняя ошибка двух правок","sample":"413 фраз","clusters":"193 стиха","run_id":"ac1ef34f33074842abd3723bd7dadd1d","before":0.1829247015610652,"after":0.05146005509641874,"higher":false,"unit":"rate","scale":100,"delta":-0.13146464646464645,"ci95":[-0.15874772435558218,-0.09802452670590563],"ci995":[-0.16929333358394524,-0.0755215723536036],"draws":10000,"verdict95":"gain","verdict995":"gain"},{"code":"C5o","key":"c5o","title":"Обмен падежными окончаниями","metric":"Верный выбор E1","sample":"1 296 входов","clusters":"36 пар","run_id":"520b658dfedc435fbe7f03144bddb969","before":0.7816358024691358,"after":0.9791666666666666,"higher":true,"unit":"rate","scale":100,"delta":0.19753086419753085,"ci95":[0.1712962962962963,0.22455632716049354],"ci995":[0.1597222222222222,0.23611304012345719],"draws":10000,"verdict95":"gain","verdict995":"gain"},{"code":"C5p","key":"c5p","title":"Сумма вероятностей двух залогов","metric":"Верный выбор E1","sample":"1 296 входов","clusters":"36 пар","run_id":"4b75c6c989174d969853bc054ca490c4","before":0.7816358024691358,"after":0.8348765432098766,"higher":true,"unit":"rate","scale":100,"delta":0.05324074074074074,"ci95":[0.037037037037037035,0.07021604938271606],"ci995":[0.030864197530864196,0.07716049382716049],"draws":10000,"verdict95":"gain","verdict995":"gain"},{"code":"C5q","key":"c5q","title":"Перестановка перед генерацией","metric":"Строгое сохранение роли E1","sample":"1 296 входов","clusters":"36 пар","run_id":"7971fd69faa6469d960dd0cfed48b966","before":0.037037037037037035,"after":0.0470679012345679,"higher":true,"unit":"rate","scale":100,"delta":0.010030864197530864,"ci95":[0.0030864197530864196,0.017746913580246913],"ci995":[0.0007716049382716049,0.020833333333333332],"draws":10000,"verdict95":"gain","verdict995":"gain"},{"code":"C5r","key":"c5r","title":"Выбор названий из пяти кандидатов","metric":"Оба слова точны у E1","sample":"46 событий","clusters":"10 групп","run_id":"3f5d338918ce43bf88708825b84a2dfe","before":0.1956521739130435,"after":0.15217391304347827,"higher":true,"unit":"rate","scale":100,"delta":-0.043478260869565216,"ci95":[-0.14285714285714285,0.041666666666666664],"ci995":[-0.21428571428571427,0.10000641025641156],"draws":10000,"verdict95":"uncertain","verdict995":"uncertain"},{"code":"C6m","key":"c6m","title":"Резерв при основной Gemma","metric":"Найдено расхождений","sample":"67 проверок","clusters":"26 файлов","run_id":"a2d2bd4720764b05ab319b0b50f1cb1c","before":51.42857142857143,"after":55.57142857142857,"higher":true,"unit":"count","scale":1,"delta":4.142857142857139,"ci95":[-0.4026785714285766,7.709713203463201],"ci995":[-1.8095653396311369,9.500006243756244],"draws":10000,"verdict95":"uncertain","verdict995":"uncertain"},{"code":"C6n","key":"c6n","title":"Замена тремя голосами из пяти","metric":"Подтверждено слов","sample":"959 слов","clusters":"26 файлов","run_id":"89353d4fe016467ba11f442bafee9c31","before":834.0,"after":821.0,"higher":true,"unit":"count","scale":1,"delta":-13,"ci95":[-29.00432069648069,1.0812642199798994],"ci995":[-37.323692118375355,6.791808786892497],"draws":10000,"verdict95":"uncertain","verdict995":"uncertain"},{"code":"C6o","key":"c6o","title":"Ещё три голоса для четверти фраз","metric":"Найдено расхождений","sample":"67 проверок","clusters":"26 файлов","run_id":"202ad369951149a9bd40c05c091f5721","before":36.276315789473685,"after":40.0,"higher":true,"unit":"count","scale":1,"delta":3.723684210526315,"ci95":[-1.0038767020845025,8.11727273747027],"ci995":[-2.4243893467994657,10.903712763409965],"draws":10000,"verdict95":"uncertain","verdict995":"uncertain"}],"polarity":{"insert":{"two":0.34251606978879706,"joint":0.049586776859504134,"english":0.05693296602387511,"source":0.027548209366391185},"delete":{"two":0.023333333333333334,"joint":0.05333333333333334,"english":0.06333333333333334,"source":0.52}},"panels":{"67":{"error":{"counts":[36.276315789473685,35.99174494656315,40.0,36.07142857142857],"interval":[-1.0038767020845025,8.11727273747027]},"omission":{"counts":[10.5,9.908914513819512,13.0,10.285714285714285],"interval":[-1.0666666666666664,5.022401960784311]}},"139":{"error":{"counts":[55.837539818671885,56.11983187284111,57.70868347338936,59.12237762237763],"interval":[-2.370775699481008,6.2794471215947345]},"omission":{"counts":[19.69811320754717,19.460239632440796,20.142857142857146,20.590909090909093],"interval":[-3.670529916512059,2.724924885048357]}}},"mixed":{"b0":{"early":{"n":1296,"ready":[497,608,1053],"generated":[{"correct":0,"reversed":0,"unknown":1296},{"correct":0,"reversed":0,"unknown":1296}],"both":0},"OSV":{"n":432,"ready":[95,162,398],"generated":[{"correct":0,"reversed":0,"unknown":432},{"correct":0,"reversed":0,"unknown":432}],"both":0},"OVS":{"n":432,"ready":[200,223,408],"generated":[{"correct":0,"reversed":0,"unknown":432},{"correct":0,"reversed":0,"unknown":432}],"both":0},"VOS":{"n":432,"ready":[202,223,247],"generated":[{"correct":0,"reversed":0,"unknown":432},{"correct":0,"reversed":0,"unknown":432}],"both":0},"paśyati":{"n":216,"ready":[52,64,182],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"rakṣati":{"n":216,"ready":[126,145,194],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"jayati":{"n":216,"ready":[89,104,175],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"tyajati":{"n":216,"ready":[84,129,170],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"nayati":{"n":216,"ready":[67,76,139],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"tāḍayati":{"n":216,"ready":[79,90,193],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"fresh":{"n":864,"ready":[319,399,677],"generated":[{"correct":0,"reversed":0,"unknown":864},{"correct":0,"reversed":0,"unknown":864}],"both":0},"familiar":{"n":432,"ready":[178,209,376],"generated":[{"correct":0,"reversed":0,"unknown":432},{"correct":0,"reversed":0,"unknown":432}],"both":0},"name_agent":{"n":648,"ready":[285,322,502],"generated":[{"correct":0,"reversed":0,"unknown":648},{"correct":0,"reversed":0,"unknown":648}],"both":0},"name_patient":{"n":648,"ready":[212,286,551],"generated":[{"correct":0,"reversed":0,"unknown":648},{"correct":0,"reversed":0,"unknown":648}],"both":0}},"e1":{"early":{"n":1296,"ready":[1013,1082,1269],"generated":[{"correct":48,"reversed":1,"unknown":1247},{"correct":61,"reversed":0,"unknown":1235}],"both":48},"OSV":{"n":432,"ready":[341,370,432],"generated":[{"correct":27,"reversed":0,"unknown":405},{"correct":29,"reversed":0,"unknown":403}],"both":27},"OVS":{"n":432,"ready":[409,415,432],"generated":[{"correct":19,"reversed":0,"unknown":413},{"correct":24,"reversed":0,"unknown":408}],"both":19},"VOS":{"n":432,"ready":[263,297,405],"generated":[{"correct":2,"reversed":1,"unknown":429},{"correct":8,"reversed":0,"unknown":424}],"both":2},"paśyati":{"n":216,"ready":[157,160,211],"generated":[{"correct":25,"reversed":1,"unknown":190},{"correct":40,"reversed":0,"unknown":176}],"both":25},"rakṣati":{"n":216,"ready":[206,210,216],"generated":[{"correct":19,"reversed":0,"unknown":197},{"correct":18,"reversed":0,"unknown":198}],"both":19},"jayati":{"n":216,"ready":[160,180,204],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"tyajati":{"n":216,"ready":[168,188,213],"generated":[{"correct":4,"reversed":0,"unknown":212},{"correct":3,"reversed":0,"unknown":213}],"both":4},"nayati":{"n":216,"ready":[143,157,214],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"tāḍayati":{"n":216,"ready":[179,187,211],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"fresh":{"n":864,"ready":[650,712,842],"generated":[{"correct":4,"reversed":0,"unknown":860},{"correct":3,"reversed":0,"unknown":861}],"both":4},"familiar":{"n":432,"ready":[363,370,427],"generated":[{"correct":44,"reversed":1,"unknown":387},{"correct":58,"reversed":0,"unknown":374}],"both":44},"name_agent":{"n":648,"ready":[547,589,635],"generated":[{"correct":23,"reversed":1,"unknown":624},{"correct":24,"reversed":0,"unknown":624}],"both":23},"name_patient":{"n":648,"ready":[466,493,634],"generated":[{"correct":25,"reversed":0,"unknown":623},{"correct":37,"reversed":0,"unknown":611}],"both":25}},"e2":{"early":{"n":1296,"ready":[1015,1084,1276],"generated":[{"correct":35,"reversed":1,"unknown":1260},{"correct":53,"reversed":0,"unknown":1243}],"both":35},"OSV":{"n":432,"ready":[340,371,432],"generated":[{"correct":20,"reversed":0,"unknown":412},{"correct":27,"reversed":0,"unknown":405}],"both":20},"OVS":{"n":432,"ready":[413,421,432],"generated":[{"correct":13,"reversed":0,"unknown":419},{"correct":17,"reversed":0,"unknown":415}],"both":13},"VOS":{"n":432,"ready":[262,292,412],"generated":[{"correct":2,"reversed":1,"unknown":429},{"correct":9,"reversed":0,"unknown":423}],"both":2},"paśyati":{"n":216,"ready":[161,163,214],"generated":[{"correct":25,"reversed":1,"unknown":190},{"correct":38,"reversed":0,"unknown":178}],"both":25},"rakṣati":{"n":216,"ready":[206,210,216],"generated":[{"correct":8,"reversed":0,"unknown":208},{"correct":14,"reversed":0,"unknown":202}],"both":8},"jayati":{"n":216,"ready":[157,180,203],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"tyajati":{"n":216,"ready":[167,187,214],"generated":[{"correct":2,"reversed":0,"unknown":214},{"correct":1,"reversed":0,"unknown":215}],"both":2},"nayati":{"n":216,"ready":[144,154,216],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"tāḍayati":{"n":216,"ready":[180,190,213],"generated":[{"correct":0,"reversed":0,"unknown":216},{"correct":0,"reversed":0,"unknown":216}],"both":0},"fresh":{"n":864,"ready":[648,711,846],"generated":[{"correct":2,"reversed":0,"unknown":862},{"correct":1,"reversed":0,"unknown":863}],"both":2},"familiar":{"n":432,"ready":[367,373,430],"generated":[{"correct":33,"reversed":1,"unknown":398},{"correct":52,"reversed":0,"unknown":380}],"both":33},"name_agent":{"n":648,"ready":[545,593,636],"generated":[{"correct":12,"reversed":1,"unknown":635},{"correct":17,"reversed":0,"unknown":631}],"both":12},"name_patient":{"n":648,"ready":[470,491,640],"generated":[{"correct":23,"reversed":0,"unknown":625},{"correct":36,"reversed":0,"unknown":612}],"both":23}}},"works":[{"work":"GE07bhg","n":219,"e1_384":15.95296,"fixed":20.740944,"selected":20.948855,"vs_e1":4.995894,"vs_fixed":0.207911,"fixed_calls":848,"selected_calls":821,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GK19asvbc","n":344,"e1_384":16.016271,"fixed":20.924157,"selected":20.979045,"vs_e1":4.962774,"vs_fixed":0.054888,"fixed_calls":1132,"selected_calls":1093,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GK21sokss","n":500,"e1_384":19.070613,"fixed":23.065599,"selected":23.240146,"vs_e1":4.169533,"vs_fixed":0.174548,"fixed_calls":1317,"selected_calls":1250,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GP10bhp","n":500,"e1_384":14.540914,"fixed":18.362518,"selected":18.548205,"vs_e1":4.007291,"vs_fixed":0.185687,"fixed_calls":1699,"selected_calls":1649,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GP12skp","n":500,"e1_384":17.588094,"fixed":21.493855,"selected":22.012935,"vs_e1":4.424841,"vs_fixed":0.51908,"fixed_calls":1237,"selected_calls":1186,"threshold":0.2,"order":"e2_512 e1_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GSD36manu","n":499,"e1_384":16.450139,"fixed":20.566098,"selected":20.856226,"vs_e1":4.406087,"vs_fixed":0.290129,"fixed_calls":1681,"selected_calls":1712,"threshold":0.2,"order":"e2_512 e1_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"GSP27yogva","n":525,"e1_384":14.910163,"fixed":19.969029,"selected":20.117652,"vs_e1":5.207489,"vs_fixed":0.148623,"fixed_calls":1755,"selected_calls":1773,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e1_256 e2_256 e1_384 e1_128 e2_128"},{"work":"GV01rvh","n":500,"e1_384":10.818495,"fixed":18.451793,"selected":18.477694,"vs_e1":7.659199,"vs_fixed":0.025901,"fixed_calls":2163,"selected_calls":2124,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e1_256 e2_256 e1_128 e1_384 e2_128"},{"work":"GV03sb","n":500,"e1_384":14.898858,"fixed":17.093168,"selected":17.070981,"vs_e1":2.172122,"vs_fixed":-0.022187,"fixed_calls":2686,"selected_calls":2719,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"K10vimkn_u","n":500,"e1_384":15.502379,"fixed":20.625165,"selected":20.750341,"vs_e1":5.247962,"vs_fixed":0.125176,"fixed_calls":1559,"selected_calls":1562,"threshold":0.2,"order":"e2_512 e1_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"},{"work":"T04tat","n":500,"e1_384":19.074586,"fixed":21.191277,"selected":21.538916,"vs_e1":2.46433,"vs_fixed":0.347639,"fixed_calls":1453,"selected_calls":1415,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e2_128 e1_384 e1_256 e1_128"},{"work":"itihasa","n":500,"e1_384":17.098525,"fixed":21.290077,"selected":21.60666,"vs_e1":4.508136,"vs_fixed":0.316584,"fixed_calls":1222,"selected_calls":1226,"threshold":0.2,"order":"e1_512 e2_512 e2_384 e2_256 e1_128 e2_128 e1_384 e1_256"}],"translation":[{"method":"Один перевод E1","chrf2":16.111369,"vs_e1":0.0,"calls":5587,"n":5587},{"method":"E1 без циклов","chrf2":17.966439,"vs_e1":1.85507,"calls":5587,"n":5587},{"method":"Выбор из двух","chrf2":18.80401,"vs_e1":2.692641,"calls":11174,"n":5587},{"method":"Все восемь","chrf2":20.138223,"vs_e1":4.026854,"calls":44696,"n":5587},{"method":"Ранняя остановка","chrf2":20.258573,"vs_e1":4.147204,"calls":18752,"n":5587},{"method":"Подбор на других книгах","chrf2":20.467891,"vs_e1":4.356522,"calls":18530,"n":5587}]}</script>
 <script>"use strict";
 (() => {
     const byId = id => document.getElementById(id);
@@ -778,6 +1006,83 @@ $Id: LICENSE 2133 2007-11-28 02:46:28Z lechimp $</script>
             " результат меняется с "+fmt(d.removed[0][0])+" до "+fmt(d.removed[1][0])+
             ". "+(n==="67" ? "Преимущество исчезает." : "Разница сокращается."));
     }
+
+    function polarity() {
+        const d = data.polarity;
+        const w = Number(value("deleteWeight"));
+        set("share",w+"%");
+        byId("equalWeight").disabled = w === 50;
+        const weighted = ["two", "english", "joint"].map(k => w*d.delete[k] + (100-w)*d.insert[k]);
+        bars("errorsByEdit", ["Среднее двух chrF2","Согласие двух переводов","Оригинал и два перевода"],
+             weighted,v=>fmt(v)+"%",36,weighted.indexOf(Math.min(...weighted)));
+        const gained = d.insert.two-d.insert.joint, lost = d.delete.joint-d.delete.two;
+        set("editNote","При весе вставки "+(100-w)+"% и потери "+w+"% разница между тремя сигналами и двумя chrF2 составляет "+
+            sign(weighted[2]-weighted[0])+" п. п. Меньше ошибок — лучше. Когда вес потери превышает "+
+            fmt(100*gained/(gained+lost),1)+"%, преимущество переходит к исходной метрике.");
+    }
+
+    function mixedRoles() {
+        const system = value("mixedSystem"), sample = value("mixedSample");
+        const r = data.mixed[system][sample];
+        const [before, after] = r.generated;
+        const ratio = v=>int(v)+" / "+int(r.n);
+        bars("mixedChoice",["Только актив","Сумма по двум залогам","Обмен окончаний"],
+             r.ready,ratio,r.n,r.ready.indexOf(Math.max(...r.ready)));
+        const free = [before.correct,after.correct];
+        bars("mixedGenerated",["В исходном порядке","Субъект поставлен раньше"],
+             free,ratio,r.n,free[0]===free[1] ? -1 : free.indexOf(Math.max(...free)));
+        set("choiceNote","Изменение к активу при двух залогах "+sign(100*(r.ready[1]-r.ready[0])/r.n)+
+            " п. п., при обмене окончаниями "+sign(100*(r.ready[2]-r.ready[0])/r.n)+" п. п. По исходному входу верный выбор в активе и верное действие в переводе совпали в "+int(r.both)+" из "+int(r.n)+" случаев.");
+        set("mixedNote","Доля строгих совпадений изменилась с "+fmt(100*before.correct/r.n)+"% до "+
+            fmt(100*after.correct/r.n)+"%. Число фраз с обратным направлением действия — "+int(before.reversed)+" → "+int(after.reversed)+
+            ". Вне заданной грамматики — "+int(before.unknown)+" → "+int(after.unknown)+".");
+    }
+
+    function votes() {
+        const budget=value("voteBudget"), key=value("voteMeasure");
+        const r = data.panels[budget][key];
+        const limit = key==="omission" ? 25 : 65;
+        bars("extraVotes",["Два голоса · 160","Случайная четверть · 220","Спорная четверть · 220","Пять голосов · 400"],
+             r.counts,v=>fmt(v),limit,r.counts.indexOf(Math.max(...r.counts)));
+        set("voteNote","При бюджете "+budget+" изменение к двум голосам при выборе спорной четверти составляет "+
+            sign(r.counts[2]-r.counts[0])+". Парный интервал 95% по 26 произведениям "+interval(r.interval)+
+            ". Относительно пяти голосов разница "+sign(r.counts[2]-r.counts[3])+
+            ". Для случайной четверти показано среднее по 10 000 вариантам.");
+    }
+
+    listen("deleteWeight",polarity,"input");
+    listen("equalWeight",()=>{byId("deleteWeight").value=50;polarity();},"click");
+    ["mixedSystem","mixedSample"].forEach(id=>listen(id,mixedRoles));
+    ["voteBudget","voteMeasure"].forEach(id=>listen(id,votes));
+    polarity();
+    mixedRoles();
+    votes();
+
+    function hypotheses() {
+        const group = value("tenGroup"), level = value("tenLevel");
+        const labels = {gain:"Улучшение",loss:"Ухудшение",uncertain:"Неясно"};
+        const counts = {gain:0,loss:0,uncertain:0};
+        const full = level === "ci995";
+        set("tenBand",full ? "Интервал 99,5%" : "Интервал 95%");
+        data.ten.forEach(r => {
+            const row = document.querySelector('[data-endpoint="'+r.key+'"]');
+            row.hidden = Boolean(group && r.key[1] !== group);
+            const status = full ? r.verdict995 : r.verdict95;
+            row.querySelector(".trial-ci").textContent = interval(r[level],r.scale);
+            const result = row.querySelector(".interpretation");
+            result.textContent = labels[status];
+            result.dataset.status = status;
+            if (!row.hidden) counts[status]++;
+        });
+        set("tenSummary","Улучшений "+counts.gain+" · Ухудшений "+counts.loss+" · Неясно "+counts.uncertain);
+        set("tenHint",(full ?
+            "Более широкий интервал учитывает десять запланированных сравнений по принципу Бонферрони. При фильтрации тем поправка сохраняется. " :
+            "Интервал 95% относится к одной проверке. Для всей серии можно выбрать более строгую границу. ")+
+            "Для каждой разницы выполнено 10 000 парных пересборок указанных групп. Если интервал включает ноль, направление эффекта остаётся открытым.");
+    }
+
+    ["tenGroup","tenLevel"].forEach(id=>listen(id,hypotheses));
+    hypotheses();
 
     let expanded = false;
     const records = Array.from(byId("runs").children);

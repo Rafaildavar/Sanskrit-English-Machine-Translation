@@ -405,6 +405,8 @@ def expert_checks():
 
 
 def tables():
+    from .ten_tables import tables as new_tables
+
     return {
         **verse_tables(),
         **role_tables(),
@@ -412,6 +414,7 @@ def tables():
         **reference_checks(),
         **role_checks(),
         **expert_checks(),
+        **new_tables(study, flat),
     }
 
 
@@ -470,12 +473,17 @@ def main():
 
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument(
-        "--with-local-moves", action="store_true", help="Include the C5e transition counts from local MLflow"
+        "--with-local-moves",
+        action="store_true",
+        help="Include C5e transitions and C5o–q paired outcomes from local MLflow",
     )
     args = parser.parse_args()
     outputs = tables()
     if args.with_local_moves:
+        from .ten_tables import decisions
+
         outputs["02-moves.csv"] = movement_table()
+        outputs["02-mixed-decisions.csv"] = table(list(decisions()))
     for name, body in outputs.items():
         (CARDS / name).write_text(body, encoding="utf-8")
         print(name)

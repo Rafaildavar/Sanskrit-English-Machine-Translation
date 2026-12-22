@@ -13,6 +13,7 @@ from sanskrit_mt.cpu.project_report import (
     render,
     study,
     card_data,
+    current_panels,
     table,
 )
 
@@ -35,9 +36,9 @@ class ProjectReportTests(unittest.TestCase):
     def test_tables_and_fold_totals(self):
         methods = translation()
         works = comparisons()
-        self.assertEqual(len(journal()), 60)
-        self.assertEqual(len(journal(True)), 35)
-        self.assertEqual(len(set(x["run_id"] for x in journal())), 60)
+        self.assertEqual(len(journal()), 70)
+        self.assertEqual(len(journal(True)), 45)
+        self.assertEqual(len(set(x["run_id"] for x in journal())), 70)
         for tag, rows in [("runs", journal()), ("works", works), ("methods", methods)]:
             self.assertEqual((ROOT / f"project-{tag}.csv").read_text(), table(rows))
         self.assertEqual(len(works), 12)
@@ -74,6 +75,39 @@ class ProjectReportTests(unittest.TestCase):
             font = re.search(r"data:font/woff;base64,([A-Za-z0-9+/=]+)", page)[1]
             license = re.search(r'id="font-license">(.*?)</script>', page, re.S)[1]
             self.assertEqual(render(cards, (font, license)), page)
+
+    def test_current_controls_reproduce_primary_outcomes(self):
+        data = current_panels()
+        a = data["polarity"]
+        opening = study("c4o")["primary"]
+        for key, field in (("two", "before"), ("joint", "after")):
+            self.assertAlmostEqual((a["delete"][key] + a["insert"][key]) * 0.5, opening[field])
+        for r in data["panels"].values():
+            for field in ("error", "omission"):
+                curve = r[field]["counts"]
+                self.assertEqual(len(curve), 4)
+                self.assertTrue(all(0 <= n < (65 if field == "error" else 25) for n in curve))
+        self.assertAlmostEqual(data["panels"]["67"]["error"]["counts"][2], study("c6o")["primary"]["after"])
+        self.assertAlmostEqual(data["panels"]["67"]["error"]["counts"][0], study("c6o")["primary"]["before"])
+        page = (CARDS / "report.html").read_text()
+        select = re.search(r'<select id="mixedSample">(.*?)</select>', page, re.S)[1]
+        keys = re.findall(r'<option value="([^"]+)">', select)
+        self.assertEqual(len(keys), 14)
+        self.assertEqual(len(set(keys)), len(keys))
+        self.assertEqual(set(data["mixed"]), {"b0", "e1", "e2"})
+        for samples in data["mixed"].values():
+            self.assertEqual(set(keys), set(samples))
+            for d in samples.values():
+                for group in d["generated"]:
+                    self.assertEqual(sum(group.values()), d["n"])
+                self.assertLessEqual(d["both"], min(d["ready"][0], d["generated"][0]["correct"]))
+        r = data["mixed"]["e1"]["early"]
+        for code, i in (("c5o", 2), ("c5p", 1)):
+            goal = study(code)["primary"]
+            self.assertEqual(r["ready"][0] / r["n"], goal["before"])
+            self.assertEqual(r["ready"][i] / r["n"], goal["after"])
+        for d, k in zip(r["generated"], ("before", "after"), strict=True):
+            self.assertEqual(d["correct"] / r["n"], study("c5q")["primary"][k])
 
     def test_nested_studies_and_quotas(self):
         data = card_data()

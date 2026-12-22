@@ -34,14 +34,14 @@ class BundleTests(unittest.TestCase):
         runs = (CARDS / "runs.md").read_text()
         result = (ROOT / "results.md").read_text()
         history = (ROOT / "README.md").read_text()
-        self.assertEqual(len(CODES), 35)
+        self.assertEqual(len(CODES), 45)
         self.assertEqual(
             set(CODES),
             {code for code in manifest if code[:2] in {"c4", "c5", "c6"} and code not in {"c4c", "c6b"}},
         )
         self.assertIn(listing(), runs)
         self.assertEqual([r["at"] for r in catalog()], sorted(r["at"] for r in catalog()))
-        self.assertEqual(len(GRAPHICS), 12)
+        self.assertEqual(len(GRAPHICS), 19)
         for group, card in zip(("4", "5", "6"), ("01", "02", "03"), strict=True):
             [name] = [n for n in source["files_sha256"] if n.startswith(card) and n.endswith(".md")]
             self.assertIn(name[:-3], GRAPHICS.values())
@@ -77,8 +77,10 @@ class BundleTests(unittest.TestCase):
 
     def test_published_tables_are_current(self):
         actual = tables()
-        self.assertEqual(set(actual) | {"02-moves.csv"}, {f.name for f in CARDS.glob("*.csv")})
-        self.assertEqual(len(actual), 25)
+        self.assertEqual(
+            set(actual) | {"02-moves.csv", "02-mixed-decisions.csv"}, {f.name for f in CARDS.glob("*.csv")}
+        )
+        self.assertEqual(len(actual), 36)
         for name, content in actual.items():
             self.assertEqual((CARDS / name).read_bytes(), content.encode(), name)
 

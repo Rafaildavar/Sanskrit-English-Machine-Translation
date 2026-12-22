@@ -2,7 +2,7 @@
 
 [К выводам](README.md) · [Манифест MLflow](../cpu/manifest.json) · [Протокол дополнительных проверок](../decisions/0015-research-cards.md)
 
-Все 35 запусков выполнены на CPU. К первым десяти опытам добавлены 25 проверок. По карточкам это 10, 14 и 11 запусков соответственно. Время начала в UTC. Ссылка с полным Run ID ведёт к записи запуска, код опыта ведёт к разбору гипотезы и результата. Метрики и знаменатели доступны в JSON. В последнем столбце указана версия кода при старте.
+Все 45 запусков выполнены на CPU. После первых десяти опытов провели 25 проверок, затем [ещё десять](ten.md) по заранее записанному плану. Всего по карточкам 13, 18 и 14 запусков соответственно. Время начала в UTC. Ссылка с полным Run ID ведёт к записи запуска, код опыта ведёт к разбору гипотезы и результата. Метрики и знаменатели доступны в JSON. В последнем столбце указана версия кода при старте.
 
 | Начало, UTC | Карточка | Проверка | Опыт | Run ID | Числа | Git |
 |---|---|---|---|---|---|---|
@@ -41,6 +41,16 @@
 | 22.12 07:05 | 02 | Частотный словарь по обучающим парам | [C5m](../cpu/c5m.md) | [`7620eb59716b42e2bd0ca429c09c002d`](../runs/7620eb59716b42e2bd0ca429c09c002d.md) | [JSON](../cpu/c5m.json) | [5a17493](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/5a174933c9f7e35b1a4e784bae649ea4b4dce5ef) |
 | 22.12 07:09 | 02 | Свободный выбор фразы и подтверждение написаний | [C5n](../cpu/c5n.md) | [`67cfd83dade24e1daf22d423c2261370`](../runs/67cfd83dade24e1daf22d423c2261370.md) | [JSON](../cpu/c5n.json) | [34e5c4f](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/34e5c4f262cb4c3faa63bf4aa208e717d95fded7) |
 | 22.12 07:11 | 03 | Разделение размера резерва и порядка проверки | [C6l](../cpu/c6l.md) | [`490a3f443a10453a87450b339f32983f`](../runs/490a3f443a10453a87450b339f32983f.md) | [JSON](../cpu/c6l.json) | [398d521](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/398d5211e2058169981f8de97cbd78d18c3112a4) |
+| 22.12 08:07 | 02 | Падежи в шести порядках с именем и нарицательным | [C5o](../cpu/c5o.md) | [`520b658dfedc435fbe7f03144bddb969`](../runs/520b658dfedc435fbe7f03144bddb969.md) | [JSON](../cpu/c5o.json) | [f9eddcb](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/f9eddcbb560bd1058dd859c4c415783cf929effa) |
+| 22.12 08:11 | 01 | Выбор одной версии по другим главам | [C4m](../cpu/c4m.md) | [`e9a4d5638f594a93ba7a50bbf45e87ce`](../runs/e9a4d5638f594a93ba7a50bbf45e87ce.md) | [JSON](../cpu/c4m.json) | [e07b4fe](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/e07b4fe12753d0d4dc76de9c7c0be97040c1f27a) |
+| 22.12 08:11 | 01 | Повторная оценка с поправкой на сходство E1 и E2 | [C4n](../cpu/c4n.md) | [`bf91e6a777684bd9b64b133c6661cd09`](../runs/bf91e6a777684bd9b64b133c6661cd09.md) | [JSON](../cpu/c4n.json) | [e07b4fe](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/e07b4fe12753d0d4dc76de9c7c0be97040c1f27a) |
+| 22.12 08:11 | 01 | Отрицание в санскрите и согласие двух эталонов | [C4o](../cpu/c4o.md) | [`ac1ef34f33074842abd3723bd7dadd1d`](../runs/ac1ef34f33074842abd3723bd7dadd1d.md) | [JSON](../cpu/c4o.json) | [e07b4fe](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/e07b4fe12753d0d4dc76de9c7c0be97040c1f27a) |
+| 22.12 08:15 | 03 | Перенос очереди на другую основную модель | [C6m](../cpu/c6m.md) | [`a2d2bd4720764b05ab319b0b50f1cb1c`](../runs/a2d2bd4720764b05ab319b0b50f1cb1c.md) | [JSON](../cpu/c6m.json) | [b02f446](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/b02f44698f4419d5d6b542f52a69f67d0173a26f) |
+| 22.12 08:15 | 03 | Совместное решение моделей как предложение исправления | [C6n](../cpu/c6n.md) | [`89353d4fe016467ba11f442bafee9c31`](../runs/89353d4fe016467ba11f442bafee9c31.md) | [JSON](../cpu/c6n.json) | [b02f446](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/b02f44698f4419d5d6b542f52a69f67d0173a26f) |
+| 22.12 08:15 | 03 | Когда стоит запрашивать ещё три голоса | [C6o](../cpu/c6o.md) | [`202ad369951149a9bd40c05c091f5721`](../runs/202ad369951149a9bd40c05c091f5721.md) | [JSON](../cpu/c6o.json) | [b02f446](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/b02f44698f4419d5d6b542f52a69f67d0173a26f) |
+| 22.12 08:45 | 02 | Два английских залога при выборе направления действия | [C5p](../cpu/c5p.md) | [`4b75c6c989174d969853bc054ca490c4`](../runs/4b75c6c989174d969853bc054ca490c4.md) | [JSON](../cpu/c5p.json) | [a55756e](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/a55756eb699c6caa683b25bf8071a78f43ae304b) |
+| 22.12 09:39 | 02 | Выбор английского слова из пяти вариантов по оценкам NLLB | [C5r](../cpu/c5r.md) | [`3f5d338918ce43bf88708825b84a2dfe`](../runs/3f5d338918ce43bf88708825b84a2dfe.md) | [JSON](../cpu/c5r.json) | [738dbd7](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/738dbd740b6e6fb1231e8bbe28a8d618d4a98761) |
+| 22.12 09:40 | 02 | Самостоятельный перевод при перестановке участников | [C5q](../cpu/c5q.md) | [`7971fd69faa6469d960dd0cfed48b966`](../runs/7971fd69faa6469d960dd0cfed48b966.md) | [JSON](../cpu/c5q.json) | [738dbd7](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/commit/738dbd740b6e6fb1231e8bbe28a8d618d4a98761) |
 
 Проверка целостности связывает каждый Run ID с исходной заметкой, параметрами, метриками, версией модуля и хешем сводки. Запуски с повторным использованием кэша могут показывать только время его чтения и подсчёта итогов. По этим значениям нельзя сравнивать скорость моделей. Флаг `git_dirty` в манифесте относится ко всей рабочей копии. Для модулей расчёта отдельно сверены SHA‑256 с историей Git.
 
@@ -62,5 +72,8 @@
 | [0027](../decisions/0027-card-tied-scores.md) и [0029](../decisions/0029-card-isolated-terms.md) | Нулевые разницы метрики и перевод изолированных слов | C4l, C5l · [Чтение C5l](../decisions/0030-card-isolated-reading.md) |
 | [0031](../decisions/0031-card-transfer.md) | Словарь на train и очереди с одинаковыми квотами | C5m, C6k · [Чтение C5m](../decisions/0032-card-count-reading.md) |
 | [0033](../decisions/0033-card-bottlenecks.md) | Ослабление требований к фразе и разделение размера резерва и ранжирования | C5n, C6l · [Чтение C5n](../decisions/0034-card-relaxed-reading.md) |
+| [0035](../decisions/0035-card-ten.md) | Три способа проверки эталонов, четыре проверки ролей, три способа работы с голосами | C4m–o, C5o–r, C6m–o · [Чтение C5r](../decisions/0036-card-rerank-reading.md) · [Основные сравнения](10-hypotheses.csv) |
 
-Вспомогательные проверки из общего плана проекта в эти 35 запусков не входят. Новые предсказания на официальном test не получали.
+После получения первых результатов B0 в C5q отдельно записали [0037 · проверку охвата грамматики](../decisions/0037-card-mixed-reading.md). Она относится к тем же переводам. В число запусков и первичных гипотез дополнительное чтение не входит.
+
+Вспомогательные проверки из общего плана проекта в эти 45 запусков не входят. Новые предсказания на официальном test не получали.

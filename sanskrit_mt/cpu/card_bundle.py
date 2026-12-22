@@ -28,6 +28,13 @@ GRAPHICS = {
     "triage": "03-triage",
     "collisions": "03-overlaps",
     "reserve": "03-reserve",
+    "priorities": "01-priorities",
+    "polarity": "01-polarity",
+    "mixed": "02-mixed",
+    "agreement": "02-agreement",
+    "shortlist": "02-shortlist",
+    "rotation": "03-rotation",
+    "ballots": "03-ballots",
 }
 GITHUB = "https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/"
 LINK = re.compile(r"(\]\()([^)]+)(\))")
@@ -83,9 +90,11 @@ def result_files(revision):
     names = [
         "README.md",
         "runs.md",
+        "ten.md",
         "report.html",
         "source.json",
         "02-moves.csv",
+        "02-mixed-decisions.csv",
         *public_tables,
         *(k for k in read_json(CARDS / "source.json")["files_sha256"] if k.endswith(".md")),
     ]
@@ -107,10 +116,10 @@ def result_files(revision):
         files[document] = document
         files[numbers] = numbers
     protocols = sorted((ROOT / "decisions").glob("00*-*card*.md"))
-    if [int(d.name[:4]) for d in protocols if 15 <= int(d.name[:4]) <= 34] != list(range(15, 35)):
-        raise ValueError("Missing or repeated research protocol in decisions 15 to 34")
+    if [int(d.name[:4]) for d in protocols if 15 <= int(d.name[:4]) <= 37] != list(range(15, 38)):
+        raise ValueError("Missing or repeated research protocol in decisions 15 to 37")
     for d in protocols:
-        if 15 <= int(d.name[:4]) <= 34:
+        if 15 <= int(d.name[:4]) <= 37:
             doc = "history/decisions/" + d.name
             files[doc] = doc
     for chart, name in GRAPHICS.items():
@@ -122,6 +131,9 @@ def result_files(revision):
                 if file_sha256(PROJECT / path) != digest:
                     raise ValueError(f"Annotation file changed: {name}")
                 files[path] = path
+    # Separate diagnostic added after the C5q design, never part of its MLflow inputs.
+    extra = "configs/cpu-role-mixed-audit-ai.tsv"
+    files[extra] = extra
     files["history/cpu/manifest.json"] = "history/cpu/manifest.json"
     if git("show", f"{revision}:history/cpu/manifest.json") != (ROOT / "cpu" / "manifest.json").read_bytes():
         raise ValueError("Uncommitted run manifest")

@@ -124,6 +124,83 @@
             ". "+(n==="67" ? "Преимущество исчезает." : "Разница сокращается."));
     }
 
+    function polarity() {
+        const d = data.polarity;
+        const w = Number(value("deleteWeight"));
+        set("share",w+"%");
+        byId("equalWeight").disabled = w === 50;
+        const weighted = ["two", "english", "joint"].map(k => w*d.delete[k] + (100-w)*d.insert[k]);
+        bars("errorsByEdit", ["Среднее двух chrF2","Согласие двух переводов","Оригинал и два перевода"],
+             weighted,v=>fmt(v)+"%",36,weighted.indexOf(Math.min(...weighted)));
+        const gained = d.insert.two-d.insert.joint, lost = d.delete.joint-d.delete.two;
+        set("editNote","При весе вставки "+(100-w)+"% и потери "+w+"% разница между тремя сигналами и двумя chrF2 составляет "+
+            sign(weighted[2]-weighted[0])+" п. п. Меньше ошибок — лучше. Когда вес потери превышает "+
+            fmt(100*gained/(gained+lost),1)+"%, преимущество переходит к исходной метрике.");
+    }
+
+    function mixedRoles() {
+        const system = value("mixedSystem"), sample = value("mixedSample");
+        const r = data.mixed[system][sample];
+        const [before, after] = r.generated;
+        const ratio = v=>int(v)+" / "+int(r.n);
+        bars("mixedChoice",["Только актив","Сумма по двум залогам","Обмен окончаний"],
+             r.ready,ratio,r.n,r.ready.indexOf(Math.max(...r.ready)));
+        const free = [before.correct,after.correct];
+        bars("mixedGenerated",["В исходном порядке","Субъект поставлен раньше"],
+             free,ratio,r.n,free[0]===free[1] ? -1 : free.indexOf(Math.max(...free)));
+        set("choiceNote","Изменение к активу при двух залогах "+sign(100*(r.ready[1]-r.ready[0])/r.n)+
+            " п. п., при обмене окончаниями "+sign(100*(r.ready[2]-r.ready[0])/r.n)+" п. п. По исходному входу верный выбор в активе и верное действие в переводе совпали в "+int(r.both)+" из "+int(r.n)+" случаев.");
+        set("mixedNote","Доля строгих совпадений изменилась с "+fmt(100*before.correct/r.n)+"% до "+
+            fmt(100*after.correct/r.n)+"%. Число фраз с обратным направлением действия — "+int(before.reversed)+" → "+int(after.reversed)+
+            ". Вне заданной грамматики — "+int(before.unknown)+" → "+int(after.unknown)+".");
+    }
+
+    function votes() {
+        const budget=value("voteBudget"), key=value("voteMeasure");
+        const r = data.panels[budget][key];
+        const limit = key==="omission" ? 25 : 65;
+        bars("extraVotes",["Два голоса · 160","Случайная четверть · 220","Спорная четверть · 220","Пять голосов · 400"],
+             r.counts,v=>fmt(v),limit,r.counts.indexOf(Math.max(...r.counts)));
+        set("voteNote","При бюджете "+budget+" изменение к двум голосам при выборе спорной четверти составляет "+
+            sign(r.counts[2]-r.counts[0])+". Парный интервал 95% по 26 произведениям "+interval(r.interval)+
+            ". Относительно пяти голосов разница "+sign(r.counts[2]-r.counts[3])+
+            ". Для случайной четверти показано среднее по 10 000 вариантам.");
+    }
+
+    listen("deleteWeight",polarity,"input");
+    listen("equalWeight",()=>{byId("deleteWeight").value=50;polarity();},"click");
+    ["mixedSystem","mixedSample"].forEach(id=>listen(id,mixedRoles));
+    ["voteBudget","voteMeasure"].forEach(id=>listen(id,votes));
+    polarity();
+    mixedRoles();
+    votes();
+
+    function hypotheses() {
+        const group = value("tenGroup"), level = value("tenLevel");
+        const labels = {gain:"Улучшение",loss:"Ухудшение",uncertain:"Неясно"};
+        const counts = {gain:0,loss:0,uncertain:0};
+        const full = level === "ci995";
+        set("tenBand",full ? "Интервал 99,5%" : "Интервал 95%");
+        data.ten.forEach(r => {
+            const row = document.querySelector('[data-endpoint="'+r.key+'"]');
+            row.hidden = Boolean(group && r.key[1] !== group);
+            const status = full ? r.verdict995 : r.verdict95;
+            row.querySelector(".trial-ci").textContent = interval(r[level],r.scale);
+            const result = row.querySelector(".interpretation");
+            result.textContent = labels[status];
+            result.dataset.status = status;
+            if (!row.hidden) counts[status]++;
+        });
+        set("tenSummary","Улучшений "+counts.gain+" · Ухудшений "+counts.loss+" · Неясно "+counts.uncertain);
+        set("tenHint",(full ?
+            "Более широкий интервал учитывает десять запланированных сравнений по принципу Бонферрони. При фильтрации тем поправка сохраняется. " :
+            "Интервал 95% относится к одной проверке. Для всей серии можно выбрать более строгую границу. ")+
+            "Для каждой разницы выполнено 10 000 парных пересборок указанных групп. Если интервал включает ноль, направление эффекта остаётся открытым.");
+    }
+
+    ["tenGroup","tenLevel"].forEach(id=>listen(id,hypotheses));
+    hypotheses();
+
     let expanded = false;
     const records = Array.from(byId("runs").children);
     function search() {
