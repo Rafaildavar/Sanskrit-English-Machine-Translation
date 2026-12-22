@@ -1,0 +1,12 @@
+{
+  "archive": "sanskrit-mt-research-cards.zip",
+  "sha256": "b7ce88f933e31453f61498f87b26c832c0252ac710f6bb152fba9ce86622a9b6",
+  "files_sha256": {
+    "01-translator-style.md": "d15c8bcd6c37e4319acee153adc36ca78dfe0d927017bb813b911eb982ee8f1f",
+    "01-translator-style.png": "446ef43c11eb5469b83b40fad098ed3212039430df92c026aee50d17f69c015d",
+    "02-semantic-roles.md": "8332dee7a6a3002e6c8bdc205af2618c91ca18a4beb8fd3acec69eda90ad56c8",
+    "02-semantic-roles.png": "9106653c4b70c90adca14909936d8ea79179a7954c45a11d8881b97b910a49df",
+    "03-expert-review.md": "1083155414de6bd76000dedaf7d99fffec283551fb68f8f79872b6dae7de3ee9",
+    "03-expert-review.png": "97a38d0655d2644214519388dc6f18e882b362396bcefda9d6fc106528c894f5"
+  }
+}
