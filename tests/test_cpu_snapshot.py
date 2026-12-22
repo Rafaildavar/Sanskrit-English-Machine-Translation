@@ -62,6 +62,25 @@ class PublicResultsTests(unittest.TestCase):
             for key in ("empty", "capped", "latin_letters", "unknown_loop"):
                 self.assertEqual(stats["greedy_empty"][key] + stats["greedy_nonempty"][key], stats[key])
 
+    def test_orders_reproduce_the_same_frames_and_account_for_changed_answers(self):
+        order = study("c5c")
+        base = study("c5")
+        self.assertEqual(order["n"], sum(order["orders"].values()))
+        self.assertEqual(len({a["row"] for a in order["anchors"]}), 46)
+        for model, sets in order["systems"].items():
+            old = base[model]["forced"]["natural"]
+            for key in ("sov", "osv"):
+                self.assertEqual(sets["all"]["hits"][key.upper()], old[key]["correct"])
+            self.assertEqual(sets["unflagged"]["n"], 43)
+            self.assertEqual(sets["object_before_subject"]["n"], 12)
+            for s in sets.values():
+                for a, b in (("front", "observed"), ("front_pair", "front")):
+                    diff = s[a + "_minus_" + b]
+                    self.assertEqual(s["hits"][a] - s["hits"][b], diff["gains"] - diff["losses"])
+                    self.assertAlmostEqual(diff["delta"] * s["n"], diff["gains"] - diff["losses"])
+                self.assertEqual(s["hits"], s["per_token"])
+                self.assertFalse(any(s["ties"].values()))
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):
