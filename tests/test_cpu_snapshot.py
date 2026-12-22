@@ -103,6 +103,28 @@ class PublicResultsTests(unittest.TestCase):
                 omitted["simulation"]["possible"][0], d["simulation"]["error"]["conf"]["possible"][1]
             )
 
+    def test_sanskrit_alignment_and_joint_error_accounting(self):
+        d = study("c4e")
+        self.assertEqual(d["baseline"], study("c4")["chrf"]["all"])
+        spans = d["audit"]["boundaries"]
+        self.assertEqual([x["row"] for x in spans], list(range(219)))
+        ids = [i for x in spans for i in range(x["first_id"], x["first_id"] + x["span"])]
+        self.assertEqual(ids, list(range(229, 459)))
+        self.assertEqual(sum(r["span"] == 1 for r in spans), 209)
+        self.assertEqual([r["row"] for r in spans if "adjusted" in r], [21, 22])
+        self.assertTrue(all(r["margin"] > 0 for r in spans))
+        for sample, key in (("all", "baseline"), ("joint", "joint")):
+            pairs = [p[sample] for p in d["pairs"] if p[sample]]
+            self.assertEqual(len(pairs), d[key]["pairs"])
+            for name in ("same", "one", "two"):
+                for stat in ("n", "errors"):
+                    self.assertEqual(sum(v[name][stat] for v in pairs), d[key][name][stat])
+        lost = d["switches"]["introduced"] - d["switches"]["resolved"]
+        self.assertEqual(lost, 2 * (d["joint"]["two"]["errors"] - d["joint"]["one"]["errors"]))
+        for e in d["example_switches"]:
+            self.assertLess(e["margin_first"] * e["margin_mean"], 0)
+            self.assertAlmostEqual(e["margin_first"] + e["margin_second"], 2 * e["margin_mean"])
+
     def test_artifacts_match_notes_and_hashes(self):
         manifest = study("manifest")
         with redirect_stdout(io.StringIO()):

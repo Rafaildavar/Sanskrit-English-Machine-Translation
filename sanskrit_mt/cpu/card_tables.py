@@ -47,8 +47,22 @@ def review_tables():
     return {"03-budgets.csv": table(rows), "03-unanimous.csv": table(cases)}
 
 
+def verse_tables():
+    d = read_json(ROOT / "cpu" / "c4e.json")
+    pairs = []
+    for p in d["pairs"]:
+        row = {k: v for k, v in p.items() if k not in ("all", "joint")}
+        for sample in ("all", "joint"):
+            for key in ("same", "one", "two"):
+                for stat in ("errors", "n"):
+                    row[f"{sample}_{key}_{stat}"] = p[sample][key][stat] if p[sample] else 0
+        pairs.append(row)
+    spans = [{"adjusted": "", "adjusted_dice": "", **r} for r in d["audit"]["boundaries"]]
+    return {"01-pairs.csv": table(pairs), "01-verse-boundaries.csv": table(spans)}
+
+
 def tables():
-    return review_tables()
+    return {**verse_tables(), **review_tables()}
 
 
 def main():

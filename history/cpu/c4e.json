@@ -1,0 +1,8131 @@
+{
+  "audit": {
+    "candidates": 2100,
+    "book": 701,
+    "rows": 219,
+    "total_verses": 230,
+    "retained": 209,
+    "boundaries": [
+      {
+        "row": 0,
+        "chapter": 5,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 229,
+        "span": 1,
+        "dice": 0.8695652173913043,
+        "runner_up_id": 229,
+        "runner_up_span": 2,
+        "margin": 0.2412929660824038
+      },
+      {
+        "row": 1,
+        "chapter": 5,
+        "first": 26,
+        "last": 26,
+        "decision": "retain",
+        "first_id": 230,
+        "span": 1,
+        "dice": 0.7692307692307693,
+        "runner_up_id": 229,
+        "runner_up_span": 2,
+        "margin": 0.22084367245657577
+      },
+      {
+        "row": 2,
+        "chapter": 5,
+        "first": 27,
+        "last": 28,
+        "decision": "exclude",
+        "first_id": 231,
+        "span": 2,
+        "dice": 0.7323943661971831,
+        "runner_up_id": 230,
+        "runner_up_span": 3,
+        "margin": 0.12420723169425918
+      },
+      {
+        "row": 3,
+        "chapter": 5,
+        "first": 29,
+        "last": 29,
+        "decision": "retain",
+        "first_id": 233,
+        "span": 1,
+        "dice": 0.6956521739130435,
+        "runner_up_id": 232,
+        "runner_up_span": 2,
+        "margin": 0.22040464916056823
+      },
+      {
+        "row": 4,
+        "chapter": 6,
+        "first": 1,
+        "last": 1,
+        "decision": "retain",
+        "first_id": 234,
+        "span": 1,
+        "dice": 0.6756756756756757,
+        "runner_up_id": 234,
+        "runner_up_span": 2,
+        "margin": 0.19258388823606215
+      },
+      {
+        "row": 5,
+        "chapter": 6,
+        "first": 2,
+        "last": 2,
+        "decision": "retain",
+        "first_id": 235,
+        "span": 1,
+        "dice": 0.6417910447761194,
+        "runner_up_id": 235,
+        "runner_up_span": 2,
+        "margin": 0.17184568958486252
+      },
+      {
+        "row": 6,
+        "chapter": 6,
+        "first": 3,
+        "last": 3,
+        "decision": "retain",
+        "first_id": 236,
+        "span": 1,
+        "dice": 0.6213592233009708,
+        "runner_up_id": 236,
+        "runner_up_span": 2,
+        "margin": 0.22872118649115486
+      },
+      {
+        "row": 7,
+        "chapter": 6,
+        "first": 4,
+        "last": 4,
+        "decision": "retain",
+        "first_id": 237,
+        "span": 1,
+        "dice": 0.6713286713286714,
+        "runner_up_id": 236,
+        "runner_up_span": 2,
+        "margin": 0.1467385073942451
+      },
+      {
+        "row": 8,
+        "chapter": 6,
+        "first": 5,
+        "last": 5,
+        "decision": "retain",
+        "first_id": 238,
+        "span": 1,
+        "dice": 0.5,
+        "runner_up_id": 238,
+        "runner_up_span": 2,
+        "margin": 0.12416107382550334
+      },
+      {
+        "row": 9,
+        "chapter": 6,
+        "first": 6,
+        "last": 6,
+        "decision": "retain",
+        "first_id": 239,
+        "span": 1,
+        "dice": 0.6722689075630253,
+        "runner_up_id": 238,
+        "runner_up_span": 2,
+        "margin": 0.14396702077057244
+      },
+      {
+        "row": 10,
+        "chapter": 6,
+        "first": 7,
+        "last": 7,
+        "decision": "retain",
+        "first_id": 240,
+        "span": 1,
+        "dice": 0.819672131147541,
+        "runner_up_id": 239,
+        "runner_up_span": 2,
+        "margin": 0.24495948746938012
+      },
+      {
+        "row": 11,
+        "chapter": 6,
+        "first": 8,
+        "last": 8,
+        "decision": "retain",
+        "first_id": 241,
+        "span": 1,
+        "dice": 0.7333333333333333,
+        "runner_up_id": 240,
+        "runner_up_span": 2,
+        "margin": 0.20193236714975837
+      },
+      {
+        "row": 12,
+        "chapter": 6,
+        "first": 9,
+        "last": 9,
+        "decision": "retain",
+        "first_id": 242,
+        "span": 1,
+        "dice": 0.7659574468085106,
+        "runner_up_id": 242,
+        "runner_up_span": 2,
+        "margin": 0.2131936277130333
+      },
+      {
+        "row": 13,
+        "chapter": 6,
+        "first": 10,
+        "last": 10,
+        "decision": "retain",
+        "first_id": 243,
+        "span": 1,
+        "dice": 0.7966101694915254,
+        "runner_up_id": 243,
+        "runner_up_span": 2,
+        "margin": 0.2885020613834173
+      },
+      {
+        "row": 14,
+        "chapter": 6,
+        "first": 11,
+        "last": 12,
+        "decision": "exclude",
+        "first_id": 244,
+        "span": 2,
+        "dice": 0.7168458781362007,
+        "runner_up_id": 243,
+        "runner_up_span": 3,
+        "margin": 0.09956192751891679
+      },
+      {
+        "row": 15,
+        "chapter": 6,
+        "first": 13,
+        "last": 14,
+        "decision": "exclude",
+        "first_id": 246,
+        "span": 2,
+        "dice": 0.6594202898550725,
+        "runner_up_id": 246,
+        "runner_up_span": 3,
+        "margin": 0.11504159163022043
+      },
+      {
+        "row": 16,
+        "chapter": 6,
+        "first": 15,
+        "last": 15,
+        "decision": "retain",
+        "first_id": 248,
+        "span": 1,
+        "dice": 0.6428571428571429,
+        "runner_up_id": 248,
+        "runner_up_span": 2,
+        "margin": 0.1995073891625616
+      },
+      {
+        "row": 17,
+        "chapter": 6,
+        "first": 16,
+        "last": 16,
+        "decision": "retain",
+        "first_id": 249,
+        "span": 1,
+        "dice": 0.5801526717557252,
+        "runner_up_id": 249,
+        "runner_up_span": 2,
+        "margin": 0.16257025417330756
+      },
+      {
+        "row": 18,
+        "chapter": 6,
+        "first": 17,
+        "last": 17,
+        "decision": "retain",
+        "first_id": 250,
+        "span": 1,
+        "dice": 0.8421052631578947,
+        "runner_up_id": 249,
+        "runner_up_span": 2,
+        "margin": 0.2903811252268602
+      },
+      {
+        "row": 19,
+        "chapter": 6,
+        "first": 18,
+        "last": 18,
+        "decision": "retain",
+        "first_id": 251,
+        "span": 1,
+        "dice": 0.6382978723404256,
+        "runner_up_id": 250,
+        "runner_up_span": 2,
+        "margin": 0.1791141988710378
+      },
+      {
+        "row": 20,
+        "chapter": 6,
+        "first": 19,
+        "last": 19,
+        "decision": "retain",
+        "first_id": 252,
+        "span": 1,
+        "dice": 0.671875,
+        "runner_up_id": 252,
+        "runner_up_span": 2,
+        "margin": 0.19059157754010697
+      },
+      {
+        "row": 21,
+        "chapter": 6,
+        "first": 20,
+        "last": 22,
+        "decision": "exclude",
+        "first_id": 253,
+        "span": 3,
+        "dice": 0.6341463414634146,
+        "runner_up_id": 254,
+        "runner_up_span": 3,
+        "margin": 0.07832686402873534,
+        "adjusted_dice": 0.6651480637813212,
+        "adjusted": "6.20-6.22 + 6.23a"
+      },
+      {
+        "row": 22,
+        "chapter": 6,
+        "first": 23,
+        "last": 24,
+        "decision": "exclude",
+        "first_id": 256,
+        "span": 2,
+        "dice": 0.6885245901639344,
+        "runner_up_id": 257,
+        "runner_up_span": 1,
+        "margin": 0.04445679355376497,
+        "adjusted_dice": 0.7924528301886793,
+        "adjusted": "6.23b + 6.24"
+      },
+      {
+        "row": 23,
+        "chapter": 6,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 258,
+        "span": 1,
+        "dice": 0.7681159420289855,
+        "runner_up_id": 258,
+        "runner_up_span": 2,
+        "margin": 0.20561594202898548
+      },
+      {
+        "row": 24,
+        "chapter": 6,
+        "first": 26,
+        "last": 26,
+        "decision": "retain",
+        "first_id": 259,
+        "span": 1,
+        "dice": 0.45217391304347826,
+        "runner_up_id": 258,
+        "runner_up_span": 2,
+        "margin": 0.1427816478501081
+      },
+      {
+        "row": 25,
+        "chapter": 6,
+        "first": 27,
+        "last": 27,
+        "decision": "retain",
+        "first_id": 260,
+        "span": 1,
+        "dice": 0.6504065040650406,
+        "runner_up_id": 260,
+        "runner_up_span": 2,
+        "margin": 0.19736783003189146
+      },
+      {
+        "row": 26,
+        "chapter": 6,
+        "first": 28,
+        "last": 28,
+        "decision": "retain",
+        "first_id": 261,
+        "span": 1,
+        "dice": 0.6619718309859155,
+        "runner_up_id": 260,
+        "runner_up_span": 2,
+        "margin": 0.14618235730170492
+      },
+      {
+        "row": 27,
+        "chapter": 6,
+        "first": 29,
+        "last": 29,
+        "decision": "retain",
+        "first_id": 262,
+        "span": 1,
+        "dice": 0.8035714285714286,
+        "runner_up_id": 262,
+        "runner_up_span": 2,
+        "margin": 0.21915584415584421
+      },
+      {
+        "row": 28,
+        "chapter": 6,
+        "first": 30,
+        "last": 30,
+        "decision": "retain",
+        "first_id": 263,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 263,
+        "runner_up_span": 2,
+        "margin": 0.21333333333333332
+      },
+      {
+        "row": 29,
+        "chapter": 6,
+        "first": 31,
+        "last": 31,
+        "decision": "retain",
+        "first_id": 264,
+        "span": 1,
+        "dice": 0.6050420168067226,
+        "runner_up_id": 263,
+        "runner_up_span": 2,
+        "margin": 0.15221182812747736
+      },
+      {
+        "row": 30,
+        "chapter": 6,
+        "first": 32,
+        "last": 32,
+        "decision": "retain",
+        "first_id": 265,
+        "span": 1,
+        "dice": 0.6825396825396826,
+        "runner_up_id": 264,
+        "runner_up_span": 2,
+        "margin": 0.20740156099272122
+      },
+      {
+        "row": 31,
+        "chapter": 6,
+        "first": 33,
+        "last": 33,
+        "decision": "retain",
+        "first_id": 266,
+        "span": 1,
+        "dice": 0.7590361445783133,
+        "runner_up_id": 265,
+        "runner_up_span": 2,
+        "margin": 0.1863088718510405
+      },
+      {
+        "row": 32,
+        "chapter": 6,
+        "first": 34,
+        "last": 34,
+        "decision": "retain",
+        "first_id": 267,
+        "span": 1,
+        "dice": 0.7205882352941176,
+        "runner_up_id": 267,
+        "runner_up_span": 2,
+        "margin": 0.23278335724533716
+      },
+      {
+        "row": 33,
+        "chapter": 6,
+        "first": 35,
+        "last": 35,
+        "decision": "retain",
+        "first_id": 268,
+        "span": 1,
+        "dice": 0.7450980392156863,
+        "runner_up_id": 267,
+        "runner_up_span": 2,
+        "margin": 0.19369617005680784
+      },
+      {
+        "row": 34,
+        "chapter": 6,
+        "first": 36,
+        "last": 36,
+        "decision": "retain",
+        "first_id": 269,
+        "span": 1,
+        "dice": 0.672,
+        "runner_up_id": 269,
+        "runner_up_span": 2,
+        "margin": 0.2434285714285715
+      },
+      {
+        "row": 35,
+        "chapter": 6,
+        "first": 37,
+        "last": 37,
+        "decision": "retain",
+        "first_id": 270,
+        "span": 1,
+        "dice": 0.6928104575163399,
+        "runner_up_id": 269,
+        "runner_up_span": 2,
+        "margin": 0.17148344329833032
+      },
+      {
+        "row": 36,
+        "chapter": 6,
+        "first": 38,
+        "last": 38,
+        "decision": "retain",
+        "first_id": 271,
+        "span": 1,
+        "dice": 0.6956521739130435,
+        "runner_up_id": 271,
+        "runner_up_span": 2,
+        "margin": 0.218040233614536
+      },
+      {
+        "row": 37,
+        "chapter": 6,
+        "first": 39,
+        "last": 39,
+        "decision": "retain",
+        "first_id": 272,
+        "span": 1,
+        "dice": 0.5625,
+        "runner_up_id": 271,
+        "runner_up_span": 2,
+        "margin": 0.19701776649746194
+      },
+      {
+        "row": 38,
+        "chapter": 6,
+        "first": 40,
+        "last": 40,
+        "decision": "retain",
+        "first_id": 273,
+        "span": 1,
+        "dice": 0.718562874251497,
+        "runner_up_id": 272,
+        "runner_up_span": 2,
+        "margin": 0.17873986540193953
+      },
+      {
+        "row": 39,
+        "chapter": 6,
+        "first": 41,
+        "last": 41,
+        "decision": "retain",
+        "first_id": 274,
+        "span": 1,
+        "dice": 0.7894736842105263,
+        "runner_up_id": 274,
+        "runner_up_span": 2,
+        "margin": 0.17782319877363317
+      },
+      {
+        "row": 40,
+        "chapter": 6,
+        "first": 42,
+        "last": 42,
+        "decision": "retain",
+        "first_id": 275,
+        "span": 1,
+        "dice": 0.7304347826086957,
+        "runner_up_id": 275,
+        "runner_up_span": 2,
+        "margin": 0.2333249560191003
+      },
+      {
+        "row": 41,
+        "chapter": 6,
+        "first": 43,
+        "last": 43,
+        "decision": "retain",
+        "first_id": 276,
+        "span": 1,
+        "dice": 0.75,
+        "runner_up_id": 275,
+        "runner_up_span": 2,
+        "margin": 0.2242857142857143
+      },
+      {
+        "row": 42,
+        "chapter": 6,
+        "first": 44,
+        "last": 44,
+        "decision": "retain",
+        "first_id": 277,
+        "span": 1,
+        "dice": 0.7194244604316546,
+        "runner_up_id": 276,
+        "runner_up_span": 2,
+        "margin": 0.2042729452801395
+      },
+      {
+        "row": 43,
+        "chapter": 6,
+        "first": 45,
+        "last": 45,
+        "decision": "retain",
+        "first_id": 278,
+        "span": 1,
+        "dice": 0.6818181818181818,
+        "runner_up_id": 278,
+        "runner_up_span": 2,
+        "margin": 0.2056277056277056
+      },
+      {
+        "row": 44,
+        "chapter": 6,
+        "first": 46,
+        "last": 46,
+        "decision": "retain",
+        "first_id": 279,
+        "span": 1,
+        "dice": 0.6434782608695652,
+        "runner_up_id": 279,
+        "runner_up_span": 2,
+        "margin": 0.21490683229813662
+      },
+      {
+        "row": 45,
+        "chapter": 6,
+        "first": 47,
+        "last": 47,
+        "decision": "retain",
+        "first_id": 280,
+        "span": 1,
+        "dice": 0.6323529411764706,
+        "runner_up_id": 279,
+        "runner_up_span": 2,
+        "margin": 0.19357743097238894
+      },
+      {
+        "row": 46,
+        "chapter": 7,
+        "first": 1,
+        "last": 1,
+        "decision": "retain",
+        "first_id": 281,
+        "span": 1,
+        "dice": 0.593939393939394,
+        "runner_up_id": 281,
+        "runner_up_span": 2,
+        "margin": 0.1465709728867624
+      },
+      {
+        "row": 47,
+        "chapter": 7,
+        "first": 2,
+        "last": 2,
+        "decision": "retain",
+        "first_id": 282,
+        "span": 1,
+        "dice": 0.5263157894736842,
+        "runner_up_id": 282,
+        "runner_up_span": 2,
+        "margin": 0.16917293233082703
+      },
+      {
+        "row": 48,
+        "chapter": 7,
+        "first": 3,
+        "last": 3,
+        "decision": "retain",
+        "first_id": 283,
+        "span": 1,
+        "dice": 0.7076923076923077,
+        "runner_up_id": 282,
+        "runner_up_span": 2,
+        "margin": 0.2206456755679554
+      },
+      {
+        "row": 49,
+        "chapter": 7,
+        "first": 4,
+        "last": 4,
+        "decision": "retain",
+        "first_id": 284,
+        "span": 1,
+        "dice": 0.5076923076923077,
+        "runner_up_id": 284,
+        "runner_up_span": 2,
+        "margin": 0.16572339577520923
+      },
+      {
+        "row": 50,
+        "chapter": 7,
+        "first": 5,
+        "last": 5,
+        "decision": "retain",
+        "first_id": 285,
+        "span": 1,
+        "dice": 0.60431654676259,
+        "runner_up_id": 285,
+        "runner_up_span": 2,
+        "margin": 0.17354731599335915
+      },
+      {
+        "row": 51,
+        "chapter": 7,
+        "first": 6,
+        "last": 6,
+        "decision": "retain",
+        "first_id": 286,
+        "span": 1,
+        "dice": 0.7377049180327869,
+        "runner_up_id": 286,
+        "runner_up_span": 2,
+        "margin": 0.24046734897201344
+      },
+      {
+        "row": 52,
+        "chapter": 7,
+        "first": 7,
+        "last": 7,
+        "decision": "retain",
+        "first_id": 287,
+        "span": 1,
+        "dice": 0.631578947368421,
+        "runner_up_id": 286,
+        "runner_up_span": 2,
+        "margin": 0.1894736842105263
+      },
+      {
+        "row": 53,
+        "chapter": 7,
+        "first": 8,
+        "last": 8,
+        "decision": "retain",
+        "first_id": 288,
+        "span": 1,
+        "dice": 0.8115942028985508,
+        "runner_up_id": 288,
+        "runner_up_span": 2,
+        "margin": 0.24593763724198514
+      },
+      {
+        "row": 54,
+        "chapter": 7,
+        "first": 9,
+        "last": 9,
+        "decision": "retain",
+        "first_id": 289,
+        "span": 1,
+        "dice": 0.7286821705426356,
+        "runner_up_id": 289,
+        "runner_up_span": 2,
+        "margin": 0.20409200660820936
+      },
+      {
+        "row": 55,
+        "chapter": 7,
+        "first": 10,
+        "last": 10,
+        "decision": "retain",
+        "first_id": 290,
+        "span": 1,
+        "dice": 0.7076923076923077,
+        "runner_up_id": 290,
+        "runner_up_span": 2,
+        "margin": 0.20501851090086387
+      },
+      {
+        "row": 56,
+        "chapter": 7,
+        "first": 11,
+        "last": 11,
+        "decision": "retain",
+        "first_id": 291,
+        "span": 1,
+        "dice": 0.5967741935483871,
+        "runner_up_id": 290,
+        "runner_up_span": 2,
+        "margin": 0.15112201963534366
+      },
+      {
+        "row": 57,
+        "chapter": 7,
+        "first": 12,
+        "last": 12,
+        "decision": "retain",
+        "first_id": 292,
+        "span": 1,
+        "dice": 0.6060606060606061,
+        "runner_up_id": 291,
+        "runner_up_span": 2,
+        "margin": 0.1893939393939394
+      },
+      {
+        "row": 58,
+        "chapter": 7,
+        "first": 13,
+        "last": 13,
+        "decision": "retain",
+        "first_id": 293,
+        "span": 1,
+        "dice": 0.5899280575539568,
+        "runner_up_id": 293,
+        "runner_up_span": 2,
+        "margin": 0.1650575912327133
+      },
+      {
+        "row": 59,
+        "chapter": 7,
+        "first": 14,
+        "last": 14,
+        "decision": "retain",
+        "first_id": 294,
+        "span": 1,
+        "dice": 0.7758620689655172,
+        "runner_up_id": 294,
+        "runner_up_span": 2,
+        "margin": 0.2556308550926849
+      },
+      {
+        "row": 60,
+        "chapter": 7,
+        "first": 15,
+        "last": 15,
+        "decision": "retain",
+        "first_id": 295,
+        "span": 1,
+        "dice": 0.6906474820143885,
+        "runner_up_id": 294,
+        "runner_up_span": 2,
+        "margin": 0.1665833108913939
+      },
+      {
+        "row": 61,
+        "chapter": 7,
+        "first": 16,
+        "last": 16,
+        "decision": "retain",
+        "first_id": 296,
+        "span": 1,
+        "dice": 0.6212121212121212,
+        "runner_up_id": 296,
+        "runner_up_span": 2,
+        "margin": 0.18504190844616375
+      },
+      {
+        "row": 62,
+        "chapter": 7,
+        "first": 17,
+        "last": 17,
+        "decision": "retain",
+        "first_id": 297,
+        "span": 1,
+        "dice": 0.6370370370370371,
+        "runner_up_id": 296,
+        "runner_up_span": 2,
+        "margin": 0.18912037037037038
+      },
+      {
+        "row": 63,
+        "chapter": 7,
+        "first": 18,
+        "last": 18,
+        "decision": "retain",
+        "first_id": 298,
+        "span": 1,
+        "dice": 0.6382978723404256,
+        "runner_up_id": 298,
+        "runner_up_span": 2,
+        "margin": 0.17438034656722967
+      },
+      {
+        "row": 64,
+        "chapter": 7,
+        "first": 19,
+        "last": 19,
+        "decision": "retain",
+        "first_id": 299,
+        "span": 1,
+        "dice": 0.746268656716418,
+        "runner_up_id": 298,
+        "runner_up_span": 2,
+        "margin": 0.21501865671641796
+      },
+      {
+        "row": 65,
+        "chapter": 7,
+        "first": 20,
+        "last": 20,
+        "decision": "retain",
+        "first_id": 300,
+        "span": 1,
+        "dice": 0.7272727272727273,
+        "runner_up_id": 299,
+        "runner_up_span": 2,
+        "margin": 0.202020202020202
+      },
+      {
+        "row": 66,
+        "chapter": 7,
+        "first": 21,
+        "last": 21,
+        "decision": "retain",
+        "first_id": 301,
+        "span": 1,
+        "dice": 0.5671641791044776,
+        "runner_up_id": 301,
+        "runner_up_span": 2,
+        "margin": 0.14494195688225536
+      },
+      {
+        "row": 67,
+        "chapter": 7,
+        "first": 22,
+        "last": 22,
+        "decision": "retain",
+        "first_id": 302,
+        "span": 1,
+        "dice": 0.7586206896551724,
+        "runner_up_id": 301,
+        "runner_up_span": 2,
+        "margin": 0.23536487570168396
+      },
+      {
+        "row": 68,
+        "chapter": 7,
+        "first": 23,
+        "last": 23,
+        "decision": "retain",
+        "first_id": 303,
+        "span": 1,
+        "dice": 0.65,
+        "runner_up_id": 302,
+        "runner_up_span": 2,
+        "margin": 0.20681818181818185
+      },
+      {
+        "row": 69,
+        "chapter": 7,
+        "first": 24,
+        "last": 24,
+        "decision": "retain",
+        "first_id": 304,
+        "span": 1,
+        "dice": 0.549618320610687,
+        "runner_up_id": 303,
+        "runner_up_span": 2,
+        "margin": 0.13472470358941047
+      },
+      {
+        "row": 70,
+        "chapter": 7,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 305,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 304,
+        "runner_up_span": 2,
+        "margin": 0.19099099099099093
+      },
+      {
+        "row": 71,
+        "chapter": 7,
+        "first": 26,
+        "last": 26,
+        "decision": "retain",
+        "first_id": 306,
+        "span": 1,
+        "dice": 0.7857142857142857,
+        "runner_up_id": 305,
+        "runner_up_span": 2,
+        "margin": 0.26548307184145337
+      },
+      {
+        "row": 72,
+        "chapter": 7,
+        "first": 27,
+        "last": 27,
+        "decision": "retain",
+        "first_id": 307,
+        "span": 1,
+        "dice": 0.848,
+        "runner_up_id": 306,
+        "runner_up_span": 2,
+        "margin": 0.2491299435028248
+      },
+      {
+        "row": 73,
+        "chapter": 7,
+        "first": 28,
+        "last": 28,
+        "decision": "retain",
+        "first_id": 308,
+        "span": 1,
+        "dice": 0.7323943661971831,
+        "runner_up_id": 307,
+        "runner_up_span": 2,
+        "margin": 0.2017821212992239
+      },
+      {
+        "row": 74,
+        "chapter": 7,
+        "first": 29,
+        "last": 29,
+        "decision": "retain",
+        "first_id": 309,
+        "span": 1,
+        "dice": 0.7866666666666666,
+        "runner_up_id": 309,
+        "runner_up_span": 2,
+        "margin": 0.22207336523125998
+      },
+      {
+        "row": 75,
+        "chapter": 7,
+        "first": 30,
+        "last": 30,
+        "decision": "retain",
+        "first_id": 310,
+        "span": 1,
+        "dice": 0.628099173553719,
+        "runner_up_id": 309,
+        "runner_up_span": 2,
+        "margin": 0.21359140153299366
+      },
+      {
+        "row": 76,
+        "chapter": 8,
+        "first": 1,
+        "last": 1,
+        "decision": "retain",
+        "first_id": 311,
+        "span": 1,
+        "dice": 0.6143790849673203,
+        "runner_up_id": 310,
+        "runner_up_span": 2,
+        "margin": 0.1580684053556698
+      },
+      {
+        "row": 77,
+        "chapter": 8,
+        "first": 2,
+        "last": 2,
+        "decision": "retain",
+        "first_id": 312,
+        "span": 1,
+        "dice": 0.7175572519083969,
+        "runner_up_id": 311,
+        "runner_up_span": 2,
+        "margin": 0.25902066654254324
+      },
+      {
+        "row": 78,
+        "chapter": 8,
+        "first": 3,
+        "last": 3,
+        "decision": "retain",
+        "first_id": 313,
+        "span": 1,
+        "dice": 0.6871165644171779,
+        "runner_up_id": 313,
+        "runner_up_span": 2,
+        "margin": 0.15743619912037432
+      },
+      {
+        "row": 79,
+        "chapter": 8,
+        "first": 4,
+        "last": 4,
+        "decision": "retain",
+        "first_id": 314,
+        "span": 1,
+        "dice": 0.6,
+        "runner_up_id": 314,
+        "runner_up_span": 2,
+        "margin": 0.21081081081081077
+      },
+      {
+        "row": 80,
+        "chapter": 8,
+        "first": 5,
+        "last": 5,
+        "decision": "retain",
+        "first_id": 315,
+        "span": 1,
+        "dice": 0.7014925373134329,
+        "runner_up_id": 315,
+        "runner_up_span": 2,
+        "margin": 0.1763528725089636
+      },
+      {
+        "row": 81,
+        "chapter": 8,
+        "first": 6,
+        "last": 6,
+        "decision": "retain",
+        "first_id": 316,
+        "span": 1,
+        "dice": 0.6,
+        "runner_up_id": 315,
+        "runner_up_span": 2,
+        "margin": 0.13488372093023254
+      },
+      {
+        "row": 82,
+        "chapter": 8,
+        "first": 7,
+        "last": 7,
+        "decision": "retain",
+        "first_id": 317,
+        "span": 1,
+        "dice": 0.631578947368421,
+        "runner_up_id": 316,
+        "runner_up_span": 2,
+        "margin": 0.1894736842105263
+      },
+      {
+        "row": 83,
+        "chapter": 8,
+        "first": 8,
+        "last": 8,
+        "decision": "retain",
+        "first_id": 318,
+        "span": 1,
+        "dice": 0.7611940298507462,
+        "runner_up_id": 317,
+        "runner_up_span": 2,
+        "margin": 0.24634254470223138
+      },
+      {
+        "row": 84,
+        "chapter": 8,
+        "first": 9,
+        "last": 9,
+        "decision": "retain",
+        "first_id": 319,
+        "span": 1,
+        "dice": 0.6785714285714286,
+        "runner_up_id": 318,
+        "runner_up_span": 2,
+        "margin": 0.17640692640692646
+      },
+      {
+        "row": 85,
+        "chapter": 8,
+        "first": 10,
+        "last": 10,
+        "decision": "retain",
+        "first_id": 320,
+        "span": 1,
+        "dice": 0.7058823529411765,
+        "runner_up_id": 319,
+        "runner_up_span": 2,
+        "margin": 0.2077691453940067
+      },
+      {
+        "row": 86,
+        "chapter": 8,
+        "first": 11,
+        "last": 11,
+        "decision": "retain",
+        "first_id": 321,
+        "span": 1,
+        "dice": 0.6440677966101694,
+        "runner_up_id": 321,
+        "runner_up_span": 2,
+        "margin": 0.17206779661016947
+      },
+      {
+        "row": 87,
+        "chapter": 8,
+        "first": 12,
+        "last": 12,
+        "decision": "retain",
+        "first_id": 322,
+        "span": 1,
+        "dice": 0.7323943661971831,
+        "runner_up_id": 322,
+        "runner_up_span": 2,
+        "margin": 0.2250772930264514
+      },
+      {
+        "row": 88,
+        "chapter": 8,
+        "first": 13,
+        "last": 13,
+        "decision": "retain",
+        "first_id": 323,
+        "span": 1,
+        "dice": 0.6911764705882353,
+        "runner_up_id": 323,
+        "runner_up_span": 2,
+        "margin": 0.1726579520697168
+      },
+      {
+        "row": 89,
+        "chapter": 8,
+        "first": 14,
+        "last": 14,
+        "decision": "retain",
+        "first_id": 324,
+        "span": 1,
+        "dice": 0.7704918032786885,
+        "runner_up_id": 323,
+        "runner_up_span": 2,
+        "margin": 0.22905533919029075
+      },
+      {
+        "row": 90,
+        "chapter": 8,
+        "first": 15,
+        "last": 15,
+        "decision": "retain",
+        "first_id": 325,
+        "span": 1,
+        "dice": 0.6197183098591549,
+        "runner_up_id": 325,
+        "runner_up_span": 2,
+        "margin": 0.15898532556596118
+      },
+      {
+        "row": 91,
+        "chapter": 8,
+        "first": 16,
+        "last": 16,
+        "decision": "retain",
+        "first_id": 326,
+        "span": 1,
+        "dice": 0.7518796992481203,
+        "runner_up_id": 325,
+        "runner_up_span": 2,
+        "margin": 0.20349260247392675
+      },
+      {
+        "row": 92,
+        "chapter": 8,
+        "first": 17,
+        "last": 17,
+        "decision": "retain",
+        "first_id": 327,
+        "span": 1,
+        "dice": 0.5714285714285714,
+        "runner_up_id": 327,
+        "runner_up_span": 2,
+        "margin": 0.17570664629488153
+      },
+      {
+        "row": 93,
+        "chapter": 8,
+        "first": 18,
+        "last": 18,
+        "decision": "retain",
+        "first_id": 328,
+        "span": 1,
+        "dice": 0.6875,
+        "runner_up_id": 328,
+        "runner_up_span": 2,
+        "margin": 0.14857784431137722
+      },
+      {
+        "row": 94,
+        "chapter": 8,
+        "first": 19,
+        "last": 19,
+        "decision": "retain",
+        "first_id": 329,
+        "span": 1,
+        "dice": 0.6386554621848739,
+        "runner_up_id": 328,
+        "runner_up_span": 2,
+        "margin": 0.17804940157881327
+      },
+      {
+        "row": 95,
+        "chapter": 8,
+        "first": 20,
+        "last": 20,
+        "decision": "retain",
+        "first_id": 330,
+        "span": 1,
+        "dice": 0.7538461538461538,
+        "runner_up_id": 330,
+        "runner_up_span": 2,
+        "margin": 0.22753036437246965
+      },
+      {
+        "row": 96,
+        "chapter": 8,
+        "first": 21,
+        "last": 21,
+        "decision": "retain",
+        "first_id": 331,
+        "span": 1,
+        "dice": 0.5441176470588235,
+        "runner_up_id": 331,
+        "runner_up_span": 2,
+        "margin": 0.15605794556628616
+      },
+      {
+        "row": 97,
+        "chapter": 8,
+        "first": 22,
+        "last": 22,
+        "decision": "retain",
+        "first_id": 332,
+        "span": 1,
+        "dice": 0.762589928057554,
+        "runner_up_id": 332,
+        "runner_up_span": 2,
+        "margin": 0.22723639270401863
+      },
+      {
+        "row": 98,
+        "chapter": 8,
+        "first": 23,
+        "last": 23,
+        "decision": "retain",
+        "first_id": 333,
+        "span": 1,
+        "dice": 0.6201550387596899,
+        "runner_up_id": 332,
+        "runner_up_span": 2,
+        "margin": 0.1930717054263566
+      },
+      {
+        "row": 99,
+        "chapter": 8,
+        "first": 24,
+        "last": 24,
+        "decision": "retain",
+        "first_id": 334,
+        "span": 1,
+        "dice": 0.684931506849315,
+        "runner_up_id": 334,
+        "runner_up_span": 2,
+        "margin": 0.1800771379172762
+      },
+      {
+        "row": 100,
+        "chapter": 8,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 335,
+        "span": 1,
+        "dice": 0.7152317880794702,
+        "runner_up_id": 334,
+        "runner_up_span": 2,
+        "margin": 0.18638563423331633
+      },
+      {
+        "row": 101,
+        "chapter": 8,
+        "first": 26,
+        "last": 26,
+        "decision": "retain",
+        "first_id": 336,
+        "span": 1,
+        "dice": 0.7761194029850746,
+        "runner_up_id": 336,
+        "runner_up_span": 2,
+        "margin": 0.25086687773254934
+      },
+      {
+        "row": 102,
+        "chapter": 8,
+        "first": 27,
+        "last": 27,
+        "decision": "retain",
+        "first_id": 337,
+        "span": 1,
+        "dice": 0.8872180451127819,
+        "runner_up_id": 336,
+        "runner_up_span": 2,
+        "margin": 0.291258449153186
+      },
+      {
+        "row": 103,
+        "chapter": 8,
+        "first": 28,
+        "last": 28,
+        "decision": "retain",
+        "first_id": 338,
+        "span": 1,
+        "dice": 0.7668393782383419,
+        "runner_up_id": 337,
+        "runner_up_span": 2,
+        "margin": 0.18185914108419177
+      },
+      {
+        "row": 104,
+        "chapter": 9,
+        "first": 1,
+        "last": 1,
+        "decision": "retain",
+        "first_id": 339,
+        "span": 1,
+        "dice": 0.6987951807228916,
+        "runner_up_id": 339,
+        "runner_up_span": 2,
+        "margin": 0.1509690937663699
+      },
+      {
+        "row": 105,
+        "chapter": 9,
+        "first": 2,
+        "last": 2,
+        "decision": "retain",
+        "first_id": 340,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 340,
+        "runner_up_span": 2,
+        "margin": 0.18819776714513553
+      },
+      {
+        "row": 106,
+        "chapter": 9,
+        "first": 3,
+        "last": 3,
+        "decision": "retain",
+        "first_id": 341,
+        "span": 1,
+        "dice": 0.8,
+        "runner_up_id": 341,
+        "runner_up_span": 2,
+        "margin": 0.24554455445544554
+      },
+      {
+        "row": 107,
+        "chapter": 9,
+        "first": 4,
+        "last": 4,
+        "decision": "retain",
+        "first_id": 342,
+        "span": 1,
+        "dice": 0.640625,
+        "runner_up_id": 342,
+        "runner_up_span": 2,
+        "margin": 0.1773481638418079
+      },
+      {
+        "row": 108,
+        "chapter": 9,
+        "first": 5,
+        "last": 5,
+        "decision": "retain",
+        "first_id": 343,
+        "span": 1,
+        "dice": 0.782608695652174,
+        "runner_up_id": 342,
+        "runner_up_span": 2,
+        "margin": 0.24689440993788825
+      },
+      {
+        "row": 109,
+        "chapter": 9,
+        "first": 6,
+        "last": 6,
+        "decision": "retain",
+        "first_id": 344,
+        "span": 1,
+        "dice": 0.7218045112781954,
+        "runner_up_id": 343,
+        "runner_up_span": 2,
+        "margin": 0.1803680471897977
+      },
+      {
+        "row": 110,
+        "chapter": 9,
+        "first": 7,
+        "last": 7,
+        "decision": "retain",
+        "first_id": 345,
+        "span": 1,
+        "dice": 0.8270676691729323,
+        "runner_up_id": 345,
+        "runner_up_span": 2,
+        "margin": 0.2183720169990192
+      },
+      {
+        "row": 111,
+        "chapter": 9,
+        "first": 8,
+        "last": 8,
+        "decision": "retain",
+        "first_id": 346,
+        "span": 1,
+        "dice": 0.6870229007633588,
+        "runner_up_id": 345,
+        "runner_up_span": 2,
+        "margin": 0.14648236022281824
+      },
+      {
+        "row": 112,
+        "chapter": 9,
+        "first": 9,
+        "last": 9,
+        "decision": "retain",
+        "first_id": 347,
+        "span": 1,
+        "dice": 0.7207207207207207,
+        "runner_up_id": 347,
+        "runner_up_span": 2,
+        "margin": 0.2521492921492921
+      },
+      {
+        "row": 113,
+        "chapter": 9,
+        "first": 10,
+        "last": 10,
+        "decision": "retain",
+        "first_id": 348,
+        "span": 1,
+        "dice": 0.8095238095238095,
+        "runner_up_id": 347,
+        "runner_up_span": 2,
+        "margin": 0.24285714285714288
+      },
+      {
+        "row": 114,
+        "chapter": 9,
+        "first": 11,
+        "last": 11,
+        "decision": "retain",
+        "first_id": 349,
+        "span": 1,
+        "dice": 0.5785123966942148,
+        "runner_up_id": 349,
+        "runner_up_span": 2,
+        "margin": 0.1934856587263004
+      },
+      {
+        "row": 115,
+        "chapter": 9,
+        "first": 12,
+        "last": 12,
+        "decision": "retain",
+        "first_id": 350,
+        "span": 1,
+        "dice": 0.6277372262773723,
+        "runner_up_id": 349,
+        "runner_up_span": 2,
+        "margin": 0.1510532884535381
+      },
+      {
+        "row": 116,
+        "chapter": 9,
+        "first": 13,
+        "last": 13,
+        "decision": "retain",
+        "first_id": 351,
+        "span": 1,
+        "dice": 0.631578947368421,
+        "runner_up_id": 351,
+        "runner_up_span": 2,
+        "margin": 0.17004048582995945
+      },
+      {
+        "row": 117,
+        "chapter": 9,
+        "first": 14,
+        "last": 14,
+        "decision": "retain",
+        "first_id": 352,
+        "span": 1,
+        "dice": 0.7049180327868853,
+        "runner_up_id": 352,
+        "runner_up_span": 2,
+        "margin": 0.20206088992974236
+      },
+      {
+        "row": 118,
+        "chapter": 9,
+        "first": 15,
+        "last": 15,
+        "decision": "retain",
+        "first_id": 353,
+        "span": 1,
+        "dice": 0.768,
+        "runner_up_id": 352,
+        "runner_up_span": 2,
+        "margin": 0.21432768361581922
+      },
+      {
+        "row": 119,
+        "chapter": 9,
+        "first": 16,
+        "last": 16,
+        "decision": "retain",
+        "first_id": 354,
+        "span": 1,
+        "dice": 0.39285714285714285,
+        "runner_up_id": 353,
+        "runner_up_span": 2,
+        "margin": 0.09400656814449915
+      },
+      {
+        "row": 120,
+        "chapter": 9,
+        "first": 17,
+        "last": 17,
+        "decision": "retain",
+        "first_id": 355,
+        "span": 1,
+        "dice": 0.6371681415929203,
+        "runner_up_id": 354,
+        "runner_up_span": 2,
+        "margin": 0.18478718921196796
+      },
+      {
+        "row": 121,
+        "chapter": 9,
+        "first": 18,
+        "last": 18,
+        "decision": "retain",
+        "first_id": 356,
+        "span": 1,
+        "dice": 0.7703703703703704,
+        "runner_up_id": 355,
+        "runner_up_span": 2,
+        "margin": 0.22586775256932323
+      },
+      {
+        "row": 122,
+        "chapter": 9,
+        "first": 19,
+        "last": 19,
+        "decision": "retain",
+        "first_id": 357,
+        "span": 1,
+        "dice": 0.46774193548387094,
+        "runner_up_id": 356,
+        "runner_up_span": 2,
+        "margin": 0.1624787775891341
+      },
+      {
+        "row": 123,
+        "chapter": 9,
+        "first": 20,
+        "last": 20,
+        "decision": "retain",
+        "first_id": 358,
+        "span": 1,
+        "dice": 0.7373271889400922,
+        "runner_up_id": 357,
+        "runner_up_span": 2,
+        "margin": 0.15459337599045186
+      },
+      {
+        "row": 124,
+        "chapter": 9,
+        "first": 21,
+        "last": 21,
+        "decision": "retain",
+        "first_id": 359,
+        "span": 1,
+        "dice": 0.7142857142857143,
+        "runner_up_id": 359,
+        "runner_up_span": 2,
+        "margin": 0.18628571428571428
+      },
+      {
+        "row": 125,
+        "chapter": 9,
+        "first": 22,
+        "last": 22,
+        "decision": "retain",
+        "first_id": 360,
+        "span": 1,
+        "dice": 0.684931506849315,
+        "runner_up_id": 360,
+        "runner_up_span": 2,
+        "margin": 0.18969341161121978
+      },
+      {
+        "row": 126,
+        "chapter": 9,
+        "first": 23,
+        "last": 23,
+        "decision": "retain",
+        "first_id": 361,
+        "span": 1,
+        "dice": 0.7153284671532847,
+        "runner_up_id": 361,
+        "runner_up_span": 2,
+        "margin": 0.20771425395531518
+      },
+      {
+        "row": 127,
+        "chapter": 9,
+        "first": 24,
+        "last": 24,
+        "decision": "retain",
+        "first_id": 362,
+        "span": 1,
+        "dice": 0.7121212121212122,
+        "runner_up_id": 362,
+        "runner_up_span": 2,
+        "margin": 0.21212121212121215
+      },
+      {
+        "row": 128,
+        "chapter": 9,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 363,
+        "span": 1,
+        "dice": 0.7154471544715447,
+        "runner_up_id": 363,
+        "runner_up_span": 2,
+        "margin": 0.2341637320116517
+      },
+      {
+        "row": 129,
+        "chapter": 9,
+        "first": 26,
+        "last": 26,
+        "decision": "retain",
+        "first_id": 364,
+        "span": 1,
+        "dice": 0.5294117647058824,
+        "runner_up_id": 363,
+        "runner_up_span": 2,
+        "margin": 0.14557338086749855
+      },
+      {
+        "row": 130,
+        "chapter": 9,
+        "first": 27,
+        "last": 27,
+        "decision": "retain",
+        "first_id": 365,
+        "span": 1,
+        "dice": 0.8571428571428571,
+        "runner_up_id": 364,
+        "runner_up_span": 2,
+        "margin": 0.29047619047619044
+      },
+      {
+        "row": 131,
+        "chapter": 9,
+        "first": 28,
+        "last": 28,
+        "decision": "retain",
+        "first_id": 366,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 365,
+        "runner_up_span": 2,
+        "margin": 0.20512820512820507
+      },
+      {
+        "row": 132,
+        "chapter": 9,
+        "first": 29,
+        "last": 29,
+        "decision": "retain",
+        "first_id": 367,
+        "span": 1,
+        "dice": 0.7323943661971831,
+        "runner_up_id": 367,
+        "runner_up_span": 2,
+        "margin": 0.1984137836729113
+      },
+      {
+        "row": 133,
+        "chapter": 9,
+        "first": 30,
+        "last": 30,
+        "decision": "retain",
+        "first_id": 368,
+        "span": 1,
+        "dice": 0.7131782945736435,
+        "runner_up_id": 367,
+        "runner_up_span": 2,
+        "margin": 0.24551660303135492
+      },
+      {
+        "row": 134,
+        "chapter": 9,
+        "first": 31,
+        "last": 31,
+        "decision": "retain",
+        "first_id": 369,
+        "span": 1,
+        "dice": 0.8055555555555556,
+        "runner_up_id": 368,
+        "runner_up_span": 2,
+        "margin": 0.24786324786324787
+      },
+      {
+        "row": 135,
+        "chapter": 9,
+        "first": 32,
+        "last": 32,
+        "decision": "retain",
+        "first_id": 370,
+        "span": 1,
+        "dice": 0.7672955974842768,
+        "runner_up_id": 370,
+        "runner_up_span": 2,
+        "margin": 0.2097734735904715
+      },
+      {
+        "row": 136,
+        "chapter": 9,
+        "first": 33,
+        "last": 33,
+        "decision": "retain",
+        "first_id": 371,
+        "span": 1,
+        "dice": 0.581081081081081,
+        "runner_up_id": 371,
+        "runner_up_span": 2,
+        "margin": 0.17349814269245545
+      },
+      {
+        "row": 137,
+        "chapter": 9,
+        "first": 34,
+        "last": 34,
+        "decision": "retain",
+        "first_id": 372,
+        "span": 1,
+        "dice": 0.5777777777777777,
+        "runner_up_id": 371,
+        "runner_up_span": 2,
+        "margin": 0.16398467432950187
+      },
+      {
+        "row": 138,
+        "chapter": 10,
+        "first": 1,
+        "last": 1,
+        "decision": "retain",
+        "first_id": 373,
+        "span": 1,
+        "dice": 0.7651006711409396,
+        "runner_up_id": 373,
+        "runner_up_span": 2,
+        "margin": 0.20199387502443478
+      },
+      {
+        "row": 139,
+        "chapter": 10,
+        "first": 2,
+        "last": 2,
+        "decision": "retain",
+        "first_id": 374,
+        "span": 1,
+        "dice": 0.6206896551724138,
+        "runner_up_id": 374,
+        "runner_up_span": 2,
+        "margin": 0.20728183394336352
+      },
+      {
+        "row": 140,
+        "chapter": 10,
+        "first": 3,
+        "last": 3,
+        "decision": "retain",
+        "first_id": 375,
+        "span": 1,
+        "dice": 0.7591240875912408,
+        "runner_up_id": 374,
+        "runner_up_span": 2,
+        "margin": 0.2146214697901937
+      },
+      {
+        "row": 141,
+        "chapter": 10,
+        "first": 4,
+        "last": 5,
+        "decision": "exclude",
+        "first_id": 376,
+        "span": 2,
+        "dice": 0.5317460317460317,
+        "runner_up_id": 375,
+        "runner_up_span": 3,
+        "margin": 0.07748735666716738
+      },
+      {
+        "row": 142,
+        "chapter": 10,
+        "first": 6,
+        "last": 6,
+        "decision": "retain",
+        "first_id": 378,
+        "span": 1,
+        "dice": 0.5909090909090909,
+        "runner_up_id": 377,
+        "runner_up_span": 2,
+        "margin": 0.1660386245878474
+      },
+      {
+        "row": 143,
+        "chapter": 10,
+        "first": 7,
+        "last": 7,
+        "decision": "retain",
+        "first_id": 379,
+        "span": 1,
+        "dice": 0.5873015873015873,
+        "runner_up_id": 379,
+        "runner_up_span": 2,
+        "margin": 0.17018928783634668
+      },
+      {
+        "row": 144,
+        "chapter": 10,
+        "first": 8,
+        "last": 8,
+        "decision": "retain",
+        "first_id": 380,
+        "span": 1,
+        "dice": 0.75,
+        "runner_up_id": 380,
+        "runner_up_span": 2,
+        "margin": 0.23108108108108105
+      },
+      {
+        "row": 145,
+        "chapter": 10,
+        "first": 9,
+        "last": 9,
+        "decision": "retain",
+        "first_id": 381,
+        "span": 1,
+        "dice": 0.6991869918699187,
+        "runner_up_id": 380,
+        "runner_up_span": 2,
+        "margin": 0.19089969905223914
+      },
+      {
+        "row": 146,
+        "chapter": 10,
+        "first": 10,
+        "last": 10,
+        "decision": "retain",
+        "first_id": 382,
+        "span": 1,
+        "dice": 0.7299270072992701,
+        "runner_up_id": 382,
+        "runner_up_span": 2,
+        "margin": 0.18447246184472466
+      },
+      {
+        "row": 147,
+        "chapter": 10,
+        "first": 11,
+        "last": 11,
+        "decision": "retain",
+        "first_id": 383,
+        "span": 1,
+        "dice": 0.6356589147286822,
+        "runner_up_id": 382,
+        "runner_up_span": 2,
+        "margin": 0.2048896839594514
+      },
+      {
+        "row": 148,
+        "chapter": 10,
+        "first": 12,
+        "last": 13,
+        "decision": "exclude",
+        "first_id": 384,
+        "span": 2,
+        "dice": 0.5878136200716846,
+        "runner_up_id": 383,
+        "runner_up_span": 3,
+        "margin": 0.0863386938179973
+      },
+      {
+        "row": 149,
+        "chapter": 10,
+        "first": 14,
+        "last": 14,
+        "decision": "retain",
+        "first_id": 386,
+        "span": 1,
+        "dice": 0.5891472868217055,
+        "runner_up_id": 386,
+        "runner_up_span": 2,
+        "margin": 0.16133980019068944
+      },
+      {
+        "row": 150,
+        "chapter": 10,
+        "first": 15,
+        "last": 15,
+        "decision": "retain",
+        "first_id": 387,
+        "span": 1,
+        "dice": 0.65,
+        "runner_up_id": 386,
+        "runner_up_span": 2,
+        "margin": 0.21043956043956047
+      },
+      {
+        "row": 151,
+        "chapter": 10,
+        "first": 16,
+        "last": 16,
+        "decision": "retain",
+        "first_id": 388,
+        "span": 1,
+        "dice": 0.6164383561643836,
+        "runner_up_id": 387,
+        "runner_up_span": 2,
+        "margin": 0.16099281160992812
+      },
+      {
+        "row": 152,
+        "chapter": 10,
+        "first": 17,
+        "last": 17,
+        "decision": "retain",
+        "first_id": 389,
+        "span": 1,
+        "dice": 0.72,
+        "runner_up_id": 388,
+        "runner_up_span": 2,
+        "margin": 0.2433160621761658
+      },
+      {
+        "row": 153,
+        "chapter": 10,
+        "first": 18,
+        "last": 18,
+        "decision": "retain",
+        "first_id": 390,
+        "span": 1,
+        "dice": 0.5588235294117647,
+        "runner_up_id": 389,
+        "runner_up_span": 2,
+        "margin": 0.17303672738130788
+      },
+      {
+        "row": 154,
+        "chapter": 10,
+        "first": 19,
+        "last": 19,
+        "decision": "retain",
+        "first_id": 391,
+        "span": 1,
+        "dice": 0.7861271676300579,
+        "runner_up_id": 391,
+        "runner_up_span": 2,
+        "margin": 0.17898431048720076
+      },
+      {
+        "row": 155,
+        "chapter": 10,
+        "first": 20,
+        "last": 20,
+        "decision": "retain",
+        "first_id": 392,
+        "span": 1,
+        "dice": 0.6306306306306306,
+        "runner_up_id": 392,
+        "runner_up_span": 2,
+        "margin": 0.22839599375912223
+      },
+      {
+        "row": 156,
+        "chapter": 10,
+        "first": 21,
+        "last": 21,
+        "decision": "retain",
+        "first_id": 393,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 392,
+        "runner_up_span": 2,
+        "margin": 0.17452006980802787
+      },
+      {
+        "row": 157,
+        "chapter": 10,
+        "first": 22,
+        "last": 22,
+        "decision": "retain",
+        "first_id": 394,
+        "span": 1,
+        "dice": 0.7068965517241379,
+        "runner_up_id": 394,
+        "runner_up_span": 2,
+        "margin": 0.20978672513454255
+      },
+      {
+        "row": 158,
+        "chapter": 10,
+        "first": 23,
+        "last": 23,
+        "decision": "retain",
+        "first_id": 395,
+        "span": 1,
+        "dice": 0.6917293233082706,
+        "runner_up_id": 394,
+        "runner_up_span": 2,
+        "margin": 0.1752458068247541
+      },
+      {
+        "row": 159,
+        "chapter": 10,
+        "first": 24,
+        "last": 24,
+        "decision": "retain",
+        "first_id": 396,
+        "span": 1,
+        "dice": 0.7714285714285715,
+        "runner_up_id": 395,
+        "runner_up_span": 2,
+        "margin": 0.21533101045296166
+      },
+      {
+        "row": 160,
+        "chapter": 10,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 397,
+        "span": 1,
+        "dice": 0.5413533834586466,
+        "runner_up_id": 397,
+        "runner_up_span": 2,
+        "margin": 0.16829638863999374
+      },
+      {
+        "row": 161,
+        "chapter": 10,
+        "first": 26,
+        "last": 26,
+        "decision": "retain",
+        "first_id": 398,
+        "span": 1,
+        "dice": 0.7611940298507462,
+        "runner_up_id": 398,
+        "runner_up_span": 2,
+        "margin": 0.2271626162381808
+      },
+      {
+        "row": 162,
+        "chapter": 10,
+        "first": 27,
+        "last": 27,
+        "decision": "retain",
+        "first_id": 399,
+        "span": 1,
+        "dice": 0.6222222222222222,
+        "runner_up_id": 399,
+        "runner_up_span": 2,
+        "margin": 0.17324263038548754
+      },
+      {
+        "row": 163,
+        "chapter": 10,
+        "first": 28,
+        "last": 28,
+        "decision": "retain",
+        "first_id": 400,
+        "span": 1,
+        "dice": 0.746031746031746,
+        "runner_up_id": 400,
+        "runner_up_span": 2,
+        "margin": 0.20057720057720063
+      },
+      {
+        "row": 164,
+        "chapter": 10,
+        "first": 29,
+        "last": 29,
+        "decision": "retain",
+        "first_id": 401,
+        "span": 1,
+        "dice": 0.584070796460177,
+        "runner_up_id": 400,
+        "runner_up_span": 2,
+        "margin": 0.17930889169827224
+      },
+      {
+        "row": 165,
+        "chapter": 10,
+        "first": 30,
+        "last": 30,
+        "decision": "retain",
+        "first_id": 402,
+        "span": 1,
+        "dice": 0.6527777777777778,
+        "runner_up_id": 401,
+        "runner_up_span": 2,
+        "margin": 0.15542328042328046
+      },
+      {
+        "row": 166,
+        "chapter": 10,
+        "first": 31,
+        "last": 31,
+        "decision": "retain",
+        "first_id": 403,
+        "span": 1,
+        "dice": 0.7758620689655172,
+        "runner_up_id": 402,
+        "runner_up_span": 2,
+        "margin": 0.23653622626888804
+      },
+      {
+        "row": 167,
+        "chapter": 10,
+        "first": 32,
+        "last": 32,
+        "decision": "retain",
+        "first_id": 404,
+        "span": 1,
+        "dice": 0.6153846153846154,
+        "runner_up_id": 403,
+        "runner_up_span": 2,
+        "margin": 0.18060200668896326
+      },
+      {
+        "row": 168,
+        "chapter": 10,
+        "first": 33,
+        "last": 33,
+        "decision": "retain",
+        "first_id": 405,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 404,
+        "runner_up_span": 2,
+        "margin": 0.17935702199661585
+      },
+      {
+        "row": 169,
+        "chapter": 10,
+        "first": 34,
+        "last": 34,
+        "decision": "retain",
+        "first_id": 406,
+        "span": 1,
+        "dice": 0.7284768211920529,
+        "runner_up_id": 405,
+        "runner_up_span": 2,
+        "margin": 0.19143978415501584
+      },
+      {
+        "row": 170,
+        "chapter": 10,
+        "first": 35,
+        "last": 35,
+        "decision": "retain",
+        "first_id": 407,
+        "span": 1,
+        "dice": 0.7142857142857143,
+        "runner_up_id": 407,
+        "runner_up_span": 2,
+        "margin": 0.20317460317460323
+      },
+      {
+        "row": 171,
+        "chapter": 10,
+        "first": 36,
+        "last": 36,
+        "decision": "retain",
+        "first_id": 408,
+        "span": 1,
+        "dice": 0.6666666666666666,
+        "runner_up_id": 408,
+        "runner_up_span": 2,
+        "margin": 0.2183908045977011
+      },
+      {
+        "row": 172,
+        "chapter": 10,
+        "first": 37,
+        "last": 37,
+        "decision": "retain",
+        "first_id": 409,
+        "span": 1,
+        "dice": 0.6461538461538462,
+        "runner_up_id": 408,
+        "runner_up_span": 2,
+        "margin": 0.1378665533361666
+      },
+      {
+        "row": 173,
+        "chapter": 10,
+        "first": 38,
+        "last": 38,
+        "decision": "retain",
+        "first_id": 410,
+        "span": 1,
+        "dice": 0.6333333333333333,
+        "runner_up_id": 409,
+        "runner_up_span": 2,
+        "margin": 0.19513108614232205
+      },
+      {
+        "row": 174,
+        "chapter": 10,
+        "first": 39,
+        "last": 39,
+        "decision": "retain",
+        "first_id": 411,
+        "span": 1,
+        "dice": 0.5384615384615384,
+        "runner_up_id": 410,
+        "runner_up_span": 2,
+        "margin": 0.14484451718494268
+      },
+      {
+        "row": 175,
+        "chapter": 10,
+        "first": 40,
+        "last": 40,
+        "decision": "retain",
+        "first_id": 412,
+        "span": 1,
+        "dice": 0.5909090909090909,
+        "runner_up_id": 411,
+        "runner_up_span": 2,
+        "margin": 0.1608015640273705
+      },
+      {
+        "row": 176,
+        "chapter": 10,
+        "first": 41,
+        "last": 41,
+        "decision": "retain",
+        "first_id": 413,
+        "span": 1,
+        "dice": 0.5426356589147286,
+        "runner_up_id": 412,
+        "runner_up_span": 2,
+        "margin": 0.17614351231787
+      },
+      {
+        "row": 177,
+        "chapter": 10,
+        "first": 42,
+        "last": 42,
+        "decision": "retain",
+        "first_id": 414,
+        "span": 1,
+        "dice": 0.5882352941176471,
+        "runner_up_id": 413,
+        "runner_up_span": 2,
+        "margin": 0.19022534386889084
+      },
+      {
+        "row": 178,
+        "chapter": 11,
+        "first": 1,
+        "last": 1,
+        "decision": "retain",
+        "first_id": 415,
+        "span": 1,
+        "dice": 0.569620253164557,
+        "runner_up_id": 414,
+        "runner_up_span": 2,
+        "margin": 0.14952892896364378
+      },
+      {
+        "row": 179,
+        "chapter": 11,
+        "first": 2,
+        "last": 2,
+        "decision": "retain",
+        "first_id": 416,
+        "span": 1,
+        "dice": 0.7391304347826086,
+        "runner_up_id": 416,
+        "runner_up_span": 2,
+        "margin": 0.22913043478260864
+      },
+      {
+        "row": 180,
+        "chapter": 11,
+        "first": 3,
+        "last": 3,
+        "decision": "retain",
+        "first_id": 417,
+        "span": 1,
+        "dice": 0.556390977443609,
+        "runner_up_id": 417,
+        "runner_up_span": 2,
+        "margin": 0.15213565829467285
+      },
+      {
+        "row": 181,
+        "chapter": 11,
+        "first": 4,
+        "last": 4,
+        "decision": "retain",
+        "first_id": 418,
+        "span": 1,
+        "dice": 0.6153846153846154,
+        "runner_up_id": 417,
+        "runner_up_span": 2,
+        "margin": 0.14663461538461542
+      },
+      {
+        "row": 182,
+        "chapter": 11,
+        "first": 5,
+        "last": 5,
+        "decision": "retain",
+        "first_id": 419,
+        "span": 1,
+        "dice": 0.8531468531468531,
+        "runner_up_id": 419,
+        "runner_up_span": 2,
+        "margin": 0.256993006993007
+      },
+      {
+        "row": 183,
+        "chapter": 11,
+        "first": 6,
+        "last": 6,
+        "decision": "retain",
+        "first_id": 420,
+        "span": 1,
+        "dice": 0.7338129496402878,
+        "runner_up_id": 420,
+        "runner_up_span": 2,
+        "margin": 0.2313498954530956
+      },
+      {
+        "row": 184,
+        "chapter": 11,
+        "first": 7,
+        "last": 7,
+        "decision": "retain",
+        "first_id": 421,
+        "span": 1,
+        "dice": 0.6111111111111112,
+        "runner_up_id": 421,
+        "runner_up_span": 2,
+        "margin": 0.17546754675467552
+      },
+      {
+        "row": 185,
+        "chapter": 11,
+        "first": 8,
+        "last": 8,
+        "decision": "retain",
+        "first_id": 422,
+        "span": 1,
+        "dice": 0.7647058823529411,
+        "runner_up_id": 421,
+        "runner_up_span": 2,
+        "margin": 0.24209281702630792
+      },
+      {
+        "row": 186,
+        "chapter": 11,
+        "first": 9,
+        "last": 9,
+        "decision": "retain",
+        "first_id": 423,
+        "span": 1,
+        "dice": 0.6482758620689655,
+        "runner_up_id": 423,
+        "runner_up_span": 2,
+        "margin": 0.16622458001768342
+      },
+      {
+        "row": 187,
+        "chapter": 11,
+        "first": 10,
+        "last": 11,
+        "decision": "exclude",
+        "first_id": 424,
+        "span": 2,
+        "dice": 0.6578947368421053,
+        "runner_up_id": 424,
+        "runner_up_span": 3,
+        "margin": 0.13341921236658083
+      },
+      {
+        "row": 188,
+        "chapter": 11,
+        "first": 12,
+        "last": 12,
+        "decision": "retain",
+        "first_id": 426,
+        "span": 1,
+        "dice": 0.7669172932330827,
+        "runner_up_id": 425,
+        "runner_up_span": 2,
+        "margin": 0.24650912996777652
+      },
+      {
+        "row": 189,
+        "chapter": 11,
+        "first": 13,
+        "last": 13,
+        "decision": "retain",
+        "first_id": 427,
+        "span": 1,
+        "dice": 0.7164179104477612,
+        "runner_up_id": 427,
+        "runner_up_span": 2,
+        "margin": 0.21380010940064076
+      },
+      {
+        "row": 190,
+        "chapter": 11,
+        "first": 14,
+        "last": 14,
+        "decision": "retain",
+        "first_id": 428,
+        "span": 1,
+        "dice": 0.6557377049180327,
+        "runner_up_id": 427,
+        "runner_up_span": 2,
+        "margin": 0.21249446167478947
+      },
+      {
+        "row": 191,
+        "chapter": 11,
+        "first": 15,
+        "last": 15,
+        "decision": "retain",
+        "first_id": 429,
+        "span": 1,
+        "dice": 0.7301587301587301,
+        "runner_up_id": 428,
+        "runner_up_span": 2,
+        "margin": 0.16790973417479438
+      },
+      {
+        "row": 192,
+        "chapter": 11,
+        "first": 16,
+        "last": 16,
+        "decision": "retain",
+        "first_id": 430,
+        "span": 1,
+        "dice": 0.5833333333333334,
+        "runner_up_id": 430,
+        "runner_up_span": 2,
+        "margin": 0.14508632138114214
+      },
+      {
+        "row": 193,
+        "chapter": 11,
+        "first": 17,
+        "last": 17,
+        "decision": "retain",
+        "first_id": 431,
+        "span": 1,
+        "dice": 0.65,
+        "runner_up_id": 430,
+        "runner_up_span": 2,
+        "margin": 0.16492537313432837
+      },
+      {
+        "row": 194,
+        "chapter": 11,
+        "first": 18,
+        "last": 18,
+        "decision": "retain",
+        "first_id": 432,
+        "span": 1,
+        "dice": 0.6385542168674698,
+        "runner_up_id": 432,
+        "runner_up_span": 2,
+        "margin": 0.18875502008032125
+      },
+      {
+        "row": 195,
+        "chapter": 11,
+        "first": 19,
+        "last": 19,
+        "decision": "retain",
+        "first_id": 433,
+        "span": 1,
+        "dice": 0.7934782608695652,
+        "runner_up_id": 432,
+        "runner_up_span": 2,
+        "margin": 0.2264284524404464
+      },
+      {
+        "row": 196,
+        "chapter": 11,
+        "first": 20,
+        "last": 20,
+        "decision": "retain",
+        "first_id": 434,
+        "span": 1,
+        "dice": 0.5145631067961165,
+        "runner_up_id": 433,
+        "runner_up_span": 2,
+        "margin": 0.10219197277549796
+      },
+      {
+        "row": 197,
+        "chapter": 11,
+        "first": 21,
+        "last": 21,
+        "decision": "retain",
+        "first_id": 435,
+        "span": 1,
+        "dice": 0.8020304568527918,
+        "runner_up_id": 435,
+        "runner_up_span": 2,
+        "margin": 0.2397528767816175
+      },
+      {
+        "row": 198,
+        "chapter": 11,
+        "first": 22,
+        "last": 22,
+        "decision": "retain",
+        "first_id": 436,
+        "span": 1,
+        "dice": 0.6368159203980099,
+        "runner_up_id": 435,
+        "runner_up_span": 2,
+        "margin": 0.14918341156408765
+      },
+      {
+        "row": 199,
+        "chapter": 11,
+        "first": 23,
+        "last": 23,
+        "decision": "retain",
+        "first_id": 437,
+        "span": 1,
+        "dice": 0.7071823204419889,
+        "runner_up_id": 437,
+        "runner_up_span": 2,
+        "margin": 0.19203080529047378
+      },
+      {
+        "row": 200,
+        "chapter": 11,
+        "first": 24,
+        "last": 24,
+        "decision": "retain",
+        "first_id": 438,
+        "span": 1,
+        "dice": 0.6990291262135923,
+        "runner_up_id": 438,
+        "runner_up_span": 2,
+        "margin": 0.17917353054572227
+      },
+      {
+        "row": 201,
+        "chapter": 11,
+        "first": 25,
+        "last": 25,
+        "decision": "retain",
+        "first_id": 439,
+        "span": 1,
+        "dice": 0.7973856209150327,
+        "runner_up_id": 439,
+        "runner_up_span": 2,
+        "margin": 0.2891888996035573
+      },
+      {
+        "row": 202,
+        "chapter": 11,
+        "first": 26,
+        "last": 27,
+        "decision": "exclude",
+        "first_id": 440,
+        "span": 2,
+        "dice": 0.7566137566137566,
+        "runner_up_id": 439,
+        "runner_up_span": 3,
+        "margin": 0.10057731014450833
+      },
+      {
+        "row": 203,
+        "chapter": 11,
+        "first": 28,
+        "last": 28,
+        "decision": "retain",
+        "first_id": 442,
+        "span": 1,
+        "dice": 0.7542857142857143,
+        "runner_up_id": 442,
+        "runner_up_span": 2,
+        "margin": 0.17167701863354046
+      },
+      {
+        "row": 204,
+        "chapter": 11,
+        "first": 29,
+        "last": 29,
+        "decision": "retain",
+        "first_id": 443,
+        "span": 1,
+        "dice": 0.7549668874172185,
+        "runner_up_id": 442,
+        "runner_up_span": 2,
+        "margin": 0.22285679567409922
+      },
+      {
+        "row": 205,
+        "chapter": 11,
+        "first": 30,
+        "last": 30,
+        "decision": "retain",
+        "first_id": 444,
+        "span": 1,
+        "dice": 0.7849462365591398,
+        "runner_up_id": 443,
+        "runner_up_span": 2,
+        "margin": 0.2078711377449105
+      },
+      {
+        "row": 206,
+        "chapter": 11,
+        "first": 31,
+        "last": 31,
+        "decision": "retain",
+        "first_id": 445,
+        "span": 1,
+        "dice": 0.7419354838709677,
+        "runner_up_id": 444,
+        "runner_up_span": 2,
+        "margin": 0.23468910705937351
+      },
+      {
+        "row": 207,
+        "chapter": 11,
+        "first": 32,
+        "last": 32,
+        "decision": "retain",
+        "first_id": 446,
+        "span": 1,
+        "dice": 0.7705627705627706,
+        "runner_up_id": 445,
+        "runner_up_span": 2,
+        "margin": 0.19451099062749544
+      },
+      {
+        "row": 208,
+        "chapter": 11,
+        "first": 33,
+        "last": 33,
+        "decision": "retain",
+        "first_id": 447,
+        "span": 1,
+        "dice": 0.7821782178217822,
+        "runner_up_id": 447,
+        "runner_up_span": 2,
+        "margin": 0.22854499982870258
+      },
+      {
+        "row": 209,
+        "chapter": 11,
+        "first": 34,
+        "last": 34,
+        "decision": "retain",
+        "first_id": 448,
+        "span": 1,
+        "dice": 0.694300518134715,
+        "runner_up_id": 447,
+        "runner_up_span": 2,
+        "margin": 0.21542727869809536
+      },
+      {
+        "row": 210,
+        "chapter": 11,
+        "first": 35,
+        "last": 35,
+        "decision": "retain",
+        "first_id": 449,
+        "span": 1,
+        "dice": 0.6878306878306878,
+        "runner_up_id": 449,
+        "runner_up_span": 2,
+        "margin": 0.22846673023351466
+      },
+      {
+        "row": 211,
+        "chapter": 11,
+        "first": 36,
+        "last": 36,
+        "decision": "retain",
+        "first_id": 450,
+        "span": 1,
+        "dice": 0.8653846153846154,
+        "runner_up_id": 449,
+        "runner_up_span": 2,
+        "margin": 0.24894625922023184
+      },
+      {
+        "row": 212,
+        "chapter": 11,
+        "first": 37,
+        "last": 37,
+        "decision": "retain",
+        "first_id": 451,
+        "span": 1,
+        "dice": 0.6808510638297872,
+        "runner_up_id": 451,
+        "runner_up_span": 2,
+        "margin": 0.1847270328220353
+      },
+      {
+        "row": 213,
+        "chapter": 11,
+        "first": 38,
+        "last": 38,
+        "decision": "retain",
+        "first_id": 452,
+        "span": 1,
+        "dice": 0.6832298136645962,
+        "runner_up_id": 452,
+        "runner_up_span": 2,
+        "margin": 0.21601669891049785
+      },
+      {
+        "row": 214,
+        "chapter": 11,
+        "first": 39,
+        "last": 39,
+        "decision": "retain",
+        "first_id": 453,
+        "span": 1,
+        "dice": 0.5380116959064327,
+        "runner_up_id": 453,
+        "runner_up_span": 2,
+        "margin": 0.14138722333259307
+      },
+      {
+        "row": 215,
+        "chapter": 11,
+        "first": 40,
+        "last": 40,
+        "decision": "retain",
+        "first_id": 454,
+        "span": 1,
+        "dice": 0.6748466257668712,
+        "runner_up_id": 454,
+        "runner_up_span": 2,
+        "margin": 0.20027035458043047
+      },
+      {
+        "row": 216,
+        "chapter": 11,
+        "first": 41,
+        "last": 42,
+        "decision": "exclude",
+        "first_id": 455,
+        "span": 2,
+        "dice": 0.6504559270516718,
+        "runner_up_id": 454,
+        "runner_up_span": 3,
+        "margin": 0.11447577816829713
+      },
+      {
+        "row": 217,
+        "chapter": 11,
+        "first": 43,
+        "last": 43,
+        "decision": "retain",
+        "first_id": 457,
+        "span": 1,
+        "dice": 0.631578947368421,
+        "runner_up_id": 456,
+        "runner_up_span": 2,
+        "margin": 0.1854822930933281
+      },
+      {
+        "row": 218,
+        "chapter": 11,
+        "first": 44,
+        "last": 44,
+        "decision": "retain",
+        "first_id": 458,
+        "span": 1,
+        "dice": 0.7759562841530054,
+        "runner_up_id": 458,
+        "runner_up_span": 2,
+        "margin": 0.22211013030685156
+      }
+    ]
+  },
+  "signature": "nrefs:1|case:mixed|eff:yes|nc:6|nw:0|space:no|version:2.6.0",
+  "pairs": [
+    {
+      "chapter": 8,
+      "left": 18,
+      "right": 19,
+      "row_a": 93,
+      "row_b": 94,
+      "jaccard_sa": 0.35964912280701755,
+      "max_english": 1.0,
+      "across_verses": 0.1320754716981132,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 7,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 9,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 4,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 18,
+      "right": 38,
+      "row_a": 194,
+      "row_b": 213,
+      "jaccard_sa": 0.34558823529411764,
+      "max_english": 0.37209302325581395,
+      "across_verses": 0.1495601173020528,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 12,
+          "rate": 0.3,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 16,
+          "rate": 0.13333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 10,
+          "rate": 0.08333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 1,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 3,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 1,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 16,
+      "right": 19,
+      "row_a": 192,
+      "row_b": 195,
+      "jaccard_sa": 0.3422818791946309,
+      "max_english": 0.29615384615384616,
+      "across_verses": 0.14705882352941177,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 10,
+      "left": 20,
+      "right": 32,
+      "row_a": 155,
+      "row_b": 167,
+      "jaccard_sa": 0.30973451327433627,
+      "max_english": 0.625,
+      "across_verses": 0.2589928057553957,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 28,
+      "right": 29,
+      "row_a": 203,
+      "row_b": 204,
+      "jaccard_sa": 0.30405405405405406,
+      "max_english": 0.5737704918032787,
+      "across_verses": 0.09696969696969697,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 8,
+      "left": 1,
+      "right": 3,
+      "row_a": 76,
+      "row_b": 78,
+      "jaccard_sa": 0.2746478873239437,
+      "max_english": 1.0,
+      "across_verses": 0.11952191235059761,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 18,
+          "rate": 0.45,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 9,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 5,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 15,
+      "right": 28,
+      "row_a": 16,
+      "row_b": 26,
+      "jaccard_sa": 0.26515151515151514,
+      "max_english": 0.1896551724137931,
+      "across_verses": 0.14207650273224043,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 15,
+          "rate": 0.375,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 28,
+          "rate": 0.23333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 23,
+          "rate": 0.19166666666666668,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 22,
+          "errors": 2,
+          "rate": 0.09090909090909091,
+          "ties": 0
+        },
+        "one": {
+          "n": 66,
+          "errors": 16,
+          "rate": 0.24242424242424243,
+          "ties": 0
+        },
+        "two": {
+          "n": 66,
+          "errors": 11,
+          "rate": 0.16666666666666666,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 8,
+      "left": 5,
+      "right": 6,
+      "row_a": 80,
+      "row_b": 81,
+      "jaccard_sa": 0.264,
+      "max_english": 1.0,
+      "across_verses": 0.10625,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 15,
+          "rate": 0.375,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 30,
+          "rate": 0.25,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 30,
+          "rate": 0.25,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 7,
+      "right": 13,
+      "row_a": 184,
+      "row_b": 189,
+      "jaccard_sa": 0.24817518248175183,
+      "max_english": 0.3090909090909091,
+      "across_verses": 0.1329479768786127,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 9,
+          "rate": 0.225,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 11,
+          "rate": 0.09166666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 5,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 5,
+      "right": 6,
+      "row_a": 8,
+      "row_b": 9,
+      "jaccard_sa": 0.24752475247524752,
+      "max_english": 0.2708333333333333,
+      "across_verses": 0.11392405063291139,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 11,
+          "rate": 0.275,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 16,
+          "rate": 0.13333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 11,
+          "rate": 0.09166666666666666,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 38,
+          "errors": 10,
+          "rate": 0.2631578947368421,
+          "ties": 0
+        },
+        "one": {
+          "n": 114,
+          "errors": 16,
+          "rate": 0.14035087719298245,
+          "ties": 0
+        },
+        "two": {
+          "n": 114,
+          "errors": 11,
+          "rate": 0.09649122807017543,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 13,
+      "right": 25,
+      "row_a": 58,
+      "row_b": 70,
+      "jaccard_sa": 0.24615384615384617,
+      "max_english": 0.31386861313868614,
+      "across_verses": 0.1751412429378531,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 12,
+          "rate": 0.3,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 24,
+          "rate": 0.2,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 16,
+          "rate": 0.13333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 38,
+          "errors": 11,
+          "rate": 0.2894736842105263,
+          "ties": 0
+        },
+        "one": {
+          "n": 114,
+          "errors": 21,
+          "rate": 0.18421052631578946,
+          "ties": 0
+        },
+        "two": {
+          "n": 114,
+          "errors": 15,
+          "rate": 0.13157894736842105,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 4,
+      "right": 8,
+      "row_a": 181,
+      "row_b": 185,
+      "jaccard_sa": 0.23404255319148937,
+      "max_english": 0.36936936936936937,
+      "across_verses": 0.062146892655367235,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 10,
+      "left": 18,
+      "right": 19,
+      "row_a": 153,
+      "row_b": 154,
+      "jaccard_sa": 0.2331288343558282,
+      "max_english": 0.1735159817351598,
+      "across_verses": 0.05327868852459016,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 5,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 14,
+      "right": 22,
+      "row_a": 89,
+      "row_b": 97,
+      "jaccard_sa": 0.23134328358208955,
+      "max_english": 1.0,
+      "across_verses": 0.03614457831325301,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 9,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 8,
+          "rate": 0.06666666666666667,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 7,
+      "left": 15,
+      "right": 20,
+      "row_a": 60,
+      "row_b": 65,
+      "jaccard_sa": 0.23076923076923078,
+      "max_english": 0.18309859154929578,
+      "across_verses": 0.11162790697674418,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 15,
+          "rate": 0.375,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 13,
+          "rate": 0.10833333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 6,
+          "rate": 0.05,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 36,
+          "errors": 13,
+          "rate": 0.3611111111111111,
+          "ties": 0
+        },
+        "one": {
+          "n": 108,
+          "errors": 13,
+          "rate": 0.12037037037037036,
+          "ties": 0
+        },
+        "two": {
+          "n": 108,
+          "errors": 6,
+          "rate": 0.05555555555555555,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 4,
+      "right": 29,
+      "row_a": 107,
+      "row_b": 132,
+      "jaccard_sa": 0.22794117647058823,
+      "max_english": 0.6097560975609756,
+      "across_verses": 0.06547619047619048,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 30,
+      "right": 32,
+      "row_a": 28,
+      "row_b": 30,
+      "jaccard_sa": 0.22413793103448276,
+      "max_english": 0.34579439252336447,
+      "across_verses": 0.06432748538011696,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 24,
+      "right": 25,
+      "row_a": 99,
+      "row_b": 100,
+      "jaccard_sa": 0.2152777777777778,
+      "max_english": 1.0,
+      "across_verses": 0.27510917030567683,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 26,
+          "rate": 0.65,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 40,
+          "rate": 0.3333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 16,
+          "rate": 0.13333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 9,
+      "left": 7,
+      "right": 8,
+      "row_a": 110,
+      "row_b": 111,
+      "jaccard_sa": 0.21428571428571427,
+      "max_english": 0.34558823529411764,
+      "across_verses": 0.06134969325153374,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 8,
+          "rate": 0.2,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 5,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 4,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 12,
+          "errors": 3,
+          "rate": 0.25,
+          "ties": 0
+        },
+        "one": {
+          "n": 36,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 36,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 14,
+      "right": 35,
+      "row_a": 190,
+      "row_b": 210,
+      "jaccard_sa": 0.21341463414634146,
+      "max_english": 0.3383458646616541,
+      "across_verses": 0.10588235294117647,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 31,
+      "right": 47,
+      "row_a": 29,
+      "row_b": 45,
+      "jaccard_sa": 0.21212121212121213,
+      "max_english": 0.20496894409937888,
+      "across_verses": 0.09090909090909091,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 18,
+          "rate": 0.45,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 21,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 18,
+          "rate": 0.15,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 24,
+          "errors": 7,
+          "rate": 0.2916666666666667,
+          "ties": 0
+        },
+        "one": {
+          "n": 72,
+          "errors": 11,
+          "rate": 0.1527777777777778,
+          "ties": 0
+        },
+        "two": {
+          "n": 72,
+          "errors": 8,
+          "rate": 0.1111111111111111,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 14,
+      "right": 22,
+      "row_a": 117,
+      "row_b": 125,
+      "jaccard_sa": 0.21212121212121213,
+      "max_english": 0.30057803468208094,
+      "across_verses": 0.0958904109589041,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 8,
+          "rate": 0.2,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 4,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 22,
+          "errors": 7,
+          "rate": 0.3181818181818182,
+          "ties": 0
+        },
+        "one": {
+          "n": 66,
+          "errors": 6,
+          "rate": 0.09090909090909091,
+          "ties": 0
+        },
+        "two": {
+          "n": 66,
+          "errors": 4,
+          "rate": 0.06060606060606061,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 30,
+      "right": 38,
+      "row_a": 165,
+      "row_b": 173,
+      "jaccard_sa": 0.21138211382113822,
+      "max_english": 0.3515625,
+      "across_verses": 0.058823529411764705,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 30,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 90,
+          "errors": 1,
+          "rate": 0.011111111111111112,
+          "ties": 0
+        },
+        "two": {
+          "n": 90,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 21,
+      "right": 22,
+      "row_a": 66,
+      "row_b": 67,
+      "jaccard_sa": 0.2109375,
+      "max_english": 0.2582781456953642,
+      "across_verses": 0.09565217391304348,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 7,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 16,
+          "errors": 1,
+          "rate": 0.0625,
+          "ties": 0
+        },
+        "one": {
+          "n": 48,
+          "errors": 4,
+          "rate": 0.08333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 48,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 9,
+      "right": 10,
+      "row_a": 54,
+      "row_b": 55,
+      "jaccard_sa": 0.20930232558139536,
+      "max_english": 0.6666666666666666,
+      "across_verses": 0.14935064935064934,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 11,
+      "right": 13,
+      "row_a": 114,
+      "row_b": 116,
+      "jaccard_sa": 0.20863309352517986,
+      "max_english": 0.42727272727272725,
+      "across_verses": 0.0893854748603352,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 8,
+      "right": 29,
+      "row_a": 11,
+      "row_b": 27,
+      "jaccard_sa": 0.20610687022900764,
+      "max_english": 0.2391304347826087,
+      "across_verses": 0.058823529411764705,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 7,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 4,
+          "errors": 2,
+          "rate": 0.5,
+          "ties": 0
+        },
+        "one": {
+          "n": 12,
+          "errors": 1,
+          "rate": 0.08333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 12,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 7,
+      "right": 41,
+      "row_a": 143,
+      "row_b": 176,
+      "jaccard_sa": 0.20300751879699247,
+      "max_english": 0.19626168224299065,
+      "across_verses": 0.07766990291262135,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 5,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 19,
+          "rate": 0.15833333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 13,
+          "rate": 0.10833333333333334,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 22,
+          "errors": 3,
+          "rate": 0.13636363636363635,
+          "ties": 0
+        },
+        "one": {
+          "n": 66,
+          "errors": 10,
+          "rate": 0.15151515151515152,
+          "ties": 0
+        },
+        "two": {
+          "n": 66,
+          "errors": 8,
+          "rate": 0.12121212121212122,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 15,
+      "right": 36,
+      "row_a": 191,
+      "row_b": 211,
+      "jaccard_sa": 0.19597989949748743,
+      "max_english": 0.4148936170212766,
+      "across_verses": 0.07377049180327869,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 5,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 13,
+          "rate": 0.10833333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 3,
+      "right": 4,
+      "row_a": 6,
+      "row_b": 7,
+      "jaccard_sa": 0.1953125,
+      "max_english": 0.3722627737226277,
+      "across_verses": 0.13452914798206278,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 15,
+          "rate": 0.375,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 10,
+      "right": 19,
+      "row_a": 13,
+      "row_b": 20,
+      "jaccard_sa": 0.1953125,
+      "max_english": 0.22099447513812154,
+      "across_verses": 0.07017543859649122,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 20,
+          "errors": 1,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 60,
+          "errors": 3,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "two": {
+          "n": 60,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 28,
+      "right": 29,
+      "row_a": 163,
+      "row_b": 164,
+      "jaccard_sa": 0.19491525423728814,
+      "max_english": 0.5147058823529411,
+      "across_verses": 0.042328042328042326,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 6,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 4,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 26,
+          "errors": 1,
+          "rate": 0.038461538461538464,
+          "ties": 0
+        },
+        "one": {
+          "n": 78,
+          "errors": 3,
+          "rate": 0.038461538461538464,
+          "ties": 0
+        },
+        "two": {
+          "n": 78,
+          "errors": 2,
+          "rate": 0.02564102564102564,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 17,
+      "right": 24,
+      "row_a": 193,
+      "row_b": 200,
+      "jaccard_sa": 0.19047619047619047,
+      "max_english": 0.35135135135135137,
+      "across_verses": 0.03816793893129771,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 5,
+      "left": 25,
+      "right": 26,
+      "row_a": 0,
+      "row_b": 1,
+      "jaccard_sa": 0.19014084507042253,
+      "max_english": 0.20952380952380953,
+      "across_verses": 0.12162162162162163,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 22,
+          "rate": 0.55,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 19,
+          "rate": 0.15833333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 15,
+          "rate": 0.125,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 28,
+          "errors": 15,
+          "rate": 0.5357142857142857,
+          "ties": 0
+        },
+        "one": {
+          "n": 84,
+          "errors": 8,
+          "rate": 0.09523809523809523,
+          "ties": 0
+        },
+        "two": {
+          "n": 84,
+          "errors": 3,
+          "rate": 0.03571428571428571,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 23,
+      "right": 31,
+      "row_a": 158,
+      "row_b": 166,
+      "jaccard_sa": 0.1889763779527559,
+      "max_english": 0.4125874125874126,
+      "across_verses": 0.0446927374301676,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 4,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 16,
+          "errors": 2,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 48,
+          "errors": 3,
+          "rate": 0.0625,
+          "ties": 0
+        },
+        "two": {
+          "n": 48,
+          "errors": 1,
+          "rate": 0.020833333333333332,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 8,
+      "left": 7,
+      "right": 27,
+      "row_a": 82,
+      "row_b": 102,
+      "jaccard_sa": 0.1888111888111888,
+      "max_english": 1.0,
+      "across_verses": 0.09554140127388536,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 6,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 8,
+      "right": 10,
+      "row_a": 83,
+      "row_b": 85,
+      "jaccard_sa": 0.18674698795180722,
+      "max_english": 1.0,
+      "across_verses": 0.1453900709219858,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 14,
+          "rate": 0.35,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 18,
+          "rate": 0.15,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 15,
+          "rate": 0.125,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 13,
+      "right": 21,
+      "row_a": 88,
+      "row_b": 96,
+      "jaccard_sa": 0.1865671641791045,
+      "max_english": 1.0,
+      "across_verses": 0.06451612903225806,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 7,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 12,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 5,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 26,
+      "right": 34,
+      "row_a": 24,
+      "row_b": 32,
+      "jaccard_sa": 0.18604651162790697,
+      "max_english": 0.3132530120481928,
+      "across_verses": 0.059113300492610835,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 33,
+      "right": 37,
+      "row_a": 31,
+      "row_b": 35,
+      "jaccard_sa": 0.18562874251497005,
+      "max_english": 0.2958579881656805,
+      "across_verses": 0.06167400881057269,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 2,
+      "right": 4,
+      "row_a": 77,
+      "row_b": 79,
+      "jaccard_sa": 0.18518518518518517,
+      "max_english": 1.0,
+      "across_verses": 0.099601593625498,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 8,
+          "rate": 0.2,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 9,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 6,
+          "rate": 0.05,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 11,
+      "right": 17,
+      "row_a": 86,
+      "row_b": 92,
+      "jaccard_sa": 0.1836734693877551,
+      "max_english": 0.423963133640553,
+      "across_verses": 0.05327868852459016,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 4,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 25,
+      "right": 37,
+      "row_a": 201,
+      "row_b": 212,
+      "jaccard_sa": 0.18041237113402062,
+      "max_english": 0.2750809061488673,
+      "across_verses": 0.08433734939759036,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 5,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 12,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 13,
+          "rate": 0.10833333333333334,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 10,
+      "left": 11,
+      "right": 15,
+      "row_a": 147,
+      "row_b": 150,
+      "jaccard_sa": 0.17692307692307693,
+      "max_english": 0.5422535211267606,
+      "across_verses": 0.010362694300518135,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 15,
+      "right": 24,
+      "row_a": 118,
+      "row_b": 127,
+      "jaccard_sa": 0.17647058823529413,
+      "max_english": 0.3333333333333333,
+      "across_verses": 0.038461538461538464,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 14,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 1,
+      "right": 35,
+      "row_a": 4,
+      "row_b": 33,
+      "jaccard_sa": 0.1761006289308176,
+      "max_english": 0.36318407960199006,
+      "across_verses": 0.058091286307053944,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 15,
+      "right": 16,
+      "row_a": 90,
+      "row_b": 91,
+      "jaccard_sa": 0.17482517482517482,
+      "max_english": 0.9193548387096774,
+      "across_verses": 0.06463878326996197,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 4,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 12,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 20,
+      "right": 23,
+      "row_a": 196,
+      "row_b": 199,
+      "jaccard_sa": 0.17098445595854922,
+      "max_english": 0.37373737373737376,
+      "across_verses": 0.125,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 6,
+          "rate": 0.15,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 14,
+          "errors": 1,
+          "rate": 0.07142857142857142,
+          "ties": 0
+        },
+        "one": {
+          "n": 42,
+          "errors": 1,
+          "rate": 0.023809523809523808,
+          "ties": 0
+        },
+        "two": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 25,
+      "right": 33,
+      "row_a": 160,
+      "row_b": 168,
+      "jaccard_sa": 0.16911764705882354,
+      "max_english": 0.32934131736526945,
+      "across_verses": 0.07692307692307693,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 3,
+      "right": 9,
+      "row_a": 180,
+      "row_b": 186,
+      "jaccard_sa": 0.16666666666666666,
+      "max_english": 0.42592592592592593,
+      "across_verses": 0.06779661016949153,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 10,
+      "left": 6,
+      "right": 8,
+      "row_a": 142,
+      "row_b": 144,
+      "jaccard_sa": 0.16546762589928057,
+      "max_english": 0.3125,
+      "across_verses": 0.02564102564102564,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 26,
+      "right": 31,
+      "row_a": 129,
+      "row_b": 134,
+      "jaccard_sa": 0.1643835616438356,
+      "max_english": 0.3475177304964539,
+      "across_verses": 0.011764705882352941,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 14,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 39,
+      "right": 43,
+      "row_a": 214,
+      "row_b": 217,
+      "jaccard_sa": 0.1638418079096045,
+      "max_english": 0.3299492385786802,
+      "across_verses": 0.06129032258064516,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 4,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 12,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 12,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 23,
+      "right": 28,
+      "row_a": 68,
+      "row_b": 73,
+      "jaccard_sa": 0.16312056737588654,
+      "max_english": 0.5,
+      "across_verses": 0.0641025641025641,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 26,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 78,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 78,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 2,
+      "right": 14,
+      "row_a": 139,
+      "row_b": 149,
+      "jaccard_sa": 0.16312056737588654,
+      "max_english": 0.5220588235294118,
+      "across_verses": 0.1118421052631579,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 7,
+      "left": 2,
+      "right": 17,
+      "row_a": 47,
+      "row_b": 62,
+      "jaccard_sa": 0.1619718309859155,
+      "max_english": 0.44370860927152317,
+      "across_verses": 0.038461538461538464,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 36,
+      "right": 37,
+      "row_a": 171,
+      "row_b": 172,
+      "jaccard_sa": 0.15966386554621848,
+      "max_english": 0.3333333333333333,
+      "across_verses": 0.028735632183908046,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 34,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 102,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 102,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 20,
+      "right": 21,
+      "row_a": 123,
+      "row_b": 124,
+      "jaccard_sa": 0.15920398009950248,
+      "max_english": 0.24528301886792453,
+      "across_verses": 0.08152173913043478,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 30,
+          "errors": 2,
+          "rate": 0.06666666666666667,
+          "ties": 0
+        },
+        "one": {
+          "n": 90,
+          "errors": 2,
+          "rate": 0.022222222222222223,
+          "ties": 0
+        },
+        "two": {
+          "n": 90,
+          "errors": 1,
+          "rate": 0.011111111111111112,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 11,
+      "right": 16,
+      "row_a": 56,
+      "row_b": 61,
+      "jaccard_sa": 0.15384615384615385,
+      "max_english": 0.39855072463768115,
+      "across_verses": 0.07142857142857142,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 2,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 2,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 18,
+      "right": 19,
+      "row_a": 63,
+      "row_b": 64,
+      "jaccard_sa": 0.15384615384615385,
+      "max_english": 0.40789473684210525,
+      "across_verses": 0.06770833333333333,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 5,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 9,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 4,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 30,
+          "errors": 4,
+          "rate": 0.13333333333333333,
+          "ties": 0
+        },
+        "one": {
+          "n": 90,
+          "errors": 7,
+          "rate": 0.07777777777777778,
+          "ties": 0
+        },
+        "two": {
+          "n": 90,
+          "errors": 4,
+          "rate": 0.044444444444444446,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 28,
+      "right": 34,
+      "row_a": 131,
+      "row_b": 137,
+      "jaccard_sa": 0.15384615384615385,
+      "max_english": 0.31155778894472363,
+      "across_verses": 0.06796116504854369,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 2,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 34,
+          "errors": 2,
+          "rate": 0.058823529411764705,
+          "ties": 0
+        },
+        "one": {
+          "n": 102,
+          "errors": 2,
+          "rate": 0.0196078431372549,
+          "ties": 0
+        },
+        "two": {
+          "n": 102,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 4,
+      "right": 5,
+      "row_a": 49,
+      "row_b": 50,
+      "jaccard_sa": 0.15333333333333332,
+      "max_english": 0.4056603773584906,
+      "across_verses": 0.04672897196261682,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 16,
+      "right": 17,
+      "row_a": 17,
+      "row_b": 18,
+      "jaccard_sa": 0.1532258064516129,
+      "max_english": 0.30935251798561153,
+      "across_verses": 0.055248618784530384,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 4,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 1,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 29,
+      "right": 30,
+      "row_a": 74,
+      "row_b": 75,
+      "jaccard_sa": 0.15172413793103448,
+      "max_english": 0.2512820512820513,
+      "across_verses": 0.0375,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 72,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 6,
+      "right": 22,
+      "row_a": 183,
+      "row_b": 198,
+      "jaccard_sa": 0.14857142857142858,
+      "max_english": 0.46218487394957986,
+      "across_verses": 0.18617021276595744,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 22,
+          "rate": 0.55,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 34,
+          "rate": 0.2833333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 31,
+          "rate": 0.25833333333333336,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 20,
+          "errors": 13,
+          "rate": 0.65,
+          "ties": 0
+        },
+        "one": {
+          "n": 60,
+          "errors": 16,
+          "rate": 0.26666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 60,
+          "errors": 19,
+          "rate": 0.31666666666666665,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 5,
+      "right": 6,
+      "row_a": 108,
+      "row_b": 109,
+      "jaccard_sa": 0.14814814814814814,
+      "max_english": 0.2857142857142857,
+      "across_verses": 0.05,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 1,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 39,
+      "right": 40,
+      "row_a": 174,
+      "row_b": 175,
+      "jaccard_sa": 0.145985401459854,
+      "max_english": 0.4634146341463415,
+      "across_verses": 0.050955414012738856,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 8,
+          "rate": 0.06666666666666667,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 2,
+      "right": 40,
+      "row_a": 5,
+      "row_b": 38,
+      "jaccard_sa": 0.1419753086419753,
+      "max_english": 0.29310344827586204,
+      "across_verses": 0.04504504504504504,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 2,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 7,
+      "right": 24,
+      "row_a": 52,
+      "row_b": 69,
+      "jaccard_sa": 0.14184397163120568,
+      "max_english": 0.6590909090909091,
+      "across_verses": 0.018867924528301886,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 4,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 12,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 12,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 31,
+      "right": 40,
+      "row_a": 206,
+      "row_b": 215,
+      "jaccard_sa": 0.13872832369942195,
+      "max_english": 0.32620320855614976,
+      "across_verses": 0.07627118644067797,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 9,
+      "left": 23,
+      "right": 25,
+      "row_a": 126,
+      "row_b": 128,
+      "jaccard_sa": 0.13846153846153847,
+      "max_english": 0.3712121212121212,
+      "across_verses": 0.11904761904761904,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 3,
+          "rate": 0.075,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 12,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 36,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 36,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 26,
+      "right": 34,
+      "row_a": 161,
+      "row_b": 169,
+      "jaccard_sa": 0.13793103448275862,
+      "max_english": 0.4755244755244755,
+      "across_verses": 0.032520325203252036,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 20,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 60,
+          "errors": 1,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 60,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 24,
+      "right": 35,
+      "row_a": 159,
+      "row_b": 170,
+      "jaccard_sa": 0.1366906474820144,
+      "max_english": 0.47619047619047616,
+      "across_verses": 0.060109289617486336,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 43,
+      "right": 45,
+      "row_a": 41,
+      "row_b": 43,
+      "jaccard_sa": 0.1347517730496454,
+      "max_english": 0.21468926553672316,
+      "across_verses": 0.04950495049504951,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 7,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 7,
+          "rate": 0.058333333333333334,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 10,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 30,
+          "errors": 3,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "two": {
+          "n": 30,
+          "errors": 1,
+          "rate": 0.03333333333333333,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 16,
+      "right": 17,
+      "row_a": 119,
+      "row_b": 120,
+      "jaccard_sa": 0.13445378151260504,
+      "max_english": 0.47058823529411764,
+      "across_verses": 0.06701030927835051,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 28,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 84,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 84,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 6,
+      "right": 27,
+      "row_a": 51,
+      "row_b": 72,
+      "jaccard_sa": 0.13432835820895522,
+      "max_english": 0.33962264150943394,
+      "across_verses": 0.05142857142857143,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 2,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 14,
+          "rate": 0.11666666666666667,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 8,
+          "rate": 0.06666666666666667,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 14,
+          "errors": 1,
+          "rate": 0.07142857142857142,
+          "ties": 0
+        },
+        "one": {
+          "n": 42,
+          "errors": 4,
+          "rate": 0.09523809523809523,
+          "ties": 0
+        },
+        "two": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 3,
+      "right": 9,
+      "row_a": 106,
+      "row_b": 112,
+      "jaccard_sa": 0.13043478260869565,
+      "max_english": 0.2719298245614035,
+      "across_verses": 0.02702702702702703,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 2,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 23,
+      "right": 26,
+      "row_a": 98,
+      "row_b": 101,
+      "jaccard_sa": 0.1276595744680851,
+      "max_english": 1.0,
+      "across_verses": 0.10550458715596331,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 10,
+          "rate": 0.25,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 6,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 2,
+      "right": 33,
+      "row_a": 179,
+      "row_b": 208,
+      "jaccard_sa": 0.12365591397849462,
+      "max_english": 0.294478527607362,
+      "across_verses": 0.02100840336134454,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 5,
+      "right": 32,
+      "row_a": 182,
+      "row_b": 207,
+      "jaccard_sa": 0.12315270935960591,
+      "max_english": 0.40993788819875776,
+      "across_verses": 0.1171875,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 9,
+          "rate": 0.225,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 7,
+      "right": 25,
+      "row_a": 10,
+      "row_b": 23,
+      "jaccard_sa": 0.12162162162162163,
+      "max_english": 0.235,
+      "across_verses": 0.05741626794258373,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 22,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 66,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 66,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 11,
+      "left": 12,
+      "right": 30,
+      "row_a": 188,
+      "row_b": 205,
+      "jaccard_sa": 0.12138728323699421,
+      "max_english": 0.3806818181818182,
+      "across_verses": 0.04979253112033195,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 14,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 42,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 41,
+      "right": 42,
+      "row_a": 39,
+      "row_b": 40,
+      "jaccard_sa": 0.12080536912751678,
+      "max_english": 0.3333333333333333,
+      "across_verses": 0.08571428571428572,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 5,
+          "rate": 0.125,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 2,
+          "rate": 0.25,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 1,
+      "right": 17,
+      "row_a": 138,
+      "row_b": 152,
+      "jaccard_sa": 0.11875,
+      "max_english": 0.27071823204419887,
+      "across_verses": 0.09293680297397769,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 7,
+          "rate": 0.175,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 7,
+      "left": 12,
+      "right": 14,
+      "row_a": 57,
+      "row_b": 59,
+      "jaccard_sa": 0.11510791366906475,
+      "max_english": 0.32386363636363635,
+      "across_verses": 0.06779661016949153,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 4,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 3,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 16,
+          "errors": 1,
+          "rate": 0.0625,
+          "ties": 0
+        },
+        "one": {
+          "n": 48,
+          "errors": 1,
+          "rate": 0.020833333333333332,
+          "ties": 0
+        },
+        "two": {
+          "n": 48,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 2,
+      "right": 33,
+      "row_a": 105,
+      "row_b": 136,
+      "jaccard_sa": 0.11486486486486487,
+      "max_english": 0.20772946859903382,
+      "across_verses": 0.0371900826446281,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 26,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 78,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 78,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 3,
+      "right": 9,
+      "row_a": 140,
+      "row_b": 145,
+      "jaccard_sa": 0.11428571428571428,
+      "max_english": 0.5735294117647058,
+      "across_verses": 0.023346303501945526,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 32,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 96,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 96,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 38,
+      "right": 44,
+      "row_a": 36,
+      "row_b": 42,
+      "jaccard_sa": 0.11038961038961038,
+      "max_english": 0.36363636363636365,
+      "across_verses": 0.028901734104046242,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 4,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 8,
+          "rate": 0.06666666666666667,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 12,
+          "errors": 1,
+          "rate": 0.08333333333333333,
+          "ties": 0
+        },
+        "one": {
+          "n": 36,
+          "errors": 4,
+          "rate": 0.1111111111111111,
+          "ties": 0
+        },
+        "two": {
+          "n": 36,
+          "errors": 1,
+          "rate": 0.027777777777777776,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 18,
+      "right": 30,
+      "row_a": 121,
+      "row_b": 133,
+      "jaccard_sa": 0.10884353741496598,
+      "max_english": 0.5535714285714286,
+      "across_verses": 0.025210084033613446,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 2,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 18,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 54,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 54,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 10,
+      "left": 22,
+      "right": 27,
+      "row_a": 157,
+      "row_b": 162,
+      "jaccard_sa": 0.10687022900763359,
+      "max_english": 0.4112903225806452,
+      "across_verses": 0.06060606060606061,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 22,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 66,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 66,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 6,
+      "left": 18,
+      "right": 36,
+      "row_a": 19,
+      "row_b": 34,
+      "jaccard_sa": 0.1056338028169014,
+      "max_english": 0.21081081081081082,
+      "across_verses": 0.05,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 2,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 3,
+      "right": 26,
+      "row_a": 48,
+      "row_b": 71,
+      "jaccard_sa": 0.10317460317460317,
+      "max_english": 0.35714285714285715,
+      "across_verses": 0.046357615894039736,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 9,
+      "right": 12,
+      "row_a": 84,
+      "row_b": 87,
+      "jaccard_sa": 0.10303030303030303,
+      "max_english": 1.0,
+      "across_verses": 0.025925925925925925,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 9,
+      "left": 1,
+      "right": 10,
+      "row_a": 104,
+      "row_b": 113,
+      "jaccard_sa": 0.09523809523809523,
+      "max_english": 0.3013698630136986,
+      "across_verses": 0.02040816326530612,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 4,
+          "rate": 0.1,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 5,
+          "rate": 0.041666666666666664,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 9,
+      "right": 46,
+      "row_a": 12,
+      "row_b": 44,
+      "jaccard_sa": 0.07801418439716312,
+      "max_english": 0.23214285714285715,
+      "across_verses": 0.028225806451612902,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 2,
+          "rate": 0.016666666666666666,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 1,
+          "rate": 0.008333333333333333,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 8,
+      "left": 20,
+      "right": 28,
+      "row_a": 95,
+      "row_b": 103,
+      "jaccard_sa": 0.07647058823529412,
+      "max_english": 1.0,
+      "across_verses": 0.04152249134948097,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 2,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 1,
+      "right": 34,
+      "row_a": 178,
+      "row_b": 209,
+      "jaccard_sa": 0.06965174129353234,
+      "max_english": 0.29207920792079206,
+      "across_verses": 0.004424778761061947,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 11,
+      "left": 21,
+      "right": 44,
+      "row_a": 197,
+      "row_b": 218,
+      "jaccard_sa": 0.06565656565656566,
+      "max_english": 0.32701421800947866,
+      "across_verses": 0.022727272727272728,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 10,
+      "left": 10,
+      "right": 21,
+      "row_a": 146,
+      "row_b": 156,
+      "jaccard_sa": 0.06164383561643835,
+      "max_english": 0.3937007874015748,
+      "across_verses": 0.023668639053254437,
+      "any_formula": false,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 20,
+          "errors": 1,
+          "rate": 0.05,
+          "ties": 0
+        },
+        "one": {
+          "n": 60,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 60,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 12,
+      "right": 19,
+      "row_a": 115,
+      "row_b": 122,
+      "jaccard_sa": 0.058823529411764705,
+      "max_english": 0.512396694214876,
+      "across_verses": 0.018779342723004695,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 10,
+      "left": 16,
+      "right": 42,
+      "row_a": 151,
+      "row_b": 177,
+      "jaccard_sa": 0.050314465408805034,
+      "max_english": 0.2808219178082192,
+      "across_verses": 0.04938271604938271,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 1,
+          "rate": 0.025,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 2,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 7,
+      "left": 1,
+      "right": 8,
+      "row_a": 46,
+      "row_b": 53,
+      "jaccard_sa": 0.043010752688172046,
+      "max_english": 0.41935483870967744,
+      "across_verses": 0.018779342723004695,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": null
+    },
+    {
+      "chapter": 6,
+      "left": 27,
+      "right": 39,
+      "row_a": 25,
+      "row_b": 37,
+      "jaccard_sa": 0.04054054054054054,
+      "max_english": 0.265625,
+      "across_verses": 0.005076142131979695,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 2,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 6,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    },
+    {
+      "chapter": 9,
+      "left": 27,
+      "right": 32,
+      "row_a": 130,
+      "row_b": 135,
+      "jaccard_sa": 0.02666666666666667,
+      "max_english": 0.6363636363636364,
+      "across_verses": 0.017142857142857144,
+      "any_formula": true,
+      "all": {
+        "same": {
+          "n": 40,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 120,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      },
+      "joint": {
+        "same": {
+          "n": 8,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "one": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        },
+        "two": {
+          "n": 24,
+          "errors": 0,
+          "rate": 0.0,
+          "ties": 0
+        }
+      }
+    }
+  ],
+  "baseline": {
+    "same": {
+      "n": 4160,
+      "errors": 418,
+      "rate": 0.10048076923076923,
+      "ties": 0
+    },
+    "one": {
+      "n": 12480,
+      "errors": 545,
+      "rate": 0.04366987179487179,
+      "ties": 0
+    },
+    "two": {
+      "n": 12480,
+      "errors": 316,
+      "rate": 0.02532051282051282,
+      "ties": 0
+    },
+    "mixed": {
+      "n": 12480,
+      "errors": 545,
+      "rate": 0.04366987179487179,
+      "ties": 0
+    },
+    "same_minus_one": {
+      "delta": 0.056810897435897435,
+      "n": 4160,
+      "clusters": 104,
+      "ci95": [
+        0.04030448717948718,
+        0.07452123397435895
+      ],
+      "draws": 5000
+    },
+    "two_minus_one": {
+      "delta": -0.01834935897435897,
+      "n": 4160,
+      "clusters": 104,
+      "ci95": [
+        -0.023800080128205125,
+        -0.013461538461538462
+      ],
+      "draws": 5000
+    },
+    "mixed_minus_same": {
+      "delta": -0.056810897435897435,
+      "n": 4160,
+      "clusters": 104,
+      "ci95": [
+        -0.07099358974358976,
+        -0.04318910256410257
+      ],
+      "draws": 5000
+    },
+    "pairs": 104
+  },
+  "joint": {
+    "same": {
+      "n": 1070,
+      "errors": 108,
+      "rate": 0.10093457943925234,
+      "ties": 0
+    },
+    "one": {
+      "n": 3210,
+      "errors": 161,
+      "rate": 0.05015576323987539,
+      "ties": 0
+    },
+    "two": {
+      "n": 3210,
+      "errors": 96,
+      "rate": 0.029906542056074768,
+      "ties": 0
+    },
+    "mixed": {
+      "n": 3210,
+      "errors": 143,
+      "rate": 0.04454828660436137,
+      "ties": 0
+    },
+    "same_minus_one": {
+      "delta": 0.05077881619937694,
+      "n": 1070,
+      "clusters": 63,
+      "ci95": [
+        0.02025790496378732,
+        0.08602643277927419
+      ],
+      "draws": 5000
+    },
+    "two_minus_one": {
+      "delta": -0.020249221183800622,
+      "n": 1070,
+      "clusters": 63,
+      "ci95": [
+        -0.027980767444884005,
+        -0.012719888054934708
+      ],
+      "draws": 5000
+    },
+    "mixed_minus_same": {
+      "delta": -0.056386292834890966,
+      "n": 1070,
+      "clusters": 63,
+      "ci95": [
+        -0.07917573110659416,
+        -0.03591003200328056
+      ],
+      "draws": 5000
+    },
+    "pairs": 63
+  },
+  "pair_average": {
+    "same_minus_one": {
+      "delta": 0.04179235519596226,
+      "n": 63,
+      "clusters": 63,
+      "ci95": [
+        0.016262828252867692,
+        0.06921964916866385
+      ],
+      "draws": 5000
+    },
+    "two_minus_one": {
+      "delta": -0.01788452411640283,
+      "n": 63,
+      "clusters": 63,
+      "ci95": [
+        -0.025404160458923596,
+        -0.01054426389393711
+      ],
+      "draws": 5000
+    }
+  },
+  "example_switches": [
+    {
+      "chapter": 7,
+      "verse": 15,
+      "other": 20,
+      "good": "16",
+      "foil": "19",
+      "first": "21",
+      "second": "18",
+      "margin_first": -5.5066121663012595,
+      "margin_second": 19.591101105595925,
+      "margin_mean": 7.042244469647333
+    },
+    {
+      "chapter": 11,
+      "verse": 6,
+      "other": 22,
+      "good": "21",
+      "foil": "18",
+      "first": "M",
+      "second": "16",
+      "margin_first": 5.034339718907461,
+      "margin_second": -17.512636276310257,
+      "margin_mean": -6.239148278701398
+    }
+  ],
+  "switches": {
+    "n": 6420,
+    "resolved": 182,
+    "introduced": 52
+  },
+  "without_version": {
+    "M": {
+      "same": {
+        "n": 664,
+        "errors": 47,
+        "rate": 0.07078313253012049,
+        "ties": 0
+      },
+      "one": {
+        "n": 1328,
+        "errors": 53,
+        "rate": 0.039909638554216864,
+        "ties": 0
+      },
+      "two": {
+        "n": 664,
+        "errors": 16,
+        "rate": 0.024096385542168676,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 1328,
+        "errors": 44,
+        "rate": 0.03313253012048193,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.030873493975903613,
+        "n": 664,
+        "clusters": 55,
+        "ci95": [
+          0.007836934776589949,
+          0.05852950310559005
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.01581325301204819,
+        "n": 664,
+        "clusters": 55,
+        "ci95": [
+          -0.02562111801242236,
+          -0.0054858934169279
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.03765060240963856,
+        "n": 664,
+        "clusters": 55,
+        "ci95": [
+          -0.058981857692371735,
+          -0.01922945205479454
+        ],
+        "draws": 5000
+      },
+      "pairs": 55
+    },
+    "16": {
+      "same": {
+        "n": 664,
+        "errors": 81,
+        "rate": 0.12198795180722892,
+        "ties": 0
+      },
+      "one": {
+        "n": 1328,
+        "errors": 83,
+        "rate": 0.0625,
+        "ties": 0
+      },
+      "two": {
+        "n": 664,
+        "errors": 24,
+        "rate": 0.03614457831325301,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 1328,
+        "errors": 84,
+        "rate": 0.06325301204819277,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.05948795180722891,
+        "n": 664,
+        "clusters": 60,
+        "ci95": [
+          0.0256843038203511,
+          0.09790000951837041
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.02635542168674699,
+        "n": 664,
+        "clusters": 60,
+        "ci95": [
+          -0.040230329881498876,
+          -0.0131935307017544
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.058734939759036146,
+        "n": 664,
+        "clusters": 60,
+        "ci95": [
+          -0.08131817249863313,
+          -0.03804303855353877
+        ],
+        "draws": 5000
+      },
+      "pairs": 60
+    },
+    "18": {
+      "same": {
+        "n": 648,
+        "errors": 76,
+        "rate": 0.11728395061728394,
+        "ties": 0
+      },
+      "one": {
+        "n": 1296,
+        "errors": 71,
+        "rate": 0.05478395061728395,
+        "ties": 0
+      },
+      "two": {
+        "n": 648,
+        "errors": 22,
+        "rate": 0.033950617283950615,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 1296,
+        "errors": 54,
+        "rate": 0.041666666666666664,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.0625,
+        "n": 648,
+        "clusters": 62,
+        "ci95": [
+          0.022074476030016256,
+          0.10693029932228912
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.020833333333333332,
+        "n": 648,
+        "clusters": 62,
+        "ci95": [
+          -0.03440383079064014,
+          -0.008064516129032258
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.07561728395061729,
+        "n": 648,
+        "clusters": 62,
+        "ci95": [
+          -0.10815250114687666,
+          -0.04524539877300614
+        ],
+        "draws": 5000
+      },
+      "pairs": 62
+    },
+    "19": {
+      "same": {
+        "n": 626,
+        "errors": 66,
+        "rate": 0.10543130990415335,
+        "ties": 0
+      },
+      "one": {
+        "n": 1252,
+        "errors": 72,
+        "rate": 0.05750798722044728,
+        "ties": 0
+      },
+      "two": {
+        "n": 626,
+        "errors": 22,
+        "rate": 0.03514376996805112,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 1252,
+        "errors": 68,
+        "rate": 0.054313099041533544,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.04792332268370607,
+        "n": 626,
+        "clusters": 61,
+        "ci95": [
+          0.015196417058119187,
+          0.08456053617099012
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.022364217252396165,
+        "n": 626,
+        "clusters": 61,
+        "ci95": [
+          -0.035061316891153986,
+          -0.011398176291793313
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.051118210862619806,
+        "n": 626,
+        "clusters": 61,
+        "ci95": [
+          -0.07379553930005738,
+          -0.030790921579692328
+        ],
+        "draws": 5000
+      },
+      "pairs": 61
+    },
+    "21": {
+      "same": {
+        "n": 608,
+        "errors": 54,
+        "rate": 0.08881578947368421,
+        "ties": 0
+      },
+      "one": {
+        "n": 1216,
+        "errors": 43,
+        "rate": 0.03536184210526316,
+        "ties": 0
+      },
+      "two": {
+        "n": 608,
+        "errors": 12,
+        "rate": 0.019736842105263157,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 1216,
+        "errors": 36,
+        "rate": 0.029605263157894735,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.05345394736842105,
+        "n": 608,
+        "clusters": 54,
+        "ci95": [
+          0.017527675276752766,
+          0.09198535803979645
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.015625,
+        "n": 608,
+        "clusters": 54,
+        "ci95": [
+          -0.027597874509211716,
+          -0.005254992754992759
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.05921052631578947,
+        "n": 608,
+        "clusters": 54,
+        "ci95": [
+          -0.08774858856394929,
+          -0.032674134078845896
+        ],
+        "draws": 5000
+      },
+      "pairs": 54
+    }
+  },
+  "english_cutoff": {
+    "0.7": {
+      "same": {
+        "n": 1070,
+        "errors": 108,
+        "rate": 0.10093457943925234,
+        "ties": 0
+      },
+      "one": {
+        "n": 3210,
+        "errors": 161,
+        "rate": 0.05015576323987539,
+        "ties": 0
+      },
+      "two": {
+        "n": 3210,
+        "errors": 96,
+        "rate": 0.029906542056074768,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 3210,
+        "errors": 143,
+        "rate": 0.04454828660436137,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.05077881619937694,
+        "n": 1070,
+        "clusters": 63,
+        "ci95": [
+          0.02025790496378732,
+          0.08602643277927419
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.020249221183800622,
+        "n": 1070,
+        "clusters": 63,
+        "ci95": [
+          -0.027980767444884005,
+          -0.012719888054934708
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.056386292834890966,
+        "n": 1070,
+        "clusters": 63,
+        "ci95": [
+          -0.07917573110659416,
+          -0.03591003200328056
+        ],
+        "draws": 5000
+      },
+      "pairs": 63
+    },
+    "0.9": {
+      "same": {
+        "n": 1070,
+        "errors": 108,
+        "rate": 0.10093457943925234,
+        "ties": 0
+      },
+      "one": {
+        "n": 3210,
+        "errors": 161,
+        "rate": 0.05015576323987539,
+        "ties": 0
+      },
+      "two": {
+        "n": 3210,
+        "errors": 96,
+        "rate": 0.029906542056074768,
+        "ties": 0
+      },
+      "mixed": {
+        "n": 3210,
+        "errors": 143,
+        "rate": 0.04454828660436137,
+        "ties": 0
+      },
+      "same_minus_one": {
+        "delta": 0.05077881619937694,
+        "n": 1070,
+        "clusters": 63,
+        "ci95": [
+          0.02025790496378732,
+          0.08602643277927419
+        ],
+        "draws": 5000
+      },
+      "two_minus_one": {
+        "delta": -0.020249221183800622,
+        "n": 1070,
+        "clusters": 63,
+        "ci95": [
+          -0.027980767444884005,
+          -0.012719888054934708
+        ],
+        "draws": 5000
+      },
+      "mixed_minus_same": {
+        "delta": -0.056386292834890966,
+        "n": 1070,
+        "clusters": 63,
+        "ci95": [
+          -0.07917573110659416,
+          -0.03591003200328056
+        ],
+        "draws": 5000
+      },
+      "pairs": 63
+    }
+  },
+  "no_formula_in_all_ten": {
+    "same": {
+      "n": 858,
+      "errors": 85,
+      "rate": 0.09906759906759907,
+      "ties": 0
+    },
+    "one": {
+      "n": 2574,
+      "errors": 129,
+      "rate": 0.05011655011655012,
+      "ties": 0
+    },
+    "two": {
+      "n": 2574,
+      "errors": 74,
+      "rate": 0.028749028749028748,
+      "ties": 0
+    },
+    "mixed": {
+      "n": 2574,
+      "errors": 114,
+      "rate": 0.04428904428904429,
+      "ties": 0
+    },
+    "same_minus_one": {
+      "delta": 0.04895104895104896,
+      "n": 858,
+      "clusters": 37,
+      "ci95": [
+        0.01473716370970499,
+        0.08730249536885692
+      ],
+      "draws": 5000
+    },
+    "two_minus_one": {
+      "delta": -0.02136752136752136,
+      "n": 858,
+      "clusters": 37,
+      "ci95": [
+        -0.029870714870714868,
+        -0.013046630094043892
+      ],
+      "draws": 5000
+    },
+    "mixed_minus_same": {
+      "delta": -0.054778554778554776,
+      "n": 858,
+      "clusters": 37,
+      "ci95": [
+        -0.0799560810810811,
+        -0.031615100752480065
+      ],
+      "draws": 5000
+    },
+    "pairs": 37
+  },
+  "without_neighbors_of_merges": {
+    "same": {
+      "n": 890,
+      "errors": 90,
+      "rate": 0.10112359550561797,
+      "ties": 0
+    },
+    "one": {
+      "n": 2670,
+      "errors": 134,
+      "rate": 0.050187265917602995,
+      "ties": 0
+    },
+    "two": {
+      "n": 2670,
+      "errors": 82,
+      "rate": 0.030711610486891385,
+      "ties": 0
+    },
+    "mixed": {
+      "n": 2670,
+      "errors": 116,
+      "rate": 0.04344569288389513,
+      "ties": 0
+    },
+    "same_minus_one": {
+      "delta": 0.05093632958801499,
+      "n": 890,
+      "clusters": 53,
+      "ci95": [
+        0.023914934842588394,
+        0.08046009889791945
+      ],
+      "draws": 5000
+    },
+    "two_minus_one": {
+      "delta": -0.01947565543071161,
+      "n": 890,
+      "clusters": 53,
+      "ci95": [
+        -0.027777777777777773,
+        -0.011506413429019226
+      ],
+      "draws": 5000
+    },
+    "mixed_minus_same": {
+      "delta": -0.05767790262172285,
+      "n": 890,
+      "clusters": 53,
+      "ci95": [
+        -0.08026032451326343,
+        -0.03672969047045278
+      ],
+      "draws": 5000
+    },
+    "pairs": 53
+  },
+  "without_weak_alignments": {
+    "same": {
+      "n": 1034,
+      "errors": 108,
+      "rate": 0.10444874274661509,
+      "ties": 0
+    },
+    "one": {
+      "n": 3102,
+      "errors": 161,
+      "rate": 0.05190199871050935,
+      "ties": 0
+    },
+    "two": {
+      "n": 3102,
+      "errors": 96,
+      "rate": 0.030947775628626693,
+      "ties": 0
+    },
+    "mixed": {
+      "n": 3102,
+      "errors": 143,
+      "rate": 0.04609929078014184,
+      "ties": 0
+    },
+    "same_minus_one": {
+      "delta": 0.05254674403610574,
+      "n": 1034,
+      "clusters": 61,
+      "ci95": [
+        0.02192637313623041,
+        0.08788732010849705
+      ],
+      "draws": 5000
+    },
+    "two_minus_one": {
+      "delta": -0.020954223081882654,
+      "n": 1034,
+      "clusters": 61,
+      "ci95": [
+        -0.028985825628486284,
+        -0.013333008447043538
+      ],
+      "draws": 5000
+    },
+    "mixed_minus_same": {
+      "delta": -0.058349451966473245,
+      "n": 1034,
+      "clusters": 61,
+      "ci95": [
+        -0.08100114379084969,
+        -0.03721294684871754
+      ],
+      "draws": 5000
+    },
+    "pairs": 61
+  }
+}
