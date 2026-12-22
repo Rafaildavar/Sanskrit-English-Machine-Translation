@@ -1,0 +1,87 @@
+"""Check the crossed synthetic counterfactuals without downloading any model."""
+
+import unittest
+from collections import Counter
+import math
+
+from sanskrit_mt.cpu.mixed_cases import (
+    FORMS,
+    crossed,
+    margins,
+    opposite,
+    panel,
+    wording,
+    assessment,
+)
+from sanskrit_mt.cpu.mixed_voice import combine
+from sanskrit_mt.cpu.paired import bounds, binary
+
+
+class MixedTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls.rows = list(panel())
+        cls.table = {r["id"]: r for r in cls.rows}
+
+    def test_design(self):
+        self.assertEqual(len(self.rows), 2592)
+        self.assertEqual(len(self.table), 2592)
+        self.assertEqual(len(set(x["source"] for x in self.rows)), 2592)
+        self.assertEqual(sum(r["early"] for r in self.rows), 1296)
+        self.assertEqual(set(Counter(r["group"] for r in self.rows).values()), {12})
+        self.assertEqual(Counter(r["verb"] for r in self.rows), {v: 432 for v in FORMS})
+
+    def test_intervention_does_not_exchange_stems(self):
+        for r in self.rows:
+            x = self.table[opposite(r, exchange=True)]
+            y = self.table[opposite(r, exchange=False)]
+            self.assertEqual(opposite(x, exchange=True), r["id"])
+            self.assertEqual(opposite(y, exchange=False), r["id"])
+            self.assertEqual(r["wrong"], x["right"])
+            self.assertEqual(r["right"], y["right"])
+            self.assertEqual(sorted(r["sa"].split()), sorted(y["sa"].split()))
+            self.assertEqual(r["order"].index("V"), x["order"].index("V"))
+            for a, b, tag in zip(r["sa"].split(), x["sa"].split(), r["order"], strict=True):
+                if tag == "V":
+                    self.assertEqual(a, b)
+                else:
+                    self.assertEqual(a[:-1], b[:-1])
+                    self.assertEqual({a[-1], b[-1]}, {"ḥ", "m"})
+
+    def test_unconditional_direction_preference_is_cancelled(self):
+        scores = {r["id"]: [-3, 2, -1, 2] if r["direction"] else [-1, 2, -3, 2] for r in self.rows}
+        rows = list(margins(self.rows, scores))
+        self.assertTrue(all(x["margins"]["exchange"] == 0 for x in rows))
+        d = assessment(rows, "exchange")
+        self.assertEqual(d["early"]["ties"]["exchange"], 1296)
+        self.assertEqual(d["early"]["comparison"]["before"], 648)
+        self.assertEqual(d["early"]["comparison"]["after"], 0)
+        for value in d["early"]["comparison"]["crossed"]["ci95"]:
+            self.assertAlmostEqual(value, -0.5)
+
+    def test_counterfactual_passive_and_probability_mass(self):
+        self.assertEqual(wording("the king", "Rudra", "nayati", True), "Rudra is led by the king.")
+        self.assertEqual(wording("Rudra", "the king", "jayati", True), "The king is defeated by Rudra.")
+        a = [-3, 3, -4, 3]
+        p = [-10, 5, -2, 5]
+        both = combine(a, p)
+        self.assertTrue(both["margins"]["active"] > 0 > both["margins"]["mixed"])
+        self.assertAlmostEqual(
+            both["margins"]["mixed"], math.log((math.exp(-3) + math.exp(-10)) / (math.exp(-4) + math.exp(-2)))
+        )
+        rev = combine(a[2:] + a[:2], p[2:] + p[:2])
+        for k, m in both["margins"].items():
+            self.assertAlmostEqual(m, -rev["margins"][k])
+        self.assertAlmostEqual(both["passive_mass"], rev["passive_mass"])
+
+    def test_cluster_units_and_interval_width(self):
+        x = binary([True, False, True], [False, False, True], ["a", "a", "b"])
+        self.assertEqual(x["clusters"], 2)
+        self.assertEqual(x["gains"], 1)
+        self.assertAlmostEqual(x["delta"], 1 / 3)
+        self.assertLessEqual(x["ci995"][0], x["ci95"][0])
+        self.assertLessEqual(x["ci95"][1], x["ci995"][1])
+        with self.assertRaises(ValueError):
+            crossed(self.rows[1:], [1] * (len(self.rows) - 1), 50)
+        with self.assertRaises(ValueError):
+            bounds([float("nan")])
