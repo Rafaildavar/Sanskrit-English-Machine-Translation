@@ -125,3 +125,27 @@ class CanonicalHistoryTests(unittest.TestCase):
         ]
         self.assertEqual(summary(rows)["canonical"]["histogram"], [0, 0, 1, 0, 0])
         self.assertEqual(summary(rows, "additional")["canonical"]["histogram"], [0, 1, 0])
+
+
+class RestoringNamesTests(unittest.TestCase):
+    def test_position_not_english_direction(self):
+        from sanskrit_mt.cpu.restore_names import fill, select
+
+        entries = [
+            ("original", ["Krishna", "Rama"], "Rāma follows Krishna.", False),
+            ("additional", ["Arjuna", "Bhima"], "Bhimma follows Arjun", False),
+        ]
+        result = select(entries, cross_pair=True)
+        self.assertEqual(fill(result, ["the sage", "the king"]), "The king follows the sage.")
+        self.assertIsNone(select(entries[:1] * 2, cross_pair=True))
+        self.assertEqual(select(entries[:1] * 2, cross_pair=False), result)
+
+    def test_unreliable_output_or_unknown_dictionary(self):
+        from sanskrit_mt.cpu.restore_names import anonymize, lookup
+
+        for line in ("Krishna Rama said", "Rama saw Rama and Krishna.", "Lord Krishna answered."):
+            self.assertIsNone(anonymize(line, ["Krishna", "Rama"]))
+        x = dict(id="i", a="A", b="B", sov="x y v", first="O")
+        self.assertIsNone(lookup(x, {"i": x}, exclude=True))
+        self.assertEqual(lookup(x, {"i": x}, exclude=False), ["B", "A"])
+        self.assertEqual(lookup(x, {"i": x, "j": dict(x, id="j")}, exclude=True), ["B", "A"])
