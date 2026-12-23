@@ -2,13 +2,15 @@
 
 How much of a Sanskrit passage survives translation into English? We study how the choice of training examples, decoding constraints and lexical context affects the meaning of the output. We also test whether the metrics we use can detect a change in **who did what to whom**.
 
-[Research code](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) · [Experiment history](history/README.md) · [Results and figures](history/results.md) · [Переводы и выводы на русском](history/cloud2-results.md)
+[Research code](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) · [Experiment history](history/README.md) · [Results and figures](history/results.md) · [Отчёт на русском](history/cloud3-results.md)
 
 ## Main findings
 
 **Repetition control made the most consistent difference.** On 5,587 validation passages, preventing a repeated sequence of three model tokens raised chrF2 from 16.1037 to 22.1741. The number of outputs missing an end token fell from 1,583 to 13. The model weights were identical in both runs. [Matched decoding results](history/decoding-results.tsv)
 
-**A better term can come with a worse sentence.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. This is a useful reason to inspect the rest of the sentence whenever a system restores a term. [Guided generation study](history/cloud2-results.md)
+**A better term can come with a worse sentence.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. This is a useful reason to inspect the rest of the sentence whenever a system restores a term. [Guided generation study](history/cloud2-results.md) · [Term filters](history/cloud3-results.md)
+
+![Blocking repeated triples raised validation chrF2 to 22.17. Guided generation matched 150 of 197 terms on a separate panel.](history/figures/decoding-and-terms.png)
 
 ## Models and data
 
@@ -47,6 +49,14 @@ Each row below reports a system average. Compare rows with the same letter. Pane
 The highest mean BLEURT-20 in panel B was **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The data leave the effect on BLEURT uncertain. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
 
 [All six metrics](history/cloud2-scores.tsv) · [Decoding intervals](history/cloud2-h1-effects.tsv) · [Guidance intervals](history/cloud2-h2-effects.tsv) · [Earlier replication data](history/colab-scores.tsv)
+
+### When does choosing a different answer help?
+
+We tested four rules for choosing between existing translations. A length check for distant repeats preserved most of the benefit of blocking repeated triples, but changed just 17 of 480 outputs. A selector based on word associations learned from 40,171 pairs in other works **performed worse on both primary metrics** relative to the strongest fixed policy on two panels of 480 passages each.
+
+For ambiguous terms, limiting the size of an edit retained 114 reference matches out of 197. Scoring the surrounding words against the Sanskrit source retained 123. We therefore keep unrestricted guided generation as the lexical benchmark. These are exploratory analyses of previously evaluated outputs.
+
+[Results and uncertainty](history/cloud3-results.md) · [Five matched comparisons](history/cloud3-translation-results-en.tsv) · [Next paired study](history/decisions/0072-selective-decoding.md)
 
 ## How we evaluate meaning
 
