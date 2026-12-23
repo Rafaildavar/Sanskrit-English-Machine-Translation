@@ -1,0 +1,8 @@
+study	sample	unit	control	method	n	control_hits	method_hits	change_pp	low_95_pp	high_95_pp	draws
+C9d	validation	occurrence	frequency	context	344	251	265	4.06977	-2.13523	9.74364	10000
+C9e	train	occurrence	frequency	context	14041	10219	10532	2.22919	1.19549	4.91259	10000
+C9e	validation	occurrence	frequency	context	344	257	263	1.74419	0.00000	3.46234	10000
+C9f	validation	occurrence	base	context	344	91	111	5.81395	3.03030	7.21399	10000
+C9f	validation	occurrence	frequency	context	344	109	111	0.58139	0.00000	1.32159	10000
+C9h	train	occurrence	context	book_context	14041	11257	11541	2.02265	0.69913	5.50023	10000
+C9h	validation	occurrence	context	book_context	344	265	264	-0.29070	-3.70370	5.32801	10000
