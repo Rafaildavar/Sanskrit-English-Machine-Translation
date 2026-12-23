@@ -68,13 +68,9 @@ The table shows selected systems from the second round. Compare rows with the sa
 | H1.1 · Repetition window | Block triples within 32 tokens | 480 | 0.40290 |
 | H2.1 · Guided generation | Rank guided candidates by context | 400 | 0.43437 |
 
-The four samples differ. The original repetition table uses the 479 passages scorable across all systems for BLEURT. COMET also covers 479 passages, with a different example excluded. Restricting that comparison to the two E1 settings makes all 480 passages available and yields 0.40211 for pair blocking. Later exploratory changes are reported separately.
+The four samples differ. The original repetition table uses the 479 passages scorable across all systems for BLEURT. COMET also covers 479 passages, with a different example excluded. Restricting that comparison to the two E1 settings makes all 480 passages available and yields 0.40211 for pair blocking.
 
-Guided system scores for reuse
-
-| Evaluation set | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ |
-|:--|--:|--:|--:|--:|
-| 400 passages with ambiguous words | 23.1874 | 0.43437 | 0.56073 | 15.52287 |
+**What moved the highest observed BLEURT score?** On the same 400 passages, an exploratory [negation classifier](history/cloud3-h27.md) switched five translations. BLEURT moved from 0.4343705 to 0.4344024. The paired change was +0.0000319, with a 97.5% interval of [−0.0004376, +0.0005250]. Two glossary matches were lost. We retain the original guided system as the reference for replication.
 
 </details>
 
@@ -92,6 +88,8 @@ We crossed two choices on new passages from 17 work families. The model could us
 **With guidance**, blocking token pairs instead of triples raised COMET by 0.00792 and BLEURT by 0.00372. The estimated reduction in MetricX loss was 0.17080, with a 97.5% interval of [−0.04131, +0.36823]. Adding guidance at fixed triple blocking increased chrF2 by 0.4363. Neither primary metric gave a clear improvement for that change.
 
 **Without guidance**, pair blocking raised COMET by 0.00701 and reduced MetricX loss by 0.19960. Both original intervals excluded zero. This was a secondary comparison. A [sensitivity analysis](history/cloud3-h3-sensitivity.md) across 28 tests found that only the COMET difference for this pair survived Holm correction. Most of the estimated gain was already present in the top beam output before reranking.
+
+**Ranking the same candidates** by frequency gave a mean BLEURT of 0.42525 for B2, close to the context result of 0.42518. The paired interval for this difference included zero. These 340 passages differ from the earlier 400, so their scores cannot measure improvement over the earlier 0.43437.
 
 ![Changes in six translation metrics with uncertainty from resampling 17 work families.](history/figures/paired-translation-quality.png)
 
@@ -162,7 +160,9 @@ Removing the target expressions from both English texts reduced the estimated ad
 
 Across 697 distinct responses to 285 passages, only 26 passages had both a partially preserved claim and a response that lost it under a masked AI review. Giving each such passage equal weight, agreement with the reviewer was 79.5% for chrF++, 75.0% for COMET, 73.4% for chrF2, 70.5% for BLEU, 65.1% for MetricX and 54.8% for BLEURT. No metric showed a clear advantage over chrF2 here. All six metrics and the AI reviewer used the same reference. [Pairwise agreement and uncertainty](history/cloud3-h3-judges.md)
 
-We also studied [reference choice](history/cards/01-translator-style.md), [semantic roles](history/cards/02-semantic-roles.md) and [prioritization for expert review](history/cards/03-expert-review.md). The [CPU research log](history/cards/README.md) covers 45 experiments across these three topics.
+**Would the same score increase appear on the wrong passage?** We held each English output fixed and substituted the other source and reference pairs from its work. On 340 new passages, blocking pairs with guidance raised COMET by 0.00792 on the correct pair and by 0.00769 on other pairs. The difference was +0.00023, with a 97.5% interval of [−0.00314, +0.00352]. The earlier greedy comparison had a positive difference of +0.00357 on 480 passages. The samples and search methods both changed. The new score gain alone gives little evidence of a closer match to the intended passage. [Greedy decoding](history/cloud3-h18.md) · [Earlier guidance](history/cloud3-h211.md) · [New paired comparison](history/cloud3-h3-specificity.md)
+
+We also studied [reference choice](history/cards/01-translator-style.md), [semantic roles](history/cards/02-semantic-roles.md) and [prioritization for expert review](history/cards/03-expert-review.md). The [first 45 CPU checks](history/cards/README.md) and [six follow-ups](history/cards-transfer-summary.md) cover 51 runs. On controlled examples, adding case information improved the choice of action and direction from 329 to 375 of 432. Shortening natural passages to the event span left 33 of 46 directions correct, with three gains and three losses. Both tasks use predefined answers.
 
 ### Limits
 
