@@ -1,0 +1,729 @@
+{
+  "analysis": "926c54423a7a2b68e6c18d39fe2edcb55e48be8e801f5c08e81f42afcf0072f2",
+  "comparisons": [
+    {
+      "candidate": "association",
+      "cap": {
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 17,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 340,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 17
+        }
+      },
+      "changed": 99,
+      "control": "B3",
+      "families_changed": 17,
+      "joint": {
+        "both_down": 25,
+        "both_up": 40,
+        "other": 34,
+        "unscored": 0
+      },
+      "markers": {
+        "common": {
+          "after": 92,
+          "before": 117,
+          "ci95": [
+            -0.29357798165137616,
+            -0.11666666666666667
+          ],
+          "ci975": [
+            -0.31068267112670306,
+            -0.10526315789473684
+          ],
+          "delta": -0.1968503937007874,
+          "draws": 10000,
+          "gains": 1,
+          "groups": 17,
+          "leave_max": -0.1721311475409836,
+          "leave_min": -0.21367521367521367,
+          "leave_positive": 0,
+          "losses": 26,
+          "n": 127,
+          "negative_groups": 13,
+          "positive_groups": 1,
+          "signs": {
+            "informative": 14,
+            "negative": 13,
+            "p_two_sided": 0.0018310546875,
+            "positive": 1,
+            "ties": 3
+          }
+        },
+        "joint_added": {
+          "both_down": 0,
+          "both_up": 1,
+          "other": 0,
+          "unscored": 0
+        },
+        "joint_lost": {
+          "both_down": 10,
+          "both_up": 9,
+          "other": 9,
+          "unscored": 0
+        },
+        "known": {
+          "after": 96,
+          "before": 123,
+          "ci95": [
+            -0.25,
+            -0.10795454545454546
+          ],
+          "ci975": [
+            -0.2615410428497677,
+            -0.1005586592178771
+          ],
+          "delta": -0.16875,
+          "draws": 10000,
+          "gains": 1,
+          "groups": 17,
+          "leave_max": -0.14838709677419354,
+          "leave_min": -0.18243243243243243,
+          "leave_positive": 0,
+          "losses": 28,
+          "n": 160,
+          "negative_groups": 14,
+          "positive_groups": 0,
+          "signs": {
+            "informative": 14,
+            "negative": 14,
+            "p_two_sided": 0.0001220703125,
+            "positive": 0,
+            "ties": 3
+          }
+        },
+        "rare": {
+          "after": 4,
+          "before": 6,
+          "ci95": [
+            -0.16129032258064516,
+            0.0
+          ],
+          "ci975": [
+            -0.17857142857142858,
+            0.0
+          ],
+          "delta": -0.06060606060606061,
+          "draws": 10000,
+          "gains": 0,
+          "groups": 13,
+          "leave_max": -0.03125,
+          "leave_min": -0.06896551724137931,
+          "leave_positive": 0,
+          "losses": 2,
+          "n": 33,
+          "negative_groups": 2,
+          "positive_groups": 0,
+          "signs": {
+            "informative": 2,
+            "negative": 2,
+            "p_two_sided": 0.5,
+            "positive": 0,
+            "ties": 11
+          }
+        },
+        "unknown": 180
+      },
+      "metrics": {
+        "bleu": {
+          "after": 2.374997816526838,
+          "alternative": "association",
+          "before": 2.319495801924262,
+          "ci95": [
+            -0.05561896010563496,
+            0.17039400226513218
+          ],
+          "ci975": [
+            -0.06925905240287757,
+            0.18836782035382826
+          ],
+          "control": "B3",
+          "delta": 0.0555020146025762,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.07555715857479717,
+          "leave_min": 0.009649509248549126,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 7,
+          "positive_groups": 10,
+          "raw_difference": 0.0555020146025762
+        },
+        "bleurt": {
+          "after": 0.42254447121830546,
+          "alternative": "association",
+          "before": 0.421454375631669,
+          "ci95": [
+            -0.0008087667603703136,
+            0.0029819731523885395
+          ],
+          "ci975": [
+            -0.0010807665141627913,
+            0.0032240376303739426
+          ],
+          "control": "B3",
+          "delta": 0.0010900955866364748,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.0015921127982437833,
+          "leave_min": 0.0006073793396353944,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 7,
+          "positive_groups": 10,
+          "raw_difference": 0.0010900955866364748
+        },
+        "chrf": {
+          "after": 21.861717558522024,
+          "alternative": "association",
+          "before": 22.245858857353493,
+          "ci95": [
+            -0.5878237708073593,
+            -0.17272961984980334
+          ],
+          "ci975": [
+            -0.6151822649200531,
+            -0.14572102558825975
+          ],
+          "control": "B3",
+          "delta": -0.3841412988314694,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": -0.30424184803540655,
+          "leave_min": -0.4196723716092272,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 12,
+          "positive_groups": 5,
+          "raw_difference": -0.3841412988314694
+        },
+        "chrfpp": {
+          "after": 20.56561056497728,
+          "alternative": "association",
+          "before": 20.887645198451303,
+          "ci95": [
+            -0.4962693733445434,
+            -0.14370536095413017
+          ],
+          "ci975": [
+            -0.5169266586052865,
+            -0.12230422766559675
+          ],
+          "control": "B3",
+          "delta": -0.32203463347402206,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": -0.24850398843276267,
+          "leave_min": -0.35524463384920324,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 12,
+          "positive_groups": 5,
+          "raw_difference": -0.32203463347402206
+        },
+        "comet": {
+          "after": 0.5540462890968604,
+          "alternative": "association",
+          "before": 0.5538480006596621,
+          "ci95": [
+            -0.001505116675706511,
+            0.0017599259908585231
+          ],
+          "ci975": [
+            -0.001720075574429608,
+            0.0019546867501648037
+          ],
+          "control": "B3",
+          "delta": 0.0001982884371982685,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.0006516653113066706,
+          "leave_min": -0.0001209392212331295,
+          "leave_positive": 13,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 9,
+          "positive_groups": 8,
+          "raw_difference": 0.0001982884371982685
+        },
+        "metricx": {
+          "after": 16.191244360979866,
+          "alternative": "association",
+          "before": 16.274817570518046,
+          "ci95": [
+            0.006669278775943343,
+            0.16166857810581364
+          ],
+          "ci975": [
+            -0.003687441874955065,
+            0.17449902727323552
+          ],
+          "control": "B3",
+          "delta": 0.08357320953818004,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.10108897387981486,
+          "leave_min": 0.06046723425388478,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 5,
+          "positive_groups": 12,
+          "raw_difference": -0.08357320953818004
+        }
+      }
+    },
+    {
+      "candidate": "association",
+      "cap": {
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 17,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 340,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 17
+        }
+      },
+      "changed": 105,
+      "control": "A3",
+      "families_changed": 17,
+      "joint": {
+        "both_down": 30,
+        "both_up": 37,
+        "other": 38,
+        "unscored": 0
+      },
+      "markers": {
+        "common": {
+          "after": 92,
+          "before": 70,
+          "ci95": [
+            0.1061913381603647,
+            0.24561403508771928
+          ],
+          "ci975": [
+            0.0967714126807564,
+            0.25688073394495414
+          ],
+          "delta": 0.1732283464566929,
+          "draws": 10000,
+          "gains": 22,
+          "groups": 17,
+          "leave_max": 0.1896551724137931,
+          "leave_min": 0.15126050420168066,
+          "leave_positive": 17,
+          "losses": 0,
+          "n": 127,
+          "negative_groups": 0,
+          "positive_groups": 12,
+          "signs": {
+            "informative": 12,
+            "negative": 0,
+            "p_two_sided": 0.00048828125,
+            "positive": 12,
+            "ties": 5
+          }
+        },
+        "joint_added": {
+          "both_down": 3,
+          "both_up": 14,
+          "other": 6,
+          "unscored": 0
+        },
+        "joint_lost": {
+          "both_down": 0,
+          "both_up": 0,
+          "other": 1,
+          "unscored": 0
+        },
+        "known": {
+          "after": 96,
+          "before": 74,
+          "ci95": [
+            0.08496732026143791,
+            0.19078947368421054
+          ],
+          "ci975": [
+            0.07692307692307693,
+            0.2
+          ],
+          "delta": 0.1375,
+          "draws": 10000,
+          "gains": 23,
+          "groups": 17,
+          "leave_max": 0.14965986394557823,
+          "leave_min": 0.12162162162162163,
+          "leave_positive": 17,
+          "losses": 1,
+          "n": 160,
+          "negative_groups": 0,
+          "positive_groups": 11,
+          "signs": {
+            "informative": 11,
+            "negative": 0,
+            "p_two_sided": 0.0009765625,
+            "positive": 11,
+            "ties": 6
+          }
+        },
+        "rare": {
+          "after": 4,
+          "before": 4,
+          "ci95": [
+            -0.1,
+            0.08823529411764706
+          ],
+          "ci975": [
+            -0.12,
+            0.1
+          ],
+          "delta": 0.0,
+          "draws": 10000,
+          "gains": 1,
+          "groups": 13,
+          "leave_max": 0.03125,
+          "leave_min": -0.03225806451612903,
+          "leave_positive": 1,
+          "losses": 1,
+          "n": 33,
+          "negative_groups": 1,
+          "positive_groups": 1,
+          "signs": {
+            "informative": 2,
+            "negative": 1,
+            "p_two_sided": 1.0,
+            "positive": 1,
+            "ties": 11
+          }
+        },
+        "unknown": 180
+      },
+      "metrics": {
+        "bleu": {
+          "after": 2.374997816526838,
+          "alternative": "association",
+          "before": 2.3442239139154273,
+          "ci95": [
+            -0.005989837940519387,
+            0.07229758685097482
+          ],
+          "ci975": [
+            -0.010263729003373877,
+            0.07808247249571239
+          ],
+          "control": "A3",
+          "delta": 0.030773902611410886,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.03943614645124738,
+          "leave_min": 0.02207990833266882,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 5,
+          "positive_groups": 12,
+          "raw_difference": 0.030773902611410886
+        },
+        "bleurt": {
+          "after": 0.42254447121830546,
+          "alternative": "association",
+          "before": 0.4207748669473564,
+          "ci95": [
+            -0.00023810216061333897,
+            0.0039657322854241926
+          ],
+          "ci975": [
+            -0.0005228308084256207,
+            0.004299980137935472
+          ],
+          "control": "A3",
+          "delta": 0.0017696042709490767,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.002197111723944545,
+          "leave_min": 0.0011097689624876006,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 4,
+          "positive_groups": 13,
+          "raw_difference": 0.0017696042709490767
+        },
+        "chrf": {
+          "after": 21.861717558522024,
+          "alternative": "association",
+          "before": 21.809542974428314,
+          "ci95": [
+            -0.10809588691788957,
+            0.24374064097325682
+          ],
+          "ci975": [
+            -0.12705658032412587,
+            0.27036553492123183
+          ],
+          "control": "A3",
+          "delta": 0.05217458409370934,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.08078309004974216,
+          "leave_min": -0.0037311930587442532,
+          "leave_positive": 16,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 9,
+          "positive_groups": 8,
+          "raw_difference": 0.05217458409370934
+        },
+        "chrfpp": {
+          "after": 20.56561056497728,
+          "alternative": "association",
+          "before": 20.50496799492964,
+          "ci95": [
+            -0.09002718815078427,
+            0.23817478862223831
+          ],
+          "ci975": [
+            -0.10821673558085369,
+            0.26449928974955195
+          ],
+          "control": "A3",
+          "delta": 0.06064257004764073,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.09134317052041752,
+          "leave_min": 0.010666362997138634,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 9,
+          "positive_groups": 8,
+          "raw_difference": 0.06064257004764073
+        },
+        "comet": {
+          "after": 0.5540462890968604,
+          "alternative": "association",
+          "before": 0.5516053667839835,
+          "ci95": [
+            4.401570733858227e-05,
+            0.005152997435892384
+          ],
+          "ci975": [
+            -0.0002548684212653085,
+            0.005505401985171965
+          ],
+          "control": "A3",
+          "delta": 0.0024409223128768476,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": 0.002967309113591887,
+          "leave_min": 0.0015705719590186629,
+          "leave_positive": 17,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 7,
+          "positive_groups": 10,
+          "raw_difference": 0.0024409223128768476
+        },
+        "metricx": {
+          "after": 16.191244360979866,
+          "alternative": "association",
+          "before": 16.14284074166242,
+          "ci95": [
+            -0.12859355624984267,
+            0.02964899953673884
+          ],
+          "ci975": [
+            -0.14034235442385865,
+            0.0411817348704605
+          ],
+          "control": "A3",
+          "delta": -0.04840361931744752,
+          "draws": 10000,
+          "families": 17,
+          "leave_max": -0.02667926847934865,
+          "leave_min": -0.06633423864841603,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 340,
+          "negative_groups": 10,
+          "positive_groups": 7,
+          "raw_difference": 0.04840361931744752
+        }
+      }
+    }
+  ],
+  "core_hash": "9deac4a680d640bf1af98c6c0a40178252fc510b24a39bd09fd03da500736d1f",
+  "core_source": "ac3f26852d0dbd49553bbf014d386e22a024b3e03dc91f1a261988f9a81fbbdf",
+  "correct_source_vs_shifted": {
+    "bleurt": {
+      "ci95": [
+        -0.0002272608836053632,
+        0.0026808867132400768
+      ],
+      "ci975": [
+        -0.0004204602625367106,
+        0.0029235546031565075
+      ],
+      "delta": 0.0011893366335653788,
+      "draws": 10000,
+      "groups": 17,
+      "leave_max": 0.0015617315502216415,
+      "leave_min": 0.0006919797665129103,
+      "leave_positive": 17,
+      "matched": 0.42254447121830546,
+      "n": 340,
+      "negative_groups": 6,
+      "positive_groups": 11,
+      "shifted": 0.42135513458474017
+    },
+    "comet": {
+      "ci95": [
+        0.0005535799272212337,
+        0.0043081786352045385
+      ],
+      "ci975": [
+        0.0003139768204852649,
+        0.004634476164903723
+      ],
+      "delta": 0.0022148962698730775,
+      "draws": 10000,
+      "groups": 17,
+      "leave_max": 0.002540073699007432,
+      "leave_min": 0.0014207528593639536,
+      "leave_positive": 17,
+      "matched": 0.5540462890968604,
+      "n": 340,
+      "negative_groups": 4,
+      "positive_groups": 13,
+      "shifted": 0.5518313928269872
+    },
+    "metricx": {
+      "ci95": [
+        -0.03980701294599797,
+        0.07096942677217376
+      ],
+      "ci975": [
+        -0.0474299122889837,
+        0.07703799240729389
+      ],
+      "delta": 0.016451897340662335,
+      "draws": 10000,
+      "groups": 17,
+      "leave_max": 0.03125527103741963,
+      "leave_min": 0.0034600079059600775,
+      "leave_positive": 17,
+      "matched": 16.191244360979866,
+      "n": 340,
+      "negative_groups": 7,
+      "positive_groups": 10,
+      "shifted": 16.207696258320528
+    }
+  },
+  "draws": 10000,
+  "exploratory": true,
+  "families": 17,
+  "metric_requests": "54466dffe3a1751f60ea81cc61f764ed5e08dfbb8149601fc9c52f8b50ba9902",
+  "n": 340,
+  "proof": {
+    "changed_by_shift": [
+      60,
+      60,
+      62
+    ],
+    "changed_text_by_shift": [
+      60,
+      60,
+      62
+    ],
+    "choices": "25a587e885fdc93e2c52195edd2fc7830600ce0c90fa4eb96c12ba86c1975f0d",
+    "choices_by_arm": {
+      "A3": 99,
+      "B3": 241
+    },
+    "code": "5d89b456235ddad71befb7005cd41313870bbdb1b9df264702a292c57935dad5",
+    "compared": 1270,
+    "distinct_utility": 188,
+    "n": 340,
+    "observed": 1048,
+    "priority": [
+      "B3",
+      "A3"
+    ],
+    "protocol": "b95d1340dee81d154b61663550f59f1ec9ce07eb47f597250848afbb35e7fd60",
+    "raw": "204b97c20794681dc4c13610ec794d323bd8d3510695115e4c2ace40c74c6768",
+    "study": "h3",
+    "training": {
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "eligible_unique": 256677,
+      "excluded_families": 33,
+      "families": 10,
+      "ids": "92bf38cf69f2de7fe0b9092eb56a0ce25f5e1e6bbbd4623a78979e5a886cf3a1",
+      "margin": 5000,
+      "members": "31b21ea189e2dac4b700e132e2f96aca5e0a29b31d448f158568f85738d98024",
+      "plan": "b95d1340dee81d154b61663550f59f1ec9ce07eb47f597250848afbb35e7fd60",
+      "quotas": [
+        20,
+        151,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "train_rows": 40171
+    }
+  },
+  "seed": 42,
+  "study": "H3 lexical selection"
+}
