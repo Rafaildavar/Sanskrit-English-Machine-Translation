@@ -1,0 +1,671 @@
+{
+  "analysis": "7c2fffd3825ff37d76dda300eade2726dcfd4063e56d046291d711ad70e985fa",
+  "comparisons": [
+    {
+      "candidate": "polar_choice",
+      "cap": {
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 20,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 400,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 20
+        }
+      },
+      "changed": 5,
+      "control": "b_context",
+      "families_changed": 5,
+      "joint": {
+        "both_down": 2,
+        "both_up": 1,
+        "other": 2,
+        "unscored": 0
+      },
+      "markers": {
+        "common": {
+          "after": 135,
+          "before": 137,
+          "ci95": [
+            -0.03418803418803419,
+            0.0
+          ],
+          "ci975": [
+            -0.03731343283582089,
+            0.0
+          ],
+          "delta": -0.013245033112582781,
+          "draws": 10000,
+          "gains": 0,
+          "groups": 20,
+          "leave_max": -0.006802721088435374,
+          "leave_min": -0.014492753623188406,
+          "leave_positive": 0,
+          "losses": 2,
+          "n": 151,
+          "negative_groups": 2,
+          "positive_groups": 0,
+          "signs": {
+            "informative": 2,
+            "negative": 2,
+            "p_two_sided": 0.5,
+            "positive": 0,
+            "ties": 18
+          }
+        },
+        "joint_added": {
+          "both_down": 0,
+          "both_up": 0,
+          "other": 0,
+          "unscored": 0
+        },
+        "joint_lost": {
+          "both_down": 0,
+          "both_up": 1,
+          "other": 1,
+          "unscored": 0
+        },
+        "known": {
+          "after": 148,
+          "before": 150,
+          "ci95": [
+            -0.025510204081632654,
+            0.0
+          ],
+          "ci975": [
+            -0.027932960893854747,
+            0.0
+          ],
+          "delta": -0.01015228426395939,
+          "draws": 10000,
+          "gains": 0,
+          "groups": 20,
+          "leave_max": -0.005291005291005291,
+          "leave_min": -0.011111111111111112,
+          "leave_positive": 0,
+          "losses": 2,
+          "n": 197,
+          "negative_groups": 2,
+          "positive_groups": 0,
+          "signs": {
+            "informative": 2,
+            "negative": 2,
+            "p_two_sided": 0.5,
+            "positive": 0,
+            "ties": 18
+          }
+        },
+        "rare": {
+          "after": 13,
+          "before": 13,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci975": [
+            0.0,
+            0.0
+          ],
+          "delta": 0.0,
+          "draws": 10000,
+          "gains": 0,
+          "groups": 17,
+          "leave_max": 0.0,
+          "leave_min": 0.0,
+          "leave_positive": 0,
+          "losses": 0,
+          "n": 46,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "signs": {
+            "informative": 0,
+            "negative": 0,
+            "p_two_sided": null,
+            "positive": 0,
+            "ties": 17
+          }
+        },
+        "unknown": 203
+      },
+      "metrics": {
+        "bleu": {
+          "after": 2.0622124972626135,
+          "alternative": "polar_choice",
+          "before": 2.0675745647116295,
+          "ci95": [
+            -0.01830122357861998,
+            0.0032380900222755958
+          ],
+          "ci975": [
+            -0.01997121379169143,
+            0.00404959154822111
+          ],
+          "control": "b_context",
+          "delta": -0.005362067449016017,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.0010304197178876429,
+          "leave_min": -0.007078208877763892,
+          "leave_positive": 1,
+          "missing": 0,
+          "n": 400,
+          "negative_groups": 2,
+          "positive_groups": 3,
+          "raw_difference": -0.005362067449016017
+        },
+        "bleurt": {
+          "after": 0.43440242867916823,
+          "alternative": "polar_choice",
+          "before": 0.43437051367014645,
+          "ci95": [
+            -0.0003950214385986528,
+            0.00047852846235038734
+          ],
+          "ci975": [
+            -0.0004375643897801304,
+            0.0005249723792075673
+          ],
+          "control": "b_context",
+          "delta": 3.19150090217768e-05,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.00018030718753209163,
+          "leave_min": -0.00013121852749270468,
+          "leave_positive": 19,
+          "missing": 0,
+          "n": 400,
+          "negative_groups": 2,
+          "positive_groups": 3,
+          "raw_difference": 3.19150090217768e-05
+        },
+        "chrf": {
+          "after": 23.16930916022988,
+          "alternative": "polar_choice",
+          "before": 23.187442922366746,
+          "ci95": [
+            -0.09495940161653368,
+            0.05438941123207005
+          ],
+          "ci975": [
+            -0.10893678956233335,
+            0.06417964788763193
+          ],
+          "control": "b_context",
+          "delta": -0.01813376213686624,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.009666071857182601,
+          "leave_min": -0.044114708819758874,
+          "leave_positive": 1,
+          "missing": 0,
+          "n": 400,
+          "negative_groups": 4,
+          "positive_groups": 1,
+          "raw_difference": -0.01813376213686624
+        },
+        "chrfpp": {
+          "after": 21.716677284231572,
+          "alternative": "polar_choice",
+          "before": 21.73147695598544,
+          "ci95": [
+            -0.08175729621534247,
+            0.05046925286452452
+          ],
+          "ci975": [
+            -0.0927539553128447,
+            0.05978100491377424
+          ],
+          "control": "b_context",
+          "delta": -0.014799671753866761,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.00884752775305131,
+          "leave_min": -0.0387790106665058,
+          "leave_positive": 1,
+          "missing": 0,
+          "n": 400,
+          "negative_groups": 4,
+          "positive_groups": 1,
+          "raw_difference": -0.014799671753866761
+        },
+        "comet": {
+          "after": 0.560210882127285,
+          "alternative": "polar_choice",
+          "before": 0.5607308063656091,
+          "ci95": [
+            -0.0015356788784265385,
+            0.00014113545417782092
+          ],
+          "ci975": [
+            -0.0017520858347416235,
+            0.00017466917634012535
+          ],
+          "control": "b_context",
+          "delta": -0.0005199242383241431,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -9.595924302152614e-05,
+          "leave_min": -0.0006215704899085184,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 400,
+          "negative_groups": 3,
+          "positive_groups": 2,
+          "raw_difference": -0.0005199242383241431
+        },
+        "metricx": {
+          "after": 15.517532980442047,
+          "alternative": "polar_choice",
+          "before": 15.522870416641235,
+          "ci95": [
+            -0.011285114288329012,
+            0.024660942554472598
+          ],
+          "ci975": [
+            -0.013405609130860086,
+            0.029089059829711772
+          ],
+          "control": "b_context",
+          "delta": 0.005337436199187806,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.00858812081186322,
+          "leave_min": -0.0008997967368671311,
+          "leave_positive": 18,
+          "missing": 0,
+          "n": 400,
+          "negative_groups": 3,
+          "positive_groups": 2,
+          "raw_difference": -0.005337436199187806
+        }
+      }
+    }
+  ],
+  "corrections": {
+    "insert": {
+      "after": 1,
+      "before": 0,
+      "ci95": null,
+      "ci975": null,
+      "delta": 1.0,
+      "draws": 0,
+      "gains": 1,
+      "groups": 1,
+      "losses": 0,
+      "n": 1,
+      "negative_groups": 0,
+      "positive_groups": 1,
+      "signs": {
+        "informative": 1,
+        "negative": 0,
+        "p_two_sided": 1.0,
+        "positive": 1,
+        "ties": 0
+      }
+    },
+    "remove": {
+      "after": 2,
+      "before": 2,
+      "ci95": [
+        -1.0,
+        1.0
+      ],
+      "ci975": [
+        -1.0,
+        1.0
+      ],
+      "delta": 0.0,
+      "draws": 10000,
+      "gains": 2,
+      "groups": 4,
+      "leave_max": 0.3333333333333333,
+      "leave_min": -0.3333333333333333,
+      "leave_positive": 2,
+      "losses": 2,
+      "n": 4,
+      "negative_groups": 2,
+      "positive_groups": 2,
+      "signs": {
+        "informative": 4,
+        "negative": 2,
+        "p_two_sided": 1.0,
+        "positive": 2,
+        "ties": 0
+      }
+    }
+  },
+  "draws": 10000,
+  "exploratory": true,
+  "families": 20,
+  "n": 400,
+  "panels": {
+    "all": {
+      "counts": {
+        "b_context": {
+          "both": 63,
+          "extra": 34,
+          "gold": 102,
+          "n": 400,
+          "omitted": 39,
+          "present": 97
+        },
+        "polar_choice": {
+          "both": 62,
+          "extra": 32,
+          "gold": 102,
+          "n": 400,
+          "omitted": 40,
+          "present": 94
+        }
+      },
+      "forecast": {
+        "both": 58,
+        "brier": 0.1113587743520982,
+        "brier_prior": 0.18998792049118593,
+        "extra": 14,
+        "gold": 102,
+        "improvement": {
+          "ci95": [
+            0.05748108909207963,
+            0.1016663676955182
+          ],
+          "ci975": [
+            0.054791111429288046,
+            0.10532853867805024
+          ],
+          "delta": 0.07862914613908772,
+          "draws": 10000,
+          "groups": 20,
+          "leave_max": 0.08206989434295281,
+          "leave_min": 0.07278777238997487,
+          "leave_positive": 20,
+          "n": 400,
+          "negative_groups": 0,
+          "positive_groups": 20
+        },
+        "n": 400,
+        "omitted": 44,
+        "present": 72,
+        "prior": 0.258594508476264
+      },
+      "matched": {
+        "after": 328,
+        "before": 327,
+        "ci95": [
+          -0.0075,
+          0.0125
+        ],
+        "ci975": [
+          -0.01,
+          0.015
+        ],
+        "delta": 0.0025,
+        "draws": 10000,
+        "gains": 3,
+        "groups": 20,
+        "leave_max": 0.005263157894736842,
+        "leave_min": 0.0,
+        "leave_positive": 17,
+        "losses": 2,
+        "n": 400,
+        "negative_groups": 2,
+        "positive_groups": 3,
+        "signs": {
+          "informative": 5,
+          "negative": 2,
+          "p_two_sided": 1.0,
+          "positive": 3,
+          "ties": 15
+        }
+      }
+    },
+    "other": {
+      "counts": {
+        "b_context": {
+          "both": 23,
+          "extra": 27,
+          "gold": 58,
+          "n": 348,
+          "omitted": 35,
+          "present": 50
+        },
+        "polar_choice": {
+          "both": 21,
+          "extra": 25,
+          "gold": 58,
+          "n": 348,
+          "omitted": 37,
+          "present": 46
+        }
+      },
+      "forecast": {
+        "both": 15,
+        "brier": 0.10976997338249629,
+        "brier_prior": 0.14733961698865924,
+        "extra": 7,
+        "gold": 58,
+        "improvement": {
+          "ci95": [
+            0.023281055824576964,
+            0.05230578098668366
+          ],
+          "ci975": [
+            0.021218436763306318,
+            0.05438720390298328
+          ],
+          "delta": 0.03756964360616296,
+          "draws": 10000,
+          "groups": 20,
+          "leave_max": 0.04128614891098821,
+          "leave_min": 0.03358422483280044,
+          "leave_positive": 20,
+          "n": 348,
+          "negative_groups": 2,
+          "positive_groups": 18
+        },
+        "n": 348,
+        "omitted": 43,
+        "present": 22,
+        "prior": 0.258594508476264
+      },
+      "matched": {
+        "after": 286,
+        "before": 286,
+        "ci95": [
+          -0.011627906976744186,
+          0.011461318051575931
+        ],
+        "ci975": [
+          -0.014045438360500078,
+          0.013888888888888888
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 2,
+        "groups": 20,
+        "leave_max": 0.0030211480362537764,
+        "leave_min": -0.00303951367781155,
+        "leave_positive": 2,
+        "losses": 2,
+        "n": 348,
+        "negative_groups": 2,
+        "positive_groups": 2,
+        "signs": {
+          "informative": 4,
+          "negative": 2,
+          "p_two_sided": 1.0,
+          "positive": 2,
+          "ties": 16
+        }
+      }
+    },
+    "signaled": {
+      "counts": {
+        "b_context": {
+          "both": 40,
+          "extra": 7,
+          "gold": 44,
+          "n": 52,
+          "omitted": 4,
+          "present": 47
+        },
+        "polar_choice": {
+          "both": 41,
+          "extra": 7,
+          "gold": 44,
+          "n": 52,
+          "omitted": 3,
+          "present": 48
+        }
+      },
+      "forecast": {
+        "both": 43,
+        "brier": 0.12199151930251115,
+        "brier_prior": 0.4754034900850185,
+        "extra": 7,
+        "gold": 44,
+        "improvement": {
+          "ci95": [
+            0.2435453970869518,
+            0.4526663075269178
+          ],
+          "ci975": [
+            0.22366673905340947,
+            0.46429658585873335
+          ],
+          "delta": 0.3534119707825073,
+          "draws": 10000,
+          "groups": 16,
+          "leave_max": 0.38844927815400854,
+          "leave_min": 0.3338798070562753,
+          "leave_positive": 16,
+          "n": 52,
+          "negative_groups": 2,
+          "positive_groups": 14
+        },
+        "n": 52,
+        "omitted": 1,
+        "present": 50,
+        "prior": 0.258594508476264
+      },
+      "matched": {
+        "after": 42,
+        "before": 41,
+        "ci95": [
+          0.0,
+          0.05
+        ],
+        "ci975": [
+          0.0,
+          0.05480403348554089
+        ],
+        "delta": 0.019230769230769232,
+        "draws": 10000,
+        "gains": 1,
+        "groups": 16,
+        "leave_max": 0.02127659574468085,
+        "leave_min": 0.0,
+        "leave_positive": 15,
+        "losses": 0,
+        "n": 52,
+        "negative_groups": 0,
+        "positive_groups": 1,
+        "signs": {
+          "informative": 1,
+          "negative": 0,
+          "p_two_sided": 1.0,
+          "positive": 1,
+          "ties": 15
+        }
+      }
+    }
+  },
+  "proof": {
+    "choices": "cac131d3521d6148b6908b4024f01bc6285f8a2729fe714090fada0c1df0bcd8",
+    "code": "7399de7a7e42aa3a317708173a72c53b473da105e0f7be64c4cfee3558fb5496",
+    "inputs": "d8474df8ccce83318ed85ead4afa939b6893c050127680b2aa9f7b9a8fe835fa",
+    "opportunities": 12,
+    "order": [
+      "b_context",
+      "a_context"
+    ],
+    "protocol": "62a6a71ec76a53b607a4d7f6f3432fa3af012eaaef2bc640a3f2dd20e1155a9b",
+    "raw": "6ba4540abd14d71a88236df8031ce0015ad2403b24d3680663466b59b06c9e4d",
+    "reasons": {
+      "already": 324,
+      "insert": 1,
+      "remove": 4,
+      "unavailable": 29,
+      "uncertain": 42
+    },
+    "score_proof": {
+      "classifier": "24c0db3c45871cf71c4b5eaa4423cb38dd8cb1458218f394359f9e92ae94c953",
+      "code": "2421c2eb362622eee020c166468b8502c19e0747bede6ff33cadc6cf25802890",
+      "labels": "359ccfc9be91af1f9a64650fda24e023d9ef767f4daa4480bc1443109732dbe8",
+      "positive": 10388,
+      "predictions": "07c6290f2c20fb2635c212d0d8969a97a89fa5a58744d068437d9452adb3fae9",
+      "protocol": "62a6a71ec76a53b607a4d7f6f3432fa3af012eaaef2bc640a3f2dd20e1155a9b",
+      "seed": 42,
+      "size": 40171,
+      "sklearn": "1.9.1",
+      "threshold": [
+        0.35,
+        0.65
+      ],
+      "training": {
+        "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+        "eligible_unique": 256677,
+        "excluded_families": 33,
+        "families": 10,
+        "ids": "92bf38cf69f2de7fe0b9092eb56a0ce25f5e1e6bbbd4623a78979e5a886cf3a1",
+        "margin": 5000,
+        "members": "31b21ea189e2dac4b700e132e2f96aca5e0a29b31d448f158568f85738d98024",
+        "plan": "b95d1340dee81d154b61663550f59f1ec9ce07eb47f597250848afbb35e7fd60",
+        "quotas": [
+          20,
+          151,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000,
+          5000
+        ],
+        "train_rows": 40171
+      }
+    }
+  },
+  "review_record": {
+    "blind": "d10c5f1144c22307af9ff4540faf049e4300ac4c7370d388bb3740faa2757fba",
+    "cases": 33,
+    "graded": "4d735920cddcc000c7d8549bc419b1d9ffc9046c5504b45fe20fd2ab80b09705"
+  },
+  "seed": 42,
+  "study": "H2.7",
+  "transitions": {
+    "W_to_N": 1,
+    "W_to_W": 4
+  }
+}
