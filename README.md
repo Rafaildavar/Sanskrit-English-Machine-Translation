@@ -35,7 +35,7 @@ The IndicTrans2 notebook reports chrF and the NLLB runs report chrF2. Each NLLB 
 
 ### Translation quality on matched passages
 
-Each row below reports a system average. Compare rows with the same letter. Panel A contains general passages. Panel B requires one occurrence of a target term in the source. Each panel represents 20 work families.
+Each row reports one system evaluated on the full panel. Compare rows with the same letter. Panel A contains general passages. Panel B requires one occurrence of a target term in the source. Each panel represents 20 work families.
 
 | Panel | NLLB + E1 decoding | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ |
 |:--|:--|--:|--:|--:|--:|
@@ -46,17 +46,19 @@ Each row below reports a system average. Compare rows with the same letter. Pane
 | B · 400 | Guided generation with frequency ranking | 23.0845 | 0.43360 | 0.56004 | 15.57906 |
 | B · 400 | Guided generation with context ranking | **23.1874** | **0.43437** | **0.56073** | **15.52287** |
 
-The highest mean BLEURT-20 in panel B was **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The data leave the effect on BLEURT uncertain. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
+The highest mean BLEURT-20 in the original five systems on panel B was **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The data leave the effect on BLEURT uncertain. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
 
 [All six metrics](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-scores.tsv) · [Decoding intervals](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-h1-effects.tsv) · [Guidance intervals](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-h2-effects.tsv) · [Earlier replication data](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/colab-scores.tsv)
 
 ### When does choosing a different answer help?
 
-We tested four rules for choosing between existing translations. A length check for distant repeats preserved most of the benefit of blocking repeated triples, but changed just 17 of 480 outputs. A selector based on word associations learned from 40,171 pairs in other works **performed worse on both primary metrics** relative to the strongest fixed policy on two panels of 480 passages each.
+A length check for distant repeats preserved most of the benefit of blocking repeated triples, but changed just 17 of 480 outputs. A selector based on word associations learned from 40,171 pairs in other works **performed worse on both primary metrics** relative to the strongest fixed policy on two panels of 480 passages each.
 
 For ambiguous terms, limiting the size of an edit retained 114 reference matches out of 197. Scoring the surrounding words against the Sanskrit source retained 123. We therefore keep unrestricted guided generation as the lexical benchmark. These are exploratory analyses of previously evaluated outputs.
 
-[Results and uncertainty](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud3-results.md) · [Five matched comparisons](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud3-translation-results-en.tsv) · [Next paired study](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/decisions/0072-selective-decoding.md)
+**Predicting negation was easier than preserving it.** For predicting an English negation, a classifier trained on separate books outperformed a rule based on the Sanskrit particle *na*. Yet on panel B, only 12 of 400 passages had two eligible translations that differed on this feature. Switching five of them moved BLEURT from 0.43437 to 0.43440 and reduced the number of term matches from 150 to 148. All six intervals included zero. [Classifier study](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud3-h27.md) · [Rule and random baselines](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud3-polarity-controls.md)
+
+[Results and uncertainty](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud3-results.md) · [All selection rules](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud3-translation-results-en.tsv) · [Next paired study](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/decisions/0072-selective-decoding.md)
 
 ## How we evaluate meaning
 
@@ -71,7 +73,7 @@ We also studied [reference choice](https://github.com/Rafaildavar/Sanskrit-Engli
 
 The controlled panels exclude known adapter exposures and near-duplicate sources under the recorded filters. They can still share works across rounds. A single English reference may omit valid readings. A glossary match is a lexical diagnostic. The small AI-assisted reviews use the English reference and have no independent Sanskrit expert labels. Claims about the fidelity of a complete passage therefore remain provisional.
 
-## Reproduce the research
+## Reproduction guide
 
 The default branch contains the IndicTrans2 notebook and the tracking entry point. The [research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) contains the NLLB pipeline, configurations, aggregate measurements and notebooks.
 
