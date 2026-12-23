@@ -2,7 +2,7 @@
 
 How much of a Sanskrit passage survives translation into English? We study how the choice of training examples, decoding constraints and lexical context affects the meaning of the output. We also test whether the metrics we use can detect a change in **who did what to whom**.
 
-[Research code](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) · [Experiment history](history/README.md) · [Results and figures](history/results.md) · [Отчёт на русском](history/cloud3-results.md)
+[Research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) · [Experiment history](history/README.md) · [Results and figures](history/results.md) · [Recalculate the estimates](history/cloud3-h3-reproduce.md) · [Отчёт на русском](history/cloud3-results.md)
 
 ## Main findings
 
@@ -11,6 +11,8 @@ How much of a Sanskrit passage survives translation into English? We study how t
 **Guidance improves term coverage. Sentence accuracy remains uncertain.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. On 340 new passages, the dictionary result replicated. A masked AI review found no increase in the number of translations conveying at least one reference claim in a fixed sample of 85. [Replication](history/cloud3-h3-reading.md) · [Guided generation study](history/cloud2-results.md) · [Term filters](history/cloud3-results.md)
 
 ![Blocking repeated triples raised validation chrF2 to 22.17. Guided generation matched 150 of 197 terms on a separate panel.](history/figures/decoding-and-terms.png)
+
+**The strongest system depends on the question.** On the same 340 new passages, guided generation with repeated token pairs blocked led the four main methods on BLEURT and COMET. Ordinary search with pair blocking had the lowest MetricX loss. Guidance with triple blocking matched the most reference senses. Neither primary comparison met both criteria. [Read the paired results](history/cloud3-h3.md)
 
 ## Models and data
 
@@ -41,7 +43,7 @@ On 344 Sanskrit occurrences with a single English dictionary label, the frequenc
 
 ## Translation quality on matched passages
 
-Each row reports one system evaluated on the full panel. Compare rows with the same letter. Panel A contains general passages. Panel B requires one occurrence of a target term in the source. Each panel represents 20 work families.
+The table shows selected systems from the second round. Compare rows with the same letter. Panel A contains general passages. Panel B requires one occurrence of a target term in the source. Each panel represents 20 work families.
 
 | Panel | NLLB + E1 decoding | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ |
 |:--|:--|--:|--:|--:|--:|
@@ -52,7 +54,7 @@ Each row reports one system evaluated on the full panel. Compare rows with the s
 | B · 400 | Guided generation with frequency ranking | 23.0845 | 0.43360 | 0.56004 | 15.57906 |
 | B · 400 | Guided generation with context ranking | **23.1874** | **0.43437** | **0.56073** | **15.52287** |
 
-The highest mean BLEURT-20 in the original five systems on panel B was **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The data leave the effect on BLEURT uncertain. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
+**NLLB-200 Distilled 600M + LoRA E1 + Context-Aware Guided Generation** achieved the highest mean BLEURT-20 among the original five systems on panel B, **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The interval includes both an improvement and a decline. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
 
 [All six metrics](history/cloud2-scores.tsv) · [Decoding intervals](history/cloud2-h1-effects.tsv) · [Guidance intervals](history/cloud2-h2-effects.tsv) · [Earlier replication data](history/colab-scores.tsv)
 
@@ -61,14 +63,14 @@ The highest mean BLEURT-20 in the original five systems on panel B was **0.43437
 
 | Study | Highest mean in that study | Paired passages | BLEURT-20 ↑ |
 |:--|:--|--:|--:|
-| Repetition constraints | Block repeated pairs of tokens | 479 | 0.40187 |
-| Candidate selection | Vote among translations | 400 | 0.41738 |
-| Repetition window | Block triples within 32 tokens | 480 | 0.40290 |
-| Guided generation | Rank guided candidates by context | 400 | 0.43437 |
+| H1 · Repetition constraints | Block repeated pairs of tokens | 479 | 0.40187 |
+| H2 · Candidate selection | Vote among translations | 400 | 0.41738 |
+| H1.1 · Repetition window | Block triples within 32 tokens | 480 | 0.40290 |
+| H2.1 · Guided generation | Rank guided candidates by context | 400 | 0.43437 |
 
-The four samples differ. The repetition study uses the 479 passages scorable across all its systems. Restricting that comparison to the two E1 settings makes all 480 passages available and yields 0.40211 for pair blocking. Later exploratory changes are reported separately.
+The four samples differ. The original repetition table uses the 479 passages scorable across all systems for BLEURT. COMET also covers 479 passages, with a different example excluded. Restricting that comparison to the two E1 settings makes all 480 passages available and yields 0.40211 for pair blocking. Later exploratory changes are reported separately.
 
-**NLLB-200 Distilled 600M + LoRA E1 + Context-Aware Guided Generation**
+Guided system scores for reuse
 
 | Evaluation set | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ |
 |:--|--:|--:|--:|--:|
@@ -76,7 +78,50 @@ The four samples differ. The repetition study uses the 479 passages scorable acr
 
 </details>
 
-### When does choosing a different answer help?
+## Replication on 340 new passages
+
+We crossed two choices on new passages from 17 work families. The model could use ordinary beam search or lexical guidance, and it could block repeated pairs or triples of tokens. Each list held five candidates. The same context rule ranked them. We froze all four outputs before scoring against the English references.
+
+| NLLB + E1 on 340 new passages | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ | Glossary matches |
+| :-- | --: | --: | --: | --: | --: |
+| A3 · Ordinary, block triples | 21.8095 | 0.42077 | 0.55161 | 16.14284 | 74 / 160 |
+| B3 · Guided, block triples | 22.2459 | 0.42145 | 0.55385 | 16.27482 | 123 / 160 |
+| A2 · Ordinary, block pairs | 21.7087 | 0.42157 | 0.55862 | 15.94324 | 69 / 160 |
+| B2 · Guided, block pairs | 21.7879 | 0.42518 | 0.56176 | 16.10402 | 118 / 160 |
+
+**With guidance**, blocking token pairs instead of triples raised COMET by 0.00792 and BLEURT by 0.00372. The estimated reduction in MetricX loss was 0.17080, with a 97.5% interval of [−0.04131, +0.36823]. Adding guidance at fixed triple blocking increased chrF2 by 0.4363. Neither primary metric gave a clear improvement for that change.
+
+**Without guidance**, pair blocking raised COMET by 0.00701 and reduced MetricX loss by 0.19960. Both original intervals excluded zero. This was a secondary comparison. A [sensitivity analysis](history/cloud3-h3-sensitivity.md) across 28 tests found that only the COMET difference for this pair survived Holm correction. Most of the estimated gain was already present in the top beam output before reranking.
+
+![Changes in six translation metrics with uncertainty from resampling 17 work families.](history/figures/paired-translation-quality.png)
+
+[Paired comparisons](history/cloud3-h3.md) · [Matched works and lemmas](history/cloud3-h3-matched.md) · [Recompute the estimates](history/cloud3-h3-reproduce.md)
+
+### From an English term to a Sanskrit claim
+
+| Question with triple blocking | Ordinary | Guided | What the comparison measures |
+|:--|--:|--:|:--|
+| Dictionary sense found | 74 / 160 | **123 / 160** | One identifiable reference sense |
+| At least one claim recovered | 16 / 85 | 16 / 85 | Masked AI review against the English reference |
+| Requested term recognizable | 46 / 77 | **58 / 77** | Source-based AI review |
+| Specific relation recovered | 2 / 77 | 0 / 77 | The same review, requiring the right participants and relation |
+| Relation available in the five candidates | 2 / 77 | 5 / 77 | Best possible outcome given the answer key |
+
+The gain of 49 dictionary matches came mostly from the most frequent sense (47 of 49). Only one extra match separated context ranking from simple frequency ranking on the guided list. On the 85-passage review, three gains in recoverable claims were offset by three losses. The low counts for specific relations leave considerable uncertainty about differences between systems.
+
+<details>
+<summary>How many candidate lists contain the intended relation?</summary>
+
+![AI review of four candidate lists on 77 passages. A recognizable term occurs in at least one candidate for 69 passages. A specific relation is recoverable on six passages.](history/figures/candidate-coverage-transfer.png)
+
+</details>
+
+Of 62 source claims also supported by the English reference, **57 had no clear match in any of the four lists**. Even with the answer key a selector could recover only five of these claims. The stronger next test is to generate alternatives that explicitly preserve the predicate and its arguments, then ask independent Sanskrit readers to check them.
+
+[Study protocol](history/cloud3-methods.md) · [Lexical outcomes](history/cloud3-h3-lexical.md) · [Reference review](history/cloud3-h3-reading.md) · [Source claims](history/cloud3-h3-relations.md) · [All candidates](history/cloud3-h3-coverage.md)
+
+<details>
+<summary>Selection rules, negation and repeated decoding</summary>
 
 A length check for distant repeats preserved most of the benefit of blocking repeated triples, but changed just 17 of 480 outputs. A selector based on word associations learned from 40,171 pairs in other works **performed worse on both primary metrics** relative to the strongest fixed policy on two panels of 480 passages each.
 
@@ -84,7 +129,12 @@ For ambiguous terms, limiting the size of an edit retained 114 reference matches
 
 **Predicting negation was easier than preserving it.** For predicting an English negation, a classifier trained on separate books outperformed a rule based on the Sanskrit particle *na*. Yet on panel B, only 12 of 400 passages had two eligible translations that differed on this feature. Switching five of them moved BLEURT from 0.43437 to 0.43440 and reduced the number of term matches from 150 to 148. All six intervals included zero. [Classifier study](history/cloud3-h27.md) · [Rule and random baselines](history/cloud3-polarity-controls.md)
 
-### What survives in the translation?
+On the new sample, a classifier removed six excess negations. A simple rule based on the Sanskrit particle *na* selected exactly the same outputs. Protecting less frequent senses recovered one match and lost seven frequent ones. A second decoding pass triggered by repeated pairs would have revisited 214 of 340 ordinary translations and 227 of 340 guided translations. It showed no clear advantage over using pair blocking from the start. [Transferred rules](history/cloud3-h3-transfer.md) · [Rare senses](history/cloud3-h3-protect.md) · [Second pass](history/cloud3-h3-repeats.md)
+
+</details>
+
+<details>
+<summary>Earlier source-based checks of competing translations</summary>
 
 Two AI-assisted checks started from the Sanskrit text. We recorded judgments before comparing them with the English references. These small reviews measure what a reader could recover under a specific rubric.
 
@@ -97,25 +147,7 @@ Two AI-assisted checks started from the Sanskrit text. We recorded judgments bef
 
 [Results and uncertainty](history/cloud3-results.md) · [All selection rules](history/cloud3-translation-results-en.tsv) · [Paired design](history/decisions/0072-selective-decoding.md)
 
-### Replication on 340 new passages
-
-We crossed two choices on new passages from 17 work families. The model could use ordinary beam search or lexical guidance, and it could block repeated pairs or triples of tokens. Each list held five candidates. The same context rule ranked them. We froze all four outputs before scoring against the English references.
-
-| Question with triple blocking | Ordinary | Guided | What the comparison measures |
-|:--|--:|--:|:--|
-| Dictionary sense found | 74 / 160 | **123 / 160** | One identifiable reference sense |
-| At least one claim recovered | 16 / 85 | 16 / 85 | Masked AI review against the English reference |
-| Requested term recognizable | 46 / 77 | **58 / 77** | Source-based AI review |
-| Specific relation recovered | 2 / 77 | 0 / 77 | The same review, requiring the right participants and relation |
-| Relation available in the five candidates | 2 / 77 | 5 / 77 | Best possible outcome given the answer key |
-
-The gain of 49 dictionary matches came mostly from the most frequent sense (47 of 49). Only one extra match separated context ranking from simple frequency ranking on the guided list. On the 85-passage review, three gains in recoverable claims were offset by three losses. The low counts for specific relations leave considerable uncertainty about differences between systems.
-
-![AI review of four candidate lists on 77 passages. A recognizable term occurs in at least one candidate for 69 passages. A specific relation is recoverable on six passages.](history/figures/candidate-coverage-transfer.png)
-
-Of 62 source claims also supported by the English reference, **57 had no clear match in any of the four lists**. Even with the answer key a selector could recover only five of these claims. The stronger next test is to generate alternatives that explicitly preserve the predicate and its arguments, then ask independent Sanskrit readers to check them.
-
-[Study protocol](history/cloud3-methods.md) · [Lexical outcomes](history/cloud3-h3-lexical.md) · [Reference review](history/cloud3-h3-reading.md) · [Source claims](history/cloud3-h3-relations.md) · [All candidates](history/cloud3-h3-coverage.md)
+</details>
 
 ## How we evaluate meaning
 
@@ -123,6 +155,12 @@ Of 62 source claims also supported by the English reference, **57 had no clear m
 2. **Track more than one score.** [COMET-DA](https://huggingface.co/Unbabel/wmt22-comet-da) and [MetricX-24](https://huggingface.co/google/metricx-24-hybrid-large-v2p6) use the source, candidate and reference. For a primary improvement, both paired intervals must exclude zero in the favorable direction. [BLEURT-20](https://huggingface.co/lucadiliello/BLEURT-20) compares the English texts. [chrF](https://aclanthology.org/W15-3049/), chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
 3. **Account for related passages.** The controlled studies resample whole work families together. We report paired 97.5% intervals from 10,000 bootstrap samples. We distinguish planned comparisons from exploratory analyses of previously scored outputs.
 4. **Test the evaluators.** On 72 constructed contrasts with swapped participants and a change of voice, COMET preferred the correct paraphrase once and MetricX did so 65 times. These examples probe a specific failure mode. They cannot establish accuracy on naturally occurring Sanskrit. [Metric controls](history/colab-controls.csv)
+
+### Checks on natural translations
+
+Removing the target expressions from both English texts reduced the estimated advantage of guidance on COMET by 0.00610 in 100 earlier passages and 0.00682 in 85 new passages with triple blocking. MetricX was also sensitive to this intervention. Removing words can disrupt grammar, so the change cannot be interpreted as a fraction of meaning preserved. [Earlier sample](history/cloud3-h212.md) · [Replication](history/cloud3-h3-ablation.md)
+
+Across 697 distinct responses to 285 passages, only 26 passages had both a partially preserved claim and a response that lost it under a masked AI review. Giving each such passage equal weight, agreement with the reviewer was 79.5% for chrF++, 75.0% for COMET, 73.4% for chrF2, 70.5% for BLEU, 65.1% for MetricX and 54.8% for BLEURT. No metric showed a clear advantage over chrF2 here. All six metrics and the AI reviewer used the same reference. [Pairwise agreement and uncertainty](history/cloud3-h3-judges.md)
 
 We also studied [reference choice](history/cards/01-translator-style.md), [semantic roles](history/cards/02-semantic-roles.md) and [prioritization for expert review](history/cards/03-expert-review.md). The [CPU research log](history/cards/README.md) covers 45 experiments across these three topics.
 
@@ -141,7 +179,9 @@ uv sync --extra cpu
 .venv/bin/python -m sanskrit_mt audit
 ```
 
-Use Python 3.12 and `uv`. The first audit requires access to the pinned corpus. For an existing checkout, [the configuration](configs/baseline.toml) records the expected counts and checksums. The local command `.venv/bin/python -m tracking ui` opens the MLflow history for runs recorded on that machine.
+**Recalculate the results without a model.** The [NumPy example](history/cloud3-h3-reproduce.md) uses [17 group totals](history/cloud3-h3-family-totals.json) to reconstruct 24 scores and 36 paired estimates, including interactions and confidence intervals. The inputs contain no individual translations. After checkout, this check requires only NumPy. You can skip the corpus audit.
+
+Use Python 3.12 and `uv` for the translation pipeline. The first audit requires access to the pinned corpus. For an existing checkout, [the configuration](configs/baseline.toml) records the expected counts and checksums. The local command `.venv/bin/python -m tracking ui` opens the MLflow history for runs recorded on that machine.
 
 | Task | Entry point |
 |:--|:--|
@@ -150,7 +190,7 @@ Use Python 3.12 and `uv`. The first audit requires access to the pinned corpus. 
 | Inspect the first controlled studies | [Guide](history/two-studies.md) · [Results](history/colab-results.md) |
 | Reproduce the second round | [Input requirements](history/cloud2-colab.md) · [Repetition](notebooks/H1.1-RepeatWindow.ipynb) · [Word sense](notebooks/H2.1-Guided.ipynb) |
 | Inspect the paired replication | [Sampling, search and scoring](history/cloud3-methods.md) · [Analysis plan](history/decisions/0072-selective-decoding.md) · [Verification](history/decisions/0076-quality-verification.md) |
-| Reuse aggregate results | [Training and first round](history/translation-results-en.tsv) · [Second round](history/cloud2-translation-results-en.tsv) · [Selection and transfer](history/cloud3-translation-results-en.tsv) |
+| Reuse aggregate results | [Training and first round](history/translation-results-en.tsv) · [Second round](history/cloud2-translation-results-en.tsv) · [42 English result rows](history/cloud3-translation-results-en.tsv) |
 
 The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. For the 340-passage study we ran inference on CPU. The repository documents its protocol and reports aggregate results. The input bundles, adapter weights, per-passage outputs and review keys remain private.
 
