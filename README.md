@@ -190,6 +190,7 @@ Use Python 3.12 and `uv` for the translation pipeline. The first audit requires 
 | Inspect the first controlled studies | [Guide](history/two-studies.md) · [Results](history/colab-results.md) |
 | Reproduce the second round | [Input requirements](history/cloud2-colab.md) · [Repetition](notebooks/H1.1-RepeatWindow.ipynb) · [Word sense](notebooks/H2.1-Guided.ipynb) |
 | Inspect the paired replication | [Sampling, search and scoring](history/cloud3-methods.md) · [Analysis plan](history/decisions/0072-selective-decoding.md) · [Verification](history/decisions/0076-quality-verification.md) |
+| Trace a result to its first publication | The [log of 38 runs](history/cloud3-runs.md) links each run to its plan, report, data and original commit. The 30 reports cover overlapping samples. |
 | Reuse aggregate results | [Training and first round](history/translation-results-en.tsv) · [Second round](history/cloud2-translation-results-en.tsv) · [42 English result rows](history/cloud3-translation-results-en.tsv) |
 
 The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. For the 340-passage study we ran inference on CPU. The repository documents its protocol and reports aggregate results. The input bundles, adapter weights, per-passage outputs and review keys remain private.
