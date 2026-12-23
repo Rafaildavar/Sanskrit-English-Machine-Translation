@@ -58,12 +58,21 @@ For ambiguous terms, limiting the size of an edit retained 114 reference matches
 
 **Predicting negation was easier than preserving it.** For predicting an English negation, a classifier trained on separate books outperformed a rule based on the Sanskrit particle *na*. Yet on panel B, only 12 of 400 passages had two eligible translations that differed on this feature. Switching five of them moved BLEURT from 0.43437 to 0.43440 and reduced the number of term matches from 150 to 148. All six intervals included zero. [Classifier study](history/cloud3-h27.md) · [Rule and random baselines](history/cloud3-polarity-controls.md)
 
+### What survives in the translation?
+
+Two AI-assisted checks started from the Sanskrit text. We recorded judgments before comparing them with the English references. These small reviews measure what a reader could recover under a specific rubric.
+
+| Intervention | Automatic result | Check against the source |
+|:--|:--|:--|
+| [Block pairs instead of triples](history/cloud3-h17.md) | COMET rose in 20 of 20 work families on an earlier 480-passage sample | At least one claim was identifiable in 11 vs. 12 of 97 readable pairs. Each system had 9 cases corroborated by the reference. |
+| [Add lexical guidance](history/cloud3-h28.md) | 72 newly matched terms and 3 lost matches on panel B | On 93 assessable prompts, term recognition rose from 63 to 79. Recovery of a specific relation rose from 4 to 5. The single gain was ambiguous. |
+
 [Results and uncertainty](history/cloud3-results.md) · [All selection rules](history/cloud3-translation-results-en.tsv) · [Next paired study](history/decisions/0072-selective-decoding.md)
 
 ## How we evaluate meaning
 
 1. **Keep the inputs paired.** Each system sees the same Sanskrit passages. Candidate generation and selection use the source and model outputs. The English references enter the evaluation after the outputs are fixed.
-2. **Track more than one score.** COMET-DA and MetricX-24 use the source, candidate and reference. We require both to improve for the main quality claim. BLEURT-20 compares the English texts. chrF2, chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
+2. **Track more than one score.** COMET-DA and MetricX-24 use the source, candidate and reference. For a primary improvement, both paired intervals must exclude zero in the favorable direction. BLEURT-20 compares the English texts. chrF2, chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
 3. **Account for related passages.** The controlled studies resample whole work families together. We report paired 97.5% intervals from 10,000 bootstrap samples. We distinguish planned comparisons from exploratory analyses of previously scored outputs.
 4. **Test the evaluators.** On 72 constructed contrasts with swapped participants and a change of voice, COMET preferred the correct paraphrase once and MetricX did so 65 times. These examples probe a specific failure mode. They cannot establish accuracy on naturally occurring Sanskrit. [Metric controls](history/colab-controls.csv)
 
@@ -71,7 +80,7 @@ We also studied [reference choice](history/cards/01-translator-style.md), [seman
 
 ### Limits
 
-The controlled panels exclude known adapter exposures and near-duplicate sources under the recorded filters. They can still share works across rounds. A single English reference may omit valid readings. A glossary match is a lexical diagnostic. The small AI-assisted reviews use the English reference and have no independent Sanskrit expert labels. Claims about the fidelity of a complete passage therefore remain provisional.
+The controlled panels exclude known adapter exposures and near-duplicate sources under the recorded filters. They can still share works across rounds. A single English reference may omit valid readings. A glossary match is a lexical diagnostic. Some AI-assisted reviews used the English reference alone. Later reviews started from the Sanskrit source. Both lack independent Sanskrit expert labels. Claims about the fidelity of a complete passage therefore remain provisional.
 
 ## Reproduction guide
 
