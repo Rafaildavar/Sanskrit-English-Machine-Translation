@@ -1,0 +1,6 @@
+Study	System	Evaluation	chrF2	BLEURT-20	COMET-DA	MetricX-24 loss	chrF++	BLEU	Control	Interpretation
+H1.3	NLLB-200 Distilled 600M + LoRA E1 + Single distant repeat with a length guard	480 paired passages, 20 work families	20.6650	0.39908	0.51581	17.51764	19.3503	1.6366	global3	Exploratory replay. No joint improvement in COMET and MetricX.
+H1.4	NLLB-200 Distilled 600M + LoRA E1 + Bilingual selection among three repetition policies	480 paired passages, 20 work families	19.8761	0.39960	0.51054	17.67440	18.7255	1.6202	global3	Exploratory replay. Both primary metrics deteriorated.
+H1.4 transfer	NLLB-200 Distilled 600M + LoRA E1 + Bilingual selection between two and three token blocking	480 paired passages, 20 work families	21.5558	0.40089	0.52857	17.10389	20.3224	1.7066	e1_block2	Exploratory replay. Both primary metrics deteriorated.
+H2.4	NLLB-200 Distilled 600M + LoRA E1 + Context-aware guided generation with a local edit filter	400 paired passages, 20 work families	22.8961	0.43406	0.55858	15.48987	21.4632	2.1361	b_context	Exploratory replay. No joint improvement in COMET and MetricX.
+H2.5	NLLB-200 Distilled 600M + LoRA E1 + Context-aware guided generation with cross-work lexical selection	400 paired passages, 20 work families	22.8397	0.43431	0.55942	15.54273	21.4165	2.0090	b_context	Exploratory replay. No joint improvement in COMET and MetricX.
