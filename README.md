@@ -1,4 +1,89 @@
-# Sanskrit-English-Machine-Translation
-Our study focuses on preserving the intended meaning of Sanskrit texts, rather than producing fluent English alone. An incorrect interpretation of an ambiguous word, technical term, or expression can distort the source passage and make a machine-generated translation less useful for researchers and translators.
+# Sanskrit–English Machine Translation
 
-The [experiment history](history/README.md) explains how to open the local MLflow journal and record methodological decisions and run notes.
+How much of a Sanskrit passage survives translation into English? We study how the choice of training examples, decoding constraints and lexical context affects the meaning of the output. We also test whether the metrics we use can detect a change in **who did what to whom**.
+
+[Research code](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) · [Experiment history](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/README.md) · [Results and figures](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/results.md) · [Переводы и выводы на русском](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-results.md)
+
+## Main findings
+
+**Repetition control made the most consistent difference.** On 5,587 validation passages, preventing a repeated sequence of three model tokens raised chrF2 from 16.1037 to 22.1741. The number of outputs missing an end token fell from 1,583 to 13. The model weights were identical in both runs. [Matched decoding results](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/decoding-results.tsv)
+
+**A better term can come with a worse sentence.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. This is a useful reason to inspect the rest of the sentence whenever a system restores a term. [Guided generation study](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-results.md)
+
+## Models and data
+
+| Model | Question | Evaluation |
+|:--|:--|:--|
+| [IndicTrans2 Distilled 200M](notebooks/indictrans2-a0-a4.ipynb) | What happens when dictionary glosses are appended to the source during fine-tuning and inference? | A cleaned test split of 5,552 pairs, with 1,580 training and 1,000 validation pairs |
+| [NLLB-200 Distilled 600M](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/configs/baseline.toml) | How do sampling, decoding and the choice of word sense change the translation? | 5,587 validation pairs and separate controlled studies drawn from the training partition |
+
+Both lines use LoRA adapters. The IndicTrans2 notebook prepares its own split from Mitrasaṃgraha. The NLLB pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The two pipelines have different data preparation and training budgets, so we compare systems **within each study**.
+
+### Training and dictionary experiments
+
+| Study | Intervention | chrF score ↑ | Interpretation |
+|:--|:--|--:|:--|
+| IndicTrans2 · test | No glossary | 15.1245 | Baseline with BLEU 0.8585 |
+| IndicTrans2 · test | Up to eight Monier–Williams and Apte glosses | 6.1783 | BLEU also fell, to 0.2964 |
+| NLLB · validation | Standard training | 15.9132 | Control at step 512 |
+| NLLB · validation | Genre-specific length filtering | 16.1092 | +0.1960 at step 512 |
+| NLLB · validation | Square-root genre sampling | 15.9725 | +0.0593 at step 512 |
+
+The IndicTrans2 notebook reports chrF and the NLLB runs report chrF2. Each NLLB training run used 32,768 examples over 512 steps. Filtering reached its highest validation score at step 384 (16.1114). We froze that adapter, **E1**, for the decoding studies. [Training configuration](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/configs/experiments.toml) · [Checkpoint results](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/translation-results-en.tsv)
+
+### Translation quality on matched passages
+
+Each row below reports a system average. Compare rows with the same letter. Panel A contains general passages. Panel B requires one occurrence of a target term in the source. Each panel represents 20 work families.
+
+| Panel | NLLB + E1 decoding | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ |
+|:--|:--|--:|--:|--:|--:|
+| A · 480 | Greedy | 14.6804 | 0.39197 | 0.43541 | 18.42096 |
+| A · 480 | Block repeated token triples | **20.6702** | 0.39904 | **0.51599** | **17.52610** |
+| A · 480 | Block triples in the previous 32 tokens | 19.9449 | **0.40290** | 0.50904 | 17.68575 |
+| B · 400 | Ordinary beam search with context ranking | 22.7559 | 0.43272 | 0.55601 | 15.52652 |
+| B · 400 | Guided generation with frequency ranking | 23.0845 | 0.43360 | 0.56004 | 15.57906 |
+| B · 400 | Guided generation with context ranking | **23.1874** | **0.43437** | **0.56073** | **15.52287** |
+
+The highest mean BLEURT-20 in panel B was **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The data leave the effect on BLEURT uncertain. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
+
+[All six metrics](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-scores.tsv) · [Decoding intervals](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-h1-effects.tsv) · [Guidance intervals](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-h2-effects.tsv) · [Earlier replication data](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/colab-scores.tsv)
+
+## How we evaluate meaning
+
+1. **Keep the inputs paired.** Each system sees the same Sanskrit passages. Candidate generation and selection use the source and model outputs. The English references enter the evaluation after the outputs are fixed.
+2. **Track more than one score.** COMET-DA and MetricX-24 use the source, candidate and reference. We require both to improve for the main quality claim. BLEURT-20 compares the English texts. chrF2, chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
+3. **Account for related passages.** The controlled studies resample whole work families together. We report paired 97.5% intervals from 10,000 bootstrap samples. We distinguish planned comparisons from exploratory analyses of previously scored outputs.
+4. **Test the evaluators.** On 72 constructed contrasts with swapped participants and a change of voice, COMET preferred the correct paraphrase once and MetricX did so 65 times. These examples probe a specific failure mode. They cannot establish accuracy on naturally occurring Sanskrit. [Metric controls](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/colab-controls.csv)
+
+We also studied [reference choice](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cards/01-translator-style.md), [semantic roles](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cards/02-semantic-roles.md) and [prioritization for expert review](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cards/03-expert-review.md). The [CPU research log](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cards/README.md) covers 45 experiments across these three topics.
+
+### Limits
+
+The controlled panels exclude known adapter exposures and near-duplicate sources under the recorded filters. They can still share works across rounds. A single English reference may omit valid readings. A glossary match is a lexical diagnostic. The small AI-assisted reviews use the English reference and have no independent Sanskrit expert labels. Claims about the fidelity of a complete passage therefore remain provisional.
+
+## Reproduce the research
+
+The default branch contains the IndicTrans2 notebook and the tracking entry point. The [research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) contains the NLLB pipeline, configurations, aggregate measurements and notebooks.
+
+```bash
+git clone --branch colab-accuracy-20261222 https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation.git
+cd Sanskrit-English-Machine-Translation
+uv sync --extra cpu
+.venv/bin/python -m sanskrit_mt audit
+```
+
+Use Python 3.12 and `uv`. The first audit requires access to the pinned corpus. For an existing checkout, [the configuration](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/configs/baseline.toml) records the expected counts and checksums. The local command `.venv/bin/python -m tracking ui` opens the MLflow history for runs recorded on that machine.
+
+| Task | Entry point |
+|:--|:--|
+| Reproduce the dictionary comparison | [IndicTrans2 on Kaggle](notebooks/indictrans2-a0-a4.ipynb) |
+| Train NLLB adapters | [Training plan](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/decisions/0004-colab-experiments.md) · [Colab](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/notebooks/Experiments.ipynb) · [Kaggle](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/notebooks/Experiments-Kaggle.ipynb) |
+| Inspect the first controlled studies | [Guide](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/two-studies.md) · [Results](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/colab-results.md) |
+| Reproduce the second round | [Input requirements](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-colab.md) · [Repetition](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/notebooks/H1.1-RepeatWindow.ipynb) · [Word sense](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/notebooks/H2.1-Guided.ipynb) |
+| Reuse aggregate results | [English table entries](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/cloud2-translation-results-en.tsv) · [Earlier comparisons](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/colab-accuracy-20261222/history/translation-results-en.tsv) |
+
+The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. The bundles include selected passages, references and adapter weights. They are kept outside Git together with per-passage outputs and review keys.
+
+## License
+
+Project code is distributed under the [Apache License 2.0](LICENSE). The corpus, dictionaries and model weights remain subject to their respective terms.
