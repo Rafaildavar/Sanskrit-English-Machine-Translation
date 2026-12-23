@@ -19,7 +19,7 @@ How much of a Sanskrit passage survives translation into English? We study how t
 | [IndicTrans2 Distilled 200M](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/main/notebooks/indictrans2-a0-a4.ipynb) | What happens when dictionary glosses are appended to the source during fine-tuning and inference? | A cleaned test split of 5,552 pairs, with 1,580 training and 1,000 validation pairs |
 | [NLLB-200 Distilled 600M](configs/baseline.toml) | How do sampling, decoding and the choice of word sense change the translation? | 5,587 validation pairs and separate controlled studies drawn from the training partition |
 
-Both lines use LoRA adapters. The IndicTrans2 notebook prepares its own split from Mitrasaṃgraha. The NLLB pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The two pipelines have different data preparation and training budgets, so we compare systems **within each study**.
+Both lines use [LoRA adapters](https://arxiv.org/abs/2106.09685). The [IndicTrans2](https://arxiv.org/abs/2305.16307) notebook prepares its own split from [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). The [NLLB](https://arxiv.org/abs/2207.04672) pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The two pipelines have different data preparation and training budgets, so we compare systems **within each study**.
 
 ### Training and dictionary experiments
 
@@ -32,6 +32,12 @@ Both lines use LoRA adapters. The IndicTrans2 notebook prepares its own split fr
 | NLLB · validation | Square-root genre sampling | 15.9725 | +0.0593 at step 512 |
 
 The IndicTrans2 notebook reports chrF and the NLLB runs report chrF2. Each NLLB training run used 32,768 examples over 512 steps. Filtering reached its highest validation score at step 384 (16.1114). We froze that adapter, **E1**, for the decoding studies. [Training configuration](configs/experiments.toml) · [Checkpoint results](history/translation-results-en.tsv)
+
+### Context and the identity of a work
+
+We adapted two questions from historical Japanese research. Does local context beat the most frequent sense? Does knowing the book help? [Komiya et al. (2022)](https://aclanthology.org/2022.paclic-1.49/) · [Asada et al. (2023)](https://aclanthology.org/2023.paclic-1.20/)
+
+On 344 Sanskrit occurrences with a single English dictionary label, the frequency rule matched 251 and a context classifier matched 265. One book accounted for 13 of the 14 additional matches. Adding the book ID improved internal classification by 284 matches in 14,041 cases, then lost one match on validation. In 205 of the 344 validation cases, none of eight existing translations contained the target sense. That motivated generating new candidates with lexical guidance. [Methods, controls and intervals](history/context-transfer.md)
 
 ### Translation quality on matched passages
 
@@ -67,12 +73,14 @@ Two AI-assisted checks started from the Sanskrit text. We recorded judgments bef
 | [Block pairs instead of triples](history/cloud3-h17.md) | COMET rose in 20 of 20 work families on an earlier 480-passage sample | At least one claim was identifiable in 11 vs. 12 of 97 readable pairs. Each system had 9 cases corroborated by the reference. |
 | [Add lexical guidance](history/cloud3-h28.md) | 72 newly matched terms and 3 lost matches on panel B | On 93 assessable prompts, term recognition rose from 63 to 79. Recovery of a specific relation rose from 4 to 5. The single gain was ambiguous. |
 
+**The candidate list limits what a selector can recover.** In 72 source checks corroborated by the reference, the guided list contained a clear answer to the specific question four times. All four were selected. On the separate dictionary task, 12 of 14 missed opportunities involved less frequent senses. Protecting those senses in the first unprompted translation recovered three matches and lost eight common ones. [All candidates](history/cloud3-h29.md) · [Rare-sense protection](history/cloud3-h210.md)
+
 [Results and uncertainty](history/cloud3-results.md) · [All selection rules](history/cloud3-translation-results-en.tsv) · [Next paired study](history/decisions/0072-selective-decoding.md)
 
 ## How we evaluate meaning
 
 1. **Keep the inputs paired.** Each system sees the same Sanskrit passages. Candidate generation and selection use the source and model outputs. The English references enter the evaluation after the outputs are fixed.
-2. **Track more than one score.** COMET-DA and MetricX-24 use the source, candidate and reference. For a primary improvement, both paired intervals must exclude zero in the favorable direction. BLEURT-20 compares the English texts. chrF2, chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
+2. **Track more than one score.** [COMET-DA](https://huggingface.co/Unbabel/wmt22-comet-da) and [MetricX-24](https://huggingface.co/google/metricx-24-hybrid-large-v2p6) use the source, candidate and reference. For a primary improvement, both paired intervals must exclude zero in the favorable direction. [BLEURT-20](https://huggingface.co/lucadiliello/BLEURT-20) compares the English texts. [chrF](https://aclanthology.org/W15-3049/), chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
 3. **Account for related passages.** The controlled studies resample whole work families together. We report paired 97.5% intervals from 10,000 bootstrap samples. We distinguish planned comparisons from exploratory analyses of previously scored outputs.
 4. **Test the evaluators.** On 72 constructed contrasts with swapped participants and a change of voice, COMET preferred the correct paraphrase once and MetricX did so 65 times. These examples probe a specific failure mode. They cannot establish accuracy on naturally occurring Sanskrit. [Metric controls](history/colab-controls.csv)
 
@@ -101,7 +109,7 @@ Use Python 3.12 and `uv`. The first audit requires access to the pinned corpus. 
 | Train NLLB adapters | [Training plan](history/decisions/0004-colab-experiments.md) · [Colab](notebooks/Experiments.ipynb) · [Kaggle](notebooks/Experiments-Kaggle.ipynb) |
 | Inspect the first controlled studies | [Guide](history/two-studies.md) · [Results](history/colab-results.md) |
 | Reproduce the second round | [Input requirements](history/cloud2-colab.md) · [Repetition](notebooks/H1.1-RepeatWindow.ipynb) · [Word sense](notebooks/H2.1-Guided.ipynb) |
-| Reuse aggregate results | [English table entries](history/cloud2-translation-results-en.tsv) · [Earlier comparisons](history/translation-results-en.tsv) |
+| Reuse aggregate results | [Training and first round](history/translation-results-en.tsv) · [Second round](history/cloud2-translation-results-en.tsv) · [Selection and transfer](history/cloud3-translation-results-en.tsv) |
 
 The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. The bundles include selected passages, references and adapter weights. They are kept outside Git together with per-passage outputs and review keys.
 
@@ -173,6 +181,12 @@ git archive --format=zip -o sanskrit-experiments-source.zip 828f2f2b95759782629b
 Включи **Internet**, выбери **GPU T4 x2** и укажи нужный `CONDITION`. Для фонового запуска используй **Save Version → Save & Run All**. После завершения скачай ZIP журнала в **Output → sanskrit-experiments → journals**. Сохрани `work/` для возобновления и повторной оценки.
 
 </details>
+
+## Data and method references
+
+The [dataset release](https://huggingface.co/datasets/buddhist-nlp/mitrasamgraha-released-data-only) and [NLLB checkpoint](https://huggingface.co/facebook/nllb-200-distilled-600M) are identified by revision and checksum in the [baseline configuration](configs/baseline.toml). The seven-row difference between the published training count and the pinned files is recorded there.
+
+For the evaluation methods, see the papers on [COMET](https://aclanthology.org/2020.emnlp-main.213/), [MetricX-24](https://aclanthology.org/2024.wmt-1.35/) and [BLEURT](https://aclanthology.org/2020.acl-main.704/). The results on this page come from this repository's runs.
 
 ## License
 
