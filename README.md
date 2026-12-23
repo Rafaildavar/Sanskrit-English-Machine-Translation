@@ -8,7 +8,7 @@ How much of a Sanskrit passage survives translation into English? We study how t
 
 **Repetition control made the most consistent difference.** On 5,587 validation passages, preventing a repeated sequence of three model tokens raised chrF2 from 16.1037 to 22.1741. The number of outputs missing an end token fell from 1,583 to 13. The model weights were identical in both runs. [Matched decoding results](history/decoding-results.tsv)
 
-**A better term can come with a worse sentence.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. This is a useful reason to inspect the rest of the sentence whenever a system restores a term. [Guided generation study](history/cloud2-results.md) · [Term filters](history/cloud3-results.md)
+**Guidance improves term coverage. Sentence accuracy remains uncertain.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. On 340 new passages, the dictionary result replicated. A masked AI review found no increase in the number of translations conveying at least one reference claim in a fixed sample of 85. [Replication](history/cloud3-h3-reading.md) · [Guided generation study](history/cloud2-results.md) · [Term filters](history/cloud3-results.md)
 
 ![Blocking repeated triples raised validation chrF2 to 22.17. Guided generation matched 150 of 197 terms on a separate panel.](history/figures/decoding-and-terms.png)
 
@@ -21,7 +21,7 @@ How much of a Sanskrit passage survives translation into English? We study how t
 
 Both lines use [LoRA adapters](https://arxiv.org/abs/2106.09685). The [IndicTrans2](https://arxiv.org/abs/2305.16307) notebook prepares its own split from [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). The [NLLB](https://arxiv.org/abs/2207.04672) pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The two pipelines have different data preparation and training budgets, so we compare systems **within each study**.
 
-### Training and dictionary experiments
+## Training and dictionary experiments
 
 | Study | Intervention | chrF score ↑ | Interpretation |
 |:--|:--|--:|:--|
@@ -39,7 +39,7 @@ We adapted two questions from historical Japanese research. Does local context b
 
 On 344 Sanskrit occurrences with a single English dictionary label, the frequency rule matched 251 and a context classifier matched 265. One book accounted for 13 of the 14 additional matches. Adding the book ID improved internal classification by 284 matches in 14,041 cases, then lost one match on validation. In 205 of the 344 validation cases, none of eight existing translations contained the target sense. That motivated generating new candidates with lexical guidance. [Methods, controls and intervals](history/context-transfer.md)
 
-### Translation quality on matched passages
+## Translation quality on matched passages
 
 Each row reports one system evaluated on the full panel. Compare rows with the same letter. Panel A contains general passages. Panel B requires one occurrence of a target term in the source. Each panel represents 20 work families.
 
@@ -55,6 +55,26 @@ Each row reports one system evaluated on the full panel. Compare rows with the s
 The highest mean BLEURT-20 in the original five systems on panel B was **0.43437**. Compared with ordinary beam search using the same context rule, the difference was +0.00165 with a 97.5% interval of [−0.00175, +0.00478]. The data leave the effect on BLEURT uncertain. The window in panel A illustrates a different trade-off. BLEURT improved while both primary metrics worsened.
 
 [All six metrics](history/cloud2-scores.tsv) · [Decoding intervals](history/cloud2-h1-effects.tsv) · [Guidance intervals](history/cloud2-h2-effects.tsv) · [Earlier replication data](history/colab-scores.tsv)
+
+<details>
+<summary>BLEURT-20 results for the four original studies</summary>
+
+| Study | Highest mean in that study | Paired passages | BLEURT-20 ↑ |
+|:--|:--|--:|--:|
+| Repetition constraints | Block repeated pairs of tokens | 479 | 0.40187 |
+| Candidate selection | Vote among translations | 400 | 0.41738 |
+| Repetition window | Block triples within 32 tokens | 480 | 0.40290 |
+| Guided generation | Rank guided candidates by context | 400 | 0.43437 |
+
+The four samples differ. The repetition study uses the 479 passages scorable across all its systems. Restricting that comparison to the two E1 settings makes all 480 passages available and yields 0.40211 for pair blocking. Later exploratory changes are reported separately.
+
+**NLLB-200 Distilled 600M + LoRA E1 + Context-Aware Guided Generation**
+
+| Evaluation set | chrF2 ↑ | BLEURT-20 ↑ | COMET-DA ↑ | MetricX-24 ↓ |
+|:--|--:|--:|--:|--:|
+| 400 passages with ambiguous words | 23.1874 | 0.43437 | 0.56073 | 15.52287 |
+
+</details>
 
 ### When does choosing a different answer help?
 
@@ -75,7 +95,27 @@ Two AI-assisted checks started from the Sanskrit text. We recorded judgments bef
 
 **The candidate list limits what a selector can recover.** In 72 source checks corroborated by the reference, the guided list contained a clear answer to the specific question four times. All four were selected. On the separate dictionary task, 12 of 14 missed opportunities involved less frequent senses. Protecting those senses in the first unprompted translation recovered three matches and lost eight common ones. [All candidates](history/cloud3-h29.md) · [Rare-sense protection](history/cloud3-h210.md)
 
-[Results and uncertainty](history/cloud3-results.md) · [All selection rules](history/cloud3-translation-results-en.tsv) · [Next paired study](history/decisions/0072-selective-decoding.md)
+[Results and uncertainty](history/cloud3-results.md) · [All selection rules](history/cloud3-translation-results-en.tsv) · [Paired design](history/decisions/0072-selective-decoding.md)
+
+### Replication on 340 new passages
+
+We crossed two choices on new passages from 17 work families. The model could use ordinary beam search or lexical guidance, and it could block repeated pairs or triples of tokens. Each list held five candidates. The same context rule ranked them. We froze all four outputs before scoring against the English references.
+
+| Question with triple blocking | Ordinary | Guided | What the comparison measures |
+|:--|--:|--:|:--|
+| Dictionary sense found | 74 / 160 | **123 / 160** | One identifiable reference sense |
+| At least one claim recovered | 16 / 85 | 16 / 85 | Masked AI review against the English reference |
+| Requested term recognizable | 46 / 77 | **58 / 77** | Source-based AI review |
+| Specific relation recovered | 2 / 77 | 0 / 77 | The same review, requiring the right participants and relation |
+| Relation available in the five candidates | 2 / 77 | 5 / 77 | Best possible outcome given the answer key |
+
+The gain of 49 dictionary matches came mostly from the most frequent sense (47 of 49). Only one extra match separated context ranking from simple frequency ranking on the guided list. On the 85-passage review, three gains in recoverable claims were offset by three losses. The low counts for specific relations leave considerable uncertainty about differences between systems.
+
+![AI review of four candidate lists on 77 passages. A recognizable term occurs in at least one candidate for 69 passages. A specific relation is recoverable on six passages.](history/figures/candidate-coverage-transfer.png)
+
+Of 62 source claims also supported by the English reference, **57 had no clear match in any of the four lists**. Even with the answer key a selector could recover only five of these claims. The stronger next test is to generate alternatives that explicitly preserve the predicate and its arguments, then ask independent Sanskrit readers to check them.
+
+[Study protocol](history/cloud3-methods.md) · [Lexical outcomes](history/cloud3-h3-lexical.md) · [Reference review](history/cloud3-h3-reading.md) · [Source claims](history/cloud3-h3-relations.md) · [All candidates](history/cloud3-h3-coverage.md)
 
 ## How we evaluate meaning
 
@@ -109,9 +149,10 @@ Use Python 3.12 and `uv`. The first audit requires access to the pinned corpus. 
 | Train NLLB adapters | [Training plan](history/decisions/0004-colab-experiments.md) · [Colab](notebooks/Experiments.ipynb) · [Kaggle](notebooks/Experiments-Kaggle.ipynb) |
 | Inspect the first controlled studies | [Guide](history/two-studies.md) · [Results](history/colab-results.md) |
 | Reproduce the second round | [Input requirements](history/cloud2-colab.md) · [Repetition](notebooks/H1.1-RepeatWindow.ipynb) · [Word sense](notebooks/H2.1-Guided.ipynb) |
+| Inspect the paired replication | [Sampling, search and scoring](history/cloud3-methods.md) · [Analysis plan](history/decisions/0072-selective-decoding.md) · [Verification](history/decisions/0076-quality-verification.md) |
 | Reuse aggregate results | [Training and first round](history/translation-results-en.tsv) · [Second round](history/cloud2-translation-results-en.tsv) · [Selection and transfer](history/cloud3-translation-results-en.tsv) |
 
-The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. The bundles include selected passages, references and adapter weights. They are kept outside Git together with per-passage outputs and review keys.
+The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. For the 340-passage study we ran inference on CPU. The repository documents its protocol and reports aggregate results. The input bundles, adapter weights, per-passage outputs and review keys remain private.
 
 <details>
 <summary>Практическое руководство по NLLB на русском языке</summary>
