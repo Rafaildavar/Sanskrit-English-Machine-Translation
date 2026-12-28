@@ -1,18 +1,22 @@
 # Sanskrit–English Machine Translation
 
-How much of a Sanskrit passage survives translation into English? We study how the choice of training examples, decoding constraints and lexical context affects the meaning of the output. We also test whether the metrics we use can detect a change in **who did what to whom**.
+How much of a Sanskrit passage survives translation into English? We study how training examples, decoding constraints, lexical context and the choice of translator affect the meaning of the output. We also test whether the metrics we use can detect a change in **who did what to whom**.
 
-[Research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) · [Experiment history](history/README.md) · [Results and figures](history/results.md) · [Recalculate the estimates](history/cloud3-h3-reproduce.md) · [Отчёт на русском](history/cloud3-results.md)
+[Research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/Experiments/R) · [Experiment history](history/README.md) · [Results and figures](history/results.md) · [Recalculate the estimates](history/cloud4-reproduce.md) · [Отчёт на русском](history/cloud4-results.md)
 
 ## Main findings
 
-**Repetition control made the most consistent difference.** On 5,587 validation passages, preventing a repeated sequence of three model tokens raised chrF2 from 16.1037 to 22.1741. The number of outputs missing an end token fell from 1,583 to 13. The model weights were identical in both runs. [Matched decoding results](history/decoding-results.tsv)
+**Changing the translator moved mean BLEURT-20 above 0.50.** Direct translation by the GPT-6-based Codex assistant reached **0.56863 on 400 passages** and **0.54933 on 340 other passages**. The NLLB-600M + LoRA E1 baseline scored 0.43437 and 0.42145 on the same passages. The weights of NLLB were unchanged. COMET rose and MetricX loss fell on both samples. [Full results](history/cloud4-results.md) · [English results table](history/cloud4-translation-results-en.tsv)
+
+![NLLB and direct translation on two internal samples and a validation subset, with 97.5% intervals.](history/figures/bleurt-threshold.png)
+
+**Blocking repeated triples reduced loops in NLLB.** On 5,587 validation passages, preventing a repeated sequence of three model tokens raised chrF2 from 16.1037 to 22.1741. The number of outputs missing an end token fell from 1,583 to 13. The model weights were identical in both runs. [Matched decoding results](history/decoding-results.tsv)
 
 **Guidance improves term coverage. Sentence accuracy remains uncertain.** On 400 passages selected for ambiguous vocabulary, guided generation raised the number of matches with an identifiable reference sense from 81 to 150 out of 197. Of 72 newly matched cases, 13 scored worse on both COMET and MetricX. On 340 new passages, the dictionary result replicated. A masked AI review found no increase in the number of translations conveying at least one reference claim in a fixed sample of 85. [Replication](history/cloud3-h3-reading.md) · [Guided generation study](history/cloud2-results.md) · [Term filters](history/cloud3-results.md)
 
 ![Blocking repeated triples raised validation chrF2 to 22.17. Guided generation matched 150 of 197 terms on a separate panel.](history/figures/decoding-and-terms.png)
 
-**The strongest system depends on the question.** On the same 340 new passages, guided generation with repeated token pairs blocked led the four main methods on BLEURT and COMET. Ordinary search with pair blocking had the lowest MetricX loss. Guidance with triple blocking matched the most reference senses. Neither primary comparison met both criteria. [Read the paired results](history/cloud3-h3.md)
+**Within NLLB, the strongest setting depends on the question.** On the same 340 new passages, guided generation with repeated token pairs blocked led the four main methods on BLEURT and COMET. Ordinary search with pair blocking had the lowest MetricX loss. Guidance with triple blocking matched the most reference senses. Neither primary comparison met both criteria. [Read the paired results](history/cloud3-h3.md)
 
 ## Models and data
 
@@ -20,8 +24,35 @@ How much of a Sanskrit passage survives translation into English? We study how t
 |:--|:--|:--|
 | [IndicTrans2 Distilled 200M](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/main/notebooks/indictrans2-a0-a4.ipynb) | What happens when dictionary glosses are appended to the source during fine-tuning and inference? | A cleaned test split of 5,552 pairs, with 1,580 training and 1,000 validation pairs |
 | [NLLB-200 Distilled 600M](configs/baseline.toml) | How do sampling, decoding and the choice of word sense change the translation? | 5,587 validation pairs and separate controlled studies drawn from the training partition |
+| [Codex assistant based on GPT-6](history/decisions/0091-translation-threshold.md) | How much does a new translation change the result, and does an NLLB draft help? | 740 internal passages selected for vocabulary, 400 validation records and 480 passages in a separate randomized comparison |
 
-Both lines use [LoRA adapters](https://arxiv.org/abs/2106.09685). The [IndicTrans2](https://arxiv.org/abs/2305.16307) notebook prepares its own split from [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). The [NLLB](https://arxiv.org/abs/2207.04672) pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The two pipelines have different data preparation and training budgets, so we compare systems **within each study**.
+The first two models use [LoRA adapters](https://arxiv.org/abs/2106.09685). The [IndicTrans2](https://arxiv.org/abs/2305.16307) notebook prepares its own split from [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). The [NLLB](https://arxiv.org/abs/2207.04672) pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The training pipelines differ in data preparation and training budget. We compare systems **within each study**. Codex received Sanskrit in IAST in an interactive session. A separate experiment supplied an English draft to half of the inputs.
+
+## Direct translation and the value of a draft
+
+We froze one English answer per Sanskrit input before joining the English references. H2.1 and H3 are samples from the training partition screened against known adapter exposures. The comparison uses the same guided NLLB setting with triple blocking on both. Fifteen work families occur in both samples. The separate validation subset uses greedy NLLB with triple blocking. The official test stayed closed in this study.
+
+| Sample | Passages | NLLB BLEURT | Direct BLEURT | 97.5% interval, direct | Paired gain |
+|:--|--:|--:|--:|:--|--:|
+| H2.1 · target terms | 400 | 0.43437 | **0.56863** | [0.54207, 0.59321] | +0.13426 |
+| H3 · target terms | 340 | 0.42145 | **0.54933** | [0.50606, 0.58599] | +0.12787 |
+| V400 · validation subset | 400 | 0.42447 | **0.59706** | [0.56853, 0.62397] | +0.17259 |
+
+All three neural metrics favoured direct translation for 367 of 400 passages in H2.1 and 297 of 340 in H3. **Transfer varied by work.** For the 40 H3 passages from the two families absent from H2.1, mean BLEURT rose from 0.35800 to 0.42534, below the target. Removing one long input and a technical header from V400 gave 0.59793. The table retains both.
+
+![Paired changes on six metrics. Positive values favour direct translation, including the reduction in MetricX loss.](history/figures/translation-six-metrics.png)
+
+**Could selection alone reach 0.50?** We scored all 9,084 distinct passage-candidate pairs from the archived NLLB lists. Choosing the highest BLEURT score per passage **with the reference** gives an upper bound of 0.45582 on H2.1 (10 positions) and 0.45698 on H3 (20 positions). Both means fell short of 0.50. Selecting a different complete answer from those lists alone could not have reached the target. [Candidate analysis](history/cloud4-results.md)
+
+**Can NLLB handle some of the passages?** In a simulation, we kept the quarter of NLLB translations with the strongest agreement among five candidates and used direct translations for the rest. Mean BLEURT reached 0.53377 on H2.1 and 0.51948 on H3. The H3 interval crossed 0.50. Neither disagreement nor a rule trained on COMET and MetricX gains showed a consistent BLEURT advantage over random assignment at the same budget. [Selection experiment](history/decisions/0093-selective-translation.md) · [Budget curves](history/figures/translation-budget.png)
+
+**Does showing a draft help?** In 240 matched pairs of other passages from H1.1 we randomly assigned one passage per pair to each condition. With a draft the assistant scored **0.53676**, compared with **0.54005** from Sanskrit alone. The between-condition difference was -0.00330 with a 97.5% interval of [-0.01835, +0.01295]. The interval permits both benefit and harm from showing a draft. [Design and results](history/cloud4-draft.md)
+
+**Does the gain depend on the passage?** We swapped English references within the same work family and Sanskrit lemma on 619 eligible passages. The direct translation advantage fell from +0.13223 to +0.00373 on H2.1 and from +0.12641 to +0.00117 on H3. This links the gain to agreement with the specific reference. [Reference control](history/decisions/0094-matched-reference-control.md)
+
+The assistant that generated the translations also reviewed a subset of claims. This review is exploratory. The model snapshot and its pretraining data are unavailable. We repeated BLEURT scoring on all 740 frozen translations, with a maximum absolute discrepancy of approximately 0.000012. Anonymous group totals support independent recalculation of the estimates. Independent Sanskrit readers are needed to judge full accuracy.
+
+[Protocol](history/decisions/0091-translation-threshold.md) · [All six metrics](history/cloud4-translation-results-en.tsv) · [Reproduction guide](history/cloud4-reproduce.md) · [Aggregate data](history/cloud4-totals.json)
 
 ## Training and dictionary experiments
 
@@ -114,7 +145,7 @@ The gain of 49 dictionary matches came mostly from the most frequent sense (47 o
 
 </details>
 
-Of 62 source claims also supported by the English reference, **57 had no clear match in any of the four lists**. Even with the answer key a selector could recover only five of these claims. The stronger next test is to generate alternatives that explicitly preserve the predicate and its arguments, then ask independent Sanskrit readers to check them.
+Of 62 source claims also supported by the English reference, **57 had no clear match in any of the four lists**. Even with the answer key a selector could recover only five of these claims. These missing claims motivated the [direct translation study](history/cloud4-results.md). A separate review by a Sanskrit specialist remains open.
 
 [Study protocol](history/cloud3-methods.md) · [Lexical outcomes](history/cloud3-h3-lexical.md) · [Reference review](history/cloud3-h3-reading.md) · [Source claims](history/cloud3-h3-relations.md) · [All candidates](history/cloud3-h3-coverage.md)
 
@@ -149,8 +180,8 @@ Two AI-assisted checks started from the Sanskrit text. We recorded judgments bef
 
 ## How we evaluate meaning
 
-1. **Keep the inputs paired.** Each system sees the same Sanskrit passages. Candidate generation and selection use the source and model outputs. The English references enter the evaluation after the outputs are fixed.
-2. **Track more than one score.** [COMET-DA](https://huggingface.co/Unbabel/wmt22-comet-da) and [MetricX-24](https://huggingface.co/google/metricx-24-hybrid-large-v2p6) use the source, candidate and reference. For a primary improvement, both paired intervals must exclude zero in the favorable direction. [BLEURT-20](https://huggingface.co/lucadiliello/BLEURT-20) compares the English texts. [chrF](https://aclanthology.org/W15-3049/), chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
+1. **Define the comparison.** We compare translation systems on identical inputs. The randomized draft study compares two different, length-matched passages within each pair. The translator and ranking rules receive no English reference. We attach references to frozen answers for scoring and for the separate analysis of the best possible choice within a list.
+2. **Track more than one score.** [COMET-DA](https://huggingface.co/Unbabel/wmt22-comet-da) and [MetricX-24](https://huggingface.co/google/metricx-24-hybrid-large-v2p6) use the source, candidate and reference. The NLLB studies require both paired intervals to exclude zero in the favorable direction. H4 specifies an additional target for mean BLEURT-20 on each of two samples. [BLEURT-20](https://huggingface.co/lucadiliello/BLEURT-20) compares the English texts. [chrF](https://aclanthology.org/W15-3049/), chrF++ and BLEU measure overlap. MetricX reports a loss, so lower is better.
 3. **Account for related passages.** The controlled studies resample whole work families together. We report paired 97.5% intervals from 10,000 bootstrap samples. We distinguish planned comparisons from exploratory analyses of previously scored outputs.
 4. **Test the evaluators.** On 72 constructed contrasts with swapped participants and a change of voice, COMET preferred the correct paraphrase once and MetricX did so 65 times. These examples probe a specific failure mode. They cannot establish accuracy on naturally occurring Sanskrit. [Metric controls](history/colab-controls.csv)
 
@@ -160,26 +191,26 @@ Removing the target expressions from both English texts reduced the estimated ad
 
 Across 697 distinct responses to 285 passages, only 26 passages had both a partially preserved claim and a response that lost it under a masked AI review. Giving each such passage equal weight, agreement with the reviewer was 79.5% for chrF++, 75.0% for COMET, 73.4% for chrF2, 70.5% for BLEU, 65.1% for MetricX and 54.8% for BLEURT. No metric showed a clear advantage over chrF2 here. All six metrics and the AI reviewer used the same reference. [Pairwise agreement and uncertainty](history/cloud3-h3-judges.md)
 
-**Would the same score increase appear on the wrong passage?** We held each English output fixed and substituted the other source and reference pairs from its work. On 340 new passages, blocking pairs with guidance raised COMET by 0.00792 on the correct pair and by 0.00769 on other pairs. The difference was +0.00023, with a 97.5% interval of [−0.00314, +0.00352]. The earlier greedy comparison had a positive difference of +0.00357 on 480 passages. The samples and search methods both changed. The new score gain alone gives little evidence of a closer match to the intended passage. [Greedy decoding](history/cloud3-h18.md) · [Earlier guidance](history/cloud3-h211.md) · [New paired comparison](history/cloud3-h3-specificity.md)
+**Would the same score increase appear on the wrong passage?** We held each English output fixed and substituted the other source and reference pairs from its work. On 340 new passages, blocking pairs with guidance raised COMET by 0.00792 on the correct pair and by 0.00769 on other pairs. The difference was +0.00023, with a 97.5% interval of [−0.00314, +0.00352]. The earlier greedy comparison had a positive difference of +0.00357 on 480 passages. The samples and search methods both changed. For these earlier changes to NLLB, the score gain alone gives little evidence of a closer match to the intended passage. [Greedy decoding](history/cloud3-h18.md) · [Earlier guidance](history/cloud3-h211.md) · [New paired comparison](history/cloud3-h3-specificity.md)
 
 We also studied [reference choice](history/cards/01-translator-style.md), [semantic roles](history/cards/02-semantic-roles.md) and [prioritization for expert review](history/cards/03-expert-review.md). The [first 45 CPU checks](history/cards/README.md) and [six follow-ups](history/cards-transfer-summary.md) cover 51 runs. On controlled examples, adding case information improved the choice of action and direction from 329 to 375 of 432. Shortening natural passages to the event span left 33 of 46 directions correct, with three gains and three losses. Both tasks use predefined answers.
 
 ### Limits
 
-The controlled panels exclude known adapter exposures and near-duplicate sources under the recorded filters. They can still share works across rounds. A single English reference may omit valid readings. A glossary match is a lexical diagnostic. Some AI-assisted reviews used the English reference alone. Later reviews started from the Sanskrit source. Both lack independent Sanskrit expert labels. Claims about the fidelity of a complete passage therefore remain provisional.
+The internal samples drawn from the training partition exclude known adapter exposures and near-duplicate sources under the recorded filters. They can still share works across rounds. A single English reference may omit valid readings. A glossary match is a lexical diagnostic. Some AI-assisted reviews used the English reference alone. Later reviews started from the Sanskrit source. Both lack independent Sanskrit expert labels. Claims about the fidelity of a complete passage therefore remain provisional.
 
 ## Reproduction guide
 
-The default branch contains the IndicTrans2 notebook and the tracking entry point. The [research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/colab-accuracy-20261222) contains the NLLB pipeline, configurations, aggregate measurements and notebooks.
+The default branch contains the IndicTrans2 notebook and the tracking entry point. The [research branch](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/Experiments/R) contains the NLLB pipeline, configurations, aggregate measurements and notebooks.
 
 ```bash
-git clone --branch colab-accuracy-20261222 https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation.git
+git clone --branch Experiments/R https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation.git
 cd Sanskrit-English-Machine-Translation
 uv sync --extra cpu
 .venv/bin/python -m sanskrit_mt audit
 ```
 
-**Recalculate the results without a model.** The [NumPy example](history/cloud3-h3-reproduce.md) uses [17 group totals](history/cloud3-h3-family-totals.json) to reconstruct 24 scores and 36 paired estimates, including interactions and confidence intervals. The inputs contain no individual translations. After checkout, this check requires only NumPy. You can skip the corpus audit.
+**Recalculate the results without a model.** The [H4 guide](history/cloud4-reproduce.md) recomputes 25 sets of six scores and their contrasts from anonymous group totals. The [earlier NumPy example](history/cloud3-h3-reproduce.md) uses [17 group totals](history/cloud3-h3-family-totals.json) to reconstruct 24 scores and 36 paired estimates, including interactions and confidence intervals. The inputs contain no individual translations. After checkout, this check requires only NumPy. You can skip the corpus audit.
 
 Use Python 3.12 and `uv` for the translation pipeline. The first audit requires access to the pinned corpus. For an existing checkout, [the configuration](configs/baseline.toml) records the expected counts and checksums. The local command `.venv/bin/python -m tracking ui` opens the MLflow history for runs recorded on that machine.
 
@@ -191,6 +222,7 @@ Use Python 3.12 and `uv` for the translation pipeline. The first audit requires 
 | Reproduce the second round | [Input requirements](history/cloud2-colab.md) · [Repetition](notebooks/H1.1-RepeatWindow.ipynb) · [Word sense](notebooks/H2.1-Guided.ipynb) |
 | Inspect the paired replication | [Sampling, search and scoring](history/cloud3-methods.md) · [Analysis plan](history/decisions/0072-selective-decoding.md) · [Verification](history/decisions/0076-quality-verification.md) |
 | Trace a result to its first publication | The [log of 38 runs](history/cloud3-runs.md) links each run to its plan, report, data and original commit. The 30 reports cover overlapping samples. |
+| Check direct translation and draft editing | [Protocol](history/decisions/0091-translation-threshold.md) · [Matched pairs](history/decisions/0096-draft-experiment.md) · [Recalculate H4](history/cloud4-reproduce.md) |
 | Reuse aggregate results | [Training and first round](history/translation-results-en.tsv) · [Second round](history/cloud2-translation-results-en.tsv) · [42 English result rows](history/cloud3-translation-results-en.tsv) |
 
 The aggregate reports can be inspected without running a model. Reproducing the controlled Colab studies requires the corresponding private input bundle and a GPU. For the 340-passage study we ran inference on CPU. The repository documents its protocol and reports aggregate results. The input bundles, adapter weights, per-passage outputs and review keys remain private.
