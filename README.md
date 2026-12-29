@@ -18,6 +18,8 @@ How much of a Sanskrit passage survives translation into English? We study how t
 
 **Within NLLB, the strongest setting depends on the question.** On the same 340 new passages, guided generation with repeated token pairs blocked led the four main methods on BLEURT and COMET. Ordinary search with pair blocking had the lowest MetricX loss. Guidance with triple blocking matched the most reference senses. Neither primary comparison met both criteria. [Read the paired results](history/cloud3-h3.md)
 
+**Contrastive decoding preserved both copies in the Qwen3-4B pilot.** Greedy and all eight contrastive settings copied the same two Sanskrit passages out of 120. Contrastive generation took 44–61% longer. The stricter P3 setup had zero detected copies on 60 overlapping passages with greedy alone. [Results and token analysis](history/contrastive/RESULTS-EN.md) · [Kaggle notebook](notebooks/Contrastive-Decoding-Kaggle.ipynb)
+
 ## Models and data
 
 | Model | Question | Evaluation |
@@ -25,6 +27,7 @@ How much of a Sanskrit passage survives translation into English? We study how t
 | [IndicTrans2 Distilled 200M](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/main/notebooks/indictrans2-a0-a4.ipynb) | What happens when dictionary glosses are appended to the source during fine-tuning and inference? | A cleaned test split of 5,552 pairs, with 1,580 training and 1,000 validation pairs |
 | [NLLB-200 Distilled 600M](configs/baseline.toml) | How do sampling, decoding and the choice of word sense change the translation? | 5,587 validation pairs and separate controlled studies drawn from the training partition |
 | [Codex assistant based on GPT-6](history/decisions/0091-translation-threshold.md) | How much does a new translation change the result, and does an NLLB draft help? | 740 internal passages selected for vocabulary, 400 validation records and 480 passages in a separate randomized comparison |
+| [Qwen3-4B with five SONAR examples](history/contrastive/RESULTS-EN.md) | Does a language or source contrast reduce copying without lowering BLEURT or chrF2? | 120 passages from the reconstructed train split, including the 60 used for the P3 check |
 
 The first two models use [LoRA adapters](https://arxiv.org/abs/2106.09685). The [IndicTrans2](https://arxiv.org/abs/2305.16307) notebook prepares its own split from [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). The [NLLB](https://arxiv.org/abs/2207.04672) pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The training pipelines differ in data preparation and training budget. We compare systems **within each study**. Codex received Sanskrit in IAST in an interactive session. A separate experiment supplied an English draft to half of the inputs.
 

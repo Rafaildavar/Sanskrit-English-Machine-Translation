@@ -1,5 +1,11 @@
 # История экспериментов
 
+## Контрастивное декодирование Qwen3-4B с пятью примерами SONAR
+
+В пилоте на восстановленном train все восемь вариантов сохранили те же две копии из 120 ответов, что и greedy. Время генерации выросло на 44–61%. В P3 на 60 из этих же запросов у greedy уже не было копий. Отдельно проверены строгий повтор и вероятности токенов в двух скопированных ответах.
+
+[Отчёт](contrastive/README.md) · [English summary](contrastive/RESULTS-EN.md) · [Сводная таблица](contrastive/summary.tsv) · [Запуск на Kaggle](../notebooks/Contrastive-Decoding-Kaggle.ipynb) · [Проверка готовых переводов на CPU](../notebooks/Contrastive-Output-Audit.ipynb)
+
 ## Порог BLEURT-20 и роль переводчика
 
 **[Итоги H4 за 28 декабря](cloud4-results.md)** · [25 строк для таблицы](cloud4-translation-results-en.tsv) · [Пересчитать результаты](cloud4-reproduce.md) · [Сводные данные](cloud4-results.json)

@@ -1,0 +1,86 @@
+{
+  "data_sha256": "114654039752d4e720eb0b59c53f32698f9186c76574217ce7cc4db4df0999f5",
+  "selection_sha256": "87c790e5f708ba7ca0b36c85f12811ad93c20c76643d334e53638d1a60ff24b3",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "panels": {
+    "p2_120": {
+      "n": 120,
+      "genre": {
+        "epic": 20,
+        "poetry": 20,
+        "purana": 20,
+        "religious": 20,
+        "treatise": 20,
+        "vedic": 20
+      },
+      "n_works": 25,
+      "pool": 391413,
+      "n_examples": 600,
+      "n_distinct_examples": 592,
+      "n_first_prompts_matched": 120,
+      "n_retry_prompts_matched": 0,
+      "n_same_work_top5": 0,
+      "n_all_same_work_top5": 0,
+      "n_queries_with_twin": 0,
+      "n_skipped_twins": 3,
+      "n_exact_source_top5": 0,
+      "n_exact_reference_top5": 0,
+      "n_reference_substrings_prompt": 0,
+      "n_batches": 31,
+      "min_batch_size": 2,
+      "max_width_tokens": 2558,
+      "median_width_tokens": 741.0,
+      "mean_cosines_by_rank": [
+        0.5245626961191495,
+        0.508925714592139,
+        0.5031514957547187,
+        0.4986366406083107,
+        0.49557075997193656
+      ],
+      "source_sha256": "856138869391741b230807cce05515f0e2e609e71349347e3bd37365d89c1939",
+      "tokenized_sha256": "c4d6dedd640c3f6dc88e1f67f030d47fdfd086a2b3f940a6e72e8dea7bbdabe7",
+      "max_sonar_query_pieces": 136,
+      "n_selected_neighbors_over512": 0
+    },
+    "p3_60": {
+      "n": 60,
+      "genre": {
+        "epic": 10,
+        "poetry": 10,
+        "purana": 10,
+        "religious": 10,
+        "treatise": 10,
+        "vedic": 10
+      },
+      "n_works": 19,
+      "pool": 390875,
+      "n_examples": 300,
+      "n_distinct_examples": 299,
+      "n_first_prompts_matched": 60,
+      "n_retry_prompts_matched": 60,
+      "n_same_work_top5": 51,
+      "n_all_same_work_top5": 22,
+      "n_queries_with_twin": 7,
+      "n_skipped_twins": 0,
+      "n_exact_source_top5": 3,
+      "n_exact_reference_top5": 0,
+      "n_reference_substrings_prompt": 0,
+      "n_batches": 16,
+      "min_batch_size": 1,
+      "max_width_tokens": 2375,
+      "median_width_tokens": 673.5,
+      "mean_cosines_by_rank": [
+        0.5931759451826414,
+        0.530361392100652,
+        0.5224778026342392,
+        0.5168722992142042,
+        0.5131141861279805
+      ],
+      "source_sha256": "572333127eb68efcb871964bb9f68d6295d0cc8a87e8c64f996d20ebbaf1b118",
+      "tokenized_sha256": "5078daea7400d035cbb91751cb0409b6c73effd3193b5f08f535f94f8cd91594",
+      "max_sonar_query_pieces": 136,
+      "n_selected_neighbors_over512": 0
+    }
+  },
+  "input_sha256": "0fba598c00771319b5c53058755c79eb8b57192f1f44a21c398e4483f18bd2f7"
+}
