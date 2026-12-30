@@ -8,15 +8,17 @@ A Sanskrit speaker accepts a leaf, a flower, fruit or water offered with devotio
 
 We study when training, decoding, lexical guidance and retrieval help preserve the meaning of a passage in [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). We check automatic scores alongside the English terms and the actions, participants and relations that survive translation.
 
-## SONAR follow-up
+## How much did retrieval and the translator each add?
 
-With the same retrieved examples for 300 passages from the cleaned official test, replacing Qwen3-4B with Qwen4-35B-A3B raised mean **BLEURT-20 from 0.50426 to 0.52014** and mean sentence chrF2 from **31.66 to 35.35**. After excluding nine passages whose full reference appeared in a demonstration, the BLEURT-20 difference was +0.02317. The interval for the full comparison includes zero when resampling the 12 works. This follow-up was run after the submitted report.
+[Section 6.4](report/sanskrit-english.pdf#page=24) compares LaBSE and SanskritGemma on 100 test passages, then separates two changes on a second sample of 300 passages. With Qwen3-4B, adding SONAR examples raised mean BLEURT-20 from **0.45124 to 0.50426**. With the same prompts, Qwen4-35B-A3B reached **0.52014**. The first gain held in all 12 works. The second held in ten, and its 95% interval includes zero when resampling works.
+
+The full English reference appeared in a retrieved example on nine passages. Ignoring punctuation and spacing raised that count to 14. On the other 286 passages, mean BLEURT-20 rose by **0.03733** with retrieval and by **0.02481** with the change of translator. [Paired comparisons](report/evidence/rag/p3-contrasts.csv) · [Original retrieval studies](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/652d0520ffc782b375dd58026d354a4592a0f72c/julia_results)
 
 [Analysis and figure](history/sonar-qwen4/README.md) · [Paired scores](history/sonar-qwen4/paired_scores.csv) · [Notebook](notebooks/SONAR-Qwen4.ipynb) · [Reproduce the run](scripts/sonar_api/README.md)
 
 ## Results
 
-Compare the two conditions **within each row**. In the submitted report, only IndicTrans2 was evaluated on the cleaned official test. The other studies in this table use validation data, internal samples or a separate split by work.
+Compare the two conditions **within each row**. IndicTrans2 used the full cleaned official test. The two Qwen test samples share five IDs. The other comparisons use validation data, internal samples or a separate split by work.
 
 | Experiment | Evaluation sample | What changed |
 |---|---|---|
@@ -26,6 +28,9 @@ Compare the two conditions **within each row**. In the submitted report, only In
 | [Direct translation · GPT-6-based Codex assistant](history/cloud4-results.md) | Two internal samples of 400 and 340 passages | Mean BLEURT-20 rose from **0.43437 to 0.56863** and **0.42145 to 0.54933** over fixed NLLB baselines. [Showing a draft](history/cloud4-draft.md) gave no clear additional benefit in a separate study. |
 | [Qwen3-4B · retrieval](report/evidence/original-p2-overall.tsv) | 180 passages from held-out works | Five same-genre examples raised mean sentence chrF2 from **21.46 to 24.67** relative to zero examples. |
 | [Qwen3-4B · contrastive decoding](history/contrastive/RESULTS-EN.md) | 120 passages from reconstructed training data | Greedy decoding and all eight alternatives copied the **same 2 of 120** Sanskrit inputs. The alternatives took 44–61% longer. |
+| [Qwen3-4B · retrieval encoders](report/evidence/rag/p0-corpus.csv) | 100 test passages | Five unrestricted examples with LaBSE gave **28.03** corpus chrF2 and SanskritGemma gave **31.41**. Without examples the score was **25.34**. |
+| [Qwen3-4B · SONAR](report/evidence/rag/p3-means.csv) | 300 matched test passages, 50 per genre | Allowing examples from all works with a budget of ten raised mean sentence chrF2 from **24.06 to 31.66**. |
+| [Qwen4-35B-A3B · fixed SONAR prompts](history/sonar-qwen4/README.md) | The same 300 test passages | Compared with Qwen3, mean sentence chrF2 rose from **31.66 to 35.35**. Qwen4 scored higher on BLEURT-20 for **179 of 300** passages. |
 
 The controls address different errors. Blocking loops helped the model finish. Lexical guidance put more target words into the candidate lists. Neither result establishes who performed an action. The AI reviews are exploratory, and independent Sanskrit expert judgments are still needed.
 
@@ -43,7 +48,7 @@ python3 -m venv .venv
 .venv/bin/python scripts/verify_results.py
 ```
 
-Run `python -m scripts.sonar_api.analyze` separately to verify the SONAR follow-up from the saved paired scores.
+The same command checks the P0 corpus counts and reconstructs the eight P3 systems and 52 paired comparisons. Run `python -m scripts.sonar_api.analyze` for the additional diagnostics in the Qwen4 study.
 
 The main script checks the saved IndicTrans2 and NLLB results, reconstructs the H3 and H4 comparisons from anonymous group totals, and checks retrieval, copying and retry counts. It also checks the Overleaf archive against the LaTeX source. [Methods and reproducibility limits](docs/reproduction.md) explain what can be recovered from aggregates.
 
@@ -57,6 +62,6 @@ The [notebook guide](notebooks/README.md) lists the required inputs for each stu
 
 ## Team and license
 
-**Rafail Davar** prepared the NLLB data, trained and compared adapters, and studied decoding and translation quality. **Yulia Vasilyeva** prepared the IndicTrans2 data and dictionary pipeline and compared fine-tuning with and without glosses.
+**Rafail Davar** prepared the NLLB data, trained and compared adapters, studied decoding and translation quality, and tested Qwen4 on the fixed SONAR prompts. **Yulia Vasilyeva** prepared the IndicTrans2 data and dictionary pipeline and evaluated Qwen3 with LaBSE, SanskritGemma and SONAR.
 
 The project code uses the [Apache License 2.0](LICENSE). The [corpus](https://huggingface.co/datasets/buddhist-nlp/mitrasamgraha-released-data-only), dictionaries and model weights retain their own terms.

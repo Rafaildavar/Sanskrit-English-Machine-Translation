@@ -3,53 +3,45 @@
 
 \subsection{Which changes earned their place?}
 
-Blocking repeated triples gave NLLB its largest gain. At the selected
-checkpoint it added 6.07 validation chrF2 points over greedy search,
-versus 1.87 for deleting loops afterwards. Both primary learned metrics
-also improved on a separate general sample. Blocking can still suppress
-valid repetition in verse.
+Blocking repeated triples gave NLLB its largest gain, 6.07 validation
+chrF2 points over greedy search versus 1.87 for deleting loops afterwards.
+Both primary learned metrics improved on a separate general sample.
+Blocking can still suppress valid repetition in verse.
 
 Appending dictionary entries hurt IndicTrans2 in the small training run.
-Guided NLLB search supplied more desired expressions, especially frequent
-senses. In the replication, changing the candidate list added 49 matches.
-Switching from frequency to context on that list added one. Most missing
-relations were absent from every candidate, beyond the reach of a ranker.
+Guided NLLB search added 49 sense matches in the replication. Switching
+from frequency to context on that list added one. A ranker could not
+recover relations absent from every candidate. Direct translation
+passed the H4 target on both lexical samples and the validation subset.
+Showing a draft gave no clear further benefit.
 
-Switching translators produced the largest gains on learned metrics.
-Direct translation passed the H4 mean BLEURT target on both lexical
-samples and the validation subset. Showing a draft gave no detectable
-further gain. Retrieval improved Qwen3's average overlap on held-out
-works. Contrastive decoding changed many answers but retained both known
-copies. A retry removed the visible symptom. All three inspected
-replacements still contained errors.
+On 100 test passages, unrestricted SanskritGemma retrieval gave the
+highest corpus chrF2 with five examples. On the 300-passage sample,
+adding SONAR examples to Qwen3 raised mean BLEURT by 0.05302.
+Switching to Qwen4 with those examples added 0.01588. Only the first
+gain held across all 12 works. The training pilot also showed why an
+apparently successful retry warrants review. It removed two copies
+but left errors in meaning.
 
 \subsection{Limits on interpretation}
 
-\paragraph{Samples and training.}
-We trained one adapter per condition. Cluster intervals capture
-variation across works only. The lexical samples share families,
-validation guided model selection, and P2 repartitioned prepared data.
-Only IndicTrans2 used the cleaned official test for evaluation.
-Scores across these splits cannot establish a system ranking.
+We trained one adapter per condition. Several lexical samples share
+works. IndicTrans2 used the full cleaned test, whereas the Qwen studies
+used subsets or separate splits. Model selection on these data and
+overlap with retrieved examples limit generalization. Scores across
+samples cannot establish a system ranking.
 
-\paragraph{Judgment and reproducibility.}
-A single reference may omit context or use a synonym. The interactive
-assistant had shared history and may have recognized familiar texts.
-We cannot reproduce its outputs exactly. It also judged its own
-translations in the H4 relation check. No independent experts assessed
-the adequacy of the competing translations.
+One English reference may omit context. The interactive assistant had
+shared history and judged its own H4 translations. API outputs can
+change. Independent experts have yet to assess translation adequacy.
 
 \subsection{The next discriminating experiment}
 
-Reserve whole works before choosing prompts. Screen for near-duplicates
-and vary one retrieval or decoding choice at a time. Compare greedy
-decoding, flagged retries and direct translation on identical inputs.
-Have independent bilingual readers identify actions, participants,
-polarity and quantities in Sanskrit before seeing anonymous translations
-in random order. Report agreement, disagreements and uncertainty by work.
-A correct term earns no credit for a reversed action.
+Reserve whole works before choosing prompts. Screen for close matches
+on both sides of each example. Cross two translators with and without
+retrieval on the same passages. Have bilingual readers identify actions,
+participants, polarity and quantities in Sanskrit before seeing anonymous
+translations in random order. Report disagreements and uncertainty by work.
 
-\finding{Bottom line.}{Our experiments reliably measure whether an
-answer is complete and whether it uses a target term. Establishing
-whether it preserves a claim requires independent reading against
-the Sanskrit.}
+\finding{Bottom line.}{Retrieved examples helped consistently on this
+sample. A correct term or a higher score can still hide a reversed action.}

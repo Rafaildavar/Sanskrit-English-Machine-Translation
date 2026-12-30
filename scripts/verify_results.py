@@ -2,6 +2,7 @@
 
 import csv
 from decimal import Decimal
+import hashlib
 from html import unescape
 import json
 from pathlib import Path
@@ -127,6 +128,44 @@ def verify_decoding():
     print(f"NLLB: {greedy} to {score(blocked)} chrF2, gain {changes[0]}.")
 
 
+def verify_rag_pairs():
+    """Match the report's shared prompt comparison to the published SONAR run."""
+    record = "history/sonar-qwen4/paired_scores.csv"
+    manifest = json.loads((DATA / "rag/provenance.json").read_bytes())
+    original = ROOT / record
+    require(
+        hashlib.sha256(original.read_bytes()).hexdigest() == manifest["sha256"][record],
+        "The Qwen comparison file has changed since the report was built.",
+    )
+    columns = {
+        "sentence_id": "sentence_id",
+        "work": "work_id",
+        "genre": "genre",
+        "examples": "n_examples",
+        "same_work": "same_work_demo",
+        "literal": "reference_in_demo",
+        "commentary": "qwen4_commentary",
+        "E1S_10_bleurt": "qwen3_bleurt",
+        "E1S_10_chrf": "qwen3_chrf",
+        "Q4_bleurt": "qwen4_bleurt",
+        "Q4_chrf": "qwen4_chrf",
+    }
+    with (
+        original.open(encoding="utf-8", newline="") as src,
+        (DATA / "rag/p3-paired.csv").open(encoding="utf-8", newline="") as dst,
+    ):
+        pairs = zip(csv.DictReader(src), csv.DictReader(dst), strict=True)
+        for ref, paper in pairs:
+            for field, key in columns.items():
+                a, b = ref[key], paper[field]
+                if field.endswith(("_bleurt", "_chrf")):
+                    ok = abs(float(a) - float(b)) < 1e-9
+                else:
+                    ok = a == b
+                require(ok, f"RAG mismatch for {ref['sentence_id']} in {field}")
+    print("SONAR: the Qwen3 and Qwen4 matched rows agree with the archived run.")
+
+
 def main():
     if not __debug__:
         raise SystemExit("Run without -O so the statistical checks can use assertions.")
@@ -134,7 +173,8 @@ def main():
     verify_snapshots()
     verify_indictrans()
     verify_decoding()
-    for study in ("cloud3_h3", "cloud4", "retrieval"):
+    verify_rag_pairs()
+    for study in ("cloud3_h3", "cloud4", "retrieval", "rag"):
         print(f"\nChecking {study}", flush=True)
         subprocess.run([sys.executable, str(DATA / f"verify_{study}.py")], check=True)
     print("\nAll public result checks passed.")

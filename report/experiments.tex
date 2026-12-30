@@ -19,9 +19,9 @@ one through six.  With $\beta=2$ the score is
 \end{equation}
 The calculation ignores whitespace and preserves case.  We also report
 chrF++ with word unigrams and bigrams~\citep{popovic2017chrfpp}, and
-BLEU~\citep{papineni2002bleu} with 13a tokenization.  Section~\ref{sec:retrieval} also reports the mean
-of passage-level chrF2 scores. This weights each passage equally,
-whereas pooling counts gives longer passages greater influence.
+BLEU~\citep{papineni2002bleu} with 13a tokenization. In the SONAR studies
+we average sentence chrF2, giving each passage equal weight. Corpus
+chrF2 pools counts, giving longer passages greater influence.
 
 \paragraph{Learned metrics.}
 \href{https://huggingface.co/Unbabel/wmt22-comet-da}{COMET-DA}~\citep{rei2022comet}
@@ -147,9 +147,9 @@ tests whether the metric rewards a correct relation when the competing
 wording resembles the reference.
 
 \paragraph{Additional studies.}
-Direct translation (Section~\ref{sec:direct}) reuses H2.1 and H3,
-adds a validation subset and tests drafts on H1.1. The retrieval study
-(Section~\ref{sec:retrieval}) uses a separate work holdout and a
-training-only pilot. The H4 threshold applies to mean BLEURT.
-The Qwen3 decoder decision instead depends on reducing detected
-copies while preserving both mean quality scores.
+H4 reuses H2.1 and H3, adds a validation sample and tests drafts on
+H1.1. Section~\ref{sec:retrieval} separates the P2 work holdout from
+a training pilot on copying. Section~\ref{sec:rag} compares retrieval
+policies on 100 test queries, then studies SONAR retrieval and the
+choice of translator on 300 queries. Five test IDs occur in both
+samples. We analyse the samples separately.

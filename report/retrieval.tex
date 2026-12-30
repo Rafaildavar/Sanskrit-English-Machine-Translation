@@ -76,7 +76,7 @@ source verbatim, but the original study did not record a copy rate.
 \subsubsection{A training-only test of contrastive decoding}
 \label{sec:contrastive}
 
-The team's prepared training CSV was unavailable. We rebuilt
+Before the prepared CSV was available, we rebuilt
 391,533 nonempty pairs from the public training split and a
 \href{https://huggingface.co/datasets/dharmamitra/mitrasamgraha-dataset/tree/a792673ced11e4cf73a6cccfdedae6b09c3f4e09}{catalogue of 49 works}.
 For 41 visible P2 identifiers, the text excerpts, document and genre
@@ -166,8 +166,8 @@ weights. Two examples cannot establish how often such margins occur.
 
 \subsubsection{A stricter prompt and a different retrieval pool}
 
-We implemented the supplied P3 protocol on 60 of the 120 training
-queries, ten per genre. The supplied P3 notebook had no saved scores.
+We tested P3 on 60 of the 120 training queries, ten per genre.
+Section~\ref{sec:rag} reports the later P3 runs on official test inputs.
 We removed headers, selected verse numbers and footnotes and
 excluded \emph{Raghuva\d{m}\'{s}a} from retrieval. We combined
 a stricter English instruction with a mask of 41,322 token IDs
@@ -203,7 +203,7 @@ zero-weight batch control changed two outputs. The highest
 P3 BLEURT was 0.49773 for language control at 0.7, where mean
 chrF2 fell to 31.344. On the seven queries with close demonstrations,
 greedy BLEURT averaged 0.56596. No complete English reference was
-detected in the prompts. With no detected
+found in these 60 prompts. With no detected
 greedy copies, a strict reduction was impossible on this sample.
 
 \paragraph{Detection limits.}

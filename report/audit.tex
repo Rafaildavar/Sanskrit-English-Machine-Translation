@@ -183,9 +183,10 @@ contrasts in Table~\ref{tab:vedic}.}
 \subsection{How to verify the comparisons}
 
 The accompanying archive contains the editable \LaTeX{} files, the
-bibliography and an \texttt{evidence/} directory. The source project is
-\href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/d3e0901045f34e58ee015e4a4bcfe10c3f7e5723}{Sanskrit--English Machine Translation, revision \texttt{d3e0901}}.
-The following records document the differences between experiments.
+bibliography and an \texttt{evidence/} directory. The adapter and
+decoding records come from
+\href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/d3e0901045f34e58ee015e4a4bcfe10c3f7e5723}{revision \texttt{d3e0901}}.
+The links below identify the source of each comparison.
 
 \paragraph{Adapters.}
 The \href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/379d1b80acb6dbf98e5ad5fc1e0253b337665f5f/notebooks/indictrans2-a0-a4.ipynb}{IndicTrans2 notebook}
@@ -206,15 +207,24 @@ of single groups. H4 includes the draft comparison and fixed-list
 bounds. A full rerun of the individual randomization test would
 require the underlying pairs.
 
-\paragraph{Retrieval.}
-We transcribed the tables from the P2 notebook and checked
-them against the accompanying findings memo. The P3 notebook
-provides the later protocol. The
-\record{contrastive/RESULTS-EN.md}{training pilot} records our actual
-decoder runs, paired score changes, replay and retry diagnostics.
-We include the visible aggregate outputs of P2 and the follow-up
-tables. The ByT5 segmentation proposal and a larger official test
-remain future experiments.
+\paragraph{Retrieval and decoding.}
+We checked the P2 notebook tables against the findings memo.
+The \record{contrastive/RESULTS-EN.md}{training pilot} records decoder
+runs, replay and retry diagnostics. For Section~\ref{sec:rag} we joined
+the \href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/652d0520ffc782b375dd58026d354a4592a0f72c/julia_results}{P0 and P3 exports at \texttt{652d052}}
+with the \href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/7b2febddd41ade81069072229c07b1bc215b8f40/history/sonar-qwen4}{Qwen4 comparison at \texttt{7b2febd}}.
+We recomputed both models' scores with
+\href{https://github.com/google-research/bleurt/tree/cebe7e6f996b40910cfaa520a63db47807e3bf5c}{Google BLEURT-20}.
+For Qwen3 E1S with ten examples we obtained 0.50425766.
+Every score agreed with the original within 0.000002. We retained
+the original column (mean 0.50425770) for all comparisons.
+
+\paragraph{Which runs have separate scores?}
+For P0 we kept the fixed 100-query sample separate from an earlier
+ten-query run. The threshold experiment (T13) displays the previous
+T12 results. We counted them once. In P3, the same-genre search
+allowing the query's work (E2S) has a progress log but no saved score
+table. We report only conditions with verifiable scores.
 
 \paragraph{Scope of the archive.}
 Compilation uses no external images or data files. Repeating generation
@@ -227,5 +237,6 @@ and the assistant's session history.
 maps each study to its source. \texttt{verify\_cloud3\_h3.py} checks
 the paired replication, \texttt{verify\_cloud4.py} reconstructs the
 direct and draft comparisons, and \texttt{verify\_retrieval.py}
-checks the reported query counts, token margins and retry arithmetic.}
+checks query counts, token margins and retries. \texttt{verify\_rag.py}
+recomputes the P3 contrasts from the matched rows.}
 \endgroup

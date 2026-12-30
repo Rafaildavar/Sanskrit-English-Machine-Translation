@@ -2,7 +2,7 @@
 
 [Project overview](../README.md) · [Final report](../report/sanskrit-english.pdf) · [Reproduction guide](reproduction.md) · [Run history](../history/README.md)
 
-The report covers the IndicTrans2 test, NLLB validation and paired experiments, direct translation, and retrieval with Qwen3. Results below follow the evaluation sample used in each study. A BLEURT score is a learned similarity measure. A score of 0.50 does not mean that half the translations are correct.
+The report covers the IndicTrans2 test, NLLB validation and paired experiments, direct translation, and retrieval with Qwen3 and Qwen4. Results below follow the evaluation sample used in each study. A BLEURT score is a learned similarity measure. A score of 0.50 does not mean that half the translations are correct.
 
 [Training](#training-and-dictionary-experiments) · [Paired comparisons](#translation-quality-on-matched-passages) · [Replication](#replication-on-340-new-passages) · [Direct translation](#direct-translation-and-the-value-of-a-draft) · [Retrieval](#retrieval-and-source-copying) · [Evaluation](#how-we-evaluate-meaning)
 
@@ -30,6 +30,8 @@ The report covers the IndicTrans2 test, NLLB validation and paired experiments, 
 | [NLLB-200 Distilled 600M](../configs/baseline.toml) | How do sampling, decoding and the choice of word sense change the translation? | 5,587 validation pairs and separate controlled studies drawn from the training partition |
 | [Codex assistant based on GPT-6](../history/decisions/0091-translation-threshold.md) | How much does a new translation change the result, and does an NLLB draft help? | 740 internal passages selected for vocabulary, 400 validation records and 480 passages in a separate randomized comparison |
 | [Qwen3-4B with five SONAR examples](../history/contrastive/RESULTS-EN.md) | Does a language or source contrast reduce copying without lowering BLEURT or chrF2? | Original P2 holdout of 180 passages, plus 120 from reconstructed train, including the 60 used for the P3 check |
+| [Qwen3-4B on the official test](../report/evidence/rag/p0-corpus.csv) | How do encoder, example count and metadata filters affect translation? | 100 test passages from 12 works |
+| [Qwen3-4B and Qwen4-35B-A3B](../report/evidence/rag/p3-contrasts.csv) | How much does SONAR add, and what happens when we reuse its examples with another translator? | 300 matched test passages, 50 per genre |
 
 The first two models use [LoRA adapters](https://arxiv.org/abs/2106.09685). The [IndicTrans2](https://arxiv.org/abs/2305.16307) notebook prepares its own split from [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). The [NLLB](https://arxiv.org/abs/2207.04672) pipeline pins the corpus and model revisions, audits 391,541 training pairs and converts the Sanskrit input to Devanagari (`san_Deva`). The output language is English (`eng_Latn`). We keep the 5,552-row NLLB test split out of method selection. The training pipelines differ in data preparation and training budget. We compare systems **within each study**. Codex received Sanskrit in IAST in an interactive session. A separate experiment supplied an English draft to half of the inputs.
 
@@ -198,6 +200,20 @@ On the 29 paired Vedic queries at ten examples, the gain over zero examples was 
 **The later decoding pilot used a different sample.** The original prepared CSV was unavailable. We rebuilt the public training split and checked the visible text excerpts, document and genre for 41 identifiers. We then selected 120 queries, restricted retrieval to other works and compared eight contrastive settings with greedy generation on the same inputs. None reduced copying. P3 used 60 of those queries with a changed prompt, script mask and retrieval pool. Greedy already had zero detected copies there.
 
 [Conditions and runtime](../history/contrastive/RESULTS-EN.md) · [Probe of 74 generated positions](../history/contrastive/probe-margins.tsv) · [Retry results](../history/contrastive/retry-summary.tsv) · [Kaggle instructions](../sanskrit_mt/contrastive/README.md)
+
+### Choosing examples and changing the translator
+
+On the [first test sample](../report/evidence/rag/p0-corpus.csv), Qwen3 scored **25.34 corpus chrF2** without examples. Among the settings with complete coverage, unrestricted retrieval by SanskritGemma-256 gave the highest chrF2 with five examples (**31.41**) and the highest BLEU with ten (**10.10**). A classifier supplied a genre for 16 of 37 unlabelled passages. It did not improve the hybrid's corpus chrF2. This sample shares five passages with the SONAR study below.
+
+For [SONAR](../report/evidence/rag/p3-means.csv), we matched the 300 inputs to the corresponding rows from the 600-query baseline. All three rows use the same test references.
+
+| Translator and examples | Mean sentence chrF2 | Mean BLEURT-20 | Change in BLEURT-20 from the preceding row |
+|---|---:|---:|---:|
+| Qwen3-4B without examples | 24.06 | 0.45124 | — |
+| Qwen3-4B with up to ten examples from all works | 31.66 | 0.50426 | +0.05302 |
+| Qwen4-35B-A3B with the same prompts | 35.35 | 0.52014 | +0.01588 |
+
+With whole works resampled, the 95% intervals are **[0.02549, 0.08391]** for retrieval and **[−0.00783, 0.03808]** for switching translators. The second estimate is less certain across works. The settings were chosen after inspecting the scores. Qwen4 was tested only with retrieval. [Report, pp. 24–27](../report/sanskrit-english.pdf#page=24) · [Paired scores](../report/evidence/rag/p3-paired.csv) · [Sensitivity to reference overlap](../history/sonar-qwen4/README.md)
 
 ## How we evaluate meaning
 

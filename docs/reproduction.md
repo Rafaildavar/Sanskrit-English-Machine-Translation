@@ -19,10 +19,22 @@ The checks read the public archive. They do not download data, score new transla
 | [IndicTrans2 A0/A4](../report/evidence/adapters/indictrans2-test.tsv) | The notebook's saved table agrees with the test counts and metrics in the report data. |
 | [NLLB decoding](../history/decoding-results.tsv) and [H3](../history/cloud3-h3-reproduce.md) | The reported gain matches the two fixed-checkpoint scores. The replication uses the same 17 families and 10,000 paired draws to reconstruct scores and effects. |
 | [H4](../history/cloud4-reproduce.md) | The group totals reproduce 427 estimates with intervals and leave-one-group-out ranges, including the draft and candidate-selection studies. |
-| [P2 and P3](../report/evidence/verify_retrieval.py) | The original holdout totals agree with genre means. The training pilot retains its stated denominators, copy counts, 74 token margins and retry arithmetic. |
+| [P2 and the P3 training pilot](../report/evidence/verify_retrieval.py) | The original holdout totals agree with genre means. The training pilot retains its stated denominators, copy counts, 74 token margins and retry arithmetic. |
+| [P0 and P3 test samples](../report/evidence/verify_rag.py) | The pooled counts reconstruct 23 corpus rows. On 300 matched IDs, eight systems yield 52 comparisons across metrics and subsets, with uncertainty by passage and by work. |
 | [Report bundle](../report/overleaf.zip) | The files inside the Overleaf archive match the checked-in source and evidence. |
 
-The [evidence index](../report/evidence/README.md) identifies every input. To run one calculation, execute the corresponding `verify_*.py` file in `report/evidence/`. The paired analyses work from group totals. Individual judgments, model outputs and the interactive assistant session remain private. Aggregate checks cannot reconstruct the original assistant or provide independent expert evaluation.
+The [evidence index](../report/evidence/README.md) identifies every input. To run one calculation, execute the corresponding `verify_*.py` file in `report/evidence/`. H3 and H4 use group totals. The matched P3 study uses individual numeric scores. The assistant’s individual H4 outputs and review session remain private. Aggregate checks cannot reconstruct the original assistant or provide independent expert evaluation.
+
+### Rebuild the retrieval evidence from the original exports
+
+With Git history containing [the Qwen comparison](https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/7b2febddd41ade81069072229c07b1bc215b8f40), run the following from the repository root. This optional step rewrites the files in [`report/evidence/rag/`](../report/evidence/rag/). It reads the pinned Git blobs, verifies the prompt digests, matches sources and references by ID, and recomputes the original corpus scores and sentence chrF2. It uses saved BLEURT values and makes no inference requests.
+
+```bash
+.venv/bin/python -m pip install "sacrebleu==2.6.0"
+.venv/bin/python -m scripts.build_rag_evidence
+```
+
+See the [Qwen4 run guide](../scripts/sonar_api/README.md) for generation and the separate BLEURT-20 check.
 
 ## Local pipeline
 

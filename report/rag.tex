@@ -1,0 +1,250 @@
+\subsection{Choosing the examples and the translator}
+\label{sec:rag}
+
+\subsubsection{Which examples helped on 100 test passages?}
+\label{sec:fixed100}
+
+We first held Qwen3-4B fixed and changed how it found bilingual
+examples. We searched training sources with LaBSE~\citep{feng2022labse}
+or \href{https://huggingface.co/karthikrajgopal/sanskritgemma-256}{SanskritGemma-256},
+excluding the query's document group. The P0 instruction, greedy
+decoding and 256-token limit stayed fixed. All rows in
+Table~\ref{tab:fixed100} use the same 100 test passages from 12 works.
+Without examples, Qwen3 scored 3.30 BLEU and 25.34 corpus chrF2.
+We counted each duplicated baseline row once. Cosine
+similarity determined the ranking. The prompt included both sides of
+each retrieved pair.
+
+\begin{table}[!htb]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+& & \multicolumn{2}{c}{Five examples} &\multicolumn{2}{c}{Ten examples}\\
+\cmidrule(lr){3-4}\cmidrule(l){5-6}
+Encoder & Search policy & BLEU & chrF2 & BLEU & chrF2\\
+\midrule
+LaBSE & All genres & 6.93 & 28.03 & 7.99 & 29.78\\
+& Genre & 6.22 & 27.78 & 6.07 & 27.71\\
+& Period & 5.93 & 27.40 & 6.31 & 27.76\\
+& Hybrid & 7.66 & 29.06 & 7.76 & 29.29\\
+\midrule
+SanskritGemma & All genres & 9.99 & \textbf{31.41} & \textbf{10.10} & 30.92\\
+& Hybrid & 9.14 & 31.12 & 9.53 & 30.60\\
+& Period & 8.17 & 29.56 & 8.57 & 29.82\\
+& Predicted genre & 9.17 & 30.95 & 9.31 & 30.30\\
+\bottomrule
+\end{tabular*}
+\caption{Corpus scores on the fixed P0 sample. Genre and period filters
+open the pool when the relevant label is unknown. The hybrid limits
+search to the same genre except for religious and unlabelled passages.
+Bold marks the best score per metric across both example counts.}
+\label{tab:fixed100}
+\end{table}
+
+\paragraph{How many examples?}
+Five SanskritGemma examples added 6.07 chrF2 points over
+the baseline. With LaBSE, mean BLEURT rose from 0.45747 without examples
+to 0.49585, 0.50379 and 0.49760 at $k=5,10,20$. At $k=30$ only 98
+outputs were scored. Requiring a known genre left just 63 of 100 queries.
+
+\paragraph{Why relax the genre filter?}
+Across eight religious works, we sampled 250 training passages per
+work. Mean LaBSE cosine similarity was
+0.541 within a work and 0.408 between works. Opening the pool helped
+LaBSE relative to the genre filter at both values of $k$.
+
+\paragraph{Can a classifier fill the gaps?}
+A multilayer perceptron selected by validation macro-F1 reached
+75.8\% accuracy and 0.633 macro-F1 on 3,500 labelled test rows.
+It assigned a genre at
+confidence 0.80 or higher to 16 of the 37 unlabelled queries. Using
+those predictions in the hybrid lowered chrF2 at both values of $k$.
+Routing five religious queries to an alternative genre lowered
+five-example chrF2 from 32.87 to 31.91 on the 18 religious passages.
+
+\clearpage
+\subsubsection{How much did SONAR retrieval add?}
+\label{sec:sonartest}
+
+For P3 we matched sentence IDs, Sanskrit sources and English references.
+The no-example baseline contained 600 test IDs with a mean BLEURT of
+0.45198. The rows labelled $k=5$ and $k=10$ contain identical
+answers. We counted each once and restricted Table~\ref{tab:sonar300}
+to the 300 IDs present in every retrieval condition.
+
+Of 5,552 test inputs, 729 matched a training source exactly after
+normalization or shared at least 70\% of their distinct character
+12-grams with one. For inputs of 5--11 characters we required 85\%
+of 5-grams. Shorter inputs required an exact match. Removing matches
+and duplicate test sources left 4,790 candidates. We took 50 per genre,
+rotating among works. The search pool contained 390,875 training pairs
+after reserving 60 development examples and excluding a misaligned work.
+Five test IDs also occur in Table~\ref{tab:fixed100}. The P3 prompt,
+cleaning and metric aggregation differ from P0.
+
+\begin{table}[!htb]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Run & Eligible examples & $k$ & Mean chrF2 & BLEURT & Retries & Flags\\
+\midrule
+E0 & None & -- & 24.06 & 0.45124 & 16 & 7\\
+E1 & Other works & 5 & 30.62 & 0.49328 & 1 & 1\\
+& & 10 & 30.76 & 0.49878 & 0 & 0\\
+E2 & Other works, same genre & 5 & 30.26 & 0.48894 & 0 & 0\\
+& & 10 & 30.32 & 0.49601 & 1 & 1\\
+E1S & All works & 5 & 31.38 & 0.49829 & 1 & 1\\
+& & 10 & \textbf{31.66} & \textbf{0.50426} & 0 & 0\\
+\bottomrule
+\end{tabular*}
+\caption{Mean sentence scores for Qwen3-4B on 300 matched P3 test
+inputs. All rows include the final answer after at most one retry.
+Flags count remaining language or copying warnings. Six of the seven
+flagged E0 answers also triggered the source-copy screen.}
+\label{tab:sonar300}
+\end{table}
+
+\paragraph{What mattered most?}
+With ten neighbours from other works, retrieval added 0.04754 BLEURT.
+Requiring the same genre then changed the score by $-0.00277$
+(95\% paired interval $[-0.00948,0.00395]$). Allowing the query's
+own work in the all-genre search added 0.00548 over E1. Examples
+from the same work reached 132 prompts.
+
+The best saved Qwen3 setting, E1S at $k=10$, improved on E0 in
+all 12 works and on 205 of 300 passages. The mean gain was 0.05302
+with 95\% intervals of $[0.04056,0.06552]$ when resampling passages
+and $[0.02549,0.08391]$ when resampling works. We selected this setting
+after seeing the results, so the comparisons are exploratory.
+
+\clearpage
+\subsubsection{What changed when Qwen4 translated the same prompts?}
+\label{sec:qwen4}
+
+We reused the ranked SONAR examples from E1S at $k=10$. We reproduced
+all 300 prompts with the original code and Qwen3 tokenizer. The closest
+example came last. To fit 4,096 tokens, eight prompts dropped one to
+three of the least similar examples. The other 292 retained all ten.
+
+We used \href{https://hub.neuraldeep.tech/docs}{NeuralDeep's API}
+with \texttt{qwen4-35b-a3b-noreason} at temperature zero and one user
+message per passage. Both translators had reasoning disabled and a
+384-token output limit. Qwen3 masked disallowed scripts while decoding.
+The API allowed us to check only the returned text. This comparison
+therefore covers the two inference setups as deployed. We did not
+test Qwen4 without examples.
+
+\begin{figure}[!htb]
+\centering
+\begingroup\setlength{\unitlength}{0.77pt}
+\footnotesize
+% Coordinates from evidence/rag/p3-contrasts.csv. x = 290 + 1030 * delta.
+\newcommand{\ragtick}[2]{%
+  \multiput(#1,16)(0,4){31}{\linethickness{0.25pt}\line(0,1){0.8}}%
+  \put(#1,6){\makebox(0,0){$#2$}}}
+\newcommand{\ragpoint}[8]{%
+  \put(0,#1){\makebox(0,0)[l]{#2}}%
+  \put(96,#1){\makebox(0,0){#3}}%
+  \put(152,#1){\makebox(0,0){#4}}%
+  \put(#5,#1){\linethickness{0.9pt}\line(1,0){#6}}%
+  \put(#7,#1){\circle*{6.5}}%
+  \put(442,#1){\makebox(0,0)[r]{$#8$}}}
+\begin{picture}(442,161)
+\put(0,153){\makebox(0,0)[l]{\textbf{Genre}}}
+\put(96,153){\makebox(0,0){\textbf{Qwen3}}}
+\put(152,153){\makebox(0,0){\textbf{Qwen4}}}
+\put(290,153){\makebox(0,0){\textbf{Difference and 95\% interval}}}
+\put(442,153){\makebox(0,0)[r]{\textbf{Change}}}
+\ragtick{207.6}{-0.08}\ragtick{248.8}{-0.04}
+\ragtick{331.2}{+0.04}\ragtick{372.4}{+0.08}
+\put(290,16){\linethickness{0.55pt}\line(0,1){124}}
+\put(290,6){\makebox(0,0){\textbf{0}}}
+\ragpoint{132}{\textbf{Overall}}{0.50426}{0.52014}{294.68}{21.55}{306.36}{+0.01588}
+\ragpoint{111}{Poetry}{0.48559}{0.54390}{328.41}{44.26}{350.05}{+0.05830}
+\ragpoint{94}{Epic}{0.51445}{0.54882}{308.79}{33.82}{325.41}{+0.03438}
+\ragpoint{77}{Purana}{0.49763}{0.52075}{295.84}{35.96}{313.81}{+0.02312}
+\ragpoint{60}{Vedic}{0.47423}{0.49156}{279.88}{53.36}{307.85}{+0.01733}
+\ragpoint{43}{Religious}{0.49250}{0.50574}{286.01}{35.61}{303.63}{+0.01324}
+\ragpoint{26}{Treatise}{0.56114}{0.51007}{197.54}{75.24}{237.40}{-0.05107}
+\end{picture}
+\endgroup
+\caption{Mean BLEURT-20 for 300 passages, 50 per genre. Dots show
+Qwen4 minus Qwen3. Bars give paired bootstrap intervals over passages.
+The vertical line marks no change.}
+\label{fig:raggenre}
+\end{figure}
+
+Mean BLEURT rose from 0.50426 to 0.52014, with the largest gain in
+poetry (Figure~\ref{fig:raggenre}). Qwen4 won 179 of 300 BLEURT
+comparisons and 221 by sentence chrF2.
+Mean chrF2 rose from 31.66 to 35.35, a gain of 3.70 points before
+rounding. The BLEURT gain of 0.01588 had
+a 95\% interval of $[0.00454,0.02546]$ across passage pairs.
+Ten of 12 works improved. Dropping any single work left a gain
+between 0.01167 and 0.02927.
+
+\paragraph{How much evidence is there for new works?}
+Resampling entire works widened the BLEURT interval to
+$[-0.00783,0.03808]$. The sample establishes a gain on these passages,
+with more uncertainty about other works. We used 1,000 paired passage
+draws and 10,000 draws of 12 works with replacement, averaging all
+passages in the sampled works. Intervals use the 2.5th and 97.5th
+percentiles, with separate random generators seeded at 42.
+
+\clearpage
+\subsubsection{When the example already contains the answer}
+\label{sec:overlap}
+
+The query reference never entered the prompt as a separate field.
+Yet nine references appeared in full inside longer English examples.
+A source-side duplicate screen can miss this overlap. Eight cases
+paired the treatise \texttt{T04tat} with the differently labelled
+\texttt{T04tatpa}. Excluding the query's work ID alone would leave
+those examples eligible.
+
+\begin{table}[!htb]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Sample & $n$ & Qwen3 & Qwen4 & Difference\\
+\midrule
+All E1S prompts & 300 & 0.50426 & 0.52014 & $+0.01588$\\
+Literal overlap & 9 & 0.85878 & 0.63906 & $-0.21973$\\
+Excluding literal overlap & 291 & 0.49329 & 0.51646 & $+0.02317$\\
+Excluding normalized overlap & 286 & 0.48864 & 0.51344 & $+0.02481$\\
+Other works only & 168 & 0.51589 & 0.52515 & $+0.00926$\\
+Other works, no literal overlap & 160 & 0.49946 & 0.51940 & $+0.01994$\\
+\bottomrule
+\end{tabular*}
+\caption{Mean BLEURT-20 on overlapping subsets of the same predictions.
+Literal matching ignores case and trims outer reference whitespace.
+An additional check ignores punctuation and spacing on both sides.
+The last two rows select prompts that contained only other works.}
+\label{tab:ragoverlap}
+\end{table}
+
+\paragraph{Does retrieval still help?}
+Ignoring punctuation and spacing flagged 14 prompts in total. On
+the remaining 286, Qwen3 scored 0.45131 without examples and 0.48864
+with them. The gain of 0.03733 persisted in all 12 works (95\% interval by work
+$[0.02328,0.05288]$). This post-hoc check can miss paraphrases.
+
+\paragraph{A change of speaker.}
+In passage 84 of \texttt{GV03sb}, the Seasons ask the gods for
+a share of the sacrifice. Qwen3 dropped the Seasons and put the request
+in the first person singular. Qwen4 retained the named speakers and
+the plural request. BLEURT rose from 0.46848 to 0.60808.
+
+\paragraph{A close textual match.}
+In the largest loss among the nine literal overlaps (\texttt{T04tat}, 55),
+the reference describes a distracted observer's vague perception.
+Qwen3 reproduced the reference up to punctuation. Qwen4 added a clause
+about true knowledge. BLEURT fell from 0.95776 to 0.55852. All 50
+treatise passages came from one work. Removing the eight literal matches
+reduced Qwen4's mean deficit from 0.05107 to 0.02190.
+
+\paragraph{An English answer can still fail.}
+One Qwen4 response (\texttt{GV01rvh}, 122) analysed the sentence until
+it hit the token limit. It passed the language check. We kept the
+first response in the comparison. Assigning it zero would lower the
+mean to 0.51886. A separate retry supplied a translation for review.

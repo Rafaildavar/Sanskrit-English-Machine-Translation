@@ -1,0 +1,63 @@
+{
+  "p0": {
+    "accepted_religious": 5,
+    "accepted_unknown": 16,
+    "genres": {
+      "Poetry": 9,
+      "Purana": 9,
+      "Religious": 18,
+      "Treatise": 9,
+      "Unknown": 37,
+      "Vedic": 18
+    },
+    "raw_baseline_rows": 200,
+    "religious_similarity": {
+      "between_documents": 0.408005028963089,
+      "religious_documents": 8.0,
+      "sampled_sentences": 2000.0,
+      "within_document": 0.5413002967834473
+    },
+    "unique_ids": 100,
+    "works": 12
+  },
+  "p3": {
+    "all_e0_bleurt": 0.451980638106664,
+    "all_e0_chrf": 23.86642389414171,
+    "available_baseline_ids": 600
+  },
+  "sha256": {
+    "history/sonar-qwen4/paired_scores.csv": "5294270ab60c47004c916911552d9133ff250e1cdd80d9dcd8cae1fe55639436",
+    "julia_results/data/artifacts/Sonar/E0_results/E0_scores_per_sentence.csv": "dfd780b5518767f7aa83a7ade3bf12d49032db1603240762d3c597b1bbee0dc4",
+    "julia_results/data/artifacts/Sonar/E1S_results/E1S_k10_V0.jsonl": "f5c82e425a22edf453fd28d06d4b7d87b70d68cac8dbd5277a073f943ddcc4b0",
+    "julia_results/data/artifacts/Sonar/E1S_results/E1S_scores_per_sentence.csv": "5f8071f21815034c9e05a17dc653d7270e807c65751751412ba231aa6a477034",
+    "julia_results/data/artifacts/Sonar/E1_results/E1_scores_per_sentence.csv": "e52c8c4f75da58439c6d36d27f9f9355792dc2a8bfb2702448bdabf481142fe5",
+    "julia_results/data/artifacts/Sonar/E2_results/E2_scores_per_sentence.csv": "c1a8ddd7a8bd4715d3cfd134dac33a95defb7f759cb16f7e57520ccdf5bf9f5c",
+    "julia_results/data/evaluation/baseline_eval_100.csv": "4ad8c8b7761ad4e968bc9375c68cf44fd81126cad0f618a07d0d7eb96eda3a1a",
+    "julia_results/data/genre_classification_sanskritgemma/known_label_test_metrics.csv": "e5ab750101ec22275acf11ae89057c7b30f6c32dba6805f6a2f9141b050306c8",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S2_SanskritGemma_GenreFiltered_20261222T113405Z/S2_SG256_k05_raw_outputs.csv": "32d73e1b3f04945bde1eed1bf7553c058a7acfdc88daa2472ba31cc4d8997d65",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S2_SanskritGemma_GenreFiltered_20261222T113405Z/S2_SG256_k10_raw_outputs.csv": "3d30348ac1fce95bd0847470b7505a698aa4feb41ec0849d5c393debb2aaf6d4",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S3_SanskritGemma_HistoricalPeriod_20261222T124117Z/S3_SG256_k05_raw_outputs.csv": "5db8dfabb4a703e85d2e5894c93c7d6d0243cc1753969c6634f2d6bfeadd8ed4",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S3_SanskritGemma_HistoricalPeriod_20261222T124117Z/S3_SG256_k10_raw_outputs.csv": "9081f08249f1c9e34c0bce1506e9a15f490e5d0741b98674e4865e12ef1811c9",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S4_ClassifierInformedGenre_20261222T145923Z/S4a_SG256_k05_raw_outputs.csv": "f5767f8fad4128989e024b5ae1c5e8c0e4983de147cf4a06511f3ae494188785",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S4_ClassifierInformedGenre_20261222T145923Z/S4a_SG256_k10_raw_outputs.csv": "e3e3446b0950628e37da3fd140a2e058510a62d00130d4505d9890e20c001406",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S4_ClassifierInformedGenre_20261222T145923Z/S4b_SG256_k05_raw_outputs.csv": "2e35eb8d3d6a2865c72493b797e134cf8850416463774a2a1247e4c456c2fd77",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S4_ClassifierInformedGenre_20261222T145923Z/fixed100_classifier_predictions.csv": "61561614b2db3708fe9f9bc9b4625a830752eb8d52d9d4c90e99d3f4ae75bfe0",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z/SG256_k05_raw_outputs.csv": "560420a6c9703158f1d6e83bc698cc9b84d697fd5fdaf57cefe9b15eff644823",
+    "julia_results/data/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z/SG256_k10_raw_outputs.csv": "7494124c7fedf5df8fd5ff3e83233425db5f37a838bb58008e0af589458cfd69",
+    "julia_results/data/mitrasamgraha_prepared/T01_100_stratified_runs/T01_20261221T053333Z/T01_scores_with_bleurt.csv": "73127cd714de6089f81a4ce07322bec158784b92eaaf8dcda7f299e69b968779",
+    "julia_results/data/mitrasamgraha_prepared/T10_RAG_runs/T10_LaBSE_general_20261221T121632Z/T10_k10_scores_with_bleurt.csv": "a422fa182da39d5670ab2d55c37210897b116d023db3ae7381a3b3a638443084",
+    "julia_results/data/mitrasamgraha_prepared/T10_RAG_runs/T10_LaBSE_general_20261221T121632Z/T10_k20_scores_with_bleurt.csv": "700907ffa2ec48227931eabd3e398d35c4b7ed3081c99aa2b3d17fe15b3ca26d",
+    "julia_results/data/mitrasamgraha_prepared/T10_RAG_runs/T10_LaBSE_general_20261221T121632Z/T10_k30_scores_with_bleurt.csv": "95651d0dfb1c2ec5abd6c70d3b190c4d35f9e264e19fb947178d990c0f6a0ade",
+    "julia_results/data/mitrasamgraha_prepared/T10_RAG_runs/T10_LaBSE_general_20261221T121632Z/T10_k5_scores_with_bleurt.csv": "95f6bc278d8721c411f7395e15271e2c6c3465cf4bdd25c0c5f1b554e1224c94",
+    "julia_results/data/mitrasamgraha_prepared/T11_RAG_genre_runs/T11_LaBSE_genre_20261221T135932Z/T11_k05_raw_outputs.csv": "32eb3602bbe0cab4979400651e36f31943dedc8b3ccf25e9a2790d51f15d7737",
+    "julia_results/data/mitrasamgraha_prepared/T11_RAG_genre_runs/T11_LaBSE_genre_20261221T135932Z/T11_k10_raw_outputs.csv": "08348705f90094080b0309e9b0d2e3a4e7de66adcd68b5e90f7b30a61d74557c",
+    "julia_results/data/mitrasamgraha_prepared/T12_RAG_genre_unknown_unfiltered_runs/T12_LaBSE_genre_unknown_unfiltered_20261221T150824Z/T12_k05_scores_with_bleurt.csv": "684d10bb0ab80941e1be27fb4b4d7faf1a2b6f11dd5abb853474938ee90e128b",
+    "julia_results/data/mitrasamgraha_prepared/T12_RAG_genre_unknown_unfiltered_runs/T12_LaBSE_genre_unknown_unfiltered_20261221T150824Z/T12_k10_scores_with_bleurt.csv": "38e86f87516e84051ecb1710ad69633a5c01f12e2f37af98b24e85348a4cee37",
+    "julia_results/data/mitrasamgraha_prepared/T14_RAG_historical_period_runs/T14_LaBSE_historical_period_20261221T154910Z/T14_k05_raw_outputs.csv": "8b1c51f08523d1873d2b1ff9edab7151d6ac88923ea1f1a8819a64fcf57bff0c",
+    "julia_results/data/mitrasamgraha_prepared/T14_RAG_historical_period_runs/T14_LaBSE_historical_period_20261221T154910Z/T14_k10_raw_outputs.csv": "3e4245987731c8ff67855abcc6db54decc75ffcded68ebd9505a64f83e10dcca",
+    "julia_results/data/mitrasamgraha_prepared/retrieval_diagnostics_runs/20261221T193118663284Z/E4_k05_translations.csv": "c3b20b8c97855ff8c78051b962af835658ae0a254f7d4fbc8c92a8b87c1ed4f2",
+    "julia_results/data/mitrasamgraha_prepared/retrieval_diagnostics_runs/20261221T193118663284Z/E4_k10_translations.csv": "85407c29718a9b2cf41049e46c890c99c36ec63bbfc3f233d3f4350f6f79e0e3",
+    "julia_results/data/mitrasamgraha_prepared/retrieval_diagnostics_runs/20261221T193118663284Z/religious_diversity_summary.csv": "1be0019c749925e67c804fc3f1b9d61b79d61483eb6511adf3bbabb5b1cf4b41"
+  },
+  "source_revision": "7b2febddd41ade81069072229c07b1bc215b8f40"
+}
