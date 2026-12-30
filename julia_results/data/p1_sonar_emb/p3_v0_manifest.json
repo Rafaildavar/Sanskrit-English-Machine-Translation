@@ -1,0 +1,11 @@
+{
+  "input_fingerprint": "df70c41794ad151a79bd7d861ae162ffaeee22e88d5e41486682f40a68c439a7",
+  "rows": 391535,
+  "unique": 386674,
+  "dim": 1024,
+  "language": "san_Deva",
+  "python": "3.12.3",
+  "torch": "2.9.1+cu128",
+  "sonar_space": "0.5.0",
+  "normalization": "NFC; Devanagari retained; otherwise IAST→Devanagari"
+}

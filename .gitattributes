@@ -11,3 +11,4 @@ julia_results/data/artifacts/sanskritgemma/run_20261222T084238Z/train_sanskritge
 julia_results/data/artifacts/labse/run_20261221T070210Z/train_labse_embeddings.npy filter=lfs diff=lfs merge=lfs -text
 julia_results/data/artifacts/labse/run_20261221T070210Z/train_labse_metadata.csv filter=lfs diff=lfs merge=lfs -text
 julia_results/data/mitrasamgraha_prepared/Data[[:space:]]prepared/train_prepared.csv filter=lfs diff=lfs merge=lfs -text
+julia_results/data/p1_sonar_emb/*.npy filter=lfs diff=lfs merge=lfs -text
