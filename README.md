@@ -8,9 +8,15 @@ A Sanskrit speaker accepts a leaf, a flower, fruit or water offered with devotio
 
 We study when training, decoding, lexical guidance and retrieval help preserve the meaning of a passage in [Mitrasaṃgraha](https://aclanthology.org/2026.wmt-main.27/). We check automatic scores alongside the English terms and the actions, participants and relations that survive translation.
 
+## SONAR follow-up
+
+With the same retrieved examples for 300 passages from the cleaned official test, replacing Qwen3-4B with Qwen4-35B-A3B raised mean **BLEURT-20 from 0.50426 to 0.52014** and mean sentence chrF2 from **31.66 to 35.35**. After excluding nine passages whose full reference appeared in a demonstration, the BLEURT-20 difference was +0.02317. The interval for the full comparison includes zero when resampling the 12 works. This follow-up was run after the submitted report.
+
+[Analysis and figure](history/sonar-qwen4/README.md) · [Paired scores](history/sonar-qwen4/paired_scores.csv) · [Notebook](notebooks/SONAR-Qwen4.ipynb) · [Reproduce the run](scripts/sonar_api/README.md)
+
 ## Results
 
-Compare the two conditions **within each row**. Only IndicTrans2 was evaluated on the cleaned official test. The other studies use validation data, internal samples or a separate split by work.
+Compare the two conditions **within each row**. In the submitted report, only IndicTrans2 was evaluated on the cleaned official test. The other studies in this table use validation data, internal samples or a separate split by work.
 
 | Experiment | Evaluation sample | What changed |
 |---|---|---|
@@ -37,7 +43,9 @@ python3 -m venv .venv
 .venv/bin/python scripts/verify_results.py
 ```
 
-The script checks the saved IndicTrans2 and NLLB results, reconstructs the H3 and H4 comparisons from anonymous group totals, and checks retrieval, copying and retry counts. It also checks the Overleaf archive against the LaTeX source. [Methods and reproducibility limits](docs/reproduction.md) explain what can be recovered from aggregates.
+Run `python -m scripts.sonar_api.analyze` separately to verify the SONAR follow-up from the saved paired scores.
+
+The main script checks the saved IndicTrans2 and NLLB results, reconstructs the H3 and H4 comparisons from anonymous group totals, and checks retrieval, copying and retry counts. It also checks the Overleaf archive against the LaTeX source. [Methods and reproducibility limits](docs/reproduction.md) explain what can be recovered from aggregates.
 
 ## Run an experiment
 

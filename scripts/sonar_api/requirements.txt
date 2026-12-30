@@ -1,0 +1,5 @@
+# Rebuild the saved scores or run the API client with Python 3.12.
+numpy>=1.26,<3
+sacrebleu==2.6.0
+requests>=2.32,<3
+langdetect==1.0.9

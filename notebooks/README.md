@@ -22,6 +22,8 @@ git archive --format=zip -o sanskrit-experiments-source.zip HEAD sanskrit_mt con
 
 ## Retrieval and decoding
 
+[SONAR with Qwen4 and Qwen3](SONAR-Qwen4.ipynb) checks the saved scores for 300 P3 test passages, including reference overlap and results by work. Run all cells on CPU with NumPy and pandas. The notebook reads the files from the repository or GitHub and makes no inference requests. [The API scripts](../scripts/sonar_api/README.md) handle optional new runs.
+
 The original 180-query P2 summaries are in [the report evidence](../report/evidence/original-p2-overall.tsv). The four notebooks below cover the separate follow-up on reconstructed training data. The 60 P3 queries are a subset of the 120 P2 queries.
 
 | Notebook | Runtime and inputs | Purpose |

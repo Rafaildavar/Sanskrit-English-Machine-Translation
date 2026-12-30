@@ -1,0 +1,87 @@
+{
+  "source_commit": "652d0520ffc782b375dd58026d354a4592a0f72c",
+  "source_sha256": "f5c82e425a22edf453fd28d06d4b7d87b70d68cac8dbd5277a073f943ddcc4b0",
+  "source_scores_sha256": "5f8071f21815034c9e05a17dc653d7270e807c65751751412ba231aa6a477034",
+  "experiment": "E1S",
+  "k": 10,
+  "prompt": "P3_fixed_v2",
+  "retriever": "SONAR",
+  "n": 300,
+  "baseline": "Qwen/Qwen3-4B",
+  "api_model": "qwen4-35b-a3b-noreason",
+  "provider": "NeuralDeep",
+  "first_completion_utc": "2026-12-30T16:47:13.283736+00:00",
+  "last_completion_utc": "2026-12-30T17:03:10.527553+00:00",
+  "n_recovery_excluded": 1,
+  "temperature": 0,
+  "max_tokens": 384,
+  "requests": 300,
+  "tokens": {
+    "prompt_tokens": 469266,
+    "completion_tokens": 14939
+  },
+  "examples": {
+    "7": 2,
+    "8": 3,
+    "9": 3,
+    "10": 292
+  },
+  "counts": {
+    "same_work_demo": 132,
+    "reference_in_demo": 9,
+    "qwen3_at_limit": 4,
+    "qwen4_at_limit": 1,
+    "qwen4_retried": 0,
+    "qwen4_flagged": 0,
+    "qwen4_commentary": 1
+  },
+  "qwen3_bleurt_original": 0.5042577017843723,
+  "qwen3_bleurt_recheck": 0.5042576640844345,
+  "qwen3_max_absolute_error": 1.7881393432617188e-06,
+  "qwen4_bleurt": 0.5201397037506104,
+  "rechecked_delta": 0.01588203966617584,
+  "qwen4_zero_if_flagged": 0.5201397037506104,
+  "qwen4_zero_if_flagged_or_commentary": 0.5188646030426025,
+  "bleurt": {
+    "qwen3": {
+      "metric": "Google BLEURT-20",
+      "revision": "cebe7e6f996b40910cfaa520a63db47807e3bf5c",
+      "python": "3.13.18",
+      "tensorflow": "2.21.0",
+      "scorer": "LengthBatchingBleurtScorer",
+      "batch_check": {
+        "n": 8,
+        "max_abs_error": 5.364418029785156e-07
+      }
+    },
+    "qwen4": {
+      "metric": "Google BLEURT-20",
+      "revision": "cebe7e6f996b40910cfaa520a63db47807e3bf5c",
+      "python": "3.13.18",
+      "tensorflow": "2.21.0",
+      "scorer": "LengthBatchingBleurtScorer",
+      "batch_check": {
+        "n": 8,
+        "max_abs_error": 1.1920928955078125e-07
+      }
+    }
+  },
+  "versions": {
+    "sacrebleu": "2.6.0",
+    "numpy": "2.5.5"
+  },
+  "bootstrap": {
+    "seed": 42,
+    "paired_draws": 1000,
+    "work_draws": 10000
+  },
+  "files": {
+    "predictions.jsonl": "21d3580a13f86317e30305ed0abb65a372d4594f84c7a1161382507b8330af52",
+    "paired_scores.csv": "5294270ab60c47004c916911552d9133ff250e1cdd80d9dcd8cae1fe55639436",
+    "summary.csv": "8a34a18351f20f25639c1408cd0c145bc2894c0847b7249b0cd9b49b2ff481f3",
+    "by_genre.csv": "fbf3ff197b9b5a59f7f1f8c9425779d04514e6593534d0d1edd8be7e9278d08b",
+    "by_work.csv": "9a5167c4223c43f5dcc33739772b8cb7c7c8333757b7d89c511e0e4254593b87",
+    "work_sensitivity.csv": "01e7f751e6e56289dd14080cf186b1c2e30f6a94a175bc3f1ba03b7ea9de6d97",
+    "recovery.jsonl": "a79df7beccb9fc9005343db72c0a8c12f571df071c3f36b1f9cfc6453af7e2fc"
+  }
+}
