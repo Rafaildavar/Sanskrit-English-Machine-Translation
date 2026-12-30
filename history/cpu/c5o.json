@@ -1,0 +1,1460 @@
+{
+  "systems": {
+    "b0": {
+      "all": {
+        "n": 2592,
+        "correct": {
+          "active": 1556,
+          "exchange": 2106,
+          "average": 1758,
+          "normalized": 1556,
+          "exchange_normalized": 2106
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 2592,
+          "clusters": 36,
+          "delta": 0.21219135802469136,
+          "draws": 10000,
+          "ci95": [
+            0.19405864197530864,
+            0.22993827160493827
+          ],
+          "ci995": [
+            0.1871141975308642,
+            0.23765432098765432
+          ],
+          "before": 1556,
+          "after": 2106,
+          "gains": 753,
+          "losses": 203,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 2592,
+            "delta": 0.21219135802469136,
+            "draws": 10000,
+            "ci95": [
+              0.14969135802469138,
+              0.27354359567901226
+            ],
+            "ci995": [
+              0.11882523148148147,
+              0.30131462191358094
+            ]
+          }
+        }
+      },
+      "early": {
+        "n": 1296,
+        "correct": {
+          "active": 497,
+          "exchange": 1053,
+          "average": 879,
+          "normalized": 497,
+          "exchange_normalized": 1053
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.42901234567901236,
+          "draws": 10000,
+          "ci95": [
+            0.39814814814814814,
+            0.45987654320987653
+          ],
+          "ci995": [
+            0.38425925925925924,
+            0.470679012345679
+          ],
+          "before": 497,
+          "after": 1053,
+          "gains": 622,
+          "losses": 66,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.42901234567901236,
+            "draws": 10000,
+            "ci95": [
+              0.32407407407407407,
+              0.5347222222222222
+            ],
+            "ci995": [
+              0.27160300925925934,
+              0.5833333333333334
+            ]
+          }
+        }
+      },
+      "late": {
+        "n": 1296,
+        "correct": {
+          "active": 1059,
+          "exchange": 1053,
+          "average": 879,
+          "normalized": 1059,
+          "exchange_normalized": 1053
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": -0.004629629629629629,
+          "draws": 10000,
+          "ci95": [
+            -0.030864197530864196,
+            0.020061728395061727
+          ],
+          "ci995": [
+            -0.041666666666666664,
+            0.03086612654321027
+          ],
+          "before": 1059,
+          "after": 1053,
+          "gains": 131,
+          "losses": 137,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": -0.004629629629629629,
+            "draws": 10000,
+            "ci95": [
+              -0.08875385802469135,
+              0.08412422839506149
+            ],
+            "ci995": [
+              -0.1342611882716049,
+              0.12808834876543249
+            ]
+          }
+        }
+      },
+      "SOV": {
+        "n": 432,
+        "correct": {
+          "active": 415,
+          "exchange": 398,
+          "average": 315,
+          "normalized": 415,
+          "exchange_normalized": 398
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "SVO": {
+        "n": 432,
+        "correct": {
+          "active": 402,
+          "exchange": 408,
+          "average": 333,
+          "normalized": 402,
+          "exchange_normalized": 408
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "OSV": {
+        "n": 432,
+        "correct": {
+          "active": 95,
+          "exchange": 398,
+          "average": 315,
+          "normalized": 95,
+          "exchange_normalized": 398
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "correct": {
+          "active": 200,
+          "exchange": 408,
+          "average": 333,
+          "normalized": 200,
+          "exchange_normalized": 408
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "correct": {
+          "active": 242,
+          "exchange": 247,
+          "average": 231,
+          "normalized": 242,
+          "exchange_normalized": 247
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "VOS": {
+        "n": 432,
+        "correct": {
+          "active": 202,
+          "exchange": 247,
+          "average": 231,
+          "normalized": 202,
+          "exchange_normalized": 247
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "correct": {
+          "active": 52,
+          "exchange": 182,
+          "average": 149,
+          "normalized": 52,
+          "exchange_normalized": 182
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "correct": {
+          "active": 126,
+          "exchange": 194,
+          "average": 160,
+          "normalized": 126,
+          "exchange_normalized": 194
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "correct": {
+          "active": 89,
+          "exchange": 175,
+          "average": 141,
+          "normalized": 89,
+          "exchange_normalized": 175
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "correct": {
+          "active": 84,
+          "exchange": 170,
+          "average": 162,
+          "normalized": 84,
+          "exchange_normalized": 170
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "correct": {
+          "active": 67,
+          "exchange": 139,
+          "average": 115,
+          "normalized": 67,
+          "exchange_normalized": 139
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "correct": {
+          "active": 79,
+          "exchange": 193,
+          "average": 152,
+          "normalized": 79,
+          "exchange_normalized": 193
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "correct": {
+          "active": 319,
+          "exchange": 677,
+          "average": 570,
+          "normalized": 319,
+          "exchange_normalized": 677
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.41435185185185186,
+          "draws": 10000,
+          "ci95": [
+            0.3819444444444444,
+            0.44560185185185186
+          ],
+          "ci995": [
+            0.36689814814814814,
+            0.4583333333333333
+          ],
+          "before": 319,
+          "after": 677,
+          "gains": 411,
+          "losses": 53,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.41435185185185186,
+            "draws": 10000,
+            "ci95": [
+              0.31481481481481477,
+              0.5185185185185183
+            ],
+            "ci995": [
+              0.2592534722222223,
+              0.576388888888889
+            ]
+          }
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "correct": {
+          "active": 178,
+          "exchange": 376,
+          "average": 309,
+          "normalized": 178,
+          "exchange_normalized": 376
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "correct": {
+          "active": 285,
+          "exchange": 502,
+          "average": 502,
+          "normalized": 285,
+          "exchange_normalized": 502
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "correct": {
+          "active": 212,
+          "exchange": 551,
+          "average": 377,
+          "normalized": 212,
+          "exchange_normalized": 551
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "perfect": {
+        "n": 216,
+        "correct": {
+          "active": 0,
+          "exchange": 70,
+          "average": 17,
+          "normalized": 0,
+          "exchange_normalized": 70
+        }
+      }
+    },
+    "e1": {
+      "all": {
+        "n": 2592,
+        "correct": {
+          "active": 2203,
+          "exchange": 2538,
+          "average": 2304,
+          "normalized": 2203,
+          "exchange_normalized": 2538
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 2592,
+          "clusters": 36,
+          "delta": 0.12924382716049382,
+          "draws": 10000,
+          "ci95": [
+            0.11072530864197531,
+            0.14776234567901234
+          ],
+          "ci995": [
+            0.10223765432098765,
+            0.1566358024691358
+          ],
+          "before": 2203,
+          "after": 2538,
+          "gains": 361,
+          "losses": 26,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 2592,
+            "delta": 0.12924382716049382,
+            "draws": 10000,
+            "ci95": [
+              0.07368827160493827,
+              0.1917438271604939
+            ],
+            "ci995": [
+              0.05246913580246913,
+              0.22530864197530862
+            ]
+          }
+        }
+      },
+      "early": {
+        "n": 1296,
+        "correct": {
+          "active": 1013,
+          "exchange": 1269,
+          "average": 1152,
+          "normalized": 1013,
+          "exchange_normalized": 1269
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.19753086419753085,
+          "draws": 10000,
+          "ci95": [
+            0.1712962962962963,
+            0.22455632716049354
+          ],
+          "ci995": [
+            0.1597222222222222,
+            0.23611304012345719
+          ],
+          "before": 1013,
+          "after": 1269,
+          "gains": 267,
+          "losses": 11,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.19753086419753085,
+            "draws": 10000,
+            "ci95": [
+              0.10725308641975308,
+              0.2932098765432099
+            ],
+            "ci995": [
+              0.07021412037037036,
+              0.3348765432098765
+            ]
+          }
+        }
+      },
+      "late": {
+        "n": 1296,
+        "correct": {
+          "active": 1190,
+          "exchange": 1269,
+          "average": 1152,
+          "normalized": 1190,
+          "exchange_normalized": 1269
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.06095679012345679,
+          "draws": 10000,
+          "ci95": [
+            0.04398148148148148,
+            0.0779320987654321
+          ],
+          "ci995": [
+            0.03703510802469136,
+            0.08564814814814815
+          ],
+          "before": 1190,
+          "after": 1269,
+          "gains": 94,
+          "losses": 15,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.06095679012345679,
+            "draws": 10000,
+            "ci95": [
+              0.018518518518518517,
+              0.11342592592592592
+            ],
+            "ci995": [
+              0.0015432098765432098,
+              0.14583526234567942
+            ]
+          }
+        }
+      },
+      "SOV": {
+        "n": 432,
+        "correct": {
+          "active": 431,
+          "exchange": 432,
+          "average": 420,
+          "normalized": 431,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "SVO": {
+        "n": 432,
+        "correct": {
+          "active": 414,
+          "exchange": 432,
+          "average": 423,
+          "normalized": 414,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "OSV": {
+        "n": 432,
+        "correct": {
+          "active": 341,
+          "exchange": 432,
+          "average": 420,
+          "normalized": 341,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "correct": {
+          "active": 409,
+          "exchange": 432,
+          "average": 423,
+          "normalized": 409,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "correct": {
+          "active": 345,
+          "exchange": 405,
+          "average": 309,
+          "normalized": 345,
+          "exchange_normalized": 405
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "VOS": {
+        "n": 432,
+        "correct": {
+          "active": 263,
+          "exchange": 405,
+          "average": 309,
+          "normalized": 263,
+          "exchange_normalized": 405
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "correct": {
+          "active": 157,
+          "exchange": 211,
+          "average": 195,
+          "normalized": 157,
+          "exchange_normalized": 211
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "correct": {
+          "active": 206,
+          "exchange": 216,
+          "average": 204,
+          "normalized": 206,
+          "exchange_normalized": 216
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "correct": {
+          "active": 160,
+          "exchange": 204,
+          "average": 189,
+          "normalized": 160,
+          "exchange_normalized": 204
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "correct": {
+          "active": 168,
+          "exchange": 213,
+          "average": 192,
+          "normalized": 168,
+          "exchange_normalized": 213
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "correct": {
+          "active": 143,
+          "exchange": 214,
+          "average": 176,
+          "normalized": 143,
+          "exchange_normalized": 214
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "correct": {
+          "active": 179,
+          "exchange": 211,
+          "average": 196,
+          "normalized": 179,
+          "exchange_normalized": 211
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "correct": {
+          "active": 650,
+          "exchange": 842,
+          "average": 753,
+          "normalized": 650,
+          "exchange_normalized": 842
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.2222222222222222,
+          "draws": 10000,
+          "ci95": [
+            0.1909722222222222,
+            0.25462962962962965
+          ],
+          "ci995": [
+            0.17592592592592593,
+            0.26851851851851855
+          ],
+          "before": 650,
+          "after": 842,
+          "gains": 201,
+          "losses": 9,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.2222222222222222,
+            "draws": 10000,
+            "ci95": [
+              0.13194444444444442,
+              0.324074074074074
+            ],
+            "ci995": [
+              0.09374710648148148,
+              0.37269097222222336
+            ]
+          }
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "correct": {
+          "active": 363,
+          "exchange": 427,
+          "average": 399,
+          "normalized": 363,
+          "exchange_normalized": 427
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "correct": {
+          "active": 547,
+          "exchange": 635,
+          "average": 601,
+          "normalized": 547,
+          "exchange_normalized": 635
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "correct": {
+          "active": 466,
+          "exchange": 634,
+          "average": 551,
+          "normalized": 466,
+          "exchange_normalized": 634
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "perfect": {
+        "n": 216,
+        "correct": {
+          "active": 41,
+          "exchange": 191,
+          "average": 92,
+          "normalized": 41,
+          "exchange_normalized": 191
+        }
+      }
+    },
+    "e2": {
+      "all": {
+        "n": 2592,
+        "correct": {
+          "active": 2222,
+          "exchange": 2552,
+          "average": 2326,
+          "normalized": 2222,
+          "exchange_normalized": 2552
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 2592,
+          "clusters": 36,
+          "delta": 0.12731481481481483,
+          "draws": 10000,
+          "ci95": [
+            0.10686728395061729,
+            0.14776234567901234
+          ],
+          "ci995": [
+            0.09837962962962964,
+            0.1570216049382716
+          ],
+          "before": 2222,
+          "after": 2552,
+          "gains": 349,
+          "losses": 19,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 2592,
+            "delta": 0.12731481481481483,
+            "draws": 10000,
+            "ci95": [
+              0.06867283950617284,
+              0.19367283950617284
+            ],
+            "ci995": [
+              0.04745370370370372,
+              0.2253105709876547
+            ]
+          }
+        }
+      },
+      "early": {
+        "n": 1296,
+        "correct": {
+          "active": 1015,
+          "exchange": 1276,
+          "average": 1163,
+          "normalized": 1015,
+          "exchange_normalized": 1276
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.2013888888888889,
+          "draws": 10000,
+          "ci95": [
+            0.1712962962962963,
+            0.2330246913580247
+          ],
+          "ci995": [
+            0.15817901234567902,
+            0.24691358024691357
+          ],
+          "before": 1015,
+          "after": 1276,
+          "gains": 270,
+          "losses": 9,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.2013888888888889,
+            "draws": 10000,
+            "ci95": [
+              0.10648148148148148,
+              0.3055555555555557
+            ],
+            "ci995": [
+              0.07021604938271607,
+              0.35880208333333463
+            ]
+          }
+        }
+      },
+      "late": {
+        "n": 1296,
+        "correct": {
+          "active": 1207,
+          "exchange": 1276,
+          "average": 1163,
+          "normalized": 1207,
+          "exchange_normalized": 1276
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.05324074074074074,
+          "draws": 10000,
+          "ci95": [
+            0.037037037037037035,
+            0.06944444444444445
+          ],
+          "ci995": [
+            0.030864197530864196,
+            0.07716049382716049
+          ],
+          "before": 1207,
+          "after": 1276,
+          "gains": 79,
+          "losses": 10,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.05324074074074074,
+            "draws": 10000,
+            "ci95": [
+              0.016975308641975308,
+              0.10185185185185185
+            ],
+            "ci995": [
+              0.006170910493827162,
+              0.13040123456790123
+            ]
+          }
+        }
+      },
+      "SOV": {
+        "n": 432,
+        "correct": {
+          "active": 431,
+          "exchange": 432,
+          "average": 421,
+          "normalized": 431,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "SVO": {
+        "n": 432,
+        "correct": {
+          "active": 421,
+          "exchange": 432,
+          "average": 426,
+          "normalized": 421,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "OSV": {
+        "n": 432,
+        "correct": {
+          "active": 340,
+          "exchange": 432,
+          "average": 421,
+          "normalized": 340,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "correct": {
+          "active": 413,
+          "exchange": 432,
+          "average": 426,
+          "normalized": 413,
+          "exchange_normalized": 432
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "correct": {
+          "active": 355,
+          "exchange": 412,
+          "average": 316,
+          "normalized": 355,
+          "exchange_normalized": 412
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "VOS": {
+        "n": 432,
+        "correct": {
+          "active": 262,
+          "exchange": 412,
+          "average": 316,
+          "normalized": 262,
+          "exchange_normalized": 412
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "correct": {
+          "active": 161,
+          "exchange": 214,
+          "average": 197,
+          "normalized": 161,
+          "exchange_normalized": 214
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "correct": {
+          "active": 206,
+          "exchange": 216,
+          "average": 206,
+          "normalized": 206,
+          "exchange_normalized": 216
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "correct": {
+          "active": 157,
+          "exchange": 203,
+          "average": 190,
+          "normalized": 157,
+          "exchange_normalized": 203
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "correct": {
+          "active": 167,
+          "exchange": 214,
+          "average": 195,
+          "normalized": 167,
+          "exchange_normalized": 214
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "correct": {
+          "active": 144,
+          "exchange": 216,
+          "average": 177,
+          "normalized": 144,
+          "exchange_normalized": 216
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "correct": {
+          "active": 180,
+          "exchange": 213,
+          "average": 198,
+          "normalized": 180,
+          "exchange_normalized": 213
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "correct": {
+          "active": 648,
+          "exchange": 846,
+          "average": 760,
+          "normalized": 648,
+          "exchange_normalized": 846
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.22916666666666666,
+          "draws": 10000,
+          "ci95": [
+            0.19560185185185186,
+            0.2638888888888889
+          ],
+          "ci995": [
+            0.18055555555555555,
+            0.2777806712962969
+          ],
+          "before": 648,
+          "after": 846,
+          "gains": 207,
+          "losses": 9,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.22916666666666666,
+            "draws": 10000,
+            "ci95": [
+              0.13773148148148148,
+              0.3356481481481482
+            ],
+            "ci995": [
+              0.10185185185185185,
+              0.3923640046296303
+            ]
+          }
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "correct": {
+          "active": 367,
+          "exchange": 430,
+          "average": 403,
+          "normalized": 367,
+          "exchange_normalized": 430
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "correct": {
+          "active": 545,
+          "exchange": 636,
+          "average": 611,
+          "normalized": 545,
+          "exchange_normalized": 636
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "correct": {
+          "active": 470,
+          "exchange": 640,
+          "average": 552,
+          "normalized": 470,
+          "exchange_normalized": 640
+        },
+        "ties": {
+          "active": 0,
+          "exchange": 0,
+          "average": 0,
+          "normalized": 0,
+          "exchange_normalized": 0
+        }
+      },
+      "perfect": {
+        "n": 216,
+        "correct": {
+          "active": 50,
+          "exchange": 197,
+          "average": 99,
+          "normalized": 50,
+          "exchange_normalized": 197
+        }
+      }
+    }
+  },
+  "inputs": 2592,
+  "scores": 15552,
+  "primary": {
+    "before": 0.7816358024691358,
+    "after": 0.9791666666666666,
+    "higher": true,
+    "unit": "rate",
+    "scale": 100,
+    "delta": 0.19753086419753085,
+    "ci95": [
+      0.1712962962962963,
+      0.22455632716049354
+    ],
+    "ci995": [
+      0.1597222222222222,
+      0.23611304012345719
+    ],
+    "draws": 10000
+  }
+}

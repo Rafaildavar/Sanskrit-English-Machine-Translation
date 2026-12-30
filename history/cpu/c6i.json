@@ -1,0 +1,604 @@
+{
+  "omitted_sentences": 4,
+  "annotation": {
+    "all": {
+      "n": 959,
+      "errors": 125,
+      "collisions": 14,
+      "collision_errors": 13,
+      "ordinary": {
+        "error": 28.64285714285714,
+        "partial": 25.642857142857142,
+        "offered_error": 19.71428571428571,
+        "omission": 8.928571428571427,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.7857142857142856,
+        "proposed": 43.14285714285714
+      },
+      "priority": {
+        "error": 34.7037037037037,
+        "partial": 31.703703703703702,
+        "offered_error": 27.85185185185185,
+        "omission": 6.851851851851851,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.3703703703703702,
+        "proposed": 47.29629629629629
+      },
+      "paired": {
+        "error": {
+          "ci95": [
+            0.6400000000000006,
+            16.71230392156862
+          ],
+          "draws": 5000
+        },
+        "omission": {
+          "ci95": [
+            -4.381943056943056,
+            0.0
+          ],
+          "draws": 5000
+        },
+        "partial": {
+          "ci95": [
+            0.6999999999999993,
+            16.733356643356643
+          ],
+          "draws": 5000
+        }
+      }
+    },
+    "offered": {
+      "n": 559,
+      "errors": 53,
+      "collisions": 14,
+      "collision_errors": 13,
+      "ordinary": {
+        "error": 24.0,
+        "partial": 19.0,
+        "offered_error": 24.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 4.0,
+        "proposed": 67.0
+      },
+      "priority": {
+        "error": 32.5,
+        "partial": 28.75,
+        "offered_error": 32.5,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 67.0
+      },
+      "paired": {
+        "error": {
+          "ci95": [
+            0.8000000000000007,
+            18.76230158730158
+          ],
+          "draws": 5000
+        },
+        "omission": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 5000
+        },
+        "partial": {
+          "ci95": [
+            0.8461538461538467,
+            19.23124999999999
+          ],
+          "draws": 5000
+        }
+      }
+    },
+    "components": [
+      {
+        "file": "GV05chupsau",
+        "row": 2096,
+        "positions": [
+          3,
+          5
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      },
+      {
+        "file": "GV05chupsau",
+        "row": 2096,
+        "positions": [
+          6,
+          8
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      },
+      {
+        "file": "GV05chupsau",
+        "row": 2096,
+        "positions": [
+          12,
+          15
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      },
+      {
+        "file": "Kv",
+        "row": 4899,
+        "positions": [
+          2,
+          3
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 0
+      },
+      {
+        "file": "Kv",
+        "row": 4899,
+        "positions": [
+          6,
+          7
+        ],
+        "disagreements": 1,
+        "empty_majority": 1,
+        "unanimous": 0
+      },
+      {
+        "file": "T09hjatm",
+        "row": 2285,
+        "positions": [
+          8,
+          9
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 0
+      },
+      {
+        "file": "GSD36visnu",
+        "row": 746,
+        "positions": [
+          5,
+          6
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      }
+    ],
+    "leave_one_out": {
+      "GSD36visnu:746": {
+        "n": 953,
+        "errors": 122,
+        "collisions": 12,
+        "collision_errors": 11,
+        "ordinary": {
+          "error": 28.14814814814815,
+          "partial": 25.14814814814815,
+          "offered_error": 19.074074074074076,
+          "omission": 9.074074074074074,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.814814814814815,
+          "proposed": 42.851851851851855
+        },
+        "priority": {
+          "error": 33.44444444444445,
+          "partial": 30.44444444444445,
+          "offered_error": 26.22222222222222,
+          "omission": 7.222222222222221,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.4444444444444446,
+          "proposed": 46.55555555555556
+        }
+      },
+      "GV05chupsau:2096": {
+        "n": 941,
+        "errors": 119,
+        "collisions": 8,
+        "collision_errors": 7,
+        "ordinary": {
+          "error": 29.153846153846157,
+          "partial": 26.153846153846157,
+          "offered_error": 19.53846153846154,
+          "omission": 9.615384615384617,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.9230769230769234,
+          "proposed": 42.69230769230769
+        },
+        "priority": {
+          "error": 31.799999999999997,
+          "partial": 28.799999999999997,
+          "offered_error": 23.4,
+          "omission": 8.400000000000002,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.68,
+          "proposed": 44.879999999999995
+        }
+      },
+      "Kv:4899": {
+        "n": 951,
+        "errors": 121,
+        "collisions": 10,
+        "collision_errors": 10,
+        "ordinary": {
+          "error": 28.64285714285714,
+          "partial": 25.642857142857142,
+          "offered_error": 19.71428571428571,
+          "omission": 8.928571428571427,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.7857142857142856,
+          "proposed": 43.14285714285714
+        },
+        "priority": {
+          "error": 33.18518518518519,
+          "partial": 30.18518518518519,
+          "offered_error": 25.592592592592595,
+          "omission": 7.5925925925925934,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.5185185185185186,
+          "proposed": 45.81481481481482
+        }
+      },
+      "T09hjatm:2285": {
+        "n": 945,
+        "errors": 122,
+        "collisions": 12,
+        "collision_errors": 11,
+        "ordinary": {
+          "error": 28.035714285714285,
+          "partial": 25.035714285714285,
+          "offered_error": 18.928571428571427,
+          "omission": 9.107142857142858,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.821428571428571,
+          "proposed": 42.78571428571428
+        },
+        "priority": {
+          "error": 33.44444444444445,
+          "partial": 30.44444444444445,
+          "offered_error": 26.22222222222222,
+          "omission": 7.222222222222221,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.4444444444444446,
+          "proposed": 46.55555555555556
+        }
+      }
+    },
+    "leave_all_out": {
+      "n": 913,
+      "errors": 109,
+      "collisions": 0,
+      "collision_errors": 0,
+      "ordinary": {
+        "error": 28.0,
+        "partial": 25.0,
+        "offered_error": 18.0,
+        "omission": 10.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 42.0
+      },
+      "priority": {
+        "error": 28.0,
+        "partial": 25.0,
+        "offered_error": 18.0,
+        "omission": 10.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 42.0
+      }
+    },
+    "regression": {
+      "n": 959,
+      "full": 37.0,
+      "rule": 29.77777777777778,
+      "delta": 7.222222222222221
+    },
+    "regression_without": {
+      "n": 913,
+      "full": 28.0,
+      "rule": 28.16666666666667,
+      "delta": -0.1666666666666714
+    }
+  },
+  "regex": {
+    "all": {
+      "n": 959,
+      "errors": 126,
+      "collisions": 10,
+      "collision_errors": 10,
+      "ordinary": {
+        "error": 28.77777777777778,
+        "partial": 25.777777777777775,
+        "offered_error": 19.88888888888889,
+        "omission": 8.88888888888889,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.7777777777777777,
+        "proposed": 43.222222222222214
+      },
+      "priority": {
+        "error": 33.5,
+        "partial": 30.5,
+        "offered_error": 26.0,
+        "omission": 7.5,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.5,
+        "proposed": 46.0
+      },
+      "paired": {
+        "error": {
+          "ci95": [
+            0.0,
+            14.389385080645159
+          ],
+          "draws": 5000
+        },
+        "omission": {
+          "ci95": [
+            -3.234475089360576,
+            0.0
+          ],
+          "draws": 5000
+        },
+        "partial": {
+          "ci95": [
+            0.0,
+            14.438487394957983
+          ],
+          "draws": 5000
+        }
+      }
+    },
+    "offered": {
+      "n": 559,
+      "errors": 54,
+      "collisions": 10,
+      "collision_errors": 10,
+      "ordinary": {
+        "error": 24.0,
+        "partial": 19.0,
+        "offered_error": 24.0,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 4.0,
+        "proposed": 67.0
+      },
+      "priority": {
+        "error": 30.125,
+        "partial": 26.0,
+        "offered_error": 30.125,
+        "omission": 0.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.125,
+        "proposed": 67.0
+      },
+      "paired": {
+        "error": {
+          "ci95": [
+            0.0,
+            16.078055555555554
+          ],
+          "draws": 5000
+        },
+        "omission": {
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 5000
+        },
+        "partial": {
+          "ci95": [
+            0.0,
+            16.500657894736833
+          ],
+          "draws": 5000
+        }
+      }
+    },
+    "components": [
+      {
+        "file": "GV05chupsau",
+        "row": 2096,
+        "positions": [
+          3,
+          5
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      },
+      {
+        "file": "GV05chupsau",
+        "row": 2096,
+        "positions": [
+          6,
+          8
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      },
+      {
+        "file": "GV05chupsau",
+        "row": 2096,
+        "positions": [
+          12,
+          15
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      },
+      {
+        "file": "T09hjatm",
+        "row": 2285,
+        "positions": [
+          8,
+          9
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 0
+      },
+      {
+        "file": "GSD36visnu",
+        "row": 746,
+        "positions": [
+          5,
+          6
+        ],
+        "disagreements": 2,
+        "empty_majority": 2,
+        "unanimous": 1
+      }
+    ],
+    "leave_one_out": {
+      "GSD36visnu:746": {
+        "n": 953,
+        "errors": 123,
+        "collisions": 8,
+        "collision_errors": 8,
+        "ordinary": {
+          "error": 28.269230769230766,
+          "partial": 25.269230769230766,
+          "offered_error": 19.23076923076923,
+          "omission": 9.038461538461538,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.8076923076923075,
+          "proposed": 42.92307692307692
+        },
+        "priority": {
+          "error": 32.19230769230769,
+          "partial": 29.19230769230769,
+          "offered_error": 24.307692307692307,
+          "omission": 7.884615384615384,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.5769230769230766,
+          "proposed": 45.230769230769226
+        }
+      },
+      "GV05chupsau:2096": {
+        "n": 941,
+        "errors": 120,
+        "collisions": 4,
+        "collision_errors": 4,
+        "ordinary": {
+          "error": 29.199999999999996,
+          "partial": 26.2,
+          "offered_error": 19.6,
+          "omission": 9.6,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.92,
+          "proposed": 42.72
+        },
+        "priority": {
+          "error": 30.5,
+          "partial": 27.5,
+          "offered_error": 21.333333333333336,
+          "omission": 9.166666666666668,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.8333333333333335,
+          "proposed": 43.5
+        }
+      },
+      "Kv:4899": {
+        "n": 951,
+        "errors": 121,
+        "collisions": 10,
+        "collision_errors": 10,
+        "ordinary": {
+          "error": 28.77777777777778,
+          "partial": 25.777777777777775,
+          "offered_error": 19.88888888888889,
+          "omission": 8.88888888888889,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.7777777777777777,
+          "proposed": 43.222222222222214
+        },
+        "priority": {
+          "error": 33.5,
+          "partial": 30.5,
+          "offered_error": 26.0,
+          "omission": 7.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.5,
+          "proposed": 46.0
+        }
+      },
+      "T09hjatm:2285": {
+        "n": 945,
+        "errors": 123,
+        "collisions": 8,
+        "collision_errors": 8,
+        "ordinary": {
+          "error": 28.14814814814815,
+          "partial": 25.14814814814815,
+          "offered_error": 19.074074074074076,
+          "omission": 9.074074074074074,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.814814814814815,
+          "proposed": 42.851851851851855
+        },
+        "priority": {
+          "error": 32.19230769230769,
+          "partial": 29.19230769230769,
+          "offered_error": 24.307692307692307,
+          "omission": 7.884615384615384,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.5769230769230766,
+          "proposed": 45.230769230769226
+        }
+      }
+    },
+    "leave_all_out": {
+      "n": 913,
+      "errors": 109,
+      "collisions": 0,
+      "collision_errors": 0,
+      "ordinary": {
+        "error": 28.0,
+        "partial": 25.0,
+        "offered_error": 18.0,
+        "omission": 10.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 42.0
+      },
+      "priority": {
+        "error": 28.0,
+        "partial": 25.0,
+        "offered_error": 18.0,
+        "omission": 10.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 42.0
+      }
+    },
+    "regression": {
+      "n": 959,
+      "full": 36.0,
+      "rule": 29.877777777777776,
+      "delta": 6.122222222222224
+    },
+    "regression_without": {
+      "n": 913,
+      "full": 28.0,
+      "rule": 28.26666666666667,
+      "delta": -0.26666666666666927
+    }
+  },
+  "changed": {
+    "conflict": 4,
+    "error": 1,
+    "votes": 1
+  }
+}

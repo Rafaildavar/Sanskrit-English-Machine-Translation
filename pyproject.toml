@@ -1,8 +1,45 @@
 [project]
-name = "japanrst"
-version = "0.1.0"
+name = "sanskrit-mt"
+version = "1.0.0"
+description = "Sanskrit–English translation experiments on Mitrasaṃgraha"
+readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
+    "accelerate>=1.4,<2",
+    "huggingface-hub>=1,<2",
+    "indic-transliteration>=2.3,<3",
     "mlflow==3.18.0",
+    "numpy>=1.26,<3",
+    "pandas>=2.2,<4",
     "psutil>=7,<8",
+    "pyarrow>=18,<27",
+    "regex>=2024",
+    "sacrebleu>=2.4,<3",
+    "scikit-learn>=1.5,<2",
+    "sentencepiece>=0.2,<0.3",
+    "torch>=2.6,<3",
+    "transformers==5.17.0",
 ]
+
+[project.optional-dependencies]
+experiments = ["peft==0.22.0"]
+cpu = ["matplotlib>=3.9,<4", "peft==0.22.0", "scipy>=1.13,<2"]
+
+[dependency-groups]
+dev = ["ruff>=0.15,<1"]
+
+[tool.ruff]
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E4", "E7", "E9", "F", "D"]
+ignore = ["D1"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"
+
+[tool.ruff.lint.per-file-ignores]
+# Hosted notebooks install packages and set up accelerators before importing them.
+"notebooks/*.ipynb" = ["E402"]
+# The generated notebooks concatenate standalone modules with shared imports.
+"notebooks/Contrastive-*.ipynb" = ["F811"]

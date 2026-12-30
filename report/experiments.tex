@@ -1,0 +1,155 @@
+\section{Experiments}
+\label{sec:experiments}
+
+\subsection{Metrics}
+
+We measure three aspects of translation quality.  Corpus scores quantify
+overlap with the English reference.  Learned metrics estimate quality
+at passage level.  Term and relation checks ask which information a
+reader could recover.
+
+\paragraph{Reference overlap.}
+For the adapter experiments we use SacreBLEU~\citep{post2018clarity} with one reference per source.
+For chrF2~\citep{popovic2015chrf} we pool character $n$-gram counts
+across the corpus and average precision $P$ and recall $R$ over orders
+one through six.  With $\beta=2$ the score is
+\begin{equation}
+  \mathrm{chrF2}=100\,\frac{5PR}{4P+R}.
+  \label{eq:chrf}
+\end{equation}
+The calculation ignores whitespace and preserves case.  We also report
+chrF++ with word unigrams and bigrams~\citep{popovic2017chrfpp}, and
+BLEU~\citep{papineni2002bleu} with 13a tokenization.  Section~\ref{sec:retrieval} also reports the mean
+of passage-level chrF2 scores. This weights each passage equally,
+whereas pooling counts gives longer passages greater influence.
+
+\paragraph{Learned metrics.}
+\href{https://huggingface.co/Unbabel/wmt22-comet-da}{COMET-DA}~\citep{rei2022comet}
+and \href{https://huggingface.co/google/metricx-24-hybrid-large-v2p6}{MetricX-24
+Hybrid Large}~\citep{juraska2024metricx} use the Sanskrit source,
+translation and English reference.
+\href{https://huggingface.co/lucadiliello/BLEURT-20}{BLEURT-20}~\citep{sellam2020bleurt}
+uses the two English texts.  We average scores over passages on their
+native scales.  Lower MetricX loss and higher COMET and BLEURT scores
+favour a system.  We keep the published scales in
+Table~\ref{tab:related_results} separate from our own.
+
+\paragraph{Terms and completion.}
+A strict glossary match requires exactly one sense group in the
+reference and the same single group in the translation.  Of the 400
+references in the second lexical sample, 197 meet the first condition.
+In the replication, 160 of 340 qualify.  We count a sense as
+\emph{available} if any candidate matches and \emph{selected} if the
+chosen candidate matches.  All passages contribute to corpus scores.
+We count outputs that reach the generation limit without an end token
+separately.
+
+\finding{A controlled role reversal.}{For the reference
+\emph{Gopala sees the doctor}, the faithful passive
+\emph{The doctor is seen by Gopala} scored 54.43 sentence chrF2.
+Reversing the roles gave 59.62 for \emph{The doctor sees Gopala}
+and 64.65 for \emph{Gopala is seen by the doctor}. Each sentence
+ended with a period. Appendix~\ref{sec:replay} extends this
+\record{colab-controls.csv}{control} to other errors.}
+
+\subsection{Experiment Setup}
+\label{sec:training}
+
+Both pipelines use AdamW, a peak learning rate of $10^{-4}$ and one
+training run per condition.  We select the IndicTrans2 checkpoint with
+the lowest validation loss and decode greedily.  We select the NLLB
+adapter by validation chrF2 and hold it fixed in subsequent comparisons.
+
+\begin{table}[!htbp]
+  \centering\small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+    \toprule
+    Setting & IndicTrans2-200M & NLLB-600M \\
+    \midrule
+    LoRA rank $r$, scale $\alpha$, dropout & 8, 16, 0.05 & 16, 32, 0 \\
+    Batch per device $\times$ accumulation & $4\times4=16$ & $4\times16=64$ \\
+    Training budget & 3 epochs & 512 updates \\
+    Warm-up & 5\% of updates & 32 updates \\
+    Source and target training limits & 256 and 192 tokens & 256 and 256 tokens \\
+    Random seed & 2026 & 42 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Training settings.  IndicTrans2 and the NLLB lexical studies
+    generate up to 128 new tokens.  The NLLB validation and general
+    decoding experiments allow 256.}
+  \label{tab:training}
+\end{table}
+
+\subsection{Baselines}
+\label{sec:baselines}
+
+\paragraph{Dictionary input.}
+We compare IndicTrans2 on the passage alone (A0) with the same model
+trained and evaluated with appended glosses (A4).  Both start from
+the same pretrained checkpoint and share the splits, optimizer settings
+and decoding rule.
+
+\paragraph{Training data.}
+Our NLLB control takes the first 32,768 pairs after shuffling the
+eligible pool.  E1 replaces pairs outside the first and 99th percentiles
+of the source-to-target character length ratio within each genre.
+For uncategorized texts we use corpus-wide thresholds.  E2 draws
+genre $g$ with probability proportional to $\sqrt{N_g}$, where $N_g$
+is its size.  This gives smaller genres more weight.  We compare all
+three runs at step 512 and examine checkpoints every 128 updates.
+
+\paragraph{Repetition.}
+On validation we compare greedy search, deleting loops from the greedy
+output, and preventing repeated token triples during generation.  The
+cleanup rule collapses three or more adjacent copies of a block of up
+to twelve words to one copy.  All three conditions use the same CPU
+settings.  The first general sample tests blocking against cleanup.
+The second tests whether restricting the ban to the preceding 32 tokens
+preserves useful repetitions.
+
+\paragraph{Lexical guidance.}
+On the first lexical sample we rank a fixed list by frequency or
+context.  On the second we vary how the list is generated as well.
+For the replication we cross ordinary (A) or guided (B) generation
+with blocking repeated pairs (2) or triples (3).  We use beam width
+five, length penalty 1.0 and deterministic decoding.  The two planned
+comparisons are B3 against A3, which adds guidance, and B2 against B3,
+which changes the repetition constraint.  All four systems use the
+same context rule.  Frequency ranking on the same lists is a separate
+control.  We use the same device and FP16 decoding for all four lists.
+
+\subsection{Uncertainty and review}
+\label{sec:inference}
+
+For the paired NLLB experiments we resample work families with
+replacement, keeping the same draws for both systems.  Each of 10,000 paired bootstrap draws recomputes
+corpus scores from pooled counts and neural scores from passage means.
+For the replication we use seed 42.  The 1.25th and 98.75th percentiles
+give a 97.5\% interval, allowing for two planned comparisons per round.
+We require positive lower bounds for both the COMET gain and the
+reduction in MetricX loss for the same comparison.  These intervals
+measure variation across works conditional on the trained model.
+
+Before scoring, we reserved five passages per family in the replication.
+An AI reviewer saw shuffled English outputs with system names hidden.
+Using the reference, it marked whether the main claim, at least one
+part of it, or neither survived.  A separate check started with a
+specific relation formulated from the Sanskrit source before reading
+the candidate translations.  We asked whether the term was recognizable
+and whether its relation to the other participants was preserved.
+These checks are exploratory.  The reviewer knew the study design.
+
+\paragraph{Metric controls.}
+We also tested the evaluators on 72 constructed contrasts in 36 groups.
+In each contrast the correct English paraphrase changed grammatical
+voice while a competing translation swapped the participants.  This
+tests whether the metric rewards a correct relation when the competing
+wording resembles the reference.
+
+\paragraph{Additional studies.}
+Direct translation (Section~\ref{sec:direct}) reuses H2.1 and H3,
+adds a validation subset and tests drafts on H1.1. The retrieval study
+(Section~\ref{sec:retrieval}) uses a separate work holdout and a
+training-only pilot. The H4 threshold applies to mean BLEURT.
+The Qwen3 decoder decision instead depends on reducing detected
+copies while preserving both mean quality scores.

@@ -1,0 +1,8 @@
+# Preserve byte-for-byte evidence checks on all platforms.
+* text=auto eol=lf
+*.pdf binary
+*.zip binary
+*.png binary
+
+# Trailing tabs in metric tables encode empty confidence-test fields.
+*.tsv text eol=lf whitespace=-blank-at-eol

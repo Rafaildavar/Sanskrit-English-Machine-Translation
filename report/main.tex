@@ -1,0 +1,50 @@
+\documentclass{article}
+\input{preamble}
+
+\title{Sanskrit--English Machine Translation}
+\author{Rafail Davar \and Yulia Vasilyeva}
+\date{}
+\hypersetup{pdftitle={Sanskrit-English Machine Translation},
+  pdfkeywords={Sanskrit, translation, Mitrasamgraha, IndicTrans2, NLLB, Qwen3, retrieval, decoding}}
+
+\begin{document}
+\pdfbookmark[1]{Sanskrit-English Machine Translation}{title}
+\maketitle
+
+\begin{abstract}
+A translation can use the right word and still reverse who did what.
+We tested how training, decoding and retrieval affect Sanskrit--English
+translation on Mitrasa\d{m}graha. Adding glosses to IndicTrans2 lowered
+chrF2 from 15.12 to 6.18 on the cleaned official test. Blocking repeated
+trigrams in NLLB raised validation chrF2 from 16.10 to 22.17.
+In a replication, lexical guidance raised reference-sense matches from
+74 to 123 of 160. A masked AI review found a preserved claim in 16 of
+85 passages in each condition. Across three samples, direct translation
+by a GPT-6-based assistant beat NLLB by 0.128--0.173 mean BLEURT-20.
+Showing a draft gave no clear further benefit. Five same-genre examples
+raised Qwen3-4B's mean sentence chrF2 from 21.46 to 24.67 on 180 held-out
+passages. In a separate training pilot, all eight contrastive settings
+retained both verbatim Sanskrit copies among 120 outputs.
+\par\noindent\textit{Code and results}\par\nobreak
+\noindent{\footnotesize\url{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation}}
+\end{abstract}
+
+\input{introduction}
+\input{related_work}
+\input{model}
+\input{dataset}
+\input{experiments}
+\input{results}
+\input{direct}
+\input{retrieval}
+\input{conclusion}
+\clearpage
+\appendix
+\input{audit}
+\clearpage
+\phantomsection
+\pdfbookmark[1]{References}{references}
+\interlinepenalty=10000\relax
+\bibliographystyle{apalike}
+\bibliography{lit}
+\end{document}

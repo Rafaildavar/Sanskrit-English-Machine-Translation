@@ -1,0 +1,2151 @@
+{
+  "n": 46,
+  "orders": {
+    "SVO": 8,
+    "SOV": 25,
+    "OVS": 4,
+    "OSV": 5,
+    "VSO": 1,
+    "VOS": 3
+  },
+  "anchors": [
+    {
+      "row": "210",
+      "work": "GE07bhg",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "246",
+      "work": "GK19asvbc",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "251",
+      "work": "GK19asvbc",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "259",
+      "work": "GK19asvbc",
+      "order": "OVS",
+      "check": "ok"
+    },
+    {
+      "row": "548",
+      "work": "GK19asvbc",
+      "order": "OSV",
+      "check": "ok"
+    },
+    {
+      "row": "597",
+      "work": "GK21sokss",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "658",
+      "work": "GK21sokss",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "661",
+      "work": "GK21sokss",
+      "order": "OSV",
+      "check": "ok"
+    },
+    {
+      "row": "764",
+      "work": "GK21sokss",
+      "order": "OVS",
+      "check": "ok"
+    },
+    {
+      "row": "816",
+      "work": "GK21sokss",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "913",
+      "work": "GK21sokss",
+      "order": "VSO",
+      "check": "ok"
+    },
+    {
+      "row": "914",
+      "work": "GK21sokss",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "1021",
+      "work": "GK21sokss",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "1059",
+      "work": "GK21sokss",
+      "order": "VOS",
+      "check": "ok"
+    },
+    {
+      "row": "1195",
+      "work": "GP10bhp",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "1292",
+      "work": "GP10bhp",
+      "order": "OSV",
+      "check": "ok"
+    },
+    {
+      "row": "1305",
+      "work": "GP10bhp",
+      "order": "VOS",
+      "check": "ok"
+    },
+    {
+      "row": "1583",
+      "work": "GP12skp",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "1759",
+      "work": "GP12skp",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "2565",
+      "work": "GSP27yogva",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "2872",
+      "work": "GSP27yogva",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "3455",
+      "work": "GV01rvh",
+      "order": "SVO",
+      "check": "ok"
+    },
+    {
+      "row": "3459",
+      "work": "GV01rvh",
+      "order": "VOS",
+      "check": "ok"
+    },
+    {
+      "row": "3714",
+      "work": "GV03sb",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "3941",
+      "work": "GV03sb",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4053",
+      "work": "GV03sb",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4138",
+      "work": "itihasa",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4207",
+      "work": "itihasa",
+      "order": "OVS",
+      "check": "shared_object"
+    },
+    {
+      "row": "4292",
+      "work": "itihasa",
+      "order": "OVS",
+      "check": "ok"
+    },
+    {
+      "row": "4365",
+      "work": "itihasa",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4412",
+      "work": "itihasa",
+      "order": "OSV",
+      "check": "shared_object"
+    },
+    {
+      "row": "4444",
+      "work": "itihasa",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4463",
+      "work": "itihasa",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4484",
+      "work": "itihasa",
+      "order": "OSV",
+      "check": "ok"
+    },
+    {
+      "row": "4579",
+      "work": "itihasa",
+      "order": "SVO",
+      "check": "two_mentions"
+    },
+    {
+      "row": "4664",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4824",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4834",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4865",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4883",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4913",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4920",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4932",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4957",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "4980",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    },
+    {
+      "row": "5009",
+      "work": "K10vimkn_u",
+      "order": "SOV",
+      "check": "ok"
+    }
+  ],
+  "systems": {
+    "b0": {
+      "all": {
+        "n": 46,
+        "works": 10,
+        "hits": {
+          "observed": 33,
+          "front": 38,
+          "front_pair": 33,
+          "subject_before_object": 38,
+          "mirror_pair": 32,
+          "SOV": 39,
+          "SVO": 37,
+          "OSV": 15,
+          "OVS": 17,
+          "VSO": 31,
+          "VOS": 23
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 33,
+          "front": 38,
+          "front_pair": 33,
+          "subject_before_object": 38,
+          "mirror_pair": 32,
+          "SOV": 39,
+          "SVO": 37,
+          "OSV": 15,
+          "OVS": 17,
+          "VSO": 31,
+          "VOS": 23
+        },
+        "front_minus_observed": {
+          "delta": 0.10869565217391304,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.025,
+            0.24
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.10869565217391304,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.23404255319148937,
+            -0.01752899197145414
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 5
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.1034662356321839,
+            0.1
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 4
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.10869565217391304,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.025,
+            0.24
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.13043478260869565,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.25929951690821257,
+            -0.030259740259740497
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 6
+        }
+      },
+      "object_before_subject": {
+        "n": 12,
+        "works": 5,
+        "hits": {
+          "observed": 4,
+          "front": 9,
+          "front_pair": 7,
+          "subject_before_object": 9,
+          "mirror_pair": 6,
+          "SOV": 9,
+          "SVO": 9,
+          "OSV": 3,
+          "OVS": 2,
+          "VSO": 7,
+          "VOS": 6
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 4,
+          "front": 9,
+          "front_pair": 7,
+          "subject_before_object": 9,
+          "mirror_pair": 6,
+          "SOV": 9,
+          "SVO": 9,
+          "OSV": 3,
+          "OVS": 2,
+          "VSO": 7,
+          "VOS": 6
+        },
+        "front_minus_observed": {
+          "delta": 0.4166666666666667,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.1,
+            0.75
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.16666666666666666,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.375,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 2
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.25,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.1,
+            0.5555555555555556
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 1
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.4166666666666667,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.1,
+            0.75
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.25,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.5555555555555556,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 3
+        }
+      },
+      "subject_moved": {
+        "n": 13,
+        "works": 5,
+        "hits": {
+          "observed": 5,
+          "front": 10,
+          "front_pair": 8,
+          "subject_before_object": 10,
+          "mirror_pair": 7,
+          "SOV": 10,
+          "SVO": 10,
+          "OSV": 4,
+          "OVS": 3,
+          "VSO": 8,
+          "VOS": 7
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 5,
+          "front": 10,
+          "front_pair": 8,
+          "subject_before_object": 10,
+          "mirror_pair": 7,
+          "SOV": 10,
+          "SVO": 10,
+          "OSV": 4,
+          "OVS": 3,
+          "VSO": 8,
+          "VOS": 7
+        },
+        "front_minus_observed": {
+          "delta": 0.38461538461538464,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.09090909090909091,
+            0.75
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.15384615384615385,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.375,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 2
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.23076923076923078,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.09090909090909091,
+            0.5555555555555556
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 1
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.38461538461538464,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.09090909090909091,
+            0.75
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.23076923076923078,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.5555555555555556,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 3
+        }
+      },
+      "without_k10": {
+        "n": 35,
+        "works": 9,
+        "hits": {
+          "observed": 23,
+          "front": 28,
+          "front_pair": 23,
+          "subject_before_object": 28,
+          "mirror_pair": 22,
+          "SOV": 29,
+          "SVO": 29,
+          "OSV": 12,
+          "OVS": 10,
+          "VSO": 24,
+          "VOS": 18
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 23,
+          "front": 28,
+          "front_pair": 23,
+          "subject_before_object": 28,
+          "mirror_pair": 22,
+          "SOV": 29,
+          "SVO": 29,
+          "OSV": 12,
+          "OVS": 10,
+          "VSO": 24,
+          "VOS": 18
+        },
+        "front_minus_observed": {
+          "delta": 0.14285714285714285,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.028638392857142852,
+            0.2647058823529412
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.14285714285714285,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.25807842046718577,
+            -0.027083333333337123
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 5
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.1364028213166144,
+            0.1305072463768112
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 4
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.14285714285714285,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.028638392857142852,
+            0.2647058823529412
+          ],
+          "draws": 2000,
+          "gains": 6,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.17142857142857143,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.29411764705882354,
+            -0.043478260869565216
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 6
+        }
+      },
+      "unflagged": {
+        "n": 43,
+        "works": 10,
+        "hits": {
+          "observed": 32,
+          "front": 35,
+          "front_pair": 31,
+          "subject_before_object": 35,
+          "mirror_pair": 30,
+          "SOV": 36,
+          "SVO": 34,
+          "OSV": 14,
+          "OVS": 16,
+          "VSO": 30,
+          "VOS": 22
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 32,
+          "front": 35,
+          "front_pair": 31,
+          "subject_before_object": 35,
+          "mirror_pair": 30,
+          "SOV": 36,
+          "SVO": 34,
+          "OSV": 14,
+          "OVS": 16,
+          "VSO": 30,
+          "VOS": 22
+        },
+        "front_minus_observed": {
+          "delta": 0.06976744186046512,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.03125,
+            0.1724137931034483
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.09302325581395349,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.21212121212121213,
+            -0.01752899197145414
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 4
+        },
+        "front_pair_minus_observed": {
+          "delta": -0.023255813953488372,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.1388888888888889,
+            0.08825163398692802
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 4
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.06976744186046512,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.03125,
+            0.1724137931034483
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.11627906976744186,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.2439159891598916,
+            -0.02857142857142857
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 5
+        }
+      },
+      "unflagged_object_before_subject": {
+        "n": 10,
+        "works": 5,
+        "hits": {
+          "observed": 4,
+          "front": 7,
+          "front_pair": 6,
+          "subject_before_object": 7,
+          "mirror_pair": 5,
+          "SOV": 7,
+          "SVO": 7,
+          "OSV": 3,
+          "OVS": 2,
+          "VSO": 7,
+          "VOS": 6
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 4,
+          "front": 7,
+          "front_pair": 6,
+          "subject_before_object": 7,
+          "mirror_pair": 5,
+          "SOV": 7,
+          "SVO": 7,
+          "OSV": 3,
+          "OVS": 2,
+          "VSO": 7,
+          "VOS": 6
+        },
+        "front_minus_observed": {
+          "delta": 0.3,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.1111111111111111,
+            0.625
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.3,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 1
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.2,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.2,
+            0.5714285714285714
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.3,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.1111111111111111,
+            0.625
+          ],
+          "draws": 2000,
+          "gains": 4,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.2,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.5714285714285714,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 2
+        }
+      }
+    },
+    "e1": {
+      "all": {
+        "n": 46,
+        "works": 10,
+        "hits": {
+          "observed": 39,
+          "front": 41,
+          "front_pair": 41,
+          "subject_before_object": 41,
+          "mirror_pair": 41,
+          "SOV": 43,
+          "SVO": 42,
+          "OSV": 36,
+          "OVS": 31,
+          "VSO": 38,
+          "VOS": 33
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 39,
+          "front": 41,
+          "front_pair": 41,
+          "subject_before_object": 41,
+          "mirror_pair": 41,
+          "SOV": 43,
+          "SVO": 42,
+          "OSV": 36,
+          "OVS": 31,
+          "VSO": 38,
+          "VOS": 33
+        },
+        "front_minus_observed": {
+          "delta": 0.043478260869565216,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.05714285714285714,
+            0.1475758632717124
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.07894736842105263,
+            0.06976744186046512
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.043478260869565216,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.058823529411764705,
+            0.14285714285714285
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.043478260869565216,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.05714285714285714,
+            0.1475758632717124
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.07894736842105263,
+            0.06976744186046512
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        }
+      },
+      "object_before_subject": {
+        "n": 12,
+        "works": 5,
+        "hits": {
+          "observed": 8,
+          "front": 10,
+          "front_pair": 11,
+          "subject_before_object": 10,
+          "mirror_pair": 11,
+          "SOV": 10,
+          "SVO": 11,
+          "OSV": 7,
+          "OVS": 7,
+          "VSO": 9,
+          "VOS": 7
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 8,
+          "front": 10,
+          "front_pair": 11,
+          "subject_before_object": 10,
+          "mirror_pair": 11,
+          "SOV": 10,
+          "SVO": 11,
+          "OSV": 7,
+          "OVS": 7,
+          "VSO": 9,
+          "VOS": 7
+        },
+        "front_minus_observed": {
+          "delta": 0.16666666666666666,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.5
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.08333333333333333,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.25,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.5555555555555556
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 0
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.16666666666666666,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.5
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.08333333333333333,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "subject_moved": {
+        "n": 13,
+        "works": 5,
+        "hits": {
+          "observed": 9,
+          "front": 11,
+          "front_pair": 12,
+          "subject_before_object": 11,
+          "mirror_pair": 12,
+          "SOV": 11,
+          "SVO": 12,
+          "OSV": 8,
+          "OVS": 8,
+          "VSO": 10,
+          "VOS": 8
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 9,
+          "front": 11,
+          "front_pair": 12,
+          "subject_before_object": 11,
+          "mirror_pair": 12,
+          "SOV": 11,
+          "SVO": 12,
+          "OSV": 8,
+          "OVS": 8,
+          "VSO": 10,
+          "VOS": 8
+        },
+        "front_minus_observed": {
+          "delta": 0.15384615384615385,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.5
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.07692307692307693,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.23076923076923078,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.5555555555555556
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 0
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.15384615384615385,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.5
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.07692307692307693,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "without_k10": {
+        "n": 35,
+        "works": 9,
+        "hits": {
+          "observed": 28,
+          "front": 30,
+          "front_pair": 30,
+          "subject_before_object": 30,
+          "mirror_pair": 30,
+          "SOV": 32,
+          "SVO": 31,
+          "OSV": 27,
+          "OVS": 22,
+          "VSO": 28,
+          "VOS": 23
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 28,
+          "front": 30,
+          "front_pair": 30,
+          "subject_before_object": 30,
+          "mirror_pair": 30,
+          "SOV": 32,
+          "SVO": 31,
+          "OSV": 27,
+          "OVS": 22,
+          "VSO": 28,
+          "VOS": 23
+        },
+        "front_minus_observed": {
+          "delta": 0.05714285714285714,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.07692307692307693,
+            0.1739402173913042
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.1,
+            0.09523809523809523
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.05714285714285714,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.07407407407407407,
+            0.17145320197044323
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.05714285714285714,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.07692307692307693,
+            0.1739402173913042
+          ],
+          "draws": 2000,
+          "gains": 3,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.1,
+            0.09523809523809523
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        }
+      },
+      "unflagged": {
+        "n": 43,
+        "works": 10,
+        "hits": {
+          "observed": 38,
+          "front": 38,
+          "front_pair": 38,
+          "subject_before_object": 38,
+          "mirror_pair": 38,
+          "SOV": 40,
+          "SVO": 39,
+          "OSV": 34,
+          "OVS": 29,
+          "VSO": 36,
+          "VOS": 32
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 38,
+          "front": 38,
+          "front_pair": 38,
+          "subject_before_object": 38,
+          "mirror_pair": 38,
+          "SOV": 40,
+          "SVO": 39,
+          "OSV": 34,
+          "OVS": 29,
+          "VSO": 36,
+          "VOS": 32
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.07142857142857142,
+            0.08333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.08108108108108109,
+            0.07504807692307666
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.07894736842105263,
+            0.07894736842105263
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.07142857142857142,
+            0.08333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.08108108108108109,
+            0.07504807692307666
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        }
+      },
+      "unflagged_object_before_subject": {
+        "n": 10,
+        "works": 5,
+        "hits": {
+          "observed": 8,
+          "front": 8,
+          "front_pair": 9,
+          "subject_before_object": 8,
+          "mirror_pair": 9,
+          "SOV": 8,
+          "SVO": 9,
+          "OSV": 6,
+          "OVS": 6,
+          "VSO": 8,
+          "VOS": 7
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 8,
+          "front": 8,
+          "front_pair": 9,
+          "subject_before_object": 8,
+          "mirror_pair": 9,
+          "SOV": 8,
+          "SVO": 9,
+          "OSV": 6,
+          "OVS": 6,
+          "VSO": 8,
+          "VOS": 7
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.2727272727272727,
+            0.3763392857142784
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.42857142857142855
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.0,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.2727272727272727,
+            0.3763392857142784
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        }
+      }
+    },
+    "e2": {
+      "all": {
+        "n": 46,
+        "works": 10,
+        "hits": {
+          "observed": 41,
+          "front": 42,
+          "front_pair": 40,
+          "subject_before_object": 42,
+          "mirror_pair": 40,
+          "SOV": 43,
+          "SVO": 43,
+          "OSV": 35,
+          "OVS": 29,
+          "VSO": 38,
+          "VOS": 31
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 41,
+          "front": 42,
+          "front_pair": 40,
+          "subject_before_object": 42,
+          "mirror_pair": 40,
+          "SOV": 43,
+          "SVO": 43,
+          "OSV": 35,
+          "OVS": 29,
+          "VSO": 38,
+          "VOS": 31
+        },
+        "front_minus_observed": {
+          "delta": 0.021739130434782608,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.060015151515151514,
+            0.1
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.043478260869565216,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.1724137931034483,
+            0.03391291642314428
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        },
+        "front_pair_minus_observed": {
+          "delta": -0.021739130434782608,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.13793103448275862,
+            0.042560790273556186
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 3
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.021739130434782608,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.060015151515151514,
+            0.1
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.043478260869565216,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            -0.1724137931034483,
+            0.03391291642314428
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        }
+      },
+      "object_before_subject": {
+        "n": 12,
+        "works": 5,
+        "hits": {
+          "observed": 9,
+          "front": 10,
+          "front_pair": 11,
+          "subject_before_object": 10,
+          "mirror_pair": 11,
+          "SOV": 10,
+          "SVO": 11,
+          "OSV": 8,
+          "OVS": 7,
+          "VSO": 9,
+          "VOS": 7
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 9,
+          "front": 10,
+          "front_pair": 11,
+          "subject_before_object": 10,
+          "mirror_pair": 11,
+          "SOV": 10,
+          "SVO": 11,
+          "OSV": 8,
+          "OVS": 7,
+          "VSO": 9,
+          "VOS": 7
+        },
+        "front_minus_observed": {
+          "delta": 0.08333333333333333,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.40071428571428186
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.08333333333333333,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.16666666666666666,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.4444444444444444
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 0
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.08333333333333333,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.40071428571428186
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.08333333333333333,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "subject_moved": {
+        "n": 13,
+        "works": 5,
+        "hits": {
+          "observed": 10,
+          "front": 11,
+          "front_pair": 12,
+          "subject_before_object": 11,
+          "mirror_pair": 12,
+          "SOV": 11,
+          "SVO": 12,
+          "OSV": 9,
+          "OVS": 8,
+          "VSO": 10,
+          "VOS": 8
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 10,
+          "front": 11,
+          "front_pair": 12,
+          "subject_before_object": 11,
+          "mirror_pair": 12,
+          "SOV": 11,
+          "SVO": 12,
+          "OSV": 9,
+          "OVS": 8,
+          "VSO": 10,
+          "VOS": 8
+        },
+        "front_minus_observed": {
+          "delta": 0.07692307692307693,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.3652597402597314
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.07692307692307693,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.15384615384615385,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.4444444444444444
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 0
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.07692307692307693,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            -0.2222222222222222,
+            0.3652597402597314
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.07692307692307693,
+          "n": 13,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.2727272727272727
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        }
+      },
+      "without_k10": {
+        "n": 35,
+        "works": 9,
+        "hits": {
+          "observed": 30,
+          "front": 31,
+          "front_pair": 29,
+          "subject_before_object": 31,
+          "mirror_pair": 29,
+          "SOV": 32,
+          "SVO": 32,
+          "OSV": 26,
+          "OVS": 20,
+          "VSO": 28,
+          "VOS": 22
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 30,
+          "front": 31,
+          "front_pair": 29,
+          "subject_before_object": 31,
+          "mirror_pair": 29,
+          "SOV": 32,
+          "SVO": 32,
+          "OSV": 26,
+          "OVS": 20,
+          "VSO": 28,
+          "VOS": 22
+        },
+        "front_minus_observed": {
+          "delta": 0.02857142857142857,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.07894736842105263,
+            0.12906732117812042
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.05714285714285714,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.23809523809523808,
+            0.05003205128205111
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        },
+        "front_pair_minus_observed": {
+          "delta": -0.02857142857142857,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.18181818181818182,
+            0.04878048780487805
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 3
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.02857142857142857,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.07894736842105263,
+            0.12906732117812042
+          ],
+          "draws": 2000,
+          "gains": 2,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.05714285714285714,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            -0.23809523809523808,
+            0.05003205128205111
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        }
+      },
+      "unflagged": {
+        "n": 43,
+        "works": 10,
+        "hits": {
+          "observed": 39,
+          "front": 39,
+          "front_pair": 37,
+          "subject_before_object": 39,
+          "mirror_pair": 37,
+          "SOV": 40,
+          "SVO": 40,
+          "OSV": 32,
+          "OVS": 27,
+          "VSO": 36,
+          "VOS": 30
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 39,
+          "front": 39,
+          "front_pair": 37,
+          "subject_before_object": 39,
+          "mirror_pair": 37,
+          "SOV": 40,
+          "SVO": 40,
+          "OSV": 32,
+          "OVS": 27,
+          "VSO": 36,
+          "VOS": 30
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.07142857142857142,
+            0.08333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": -0.046511627906976744,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.18757440476190476,
+            0.03571428571428571
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        },
+        "front_pair_minus_observed": {
+          "delta": -0.046511627906976744,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.15384615384615385,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.07142857142857142,
+            0.08333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": -0.046511627906976744,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            -0.18757440476190476,
+            0.03571428571428571
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 3
+        }
+      },
+      "unflagged_object_before_subject": {
+        "n": 10,
+        "works": 5,
+        "hits": {
+          "observed": 8,
+          "front": 8,
+          "front_pair": 9,
+          "subject_before_object": 8,
+          "mirror_pair": 9,
+          "SOV": 8,
+          "SVO": 9,
+          "OSV": 6,
+          "OVS": 6,
+          "VSO": 8,
+          "VOS": 7
+        },
+        "ties": {
+          "observed": 0,
+          "front": 0,
+          "front_pair": 0,
+          "subject_before_object": 0,
+          "mirror_pair": 0,
+          "SOV": 0,
+          "SVO": 0,
+          "OSV": 0,
+          "OVS": 0,
+          "VSO": 0,
+          "VOS": 0
+        },
+        "per_token": {
+          "observed": 8,
+          "front": 8,
+          "front_pair": 9,
+          "subject_before_object": 8,
+          "mirror_pair": 9,
+          "SOV": 8,
+          "SVO": 9,
+          "OSV": 6,
+          "OVS": 6,
+          "VSO": 8,
+          "VOS": 7
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.2727272727272727,
+            0.3763392857142784
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "front_pair_minus_front": {
+          "delta": 0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "front_pair_minus_observed": {
+          "delta": 0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.42857142857142855
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        },
+        "subject_before_object_minus_observed": {
+          "delta": 0.0,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            -0.2727272727272727,
+            0.3763392857142784
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 1
+        },
+        "mirror_pair_minus_subject_before_object": {
+          "delta": 0.1,
+          "n": 10,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.3333333333333333
+          ],
+          "draws": 2000,
+          "gains": 1,
+          "losses": 0
+        }
+      }
+    }
+  }
+}

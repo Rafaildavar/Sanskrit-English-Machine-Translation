@@ -1,0 +1,322 @@
+\subsection{Direct translation and draft editing}
+\label{sec:direct}
+
+\subsubsection{Can a new translation clear a mean BLEURT of 0.50?}
+
+We asked a GPT-6-based Codex assistant to translate each Sanskrit
+passage directly from IAST. It received neither retrieved examples
+nor English references for generation. The \record{decisions/0091-translation-threshold.md}{local H4 plan}
+specified a mean BLEURT-20 above 0.50 on H2.1 and then H3. Prior NLLB
+results were already known. We kept B3 as the baseline on both samples,
+even though B2 had a slightly higher BLEURT on H3. For V400, we selected
+400 validation indices by hash before translation and used greedy E1
+with repeated triples blocked. NLLB weights stayed fixed.
+
+\begin{figure}[!htb]
+\centering
+\begingroup\setlength{\unitlength}{0.77pt}
+\footnotesize
+\newcommand{\openmark}{%
+  \begingroup\setlength{\fboxsep}{0pt}\setlength{\fboxrule}{0.7pt}%
+  \fbox{\rule{0pt}{4.6pt}\hspace{4.6pt}}\endgroup}
+% Linear axis: x = 70 + 800 (score - 0.40). Whiskers refer to the direct mean.
+\newcommand{\scoretick}[2]{%
+ \multiput(#1,15)(0,4){22}{\linethickness{0.25pt}\line(0,1){0.8}}%
+ \put(#1,5){\makebox(0,0){\footnotesize #2}}}
+\newcommand{\scorepoint}[6]{%
+ \put(0,#1){\makebox(0,0)[l]{\textbf{#2}}}%
+ \put(#3,#1){\makebox(0,0){\openmark}}%
+ \put(#4,#1){\linethickness{1.4pt}\line(1,0){#5}}%
+ \put(#6,#1){\circle*{7}}}
+\begin{picture}(442,125)
+\put(0,114){\makebox(0,0)[l]{\footnotesize\bfseries Sample}}
+\put(163,114){\makebox(0,0){\footnotesize\bfseries Mean BLEURT-20}}
+\put(292,114){\makebox(0,0)[l]{\footnotesize\bfseries Gain [97.5\% interval]}}
+\scoretick{70}{0.40}\scoretick{110}{0.45}\scoretick{190}{0.55}
+\scoretick{230}{0.60}\scoretick{270}{0.65}
+\put(150,15){\linethickness{0.95pt}\line(0,1){84}}
+\put(150,5){\makebox(0,0){\footnotesize\bfseries0.50}}
+\scorepoint{85}{H2.1}{97.50}{183.66}{40.91}{204.90}
+\scorepoint{57}{H3}{87.16}{154.85}{63.94}{189.46}
+\scorepoint{29}{V400}{89.58}{204.82}{44.36}{227.65}
+\put(292,85){\makebox(0,0)[l]{$+0.13426\ [0.11353,\,0.15404]$}}
+\put(292,57){\makebox(0,0)[l]{$+0.12787\ [0.10285,\,0.14826]$}}
+\put(292,29){\makebox(0,0)[l]{$+0.17259\ [0.15368,\,0.19452]$}}
+\end{picture}
+\par\smallskip
+\openmark\enspace NLLB baseline
+\qquad\raisebox{3pt}{\begin{picture}(7,0)\put(3.5,0){\circle*{7}}\end{picture}}\enspace Direct translation with 97.5\% interval
+\endgroup
+\caption{Each horizontal interval describes the direct mean. The numbers
+on the right describe the gain over NLLB on the same passages.
+We resampled whole work families (20 and 17) or validation files (12)
+10,000 times, preserving pairs. The vertical line marks the project target.}
+\label{fig:threshold}
+\end{figure}
+
+\begin{table}[!htb]
+\centering\small\setlength{\tabcolsep}{3.4pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrrr@{}}
+\toprule
+Sample & System & chrF2 & chrF++ & BLEU & BLEURT & COMET & MetricX $\downarrow$\\
+\midrule
+H2.1 & B3 & 23.1874 & 21.7315 & 2.0676 & 0.43437 & 0.56073 & 15.52287\\
+400 & Direct & 36.3531 & 34.2911 & 10.2166 & \textbf{0.56863} & 0.70293 & 9.45703\\
+\midrule
+H3 & B3 & 22.2459 & 20.8876 & 2.3195 & 0.42145 & 0.55385 & 16.27482\\
+340 & Direct & 34.4821 & 32.4323 & 9.4279 & \textbf{0.54933} & 0.69456 & 10.12872\\
+\midrule
+V400 & Greedy E1 & 21.9507 & 20.6827 & 2.4437 & 0.42447 & 0.53473 & 16.15003\\
+400 & Direct & 37.9802 & 36.0960 & 12.2798 & \textbf{0.59706} & 0.71898 & 8.70533\\
+\bottomrule
+\end{tabular*}
+\caption{H4 comparisons on 1,140 passages. The first two samples
+require a target term. V400 reuses validation data involved in model
+selection. Paired differences use unrounded scores.}
+\label{tab:direct}
+\end{table}
+
+All six metrics favour direct translation within each sample. The 97.5\% intervals for the direct means were
+$[0.54207,0.59321]$, $[0.50606,0.58599]$ and $[0.56853,0.62397]$
+in table order. The three
+learned metrics jointly prefer the direct output on 367/400, 297/340 and
+388/400 passages. They share the same reference. A BLEURT of 0.50
+has no calibrated interpretation as a proportion of correct translations.
+
+\paragraph{Transfer to other works.}
+On the 300 H3 passages from families also represented in H2.1 the
+direct mean was 0.56586. On the other two families (40 passages)
+the mean rose from 0.35800 to 0.42534, still below the target.
+Two families give little information about performance on unseen books.
+Across the full samples, 18/20 H2.1 families, 13/17 H3 families
+and 12/12 V400 files had a direct mean above the target.
+
+\subsubsection{A bound on selection from saved translations}
+\label{sec:oracle}
+
+How close could we get to the target without generating a new word?
+We scored every distinct Sanskrit--English candidate pair in the
+archives. There are 10,800 list positions and 9,084 distinct pairs.
+For source $i$ with list $C_i$, let $b_i(y)$ denote the BLEURT-20
+score of candidate $y$ against its reference. Every selector that
+returns one complete saved candidate satisfies
+\begin{equation}
+  \frac{1}{N}\sum_i b_i(\hat y_i)
+  \ \leq\ \frac{1}{N}\sum_i\max_{y\in C_i} b_i(y),
+  \qquad \hat y_i\in C_i .
+  \label{eq:oracle}
+\end{equation}
+The right side requires the reference. For a usable comparison we
+also selected the candidate with the highest mean symmetric chrF2
+against other distinct candidates, without access to the reference.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+\toprule
+Sample & Lists & Slots & Agreement & Upper bound [97.5\% interval] & $>0.50$\\
+\midrule
+H2.1 & B3 & 5 & 0.43108 & 0.45157 $[0.43811,0.46526]$ & 84/400\\
+& B3, A3 & 10 & 0.43312 & \textbf{0.45582} $[0.44227,0.46953]$ & 91/400\\
+\midrule
+H3 & B3 & 5 & 0.41927 & 0.44109 $[0.42015,0.45963]$ & 69/340\\
+& B3, A3 & 10 & 0.41862 & 0.44524 $[0.42395,0.46419]$ & 73/340\\
+& All four & 20 & 0.41973 & \textbf{0.45698} $[0.43576,0.47583]$ & 89/340\\
+\bottomrule
+\end{tabular*}
+\caption{H4.2. The last column counts sources with at least one candidate
+above the target. Editing or generating new candidates changes the bound.}
+\label{tab:oracle}
+\end{table}
+
+Even with reference access, selection fell short by 0.04418 on H2.1
+and 0.04302 on H3. The direct answer outscored every saved NLLB
+candidate on 364/400 and 286/340 passages, respectively.
+
+\subsubsection{Which passages warrant a second translation?}
+
+We simulated replacing a fixed fraction of B3 outputs within each
+family. We chose the passages where the selected answer agreed least
+with the four alternatives. Random replacement at fraction $f$ has
+expected mean $(1-f)\bar b_{\rm B3}+f\bar b_{\rm direct}$.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+&\multicolumn{2}{c}{H2.1}&\multicolumn{2}{c}{H3}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Replaced & Low agreement & Random mean & Low agreement & Random mean\\
+\midrule
+25\% & 0.47014 & 0.46794 & 0.45497 & 0.45342\\
+50\% & 0.50082 & 0.50150 & 0.48814 & 0.48539\\
+75\% & 0.53377 & 0.53507 & 0.51948 & 0.51736\\
+\bottomrule
+\end{tabular*}
+\caption{Mean BLEURT under equal replacement budgets. All six intervals
+for the difference from random replacement include zero. These are
+simulations on stored translations. We did not measure deployment costs.}
+\label{tab:budget}
+\end{table}
+
+A second rule used length, repetition, punctuation and negation
+features to predict COMET and MetricX benefits from H2.1, excluding the
+evaluation family for H3. At 50\% replacement it improved both training
+objectives on H3. Its BLEURT advantage over random replacement was
+uncertain on H3 ($+0.00387$, interval $[-0.00059,0.00828]$)
+and reversed on V400 ($-0.00303$, $[-0.02052,0.01057]$).
+
+\subsubsection{What changes beyond frequent terms?}
+
+Direct translation recovered more of the less frequent senses,
+especially on H3. It also lost some frequent matches
+(Table~\ref{tab:sensetransfer}). Both overall intervals include zero.
+The result explains why strict term counts give a different impression
+of the change from the sentence-level metrics.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrl@{}}
+\toprule
+Sample & Reference sense & Cases & B3 & Direct & Change in points [97.5\%]\\
+\midrule
+H2.1 & Most frequent & 151 & 137 & 127 & $-6.6\ [-15.3,1.6]$\\
+& Other & 46 & 13 & 30 & $+37.0\ [15.8,57.6]$\\
+& All identifiable & 197 & 150 & 157 & $+3.6\ [-5.9,12.2]$\\
+\midrule
+H3 & Most frequent & 127 & 117 & 102 & $-11.8\ [-20.0,-3.2]$\\
+& Other & 33 & 6 & 27 & $+63.6\ [41.9,83.9]$\\
+& All identifiable & 160 & 123 & 129 & $+3.8\ [-5.4,13.4]$\\
+\bottomrule
+\end{tabular*}
+\caption{Strict matches by frequency of the reference sense within
+each lemma. Changes are percentage points. On H3, all 21 new matches
+for less frequent readings came without a loss in that subgroup.}
+\label{tab:sensetransfer}
+\end{table}
+
+\subsubsection{Does the score depend on the particular sentence?}
+
+We held each translation fixed and rotated English references within
+blocks sharing a work family and a target lemma. This produced a
+different reference for 619 passages. If the advantage came entirely
+from fluent English or from naming the right term, it might survive
+the swap. Instead, the direct advantage fell from 0.13223 to 0.00373
+on the eligible H2.1 passages and from 0.12641 to 0.00117 on H3.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+\toprule
+Sample & Cases & B3 drop & Direct drop & Extra drop [97.5\% interval]\\
+\midrule
+H2.1 & 336 & 0.05489 & 0.18339 & $+0.12850\ [0.10864,0.14813]$\\
+H3 & 283 & 0.04733 & 0.17257 & $+0.12524\ [0.10008,0.14679]$\\
+\bottomrule
+\end{tabular*}
+\caption{BLEURT with the correct reference minus BLEURT after substitution.
+The control tests sensitivity to sentence identity, leaving the accuracy
+of individual participants and negations open.}
+\label{tab:swap}
+\end{table}
+
+\paragraph{Relation review.}
+The same assistant that generated the direct translations reviewed
+outputs with system names hidden. It marked the specified relation
+present in 73/77 direct translations, 0/77 B3 outputs and 1/77
+translations of another passage with the same lemma. For the 62
+reference-supported cases the counts were 60, zero and one. Errors
+included reversing an argument and turning acceptance of a gift into
+pleasure at receiving it. The assistant could recognize its own wording.
+These counts are exploratory self-assessment pending bilingual review.
+
+\paragraph{Alignment and length.}
+A post-hoc check compared four neighbouring and four distant references
+per passage. A flag required ten extra sentence chrF2 points and two
+shared words of at least five letters absent from the current reference. On 720 eligible rows it flagged five nearby and zero distant
+matches for direct translation. We retained the original alignments.
+For one overlength V400 pair, both systems used the same 294-token
+prefix of a 309-token reference for BLEURT. Removing that row and a
+technical header gave 0.59793 for the direct system and 0.42465 for E1.
+
+\paragraph{Scoring stability.}
+We rescored the 740 H2.1 and H3 direct outputs in reverse order
+with a different batch size. The maximum absolute change in BLEURT
+was 0.00001204. Across all 1,140 direct outputs, no complete answer
+exactly matched its reference after Unicode, case and whitespace
+normalization. A lack of exact matches cannot rule out memorization.
+\subsubsection{Does the assistant benefit from seeing NLLB's draft?}
+\label{sec:draft}
+
+A better final translation after editing need not imply that the
+draft helped. To isolate access to it, we used all 480 H1.1 passages.
+None had an exact Sanskrit match among the 1,140 inputs in H4. Within
+each of 20 work families we sorted 24 sources by length and paired
+neighbours. A \record{decisions/0096-draft-experiment.md}{fixed hash assignment}
+sent one source in each pair to each condition.
+
+\paragraph{Draft shown.}
+The assistant saw the Sanskrit in IAST and the saved greedy E1
+translation with repeated triples blocked. It could preserve useful
+material, repair errors or rewrite the passage completely.
+
+\paragraph{Draft hidden.}
+The same assistant saw only the Sanskrit. We kept the unseen E1
+translation for scoring. We alternated conditions in blocks of 20,
+starting with hidden drafts. Each source appeared once. We attached
+references after recording all outputs and retained all 480 rows.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+Draft & Output & chrF2 & BLEU & BLEURT & COMET & MetricX $\downarrow$\\
+\midrule
+Shown & E1 & 20.4781 & 1.7684 & 0.40152 & 0.51764 & 17.34487\\
+$n=240$ & Edited & 33.5054 & 7.7205 & \textbf{0.53676} & 0.67715 & 10.50353\\
+\midrule
+Hidden & E1 & 20.8578 & 1.4982 & 0.39657 & 0.51433 & 17.70734\\
+$n=240$ & Direct & 32.8511 & 8.1860 & \textbf{0.54005} & 0.68076 & 10.34159\\
+\bottomrule
+\end{tabular*}
+\caption{H4.1 compares each final answer against its own E1 output.
+Comparisons across the two blocks involve different passages in
+240 matched pairs. Both arms improve on their own baselines.}
+\label{tab:draft}
+\end{table}
+
+The difference between final BLEURT means, shown minus hidden,
+was $-0.00330$ with a 97.5\% family interval of
+$[-0.01835,0.01295]$. A two-sided randomization check with 100,000
+within-pair sign flips gave $p=0.70468$. Subtracting the initial
+difference in E1 means yielded $-0.00825$ with interval
+$[-0.02085,0.00421]$. Both estimates allow modest benefit or harm.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Contrast & BLEURT gain & COMET gain & MetricX loss reduction\\
+\midrule
+Edited versus own E1 & $+0.13524$ & $+0.15951$ & $+6.84134$\\
+Direct versus own E1 & $+0.14349$ & $+0.16643$ & $+7.36574$\\
+Edited versus direct & $-0.00330$ & $-0.00361$ & $-0.16193$\\
+\bottomrule
+\end{tabular*}
+\caption{Changes from unrounded scores. All six between-arm metric
+intervals, including those for chrF2, chrF++ and BLEU, contain zero.}
+\label{tab:draft-diff}
+\end{table}
+
+None of the 240 visible drafts survived intact. Four consecutive shared
+words occurred in 17 edited answers and nine direct answers, a
+difference of 3.33 percentage points $[-0.42,7.50]$. The common
+session leaves room for effects from preceding prompts. We found no
+clear advantage to supplying the draft and cannot establish equivalence.
+
+\finding{Two distinct comparisons.}{Editing improved on E1 on 224/240
+passages. Direct translation beat the hidden E1 answer on 229/240.
+These counts show how often the assistant outscored the adapter.
+Only the comparison between the assigned conditions estimates the
+effect of providing the draft. Leaving out one family at a time moved
+that estimate between $-0.00754$ and $-0.00041$ BLEURT.}

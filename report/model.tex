@@ -1,0 +1,74 @@
+\section{Model Description}
+\label{sec:model}
+
+Our two encoder--decoders read one Sanskrit passage in Devanagari.
+We freeze their weights and apply low-rank adaptation
+(LoRA)~\citep{hu2022lora} to attention queries and values. For a
+projection $W$ the effective weight is $W+(\alpha/r)BA$, where $A$
+and $B$ are trainable and $r$ is the rank.
+
+\subsection{Dictionary input for IndicTrans2}
+
+\href{https://huggingface.co/ai4bharat/indictrans2-indic-en-dist-200M}{IndicTrans2
+Distilled 200M} receives the passage alone (A0) or with appended glosses
+(A4) at training and inference. For A4 we look up exact romanized
+forms in the \href{https://www.sanskrit-lexicon.uni-koeln.de/}{Cologne
+Digital Sanskrit Dictionaries}, giving Monier--Williams (1899) priority
+over Apte (1957). We append Devanagari headwords with at most two
+English glosses per lookup and eight items per passage.
+
+\subsection{Generating alternatives with NLLB}
+
+We freeze the selected
+\href{https://huggingface.co/facebook/nllb-200-distilled-600M}{NLLB-200
+Distilled 600M} adapter. A repetition ban excludes a token if it would
+complete an $n$-token sequence already in the output. Tokens can be
+parts of words. At a fixed ban length, ordinary search returns five
+beams. Guided search keeps the first beam and takes the first English
+expression from each of the two most frequent sense groups.
+For each expression, we score its initial token at word boundaries
+in the first beam. We retain the highest-probability prefix, breaking
+ties early, append the expression and decode two continuations.
+If no prefix fits, we retain the ordinary candidates.
+
+\begin{figure}[!htbp]
+  \centering\small
+  \newcommand{\slot}[1]{\fbox{\makebox[4.9em]{\strut #1}}}
+  \setlength{\tabcolsep}{1.5pt}
+  \setlength{\fboxsep}{3.5pt}
+  \begin{tabular}{@{}lccccc@{}}
+    & \multicolumn{5}{c}{\textbf{One Sanskrit passage and one NLLB adapter}}\\[2pt]
+    & \multicolumn{5}{c}{$\downarrow$}\\[2pt]
+    \textbf{Ordinary}\enspace &
+    \slot{Beam 1} & \slot{Beam 2} &
+    \slot{Beam 3} & \slot{Beam 4} & \slot{Beam 5} \\[5pt]
+    \textbf{Guided} &
+    \slot{Beam 1} & \slot{Sense 1a} &
+    \slot{Sense 1b} & \slot{Sense 2a} & \slot{Sense 2b} \\[3pt]
+    & \multicolumn{5}{c}{$\downarrow$}\\[1pt]
+    & \multicolumn{5}{c}{Same ranking rule $\longrightarrow$ one output per list}\\
+  \end{tabular}
+  \caption{Candidate generation for one repetition constraint.  The lists
+    share the first beam.  For each of two senses, the guided decoder
+    generates two continuations, labelled a and b.}
+  \label{fig:lists}
+\end{figure}
+
+\subsection{Selecting a candidate}
+
+For each lemma we mask the target form and predict its sense
+$\hat{s}(x)$ with logistic regression on character TF--IDF features
+(orders 3--5, minimum document frequency two, $C=1$). The replication
+uses 13,394 distinct source--lemma pairs with weak labels from English
+glossary matches. We exclude the target work family and matching
+masked contexts. Frequency uses the same evidence and supplies the
+fallback when training fails. With $G(y)$ the detected groups, we
+choose the first candidate maximizing
+\begin{equation}
+  S(y\mid x)=\frac{1}{T}\sum_{t=1}^{T}\log p_\theta(y_t\mid x,y_{<t})
+       +0.50\,\mathbf{1}\!\left[G(y)=\{\hat{s}(x)\}\right].
+  \label{eq:selection}
+\end{equation}
+The $T$ tokens include the inserted expression and end marker, excluding
+the language tag. Only a single matching group earns the bonus. The
+frequency control replaces $\hat{s}(x)$ with the most frequent group.

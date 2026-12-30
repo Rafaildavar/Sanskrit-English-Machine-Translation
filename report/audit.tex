@@ -1,0 +1,231 @@
+\section{Exploratory studies and controls}
+\label{sec:audit}
+
+\subsection{Which early results shaped the design?}
+
+The project register contains 70 checks. It includes a linked series
+of 51 CPU studies of references, grammatical roles and expert review.
+The counts overlap. We summarize how these exercises informed the
+main comparisons. Many reused saved predictions or constructed
+alternatives, so their results cannot be pooled into one translation
+score.
+
+\begin{table}[!htbp]
+\centering\small\renewcommand{\arraystretch}{1.18}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.22\linewidth}p{\dimexpr0.78\linewidth-2\tabcolsep\relax}@{}}
+\toprule
+Check & Observation and consequence\\
+\midrule
+Script and spacing (C1) &
+On 360 inputs E1 scored 15.96 chrF2 in Devanagari, 6.99 in IAST and
+8.72 without diacritics. Adding word boundaries on 143 verses changed
+chrF2 by $-0.32$. We retained Devanagari for NLLB.\\
+Sentence alignment (C2) &
+With centring learned on other books, E5 retrieved 1,713 of 5,587
+paired translations and NLLB representations recovered 1,283.
+Retrieval accuracy measures identification of a pair.\\
+Loop screening (C3) &
+Repetition features detected 831 of 1,118 weak outputs. Source-only
+features detected 291. A fixed cascade across eight checkpoints
+reached 20.2586 chrF2 at 18,752 simulated calls. Tuning the order
+on other files reached 20.4679 at 18,530 calls.\\
+Choice of reference (C4) &
+Across five versions of the \emph{Bhagavad G\={\i}t\=a}, the error rate
+was 10.05\% when the distractor shared the reference edition. One
+external reference yielded 4.37\% and two yielded 2.53\%.\\
+Action and roles (C5) &
+For 720 object-initial contrasts, the pretrained model preferred the
+correct direction 102 times, E1 394 times and E2 386 times. A
+forced choice is easier than generating both participants.\\
+Expert review (C6) &
+Within 67 checks of 559 lexical mappings, a voting-based queue
+found 24 of 53 disagreements with the MITRA expert majority.
+Random inspection would find 6.35 in expectation.\\
+Genre and period (C7) &
+When whole books were held out, genre macro-F1 fell from 0.704 to
+0.412 and period macro-F1 from 0.717 to 0.405. We use work families
+as sampling units.\\
+Near-duplicates (C8) &
+Of 5,320 rows screened, 192 had a close source at a threshold of
+0.80. After excluding them, selection among eight saved outputs
+still exceeded E1 by 4.01 chrF2.\\
+Local context (C9) &
+A gain of 14 sense predictions depended heavily on one book.
+We exclude related works and compare frequency and context
+on the same list (Section~\ref{sec:results}).\\
+\bottomrule
+\end{tabular}
+\caption{Selected checks by question. Identifiers refer to the
+project register in the source archive. The archived cascade and
+the single-checkpoint decoding runs have different costs.}
+\label{tab:register}
+\end{table}
+
+\paragraph{Six transfer checks.}
+The \record{cards/README.md}{three research tasks} comprised 15
+reference, 20 role and 16 review-queue experiments. In the final six
+transfer checks, only the joint verb and direction task retained a
+gain at the 99.5\% interval level. On 432 constructed choices, E1 rose
+from 329 to 375 correct with both corrections. The case-ending swap
+alone reached 412. On 46 events in longer passages, direction accuracy
+remained 71.74\%. A gain on constructed choices need not transfer to
+connected text.
+
+\subsection{What happened when the rules were replayed?}
+\label{sec:replay}
+
+The \record{cloud3-runs.md}{38-run follow-up} tested proposed rules on
+saved outputs as well as a fresh replication sample. A change that
+fixes one marker can make the rest of the sentence worse. The following
+checks explain why the primary comparisons used more than one metric.
+
+\paragraph{Relaxing the repetition ban.}
+Allowing one distant triple under length and completion constraints
+changed 17/480 translations. Both primary metrics improved on three
+and fell on seven. A rule favouring complete answers with stronger
+source support removed the two remaining truncations but hurt both
+metrics. The direction repeated on the other general sample.
+Switching to pair blocking when repetitions remained would require
+382/480 extra decodes. It had no clear advantage over always blocking
+pairs or selecting the same number of long outputs.
+
+\paragraph{Pairs versus triples.}
+On 480 greedy outputs, blocking pairs instead of triples gained
+0.01781 COMET and 0.00434 BLEURT and reduced MetricX loss by
+0.28471. For 97 reviewable cases the two methods retained at least
+one relation in 11 and 12 outputs, with nine reference-supported
+instances each. In H3 with guidance the COMET gain was 0.00792
+on the intended task and 0.00769 on other tasks from the same
+work. The difference did not clearly exceed zero.
+
+\paragraph{Conservative lexical editing.}
+Restricting large changes and protecting numbers or negation left
+114/197 matches on H2.1, compared with 150 for unrestricted guidance.
+A bilingual support score learned from 40,171 pairs in other works
+switched 106 answers and lost 27 matches. Protecting a spontaneous
+less frequent sense recovered three such matches but lost eight
+frequent ones. In H3 it recovered one and lost seven. Matching the
+distribution of works and lemmas in two 210-passage subsets still
+gave net lexical gains of 36 and 28 from guidance.
+
+\paragraph{Negation.}
+A rule triggered by a separate Sanskrit \emph{na} did not change any
+of 960 general translations. A classifier raised agreement with
+the English negation marker from 391 to 402 and from 390 to 399
+in the two samples. Only three of the 28 changed outputs improved
+on both primary metrics. On H2.1 one restored negation applied to
+the wrong action. In H3 the classifier removed six extra negations,
+choosing the same outputs as a simple rule based on \emph{na}.
+
+\paragraph{Multiple comparisons.}
+The exploratory gain of A2 over A3 prompted a
+\record{cloud3-h3-sensitivity.md}{sensitivity analysis}. We enumerated
+all $2^{17}=131{,}072$ family sign patterns for 14 contrasts on
+two metrics and applied Holm correction across 28 tests. A2 versus
+A3 gained 0.00701 COMET (adjusted $p=0.0202$) and reduced MetricX
+loss by 0.19960 (adjusted $p=0.6780$). This result does not meet the
+joint criterion. The check assumes independent, symmetric family
+contributions under the null.
+
+\paragraph{Agreement with the reviewer.}
+Across three review sets totalling 285 passages, only 26 had candidate
+translations on both sides of the claim-recovery criterion. Ranking
+metrics by agreement with that reviewer would depend on very few
+informative cases.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Metric & Reversed roles & Wrong action & Negation & Omission & Addition\\
+\midrule
+chrF2 & 0 & 24 & 0 & 16 & 0\\
+BLEURT & 40 & 58 & 72 & 63 & 72\\
+COMET & 1 & 55 & 48 & 64 & 52\\
+MetricX & 65 & 68 & 72 & 71 & 69\\
+\bottomrule
+\end{tabular*}
+\caption{Correct preferences out of 72 constructed contrasts per cell.
+The correct paraphrase is passive and the erroneous alternative active.
+With two passive alternatives, the role counts become 0, 9, 30 and
+72 in the same row order.}
+\label{tab:metriccontrols}
+\end{table}
+
+\section{Supplementary scores and reproducibility}
+\label{sec:sources}
+
+\subsection{Retrieval by genre}
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+&\multicolumn{3}{c}{Mean sentence chrF2}&\multicolumn{3}{c}{Mean BLEURT-20}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Genre & E0 & E1 & E2 & E0 & E1 & E2\\
+\midrule
+Epic & 22.514 & 22.276 & 23.723 & 0.46219 & 0.45661 & 0.46953\\
+Poetry & 20.053 & 22.090 & 22.741 & 0.41403 & 0.41702 & 0.42140\\
+Purana & 23.703 & 29.784 & 28.945 & 0.49587 & 0.52582 & 0.52018\\
+Religious & 21.048 & 22.702 & 22.872 & 0.43686 & 0.44911 & 0.45192\\
+Treatise & 20.127 & 21.045 & 22.595 & 0.40753 & 0.45553 & 0.47217\\
+Vedic & 21.305 & 26.574 & 27.909 & 0.44256 & 0.45271 & 0.46683\\
+\bottomrule
+\end{tabular*}
+\caption{Notebook P2, ten demonstrations for E1 and E2. Each cell has
+30 observations except Vedic E1 and E2 with 29 each. Vedic E0 here
+uses all 30, so subtracting these means cannot reproduce the paired
+contrasts in Table~\ref{tab:vedic}.}
+\label{tab:genre}
+\end{table}
+
+\subsection{How to verify the comparisons}
+
+The accompanying archive contains the editable \LaTeX{} files, the
+bibliography and an \texttt{evidence/} directory. The source project is
+\href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/tree/d3e0901045f34e58ee015e4a4bcfe10c3f7e5723}{Sanskrit--English Machine Translation, revision \texttt{d3e0901}}.
+The following records document the differences between experiments.
+
+\paragraph{Adapters.}
+The \href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/379d1b80acb6dbf98e5ad5fc1e0253b337665f5f/notebooks/indictrans2-a0-a4.ipynb}{IndicTrans2 notebook}
+records A0 and A4. The \record{translation-results-en.tsv}{NLLB training summary},
+\record{decoding-results.tsv}{CPU decoding scores},
+\record{colab-results.md}{first paired study},
+\record{cloud2-results.md}{second study} and
+\record{cloud3-methods.md}{replication protocol} identify the
+respective controls. The general and lexical samples use different
+selection criteria.
+
+\paragraph{Replication and direct translation.}
+The \record{cloud3-h3-reproduce.md}{H3} and
+\record{cloud4-reproduce.md}{H4} procedures reconstruct aggregate
+scores from group totals. Run the supplied Python scripts with
+NumPy to check the published means, paired intervals and omissions
+of single groups. H4 includes the draft comparison and fixed-list
+bounds. A full rerun of the individual randomization test would
+require the underlying pairs.
+
+\paragraph{Retrieval.}
+We transcribed the tables from the P2 notebook and checked
+them against the accompanying findings memo. The P3 notebook
+provides the later protocol. The
+\record{contrastive/RESULTS-EN.md}{training pilot} records our actual
+decoder runs, paired score changes, replay and retry diagnostics.
+We include the visible aggregate outputs of P2 and the follow-up
+tables. The ByT5 segmentation proposal and a larger official test
+remain future experiments.
+
+\paragraph{Scope of the archive.}
+Compilation uses no external images or data files. Repeating generation
+requires the relevant corpora, adapters and model access. The archive
+omits per-passage source texts, model weights, private input bundles
+and the assistant's session history.
+
+\begingroup\raggedright
+\finding{Reading order for verification.}{The archive's \texttt{README.md}
+maps each study to its source. \texttt{verify\_cloud3\_h3.py} checks
+the paired replication, \texttt{verify\_cloud4.py} reconstructs the
+direct and draft comparisons, and \texttt{verify\_retrieval.py}
+checks the reported query counts, token margins and retry arithmetic.}
+\endgroup

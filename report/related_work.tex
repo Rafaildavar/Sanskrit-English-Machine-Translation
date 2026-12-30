@@ -1,0 +1,136 @@
+\section{Related Work}
+\label{sec:related}
+
+\subsection{Which benchmark answers the question?}
+
+A Sanskrit translator must resolve inflected forms, word boundaries
+altered by \emph{sandhi} and meanings that change across works.
+\citet{aralikatte2021itihasa} illustrate this with \emph{dharma}.
+A translation gives \emph{religion} where the passage calls for
+\emph{righteousness}. Their Itih\=asa corpus contains 93,030 pairs
+from two epics. On this material a smaller Transformer achieved 7.49
+BLEU, compared with 7.09 for its larger counterpart and 5.67 for
+phrase-based translation.
+
+Success in one domain can conceal losses in another. On contemporary
+Sanskrit prose, \citet{maheshwari2024samayik} report 58.2 chrF for
+IndicTrans fine-tuned on S\=amayik. On a separate radio address
+collection, the same adaptation scored 37.5 against 42.7 for the
+pretrained model. The same issue arises within classical literature.
+At a fixed training budget, NLLB trained on public Mitrasa\d{m}graha
+pairs outscored training on Itih\=asa by 27.94 to 25.01 chrF on a
+multi-domain test. On the epic test the order reversed, 22.91 to
+28.68~\citep[Table~4]{nehrdich2026mitra}.
+
+\subsection{A multi-domain reference point}
+
+Mitrasa\d{m}graha spans Vedic hymns, narrative, poetry and technical
+works. Its test set permits a common comparison of multilingual models,
+full fine-tuning and prompted translation. We retain the published
+scales in Table~\ref{tab:related_results} to distinguish these results
+from the project measurements. The published BLEURT column is
+scaled by 100. For instance, 52.77 corresponds to a native score
+of 0.5277.
+
+\begin{table}[!htbp]
+\centering\small
+\renewcommand{\arraystretch}{1.13}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Published system and condition & chrF & BLEURT & GEMBA \\
+\midrule
+NLLB-600M, greedy           & 15.04 & 37.17 & 6.11 \\
+NLLB-600M, beam search     & 15.28 & 37.56 & 6.17 \\
+IndicTrans2-1B, pretrained & 16.76 & 39.35 & 6.87 \\
+\midrule
+NLLB-600M, public data     & 35.53 & 52.77 & 54.23 \\
+NLLB-600M, augmented data  & 35.59 & 52.88 & 53.84 \\
+Gemma 2-9B, augmented data & 38.36 & 55.10 & 72.15 \\
+\midrule
+Claude 3.7 Sonnet, zero-shot & 34.58 & 54.74 & 77.50 \\
+Claude 3.7 Sonnet with retrieval & \textbf{38.83} & \textbf{57.54} & \textbf{82.13} \\
+\bottomrule
+\end{tabular*}
+\caption{Published test scores on 5,552 pairs from \citet[Tables~2 and~5]{nehrdich2026mitra}.
+Blocks show pretrained models, full fine-tuning and prompting.
+Augmented training includes non-public pairs. Gemini~3.1 Flash Lite
+supplies GEMBA judgments. The project reports BLEURT on its native scale.}
+\label{tab:related_results}
+\end{table}
+
+Full fine-tuning raised NLLB chrF by 20.49 points on public data.
+Additional non-public pairs contributed 0.06 more. Retrieval added
+4.25 chrF to Claude~3.7 Sonnet when a fine-tuned LaBSE retriever
+supplied similar translations. These results motivate two affordable
+experiments on the released data. We train small adapters and supply a
+frozen language model with examples from a retrieval index. The budgets,
+model sizes and evaluation passages differ from the benchmark.
+
+A second benchmark for classical Buddhist texts reports 0.57
+BLEURT-20 and 0.66 COMET-22 for MITRA-MT in the Sanskrit-to-English
+direction~\citep[Table~6]{nehrdich2026mitramt}. Its authors caution
+that these metrics have yet to be validated for the registers in
+their study. Direct comparisons would require the same test passages,
+input preparation and scoring procedure.
+
+\subsection{Where lexical knowledge enters the model}
+
+NLLB shares translation parameters across 200 languages
+\citep{nllb2022}. IndicTrans2 covers the 22 scheduled languages of
+India and normalizes scripts during preprocessing
+\citep{gala2023indictrans2}. For Sanskrit, the SLIP pipeline supplies
+case, morphology and compound structure to a Transformer
+\citep{isac2025slip}. Its evaluation on six verses leaves open how well
+the method transfers across genres.
+
+Terminology can enter the source during training or constrain the
+English output during search. \citet{dinu2019terminology} increased
+terminology accuracy from 76.3\% to 92.9\% on an English--German
+subset while BLEU moved from 25.8 to 26.0. Grid Beam Search tracks
+coverage of required phrases during decoding
+\citep{hokamp2017grid}. We instead retain a free candidate alongside
+four continuations with proposed expressions. This lets us measure
+whether the decoder offers the desired reading and whether the ranker
+selects it.
+
+\subsection{Frequency, context and work identity}
+
+The MITRA-lexicon estimates translation equivalents from aligned
+texts. Its English inventory includes examples from development and
+test data~\citep[Section~5.3]{nehrdich2026lexicon}. We derive our
+frequency baseline from eligible training pairs alone. Historical
+Japanese offers a useful comparison. Context improved accuracy over
+the most frequent sense from 78.29\% to 84.68\%
+\citep{komiya2022word}, while book identity gave a smaller improvement
+in a separate study~\citep{asada2023words}. We test both signals and
+check dependence on individual works.
+
+\subsection{Repetition and source copying}
+
+Blocking short token sequences can remove legitimate repetitions.
+\citet{park2020decoding} found that the direction of the BLEU change
+depended on the length of the banned sequence. We compare local and
+global bans, then vary sequence length on the same passages.
+Copying the source poses a different problem. It can happen without
+repeating any phrase. \citet{sennrich2024contrast} penalize tokens
+supported under an incorrect source or target language. We test this
+idea in Qwen3-4B~\citep{qwen2025} with fixed demonstrations retrieved
+by SONAR~\citep{duquenne2023sonar}. Their language-model demonstration used Llama~2 Chat
+for translation from English into German and French. The direction,
+script and model all change in our study. In particular, a prompt
+asking for Sanskrit may also favour tokens from the input. A
+token-level replay checks whether the penalty could overturn the
+leading token even in that case.
+
+\subsection{What automatic evaluation misses}
+
+Seven human translations of 100 verses in the \emph{Bhagavad
+G\={\i}t\=a} averaged only 25.2 BLEU and 44.0 chrF against one
+another~\citep{nehrdich2026mitra}. A dictionary can also miss valid
+paraphrases. Manual inspection raised a German--English system's
+measured sense accuracy from 92.4\% to 93.6\%
+\citep{rios2018wsd}. MEANT evaluates predicates and their arguments
+through semantic role alignment~\citep{lo2011meant}. Following that
+distinction, we check the presence of a term separately from the
+relation expressed around it. Our exploratory review uses AI judgments
+and does not implement MEANT.

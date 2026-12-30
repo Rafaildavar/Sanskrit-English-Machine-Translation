@@ -1,0 +1,287 @@
+\subsection{Retrieval and source copying in Qwen3}
+\label{sec:retrieval}
+
+\subsubsection{Original P2 study on held-out works}
+
+The team's P2 experiment asked whether examples help a frozen
+\href{https://huggingface.co/Qwen/Qwen3-4B}{Qwen3-4B} translate
+Sanskrit. We use its saved notebook results here. The prepared training
+and test files were pooled into 397,085 rows, then split by work group,
+stratifying on dominant genre. The retrieval pool contained 202,860
+rows in 37 groups. The other 17 groups contained 194,225 rows.
+The notebook screened candidate sources for normalized exact matches
+and near-duplicates across the split using character five-grams
+(at least 18 shared and containment of at least 0.85 for the latter).
+The screen excluded 2,072 holdout candidates with a match in the pool.
+The final sample contained 30 per genre, capped at 30 per document.
+
+We indexed Sanskrit sources in Devanagari using SONAR's
+\texttt{san\_Deva} language setting. The prompt supplied the Sanskrit
+and, when applicable, bilingual examples. It requested only the
+English translation, allowing transliteration when an English equivalent
+was unavailable. The model decoded greedily with thinking disabled and a limit
+of 256 new tokens. P2 labels are local to this experiment. E0 used no examples,
+E1 retrieved the nearest bilingual pairs by SONAR source similarity,
+and E2 restricted that search to the same genre without fallback.
+The notebook scored one E0 baseline under both values of $k$.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Demonstrations & $k$ & Scored & Mean chrF2 & Corpus chrF2 & BLEURT\\
+\midrule
+E0, none & -- & 180/180 & 21.458 & 22.061 & 0.44317\\
+E1, all genres & 5 & 180/180 & 23.727 & 23.275 & 0.45640\\
+E2, same genre & 5 & 180/180 & 24.669 & 24.421 & 0.46249\\
+E1, all genres & 10 & 179/180 & 24.065 & 23.327 & 0.45951\\
+E2, same genre & 10 & 179/180 & \textbf{24.780} & \textbf{24.800} & \textbf{0.46701}\\
+\bottomrule
+\end{tabular*}
+\caption{Original P2 work holdout. The same Vedic query failed in
+both ten-example runs. Mean chrF2 averages sentence scores. This
+repartitioned sample cannot provide an official test result.}
+\label{tab:p2original}
+\end{table}
+
+At five examples, retrieval added 2.269 mean chrF2 over E0 and the
+genre restriction added a further 0.942. The highest observed BLEURT
+was below P2's 0.60 target. No overall significance test was reported.
+At ten examples, the highest E2 mean was for Purana (0.52018) and
+the lowest for poetry (0.42140). In Purana, unrestricted retrieval
+actually scored higher (0.52582).
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+\toprule
+Vedic contrast & Mean chrF2 gain [95\% interval] & BLEURT gain [95\% interval]\\
+\midrule
+E2 versus E0 & $+6.547\ [2.208,11.411]$ & $+0.02470\ [-0.00938,0.06136]$\\
+E2 versus E1 & $+1.335\ [-1.805,5.133]$ & $+0.01412\ [-0.00448,0.03413]$\\
+\bottomrule
+\end{tabular*}
+\caption{Twenty-nine complete Vedic pairs at $k=10$, with 1,000 paired
+bootstrap resamples. E0 enters this comparison only on the common rows.
+The genre comparisons are exploratory.}
+\label{tab:vedic}
+\end{table}
+
+The Vedic gain of 6.55 points compares the entire retrieval procedure
+with a prompt containing no examples. The smaller second contrast
+isolates the genre filter. Its interval includes zero. A separate
+question motivated the follow-up. Some outputs repeated the Sanskrit
+source verbatim, but the original study did not record a copy rate.
+
+\subsubsection{A training-only test of contrastive decoding}
+\label{sec:contrastive}
+
+The team's prepared training CSV was unavailable. We rebuilt
+391,533 nonempty pairs from the public training split and a
+\href{https://huggingface.co/datasets/dharmamitra/mitrasamgraha-dataset/tree/a792673ced11e4cf73a6cccfdedae6b09c3f4e09}{catalogue of 49 works}.
+For 41 visible P2 identifiers, the text excerpts, document and genre
+agreed. This partial check cannot establish identical preparation.
+With seed 42 we sampled 20 queries per genre, 120 in total from
+25 works. We removed them from the retrieval pool of 391,533 and
+excluded each query's work and near-duplicates during retrieval.
+For each query we kept the same five SONAR pairs in decreasing
+similarity order across conditions. The 600 demonstration slots
+covered 592 distinct pairs. We retained the original text, verse
+numbers and P2 E1 instruction, with a 256-token limit.
+
+\paragraph{Two controls.}
+At step $t$, $p_t$ is the next-token distribution under the real
+prompt and $q_t$ under a control. The language control asks for Sanskrit.
+The source control substitutes a different Sanskrit query using one
+fixed permutation without self-matches or near-duplicates. Both keep
+the examples and generated prefix. Following the
+\href{https://github.com/ZurichNLP/ContraDecode/blob/261cb0de634414faf2d1d5b856b437988c2e462b/translation_models/m2m100.py}{implementation}
+of \citet{sennrich2024contrast}, we choose
+\begin{equation}
+ y_t=\arg\max_v \log\!\left[\max\{0,p_t(v)-\lambda q_t(v)\}\right],
+ \qquad \lambda\in\{0.1,0.3,0.5,0.7\}.
+ \label{eq:contrast}
+\end{equation}
+Zero mass receives score $-\infty$. To replace greedy decoding we
+required strictly fewer copies and no decline in either unrounded
+mean BLEURT or mean sentence chrF2.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3.3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+\toprule
+Control & $\lambda$ & Changed & Copies & Language & BLEURT & Mean chrF2 & s/query\\
+\midrule
+Greedy & -- & -- & 2 & 1 & 0.45990 & 25.510 & \textbf{1.768}\\
+\midrule
+Language & 0.1 & 32 & 2 & 1 & 0.46144 & \textbf{25.677} & 2.594\\
+& 0.3 & 68 & 2 & 1 & 0.46055 & 25.345 & 2.756\\
+& 0.5 & 90 & 2 & 1 & 0.45970 & 25.232 & 2.735\\
+& 0.7 & 107 & 2 & 1 & 0.46200 & 25.646 & 2.541\\
+\midrule
+Source & 0.1 & 26 & 2 & 1 & 0.46173 & 25.327 & 2.842\\
+& 0.3 & 59 & 2 & 1 & 0.46251 & 25.316 & 2.702\\
+& 0.5 & 76 & 2 & 2 & \textbf{0.46413} & 25.480 & 2.804\\
+& 0.7 & 87 & 2 & 1 & 0.46238 & 25.264 & 2.583\\
+\bottomrule
+\end{tabular*}
+\caption{P2-style training pilot, 120 first attempts per row.
+Changed counts outputs different from greedy. The language flag can
+overlap a copy. Timing covers synchronized generation including prompt
+processing on one Tesla T4 in FP16, batches of up to four. It excludes
+retrieval, tokenization, loading and scoring.}
+\label{tab:contrastive}
+\end{table}
+
+\textbf{None of eight settings passed.} All retained the same two
+copies (1.67\%) at 44--61\% extra time. Source control at 0.5 raised
+BLEURT by 0.00423 (95\% interval $[-0.000006,0.00883]$) and reduced
+mean chrF2 by 0.030. We used 10,000 paired resamples within genres,
+without adjustment for multiple comparisons or dependence within
+works. Doubling the batch at $\lambda=0$ changed 7/120 strings in
+FP16 while leaving the copy count unchanged.
+
+\finding{A negative result with a useful control.}{The language penalty
+at $\lambda=0.7$ changed 107 of 120 answers, so it was active on
+most queries. The same two copied answers survived every setting.
+To understand why, we examined the token probabilities on precisely
+these two failures.}
+
+\subsubsection{Why the two copies survived}
+
+Let $a$ and $b$ be the two highest-probability tokens under $p_t$.
+Penalizing $a$ can remove at most $\lambda$, while no competitor can
+increase its probability. If $p_t(a)-p_t(b)>\lambda$, then for any
+competitor $v$ and any control distribution,
+\[
+ p_t(a)-\lambda q_t(a)\ \geq\ p_t(a)-\lambda\
+ >\ p_t(b)\ \geq\ \max\{0,p_t(v)-\lambda q_t(v)\}.
+\]
+Thus the same token wins. Replaying the two copies in their original
+batches gave a minimum gap of 0.99828 across 21 generated tokens and
+0.95573 across 53 tokens. All 74 positions before the end marker were
+above 0.7. For those observed real-prompt distributions, changing the
+negative prompt alone could not alter the copied tokens at the tested
+weights. Two examples cannot establish how often such margins occur.
+
+\subsubsection{A stricter prompt and a different retrieval pool}
+
+We implemented the supplied P3 protocol on 60 of the 120 training
+queries, ten per genre. The supplied P3 notebook had no saved scores.
+We removed headers, selected verse numbers and footnotes and
+excluded \emph{Raghuva\d{m}\'{s}a} from retrieval. We combined
+a stricter English instruction with a mask of 41,322 token IDs
+containing disallowed scripts, a 384-token limit, nearest example
+last and permission to retrieve from the same work. On these IDs, cleaning changed seven sources
+and five references. Of 60 queries, 51 retrieved their own work and
+seven had a close source among the five demonstrations, including
+three exact source matches. We allowed one stricter retry for a copy,
+an empty answer or a language flag.
+
+\begin{table}[!htbp]
+\centering\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+\toprule
+IDs & Prompt & $n$ & Copies & BLEURT & Mean chrF2 & s/query\\
+\midrule
+Shared & P2 & 60 & 1 & 0.47173 & 26.079 & 1.800\\
+& P3 & 60 & 0 & 0.49367 & 31.593 & 1.612\\
+\midrule
+Without close matches & P2 & 53 & 1 & 0.47335 & 26.240 & 1.843\\
+& P3 & 53 & 0 & 0.48412 & 29.964 & 1.637\\
+\bottomrule
+\end{tabular*}
+\caption{Greedy results on matched identifiers. Eligibility for the
+second block is determined by P3 retrieval. Removing close matches
+reduces the observed difference. Several changes remain confounded.}
+\label{tab:p3}
+\end{table}
+
+All nine P3 conditions produced zero copy flags, zero language flags
+and zero retries. Contrastive decoding took 51--58\% longer. The
+zero-weight batch control changed two outputs. The highest
+P3 BLEURT was 0.49773 for language control at 0.7, where mean
+chrF2 fell to 31.344. On the seven queries with close demonstrations,
+greedy BLEURT averaged 0.56596. No complete English reference was
+detected in the prompts. With no detected
+greedy copies, a strict reduction was impossible on this sample.
+
+\paragraph{Detection limits.}
+The copy screen requires at least 25 letters on each side and more
+than 65\% of distinct output character five-grams in the source after
+removing diacritics and nonletters. Adding short exact matches did
+not change the counts. The language screen combines script checks
+with seeded \texttt{langdetect} on outputs of three or more words.
+The extra flag for source control at 0.5 was an English output
+repeating \emph{salt}. The greedy language flag overlapped a copy.
+\subsubsection{Retrying a flagged output}
+\label{sec:retry}
+
+Running a control prompt on every step is expensive when copies are
+rare. After inspecting the P2 pilot, we froze two lists for a separate
+retry experiment. The first contained the two flagged greedy outputs.
+The second added one translation that had reached the token limit.
+We kept the original query and the five uncleaned example pairs. We
+reversed their order, applied the stricter P3 instruction and script
+mask and allowed 384 generated tokens. We always took the second
+answer on those rows, regardless of its score.
+
+\begin{table}[!htbp]
+\centering\small\setlength{\tabcolsep}{3.3pt}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+Retry rule & Retries & Copies & At limit & BLEURT & Mean chrF2 & s/query\\
+\midrule
+None & 0 & 2 & 1 & 0.45990 & 25.510 & 1.768\\
+Copy or language flag & 2 & 0 & 1 & 0.46071 & 25.550 & 1.802\\
+Flag or length limit & 3 & 0 & 0 & 0.46179 & 25.654 & 1.853\\
+\bottomrule
+\end{tabular*}
+\caption{Post-hoc replacements on the same 120 queries. Wall time adds
+the measured single-query retries to the batched greedy run, giving
+1.95\% and 4.81\% overhead. These cases are separate from the eight
+contrastive settings in Table~\ref{tab:contrastive}.}
+\label{tab:retry}
+\end{table}
+
+\paragraph{What did the replacements say?}
+Both retry rules cleared the simple numerical criterion on this
+sample. Reading the replacements exposed problems that the criterion
+missed.
+
+\begin{table}[!htbp]
+\centering\small\renewcommand{\arraystretch}{1.2}
+\begin{tabular}{@{}p{0.20\linewidth}p{0.30\linewidth}p{\dimexpr0.50\linewidth-4\tabcolsep\relax}@{}}
+\toprule
+Initial failure & Change after retry & Remaining error\\
+\midrule
+Short copy & Source overlap fell from 100\% to 30.6\%. &
+A drawing instruction became a statement about a pleased deity.
+BLEURT rose from 0.509 to 0.513.\\
+Long copy & An English sentence replaced the Sanskrit. &
+The answer gave 20,000 where the reference gives 24,000. The reference
+also includes additional context.\\
+Repetition & The answer ended after 76 tokens instead of hitting 256. &
+The translation omitted the island's role as a gateway to other worlds.\\
+\bottomrule
+\end{tabular}
+\caption{All three replacements still contained substantive errors.
+The numerical error also occurred in all nine P3 conditions on the
+shared input. Descriptions paraphrase the examples.}
+\label{tab:retryerrors}
+\end{table}
+
+\paragraph{Loops can end before the limit.}
+An additional screen looked for a word sequence repeated at least
+four consecutive times over at least twelve words, ignoring punctuation.
+It found six loops among 1,080 P2 first attempts across nine settings.
+They involved four distinct queries. Five reached the cap. One
+source-control output stopped on its own at 131 tokens after repeating
+a phrase about flowers. No such loop was detected among the 540 P3
+first attempts. The original holdout also contains a short two-word
+copy in the displayed examples. Its full copy rate remains unknown.
+
+\finding{Decision for Qwen3.}{Keep greedy decoding as the default. Use
+a stricter retry to produce a second version for review and retain
+both attempts. The pilot offers no evidence that automatic replacement
+is safe for numbers, participants or relations on new passages.}

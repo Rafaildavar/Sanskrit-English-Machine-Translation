@@ -1,0 +1,2581 @@
+{
+  "systems": {
+    "b0": {
+      "all": {
+        "n": 2592,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 2592
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 2586,
+        "forced": 1556,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 26.77619487387129,
+        "corpus_chrf": 26.763174150712445
+      },
+      "early": {
+        "n": 1296,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 1296
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 1292,
+        "forced": 497,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 26.972990667307638,
+        "corpus_chrf": 26.958734037965375,
+        "after": {
+          "n": 1296,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 1296
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 1294,
+          "forced": 1059,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 26.579399080434946,
+          "corpus_chrf": 26.564945624107146
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.0,
+          "draws": 10000,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci995": [
+            0.0,
+            0.0
+          ],
+          "before": 0,
+          "after": 0,
+          "gains": 0,
+          "losses": 0,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.0,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci995": [
+              0.0,
+              0.0
+            ]
+          },
+          "unchanged": 24,
+          "transitions": {
+            "unknown_to_unknown": 1296
+          },
+          "voice_changes": {}
+        }
+      },
+      "late": {
+        "n": 1296,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 1296
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 1294,
+        "forced": 1059,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 26.579399080434946,
+        "corpus_chrf": 26.564945624107146
+      },
+      "SOV": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 431,
+        "forced": 415,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 28.38737645875166,
+        "corpus_chrf": 28.487143406200488
+      },
+      "SVO": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 432,
+        "forced": 402,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 27.47360123257055,
+        "corpus_chrf": 27.244573885321767
+      },
+      "OSV": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 432,
+        "forced": 95,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 26.526127577413817,
+        "corpus_chrf": 26.61224389903999,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 432
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 431,
+          "forced": 415,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 28.38737645875166,
+          "corpus_chrf": 28.487143406200488
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.0,
+          "draws": 10000,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci995": [
+            0.0,
+            0.0
+          ],
+          "before": 0,
+          "after": 0,
+          "gains": 0,
+          "losses": 0,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.0,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci995": [
+              0.0,
+              0.0
+            ]
+          },
+          "unchanged": 5,
+          "transitions": {
+            "unknown_to_unknown": 432
+          },
+          "voice_changes": {}
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 432,
+        "forced": 200,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 29.031282381334382,
+        "corpus_chrf": 28.881509938709577,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 432
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 432,
+          "forced": 402,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 27.47360123257055,
+          "corpus_chrf": 27.244573885321767
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.0,
+          "draws": 10000,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci995": [
+            0.0,
+            0.0
+          ],
+          "before": 0,
+          "after": 0,
+          "gains": 0,
+          "losses": 0,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.0,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci995": [
+              0.0,
+              0.0
+            ]
+          },
+          "unchanged": 12,
+          "transitions": {
+            "unknown_to_unknown": 432
+          },
+          "voice_changes": {}
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 431,
+        "forced": 242,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 23.877219549982637,
+        "corpus_chrf": 23.994822323829716
+      },
+      "VOS": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 428,
+        "forced": 202,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 25.361562043174715,
+        "corpus_chrf": 25.38452173320143,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 432
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 431,
+          "forced": 242,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 23.877219549982637,
+          "corpus_chrf": 23.994822323829716
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.0,
+          "draws": 10000,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci995": [
+            0.0,
+            0.0
+          ],
+          "before": 0,
+          "after": 0,
+          "gains": 0,
+          "losses": 0,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.0,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci995": [
+              0.0,
+              0.0
+            ]
+          },
+          "unchanged": 7,
+          "transitions": {
+            "unknown_to_unknown": 432
+          },
+          "voice_changes": {}
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 216,
+        "forced": 52,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 34.26914699551013,
+        "corpus_chrf": 34.025098540524844,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 216,
+          "forced": 195,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 34.974253861449036,
+          "corpus_chrf": 34.701400723345834
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 215,
+        "forced": 126,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 30.05183735193741,
+        "corpus_chrf": 30.0465763192861,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 216,
+          "forced": 174,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 31.53650277615713,
+          "corpus_chrf": 31.458422058942183
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 215,
+        "forced": 89,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 24.83237621656865,
+        "corpus_chrf": 25.168010387947483,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 214,
+          "forced": 158,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 22.996574480192727,
+          "corpus_chrf": 23.208700104073827
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 216,
+        "forced": 84,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 23.89374803411569,
+        "corpus_chrf": 24.02653144833958,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 216,
+          "forced": 190,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 23.862376948819527,
+          "corpus_chrf": 24.02941993108366
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 214,
+        "forced": 67,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 23.969199700078338,
+        "corpus_chrf": 24.189143286274998,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 216,
+          "forced": 152,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 22.220174324381066,
+          "corpus_chrf": 22.334628743902414
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 216,
+        "forced": 79,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 24.82163570563561,
+        "corpus_chrf": 24.999955105724727,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 216,
+          "forced": 190,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 23.886512091610207,
+          "corpus_chrf": 24.23520891102076
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 864
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 861,
+        "forced": 319,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 24.37923991409957,
+        "corpus_chrf": 24.606494057546318,
+        "after": {
+          "n": 864,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 864
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 862,
+          "forced": 690,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 23.241409461250882,
+          "corpus_chrf": 23.492725671029746
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.0,
+          "draws": 10000,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci995": [
+            0.0,
+            0.0
+          ],
+          "before": 0,
+          "after": 0,
+          "gains": 0,
+          "losses": 0,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.0,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.0
+            ],
+            "ci995": [
+              0.0,
+              0.0
+            ]
+          },
+          "unchanged": 11,
+          "transitions": {
+            "unknown_to_unknown": 864
+          },
+          "voice_changes": {}
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 432
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 431,
+        "forced": 178,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 32.16049217372377,
+        "corpus_chrf": 31.839332987660917,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 432
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 432,
+          "forced": 369,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 33.255378318803075,
+          "corpus_chrf": 32.9185008484384
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 648
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 647,
+        "forced": 285,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 26.698597409322105,
+        "corpus_chrf": 26.644320211026102,
+        "after": {
+          "n": 648,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 648
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 647,
+          "forced": 560,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 25.789220192480695,
+          "corpus_chrf": 25.78011891573599
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 648
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 645,
+        "forced": 212,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 27.247383925293164,
+        "corpus_chrf": 27.278779463229963,
+        "after": {
+          "n": 648,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 648
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 647,
+          "forced": 499,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 27.369577968389198,
+          "corpus_chrf": 27.333393633145835
+        }
+      }
+    },
+    "e1": {
+      "all": {
+        "n": 2592,
+        "strict": {
+          "correct": 109,
+          "reversed": 1,
+          "unknown": 2482
+        },
+        "expanded": 171,
+        "passive_correct": 30,
+        "active_correct": 79,
+        "missing": 1975,
+        "forced": 2203,
+        "forced_and_generated": 109,
+        "empty": 0,
+        "capped": 38,
+        "unknown_tokens": 0,
+        "sentence_chrf": 38.318443141077054,
+        "corpus_chrf": 37.15151289983939
+      },
+      "early": {
+        "n": 1296,
+        "strict": {
+          "correct": 48,
+          "reversed": 1,
+          "unknown": 1247
+        },
+        "expanded": 80,
+        "passive_correct": 21,
+        "active_correct": 27,
+        "missing": 993,
+        "forced": 1013,
+        "forced_and_generated": 48,
+        "empty": 0,
+        "capped": 17,
+        "unknown_tokens": 0,
+        "sentence_chrf": 37.45836382534611,
+        "corpus_chrf": 36.42037675450217,
+        "after": {
+          "n": 1296,
+          "strict": {
+            "correct": 61,
+            "reversed": 0,
+            "unknown": 1235
+          },
+          "expanded": 91,
+          "passive_correct": 9,
+          "active_correct": 52,
+          "missing": 982,
+          "forced": 1190,
+          "forced_and_generated": 61,
+          "empty": 0,
+          "capped": 21,
+          "unknown_tokens": 0,
+          "sentence_chrf": 39.178522456808,
+          "corpus_chrf": 37.88838820151549
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.010030864197530864,
+          "draws": 10000,
+          "ci95": [
+            0.0030864197530864196,
+            0.017746913580246913
+          ],
+          "ci995": [
+            0.0007716049382716049,
+            0.020833333333333332
+          ],
+          "before": 48,
+          "after": 61,
+          "gains": 29,
+          "losses": 16,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.010030864197530864,
+            "draws": 10000,
+            "ci95": [
+              -0.012345679012345678,
+              0.045524691358024685
+            ],
+            "ci995": [
+              -0.030864197530864196,
+              0.07407600308642014
+            ]
+          },
+          "unchanged": 189,
+          "transitions": {
+            "correct_to_correct": 32,
+            "correct_to_unknown": 16,
+            "reversed_to_unknown": 1,
+            "unknown_to_correct": 29,
+            "unknown_to_unknown": 1218
+          },
+          "voice_changes": {
+            "active_to_active": 23,
+            "passive_to_active": 4,
+            "passive_to_passive": 5
+          }
+        }
+      },
+      "late": {
+        "n": 1296,
+        "strict": {
+          "correct": 61,
+          "reversed": 0,
+          "unknown": 1235
+        },
+        "expanded": 91,
+        "passive_correct": 9,
+        "active_correct": 52,
+        "missing": 982,
+        "forced": 1190,
+        "forced_and_generated": 61,
+        "empty": 0,
+        "capped": 21,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.178522456808,
+        "corpus_chrf": 37.88838820151549
+      },
+      "SOV": {
+        "n": 432,
+        "strict": {
+          "correct": 29,
+          "reversed": 0,
+          "unknown": 403
+        },
+        "expanded": 42,
+        "passive_correct": 4,
+        "active_correct": 25,
+        "missing": 327,
+        "forced": 431,
+        "forced_and_generated": 29,
+        "empty": 0,
+        "capped": 8,
+        "unknown_tokens": 0,
+        "sentence_chrf": 41.466512714669435,
+        "corpus_chrf": 40.13138038852912
+      },
+      "SVO": {
+        "n": 432,
+        "strict": {
+          "correct": 24,
+          "reversed": 0,
+          "unknown": 408
+        },
+        "expanded": 37,
+        "passive_correct": 4,
+        "active_correct": 20,
+        "missing": 328,
+        "forced": 414,
+        "forced_and_generated": 24,
+        "empty": 0,
+        "capped": 3,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.68190963336935,
+        "corpus_chrf": 38.89796304224319
+      },
+      "OSV": {
+        "n": 432,
+        "strict": {
+          "correct": 27,
+          "reversed": 0,
+          "unknown": 405
+        },
+        "expanded": 46,
+        "passive_correct": 15,
+        "active_correct": 12,
+        "missing": 317,
+        "forced": 341,
+        "forced_and_generated": 27,
+        "empty": 0,
+        "capped": 4,
+        "unknown_tokens": 0,
+        "sentence_chrf": 38.42275154389992,
+        "corpus_chrf": 37.701795777615835,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 29,
+            "reversed": 0,
+            "unknown": 403
+          },
+          "expanded": 42,
+          "passive_correct": 4,
+          "active_correct": 25,
+          "missing": 327,
+          "forced": 431,
+          "forced_and_generated": 29,
+          "empty": 0,
+          "capped": 8,
+          "unknown_tokens": 0,
+          "sentence_chrf": 41.466512714669435,
+          "corpus_chrf": 40.13138038852912
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.004629629629629629,
+          "draws": 10000,
+          "ci95": [
+            -0.013888888888888888,
+            0.02546296296296296
+          ],
+          "ci995": [
+            -0.020833333333333332,
+            0.034722222222222224
+          ],
+          "before": 27,
+          "after": 29,
+          "gains": 14,
+          "losses": 12,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.004629629629629629,
+            "draws": 10000,
+            "ci95": [
+              -0.037094907407407354,
+              0.05555555555555555
+            ],
+            "ci995": [
+              -0.08102430555555555,
+              0.0949074074074074
+            ]
+          },
+          "unchanged": 61,
+          "transitions": {
+            "correct_to_correct": 15,
+            "correct_to_unknown": 12,
+            "unknown_to_correct": 14,
+            "unknown_to_unknown": 391
+          },
+          "voice_changes": {
+            "active_to_active": 9,
+            "passive_to_active": 4,
+            "passive_to_passive": 2
+          }
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "strict": {
+          "correct": 19,
+          "reversed": 0,
+          "unknown": 413
+        },
+        "expanded": 30,
+        "passive_correct": 5,
+        "active_correct": 14,
+        "missing": 349,
+        "forced": 409,
+        "forced_and_generated": 19,
+        "empty": 0,
+        "capped": 2,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.21759296074155,
+        "corpus_chrf": 38.32987301393743,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 24,
+            "reversed": 0,
+            "unknown": 408
+          },
+          "expanded": 37,
+          "passive_correct": 4,
+          "active_correct": 20,
+          "missing": 328,
+          "forced": 414,
+          "forced_and_generated": 24,
+          "empty": 0,
+          "capped": 3,
+          "unknown_tokens": 0,
+          "sentence_chrf": 39.68190963336935,
+          "corpus_chrf": 38.89796304224319
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.011574074074074073,
+          "draws": 10000,
+          "ci95": [
+            0.0,
+            0.02546296296296296
+          ],
+          "ci995": [
+            -0.004629629629629629,
+            0.032407407407407406
+          ],
+          "before": 19,
+          "after": 24,
+          "gains": 8,
+          "losses": 3,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.011574074074074073,
+            "draws": 10000,
+            "ci95": [
+              -0.018518518518518517,
+              0.06481481481481481
+            ],
+            "ci995": [
+              -0.048611111111111105,
+              0.1111111111111111
+            ]
+          },
+          "unchanged": 87,
+          "transitions": {
+            "correct_to_correct": 16,
+            "correct_to_unknown": 3,
+            "unknown_to_correct": 8,
+            "unknown_to_unknown": 405
+          },
+          "voice_changes": {
+            "active_to_active": 13,
+            "passive_to_passive": 3
+          }
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "strict": {
+          "correct": 8,
+          "reversed": 0,
+          "unknown": 424
+        },
+        "expanded": 12,
+        "passive_correct": 1,
+        "active_correct": 7,
+        "missing": 327,
+        "forced": 345,
+        "forced_and_generated": 8,
+        "empty": 0,
+        "capped": 10,
+        "unknown_tokens": 0,
+        "sentence_chrf": 36.387145022385205,
+        "corpus_chrf": 34.81199039358959
+      },
+      "VOS": {
+        "n": 432,
+        "strict": {
+          "correct": 2,
+          "reversed": 1,
+          "unknown": 429
+        },
+        "expanded": 4,
+        "passive_correct": 1,
+        "active_correct": 1,
+        "missing": 327,
+        "forced": 263,
+        "forced_and_generated": 2,
+        "empty": 0,
+        "capped": 11,
+        "unknown_tokens": 0,
+        "sentence_chrf": 34.734746971396866,
+        "corpus_chrf": 33.42620615761416,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 8,
+            "reversed": 0,
+            "unknown": 424
+          },
+          "expanded": 12,
+          "passive_correct": 1,
+          "active_correct": 7,
+          "missing": 327,
+          "forced": 345,
+          "forced_and_generated": 8,
+          "empty": 0,
+          "capped": 10,
+          "unknown_tokens": 0,
+          "sentence_chrf": 36.387145022385205,
+          "corpus_chrf": 34.81199039358959
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.013888888888888888,
+          "draws": 10000,
+          "ci95": [
+            0.0023148148148148147,
+            0.027777777777777776
+          ],
+          "ci995": [
+            -0.0023148148148148147,
+            0.034722222222222224
+          ],
+          "before": 2,
+          "after": 8,
+          "gains": 7,
+          "losses": 1,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.013888888888888888,
+            "draws": 10000,
+            "ci95": [
+              -0.009259259259259259,
+              0.06481481481481481
+            ],
+            "ci995": [
+              -0.027777777777777776,
+              0.1111111111111111
+            ]
+          },
+          "unchanged": 41,
+          "transitions": {
+            "correct_to_correct": 1,
+            "correct_to_unknown": 1,
+            "reversed_to_unknown": 1,
+            "unknown_to_correct": 7,
+            "unknown_to_unknown": 422
+          },
+          "voice_changes": {
+            "active_to_active": 1
+          }
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "strict": {
+          "correct": 25,
+          "reversed": 1,
+          "unknown": 190
+        },
+        "expanded": 40,
+        "passive_correct": 5,
+        "active_correct": 20,
+        "missing": 166,
+        "forced": 157,
+        "forced_and_generated": 25,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 50.83903523823743,
+        "corpus_chrf": 50.02503515519664,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 40,
+            "reversed": 0,
+            "unknown": 176
+          },
+          "expanded": 57,
+          "passive_correct": 0,
+          "active_correct": 40,
+          "missing": 159,
+          "forced": 209,
+          "forced_and_generated": 40,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 54.664065655021915,
+          "corpus_chrf": 53.62896573934718
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "strict": {
+          "correct": 19,
+          "reversed": 0,
+          "unknown": 197
+        },
+        "expanded": 32,
+        "passive_correct": 12,
+        "active_correct": 7,
+        "missing": 163,
+        "forced": 206,
+        "forced_and_generated": 19,
+        "empty": 0,
+        "capped": 1,
+        "unknown_tokens": 0,
+        "sentence_chrf": 48.76634431731155,
+        "corpus_chrf": 48.0124718275783,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 18,
+            "reversed": 0,
+            "unknown": 198
+          },
+          "expanded": 29,
+          "passive_correct": 6,
+          "active_correct": 12,
+          "missing": 157,
+          "forced": 203,
+          "forced_and_generated": 18,
+          "empty": 0,
+          "capped": 1,
+          "unknown_tokens": 0,
+          "sentence_chrf": 51.254553780530976,
+          "corpus_chrf": 50.09677835178079
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 1,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 161,
+        "forced": 160,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 9,
+        "unknown_tokens": 0,
+        "sentence_chrf": 31.10960721996785,
+        "corpus_chrf": 29.813955896863607,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 1,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 171,
+          "forced": 191,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 2,
+          "unknown_tokens": 0,
+          "sentence_chrf": 32.338123948324714,
+          "corpus_chrf": 31.868302534629727
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "strict": {
+          "correct": 4,
+          "reversed": 0,
+          "unknown": 212
+        },
+        "expanded": 7,
+        "passive_correct": 4,
+        "active_correct": 0,
+        "missing": 164,
+        "forced": 168,
+        "forced_and_generated": 4,
+        "empty": 0,
+        "capped": 1,
+        "unknown_tokens": 0,
+        "sentence_chrf": 33.41512013924171,
+        "corpus_chrf": 33.29208084030722,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 3,
+            "reversed": 0,
+            "unknown": 213
+          },
+          "expanded": 4,
+          "passive_correct": 3,
+          "active_correct": 0,
+          "missing": 162,
+          "forced": 196,
+          "forced_and_generated": 3,
+          "empty": 0,
+          "capped": 1,
+          "unknown_tokens": 0,
+          "sentence_chrf": 33.8774114135538,
+          "corpus_chrf": 33.672522724037115
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 172,
+        "forced": 143,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 1,
+        "unknown_tokens": 0,
+        "sentence_chrf": 31.242409193058897,
+        "corpus_chrf": 31.09305253242104,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 167,
+          "forced": 189,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 2,
+          "unknown_tokens": 0,
+          "sentence_chrf": 32.44196252132463,
+          "corpus_chrf": 32.160376344863
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 167,
+        "forced": 179,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 5,
+        "unknown_tokens": 0,
+        "sentence_chrf": 29.377666844259238,
+        "corpus_chrf": 28.74349586972765,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 166,
+          "forced": 202,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 15,
+          "unknown_tokens": 0,
+          "sentence_chrf": 30.495017422091948,
+          "corpus_chrf": 28.94366965449314
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "strict": {
+          "correct": 4,
+          "reversed": 0,
+          "unknown": 860
+        },
+        "expanded": 8,
+        "passive_correct": 4,
+        "active_correct": 0,
+        "missing": 664,
+        "forced": 650,
+        "forced_and_generated": 4,
+        "empty": 0,
+        "capped": 16,
+        "unknown_tokens": 0,
+        "sentence_chrf": 31.28620084913192,
+        "corpus_chrf": 30.670190019055134,
+        "after": {
+          "n": 864,
+          "strict": {
+            "correct": 3,
+            "reversed": 0,
+            "unknown": 861
+          },
+          "expanded": 5,
+          "passive_correct": 3,
+          "active_correct": 0,
+          "missing": 666,
+          "forced": 778,
+          "forced_and_generated": 3,
+          "empty": 0,
+          "capped": 20,
+          "unknown_tokens": 0,
+          "sentence_chrf": 32.28812882632377,
+          "corpus_chrf": 31.54260664712233
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": -0.0011574074074074073,
+          "draws": 10000,
+          "ci95": [
+            -0.006944444444444444,
+            0.003472222222222222
+          ],
+          "ci995": [
+            -0.010416666666666666,
+            0.004629629629629629
+          ],
+          "before": 4,
+          "after": 3,
+          "gains": 2,
+          "losses": 3,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": -0.0011574074074074073,
+            "draws": 10000,
+            "ci95": [
+              -0.013888888888888888,
+              0.006944444444444444
+            ],
+            "ci995": [
+              -0.037037037037037035,
+              0.013888888888888888
+            ]
+          },
+          "unchanged": 104,
+          "transitions": {
+            "correct_to_correct": 1,
+            "correct_to_unknown": 3,
+            "unknown_to_correct": 2,
+            "unknown_to_unknown": 858
+          },
+          "voice_changes": {
+            "passive_to_passive": 1
+          }
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "strict": {
+          "correct": 44,
+          "reversed": 1,
+          "unknown": 387
+        },
+        "expanded": 72,
+        "passive_correct": 17,
+        "active_correct": 27,
+        "missing": 329,
+        "forced": 363,
+        "forced_and_generated": 44,
+        "empty": 0,
+        "capped": 1,
+        "unknown_tokens": 0,
+        "sentence_chrf": 49.802689777774496,
+        "corpus_chrf": 48.88719031431422,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 58,
+            "reversed": 0,
+            "unknown": 374
+          },
+          "expanded": 86,
+          "passive_correct": 6,
+          "active_correct": 52,
+          "missing": 316,
+          "forced": 412,
+          "forced_and_generated": 58,
+          "empty": 0,
+          "capped": 1,
+          "unknown_tokens": 0,
+          "sentence_chrf": 52.95930971777644,
+          "corpus_chrf": 51.63184818769951
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "strict": {
+          "correct": 23,
+          "reversed": 1,
+          "unknown": 624
+        },
+        "expanded": 39,
+        "passive_correct": 21,
+        "active_correct": 2,
+        "missing": 547,
+        "forced": 547,
+        "forced_and_generated": 23,
+        "empty": 0,
+        "capped": 14,
+        "unknown_tokens": 0,
+        "sentence_chrf": 35.16566033554359,
+        "corpus_chrf": 33.988718338024896,
+        "after": {
+          "n": 648,
+          "strict": {
+            "correct": 24,
+            "reversed": 0,
+            "unknown": 624
+          },
+          "expanded": 43,
+          "passive_correct": 9,
+          "active_correct": 15,
+          "missing": 506,
+          "forced": 617,
+          "forced_and_generated": 24,
+          "empty": 0,
+          "capped": 13,
+          "unknown_tokens": 0,
+          "sentence_chrf": 38.12190252494057,
+          "corpus_chrf": 36.74461640812116
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "strict": {
+          "correct": 25,
+          "reversed": 0,
+          "unknown": 623
+        },
+        "expanded": 41,
+        "passive_correct": 0,
+        "active_correct": 25,
+        "missing": 446,
+        "forced": 466,
+        "forced_and_generated": 25,
+        "empty": 0,
+        "capped": 3,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.75106731514864,
+        "corpus_chrf": 38.899350882106546,
+        "after": {
+          "n": 648,
+          "strict": {
+            "correct": 37,
+            "reversed": 0,
+            "unknown": 611
+          },
+          "expanded": 48,
+          "passive_correct": 0,
+          "active_correct": 37,
+          "missing": 476,
+          "forced": 573,
+          "forced_and_generated": 37,
+          "empty": 0,
+          "capped": 8,
+          "unknown_tokens": 0,
+          "sentence_chrf": 40.23514238867542,
+          "corpus_chrf": 39.05822809966523
+        }
+      }
+    },
+    "e2": {
+      "all": {
+        "n": 2592,
+        "strict": {
+          "correct": 88,
+          "reversed": 1,
+          "unknown": 2503
+        },
+        "expanded": 156,
+        "passive_correct": 13,
+        "active_correct": 75,
+        "missing": 2010,
+        "forced": 2222,
+        "forced_and_generated": 88,
+        "empty": 0,
+        "capped": 46,
+        "unknown_tokens": 0,
+        "sentence_chrf": 38.131172260804234,
+        "corpus_chrf": 36.79307918039908
+      },
+      "early": {
+        "n": 1296,
+        "strict": {
+          "correct": 35,
+          "reversed": 1,
+          "unknown": 1260
+        },
+        "expanded": 70,
+        "passive_correct": 11,
+        "active_correct": 24,
+        "missing": 1006,
+        "forced": 1015,
+        "forced_and_generated": 35,
+        "empty": 0,
+        "capped": 22,
+        "unknown_tokens": 0,
+        "sentence_chrf": 36.92863423869818,
+        "corpus_chrf": 35.679273231460215,
+        "after": {
+          "n": 1296,
+          "strict": {
+            "correct": 53,
+            "reversed": 0,
+            "unknown": 1243
+          },
+          "expanded": 86,
+          "passive_correct": 2,
+          "active_correct": 51,
+          "missing": 1004,
+          "forced": 1207,
+          "forced_and_generated": 53,
+          "empty": 0,
+          "capped": 24,
+          "unknown_tokens": 0,
+          "sentence_chrf": 39.33371028291029,
+          "corpus_chrf": 37.92216625988314
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.013888888888888888,
+          "draws": 10000,
+          "ci95": [
+            0.006944444444444444,
+            0.021604938271604937
+          ],
+          "ci995": [
+            0.0038580246913580245,
+            0.024691358024691357
+          ],
+          "before": 35,
+          "after": 53,
+          "gains": 28,
+          "losses": 10,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.013888888888888888,
+            "draws": 10000,
+            "ci95": [
+              -0.0030864197530864196,
+              0.05092592592592592
+            ],
+            "ci995": [
+              -0.012347608024691356,
+              0.07947723765432137
+            ]
+          },
+          "unchanged": 183,
+          "transitions": {
+            "correct_to_correct": 25,
+            "correct_to_unknown": 10,
+            "reversed_to_unknown": 1,
+            "unknown_to_correct": 28,
+            "unknown_to_unknown": 1232
+          },
+          "voice_changes": {
+            "active_to_active": 19,
+            "passive_to_active": 6
+          }
+        }
+      },
+      "late": {
+        "n": 1296,
+        "strict": {
+          "correct": 53,
+          "reversed": 0,
+          "unknown": 1243
+        },
+        "expanded": 86,
+        "passive_correct": 2,
+        "active_correct": 51,
+        "missing": 1004,
+        "forced": 1207,
+        "forced_and_generated": 53,
+        "empty": 0,
+        "capped": 24,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.33371028291029,
+        "corpus_chrf": 37.92216625988314
+      },
+      "SOV": {
+        "n": 432,
+        "strict": {
+          "correct": 27,
+          "reversed": 0,
+          "unknown": 405
+        },
+        "expanded": 40,
+        "passive_correct": 1,
+        "active_correct": 26,
+        "missing": 334,
+        "forced": 431,
+        "forced_and_generated": 27,
+        "empty": 0,
+        "capped": 8,
+        "unknown_tokens": 0,
+        "sentence_chrf": 41.92024503180223,
+        "corpus_chrf": 40.55692560251817
+      },
+      "SVO": {
+        "n": 432,
+        "strict": {
+          "correct": 17,
+          "reversed": 0,
+          "unknown": 415
+        },
+        "expanded": 32,
+        "passive_correct": 1,
+        "active_correct": 16,
+        "missing": 338,
+        "forced": 421,
+        "forced_and_generated": 17,
+        "empty": 0,
+        "capped": 8,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.5234198117144,
+        "corpus_chrf": 38.20028010288492
+      },
+      "OSV": {
+        "n": 432,
+        "strict": {
+          "correct": 20,
+          "reversed": 0,
+          "unknown": 412
+        },
+        "expanded": 41,
+        "passive_correct": 11,
+        "active_correct": 9,
+        "missing": 315,
+        "forced": 340,
+        "forced_and_generated": 20,
+        "empty": 0,
+        "capped": 5,
+        "unknown_tokens": 0,
+        "sentence_chrf": 37.73069288007601,
+        "corpus_chrf": 36.857495021118694,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 27,
+            "reversed": 0,
+            "unknown": 405
+          },
+          "expanded": 40,
+          "passive_correct": 1,
+          "active_correct": 26,
+          "missing": 334,
+          "forced": 431,
+          "forced_and_generated": 27,
+          "empty": 0,
+          "capped": 8,
+          "unknown_tokens": 0,
+          "sentence_chrf": 41.92024503180223,
+          "corpus_chrf": 40.55692560251817
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.016203703703703703,
+          "draws": 10000,
+          "ci95": [
+            -0.004629629629629629,
+            0.037037037037037035
+          ],
+          "ci995": [
+            -0.013888888888888888,
+            0.04630208333333451
+          ],
+          "before": 20,
+          "after": 27,
+          "gains": 14,
+          "losses": 7,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.016203703703703703,
+            "draws": 10000,
+            "ci95": [
+              -0.027777777777777776,
+              0.07407407407407407
+            ],
+            "ci995": [
+              -0.06250578703703703,
+              0.125
+            ]
+          },
+          "unchanged": 52,
+          "transitions": {
+            "correct_to_correct": 13,
+            "correct_to_unknown": 7,
+            "unknown_to_correct": 14,
+            "unknown_to_unknown": 398
+          },
+          "voice_changes": {
+            "active_to_active": 7,
+            "passive_to_active": 6
+          }
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "strict": {
+          "correct": 13,
+          "reversed": 0,
+          "unknown": 419
+        },
+        "expanded": 25,
+        "passive_correct": 0,
+        "active_correct": 13,
+        "missing": 350,
+        "forced": 413,
+        "forced_and_generated": 13,
+        "empty": 0,
+        "capped": 5,
+        "unknown_tokens": 0,
+        "sentence_chrf": 38.696561662724974,
+        "corpus_chrf": 37.51603472862589,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 17,
+            "reversed": 0,
+            "unknown": 415
+          },
+          "expanded": 32,
+          "passive_correct": 1,
+          "active_correct": 16,
+          "missing": 338,
+          "forced": 421,
+          "forced_and_generated": 17,
+          "empty": 0,
+          "capped": 8,
+          "unknown_tokens": 0,
+          "sentence_chrf": 39.5234198117144,
+          "corpus_chrf": 38.20028010288492
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.009259259259259259,
+          "draws": 10000,
+          "ci95": [
+            -0.006944444444444444,
+            0.027835648148147304
+          ],
+          "ci995": [
+            -0.013888888888888888,
+            0.037037037037037035
+          ],
+          "before": 13,
+          "after": 17,
+          "gains": 7,
+          "losses": 3,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.009259259259259259,
+            "draws": 10000,
+            "ci95": [
+              -0.023148148148148147,
+              0.06018518518518518
+            ],
+            "ci995": [
+              -0.05555555555555555,
+              0.1111111111111111
+            ]
+          },
+          "unchanged": 85,
+          "transitions": {
+            "correct_to_correct": 10,
+            "correct_to_unknown": 3,
+            "unknown_to_correct": 7,
+            "unknown_to_unknown": 412
+          },
+          "voice_changes": {
+            "active_to_active": 10
+          }
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "strict": {
+          "correct": 9,
+          "reversed": 0,
+          "unknown": 423
+        },
+        "expanded": 14,
+        "passive_correct": 0,
+        "active_correct": 9,
+        "missing": 332,
+        "forced": 355,
+        "forced_and_generated": 9,
+        "empty": 0,
+        "capped": 8,
+        "unknown_tokens": 0,
+        "sentence_chrf": 36.55746600521423,
+        "corpus_chrf": 35.13620140622752
+      },
+      "VOS": {
+        "n": 432,
+        "strict": {
+          "correct": 2,
+          "reversed": 1,
+          "unknown": 429
+        },
+        "expanded": 4,
+        "passive_correct": 0,
+        "active_correct": 2,
+        "missing": 341,
+        "forced": 262,
+        "forced_and_generated": 2,
+        "empty": 0,
+        "capped": 12,
+        "unknown_tokens": 0,
+        "sentence_chrf": 34.35864817329355,
+        "corpus_chrf": 32.83923767313173,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 9,
+            "reversed": 0,
+            "unknown": 423
+          },
+          "expanded": 14,
+          "passive_correct": 0,
+          "active_correct": 9,
+          "missing": 332,
+          "forced": 355,
+          "forced_and_generated": 9,
+          "empty": 0,
+          "capped": 8,
+          "unknown_tokens": 0,
+          "sentence_chrf": 36.55746600521423,
+          "corpus_chrf": 35.13620140622752
+        },
+        "comparison": {
+          "n": 432,
+          "clusters": 36,
+          "delta": 0.016203703703703703,
+          "draws": 10000,
+          "ci95": [
+            0.004629629629629629,
+            0.03009259259259259
+          ],
+          "ci995": [
+            0.0023148148148148147,
+            0.037037037037037035
+          ],
+          "before": 2,
+          "after": 9,
+          "gains": 7,
+          "losses": 0,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 432,
+            "delta": 0.016203703703703703,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.07407407407407407
+            ],
+            "ci995": [
+              0.0,
+              0.1388888888888889
+            ]
+          },
+          "unchanged": 46,
+          "transitions": {
+            "correct_to_correct": 2,
+            "reversed_to_unknown": 1,
+            "unknown_to_correct": 7,
+            "unknown_to_unknown": 422
+          },
+          "voice_changes": {
+            "active_to_active": 2
+          }
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "strict": {
+          "correct": 25,
+          "reversed": 1,
+          "unknown": 190
+        },
+        "expanded": 43,
+        "passive_correct": 5,
+        "active_correct": 20,
+        "missing": 168,
+        "forced": 161,
+        "forced_and_generated": 25,
+        "empty": 0,
+        "capped": 1,
+        "unknown_tokens": 0,
+        "sentence_chrf": 49.8026784787538,
+        "corpus_chrf": 48.63157230814245,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 38,
+            "reversed": 0,
+            "unknown": 178
+          },
+          "expanded": 60,
+          "passive_correct": 0,
+          "active_correct": 38,
+          "missing": 162,
+          "forced": 210,
+          "forced_and_generated": 38,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 54.80880373056749,
+          "corpus_chrf": 53.90240826446373
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "strict": {
+          "correct": 8,
+          "reversed": 0,
+          "unknown": 208
+        },
+        "expanded": 22,
+        "passive_correct": 4,
+        "active_correct": 4,
+        "missing": 170,
+        "forced": 206,
+        "forced_and_generated": 8,
+        "empty": 0,
+        "capped": 1,
+        "unknown_tokens": 0,
+        "sentence_chrf": 47.52734424720339,
+        "corpus_chrf": 46.812994146616084,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 14,
+            "reversed": 0,
+            "unknown": 202
+          },
+          "expanded": 24,
+          "passive_correct": 1,
+          "active_correct": 13,
+          "missing": 165,
+          "forced": 206,
+          "forced_and_generated": 14,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 50.74280489702279,
+          "corpus_chrf": 49.880872788782305
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 163,
+        "forced": 157,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 11,
+        "unknown_tokens": 0,
+        "sentence_chrf": 30.789246540845323,
+        "corpus_chrf": 29.13166831739219,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 1,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 172,
+          "forced": 195,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 3,
+          "unknown_tokens": 0,
+          "sentence_chrf": 32.86310244615088,
+          "corpus_chrf": 32.19164901662259
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "strict": {
+          "correct": 2,
+          "reversed": 0,
+          "unknown": 214
+        },
+        "expanded": 5,
+        "passive_correct": 2,
+        "active_correct": 0,
+        "missing": 167,
+        "forced": 167,
+        "forced_and_generated": 2,
+        "empty": 0,
+        "capped": 0,
+        "unknown_tokens": 0,
+        "sentence_chrf": 33.30304942047498,
+        "corpus_chrf": 33.204473347074305,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 1,
+            "reversed": 0,
+            "unknown": 215
+          },
+          "expanded": 1,
+          "passive_correct": 1,
+          "active_correct": 0,
+          "missing": 167,
+          "forced": 199,
+          "forced_and_generated": 1,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 33.99670725955605,
+          "corpus_chrf": 33.94037076766083
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 170,
+        "forced": 144,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 2,
+        "unknown_tokens": 0,
+        "sentence_chrf": 31.292283355664203,
+        "corpus_chrf": 30.841726326527652,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 167,
+          "forced": 193,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 2,
+          "unknown_tokens": 0,
+          "sentence_chrf": 33.40429324085017,
+          "corpus_chrf": 33.13843663217541
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "strict": {
+          "correct": 0,
+          "reversed": 0,
+          "unknown": 216
+        },
+        "expanded": 0,
+        "passive_correct": 0,
+        "active_correct": 0,
+        "missing": 168,
+        "forced": 180,
+        "forced_and_generated": 0,
+        "empty": 0,
+        "capped": 7,
+        "unknown_tokens": 0,
+        "sentence_chrf": 28.85720338924738,
+        "corpus_chrf": 28.034863574645485,
+        "after": {
+          "n": 216,
+          "strict": {
+            "correct": 0,
+            "reversed": 0,
+            "unknown": 216
+          },
+          "expanded": 0,
+          "passive_correct": 0,
+          "active_correct": 0,
+          "missing": 171,
+          "forced": 204,
+          "forced_and_generated": 0,
+          "empty": 0,
+          "capped": 19,
+          "unknown_tokens": 0,
+          "sentence_chrf": 30.186550123314333,
+          "corpus_chrf": 28.196070148510927
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "strict": {
+          "correct": 2,
+          "reversed": 0,
+          "unknown": 862
+        },
+        "expanded": 5,
+        "passive_correct": 2,
+        "active_correct": 0,
+        "missing": 668,
+        "forced": 648,
+        "forced_and_generated": 2,
+        "empty": 0,
+        "capped": 20,
+        "unknown_tokens": 0,
+        "sentence_chrf": 31.060445676557972,
+        "corpus_chrf": 30.200330811848648,
+        "after": {
+          "n": 864,
+          "strict": {
+            "correct": 1,
+            "reversed": 0,
+            "unknown": 863
+          },
+          "expanded": 2,
+          "passive_correct": 1,
+          "active_correct": 0,
+          "missing": 677,
+          "forced": 791,
+          "forced_and_generated": 1,
+          "empty": 0,
+          "capped": 24,
+          "unknown_tokens": 0,
+          "sentence_chrf": 32.61266326746786,
+          "corpus_chrf": 31.66264368211027
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": -0.0011574074074074073,
+          "draws": 10000,
+          "ci95": [
+            -0.005787037037037037,
+            0.0023148148148148147
+          ],
+          "ci995": [
+            -0.006944444444444444,
+            0.004629629629629629
+          ],
+          "before": 2,
+          "after": 1,
+          "gains": 1,
+          "losses": 2,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": -0.0011574074074074073,
+            "draws": 10000,
+            "ci95": [
+              -0.013888888888888888,
+              0.006944444444444444
+            ],
+            "ci995": [
+              -0.027777777777777776,
+              0.013888888888888888
+            ]
+          },
+          "unchanged": 109,
+          "transitions": {
+            "correct_to_unknown": 2,
+            "unknown_to_correct": 1,
+            "unknown_to_unknown": 861
+          },
+          "voice_changes": {}
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "strict": {
+          "correct": 33,
+          "reversed": 1,
+          "unknown": 398
+        },
+        "expanded": 65,
+        "passive_correct": 9,
+        "active_correct": 24,
+        "missing": 338,
+        "forced": 367,
+        "forced_and_generated": 33,
+        "empty": 0,
+        "capped": 2,
+        "unknown_tokens": 0,
+        "sentence_chrf": 48.665011362978596,
+        "corpus_chrf": 47.60644922749198,
+        "after": {
+          "n": 432,
+          "strict": {
+            "correct": 52,
+            "reversed": 0,
+            "unknown": 380
+          },
+          "expanded": 84,
+          "passive_correct": 1,
+          "active_correct": 51,
+          "missing": 327,
+          "forced": 416,
+          "forced_and_generated": 52,
+          "empty": 0,
+          "capped": 0,
+          "unknown_tokens": 0,
+          "sentence_chrf": 52.77580431379514,
+          "corpus_chrf": 51.63386155744571
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "strict": {
+          "correct": 12,
+          "reversed": 1,
+          "unknown": 635
+        },
+        "expanded": 30,
+        "passive_correct": 11,
+        "active_correct": 1,
+        "missing": 562,
+        "forced": 545,
+        "forced_and_generated": 12,
+        "empty": 0,
+        "capped": 14,
+        "unknown_tokens": 0,
+        "sentence_chrf": 34.7285919527051,
+        "corpus_chrf": 33.55040984845169,
+        "after": {
+          "n": 648,
+          "strict": {
+            "correct": 17,
+            "reversed": 0,
+            "unknown": 631
+          },
+          "expanded": 37,
+          "passive_correct": 2,
+          "active_correct": 15,
+          "missing": 522,
+          "forced": 626,
+          "forced_and_generated": 17,
+          "empty": 0,
+          "capped": 9,
+          "unknown_tokens": 0,
+          "sentence_chrf": 38.92640001934692,
+          "corpus_chrf": 37.81386168479008
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "strict": {
+          "correct": 23,
+          "reversed": 0,
+          "unknown": 625
+        },
+        "expanded": 40,
+        "passive_correct": 0,
+        "active_correct": 23,
+        "missing": 444,
+        "forced": 470,
+        "forced_and_generated": 23,
+        "empty": 0,
+        "capped": 8,
+        "unknown_tokens": 0,
+        "sentence_chrf": 39.12867652469125,
+        "corpus_chrf": 37.826059851833676,
+        "after": {
+          "n": 648,
+          "strict": {
+            "correct": 36,
+            "reversed": 0,
+            "unknown": 612
+          },
+          "expanded": 49,
+          "passive_correct": 0,
+          "active_correct": 36,
+          "missing": 482,
+          "forced": 581,
+          "forced_and_generated": 36,
+          "empty": 0,
+          "capped": 15,
+          "unknown_tokens": 0,
+          "sentence_chrf": 39.741020546473656,
+          "corpus_chrf": 38.02932964044842
+        }
+      }
+    }
+  },
+  "generations": 7776,
+  "primary": {
+    "before": 0.037037037037037035,
+    "after": 0.0470679012345679,
+    "higher": true,
+    "unit": "rate",
+    "scale": 100,
+    "delta": 0.010030864197530864,
+    "ci95": [
+      0.0030864197530864196,
+      0.017746913580246913
+    ],
+    "ci995": [
+      0.0007716049382716049,
+      0.020833333333333332
+    ],
+    "draws": 10000
+  }
+}

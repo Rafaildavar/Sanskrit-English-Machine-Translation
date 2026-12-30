@@ -1,17 +1,61 @@
+# Local tools and Python environments
+.DS_Store
+.idea/
+.vscode/
 .venv/
 __pycache__/
+*.py[cod]
 .ipynb_checkpoints/
+.ruff_cache/
+.pytest_cache/
+.coverage
+*.egg-info/
+.env
+.env.*
+!.env.example
 
-data/
-prepared/
-mitrasamgraha-dataset/
-dictionaries/
-
-hf_cache/
-runs/IndicTrans2_A0_A4/
-
-*.zip
+# Downloaded corpora, dictionaries, models and experiment state
+/.cache/
+/data/
+/prepared/
+/mitrasamgraha-dataset/
+/dictionaries/
+/hf_cache/
+/runs/
+/history/mlflow/
+/mlruns/
+/outputs/
+/tmp/
 *.parquet
 *.safetensors
+*.ckpt
+*.pt
+*.pth
 
-history/mlflow/
+# Keep private study inputs, translations and review keys off GitHub
+/sanskrit-research/
+*.zip
+!/report/overleaf.zip
+*h[12]-ratings*.json
+*ratings-private*
+*segments-private*
+*-private.json*
+/sanskrit-study-inputs-*/
+/sanskrit-experiments/
+/contrastive-pilot/
+/work/
+
+# Only the submitted PDF and Overleaf bundle are tracked in report/
+/report/*.aux
+/report/*.bbl
+/report/*.blg
+/report/*.fls
+/report/*.fdb_latexmk
+/report/*.log
+/report/*.out
+/report/*.synctex*
+/report/*.toc
+/report/main.pdf
+/report/build/
+/output/
+/dist/

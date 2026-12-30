@@ -1,0 +1,118 @@
+{
+  "kaggle": {
+    "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+    "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+    "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+    "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+    "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+    "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+    "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e",
+    "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+    "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+    "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+    "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+    "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8"
+  },
+  "public": {
+    "e5/config.json": {
+      "sha256": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/config.json"
+    },
+    "e5/model.safetensors": {
+      "sha256": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/model.safetensors"
+    },
+    "e5/sentencepiece.bpe.model": {
+      "sha256": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/sentencepiece.bpe.model"
+    },
+    "e5/special_tokens_map.json": {
+      "sha256": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/special_tokens_map.json"
+    },
+    "e5/tokenizer.json": {
+      "sha256": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/tokenizer.json"
+    },
+    "e5/tokenizer_config.json": {
+      "sha256": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b",
+      "url": "https://huggingface.co/intfloat/multilingual-e5-small/resolve/614241f622f53c4eeff9890bdc4f31cfecc418b3/tokenizer_config.json"
+    },
+    "gita-authors.json": {
+      "sha256": "a900b3dde9e8c49d838786e2f3aa8bb8c8973f188a045f85b945e73b5648d957",
+      "url": "https://raw.githubusercontent.com/ravisiyer/gita-data/710247be849cd03009e42a75b16d7cc7635a2bfb/data/v1/authors.json"
+    },
+    "gita-translation.json": {
+      "sha256": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "url": "https://raw.githubusercontent.com/ravisiyer/gita-data/710247be849cd03009e42a75b16d7cc7635a2bfb/data/v1/translation.json"
+    },
+    "gita-verse.json": {
+      "sha256": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "url": "https://raw.githubusercontent.com/ravisiyer/gita-data/710247be849cd03009e42a75b16d7cc7635a2bfb/data/v1/verse.json"
+    },
+    "lex-baseline_links.jsonl": {
+      "sha256": "b70ccaba103040ff4d49fbd566b96dac7590102b1174344890f66dce02e2720c",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/baseline_links.jsonl"
+    },
+    "lex-gemma2-9b-mitra.ndjson": {
+      "sha256": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/students/gemma2-9b-mitra.ndjson"
+    },
+    "lex-genre.json": {
+      "sha256": "355f33bdd431b398165c458cb62ba08e7c0a2a91b4361ba64b441bf6d2e98170",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/genre.json"
+    },
+    "lex-items.json": {
+      "sha256": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/items.json"
+    },
+    "lex-qwen35-2b-mitra-3ep.ndjson": {
+      "sha256": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/students/qwen35-2b-mitra-3ep.ndjson"
+    },
+    "lex-qwen35-2b-mitra.ndjson": {
+      "sha256": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/students/qwen35-2b-mitra.ndjson"
+    },
+    "lex-qwen35-9b-mitra-3ep.ndjson": {
+      "sha256": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/students/qwen35-9b-mitra-3ep.ndjson"
+    },
+    "lex-qwen35-9b-mitra.ndjson": {
+      "sha256": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/students/qwen35-9b-mitra.ndjson"
+    },
+    "lex-qwen35-9b-vanilla.ndjson": {
+      "sha256": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/students/qwen35-9b-vanilla.ndjson"
+    },
+    "lex-sa-en_gold_alignments.jsonl": {
+      "sha256": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "url": "https://raw.githubusercontent.com/dharmamitra/dharmamitra-lexicon/f61c572930cca49fe7654ffda1555c3937e5bf3a/data/gold/sa-en_gold_alignments.jsonl"
+    },
+    "ner/config.json": {
+      "sha256": "50c882556c3e52ce6112a5685c260030118f7a278261f4f3f0020dd9cf533957",
+      "url": "https://huggingface.co/dslim/distilbert-NER/resolve/dfa2838a127384aabb82ed7719e16dab84c42a2a/config.json"
+    },
+    "ner/model.safetensors": {
+      "sha256": "235ecd699f650ca36513b122d11ce5a80339be1388f06c33c2278368b99914e1",
+      "url": "https://huggingface.co/dslim/distilbert-NER/resolve/dfa2838a127384aabb82ed7719e16dab84c42a2a/model.safetensors"
+    },
+    "ner/special_tokens_map.json": {
+      "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "url": "https://huggingface.co/dslim/distilbert-NER/resolve/dfa2838a127384aabb82ed7719e16dab84c42a2a/special_tokens_map.json"
+    },
+    "ner/tokenizer.json": {
+      "sha256": "cb26b43c98e8266ae3e99c2a583cf8315d73b33a17e6b20b4df7ff1f22392d34",
+      "url": "https://huggingface.co/dslim/distilbert-NER/resolve/dfa2838a127384aabb82ed7719e16dab84c42a2a/tokenizer.json"
+    },
+    "ner/tokenizer_config.json": {
+      "sha256": "691492f0a7e19d8dbfe3faa984eb5cba80237c54b2d54cbd264d478d83dddb0d",
+      "url": "https://huggingface.co/dslim/distilbert-NER/resolve/dfa2838a127384aabb82ed7719e16dab84c42a2a/tokenizer_config.json"
+    },
+    "ner/vocab.txt": {
+      "sha256": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+      "url": "https://huggingface.co/dslim/distilbert-NER/resolve/dfa2838a127384aabb82ed7719e16dab84c42a2a/vocab.txt"
+    }
+  }
+}

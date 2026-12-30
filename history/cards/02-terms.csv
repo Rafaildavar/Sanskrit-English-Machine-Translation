@@ -1,0 +1,17 @@
+study,system,policy,positions,usable,exact,without_article,both,both_without_article
+c5l,b0,original,92,67,9,10,1,1
+c5l,b0,stripped,92,80,12,14,1,2
+c5l,b0,either,92,81,12,13,1,1
+c5l,b0,stable,92,49,9,10,1,1
+c5l,e1,original,92,56,10,10,2,2
+c5l,e1,stripped,92,64,18,20,2,4
+c5l,e1,either,92,68,13,13,2,2
+c5l,e1,stable,92,36,10,10,2,2
+c5l,e2,original,92,41,8,8,1,1
+c5l,e2,stripped,92,52,13,15,2,3
+c5l,e2,either,92,55,12,12,2,2
+c5l,e2,stable,92,25,8,8,1,1
+c5m,all,dice,92,80,38,40,9,9
+c5m,all,other_works,92,75,34,35,6,6
+c5m,all,exact,92,67,28,30,5,5
+c5m,all,min10,92,71,35,36,8,8

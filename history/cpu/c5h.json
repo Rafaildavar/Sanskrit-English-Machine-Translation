@@ -1,0 +1,7509 @@
+{
+  "n": 540,
+  "unique_prompts": 254,
+  "unique_inputs": 102,
+  "decisions": {
+    "U": 201,
+    "A": 17,
+    "M": 22,
+    "B": 14
+  },
+  "borderline": 14,
+  "shared": 0,
+  "systems": {
+    "b0": {
+      "all": {
+        "baseline": {
+          "n": 46,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 30,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 30,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 92,
+          "capped": 0,
+          "strict": {
+            "preserved": 5,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 81
+          },
+          "label": {
+            "preserved": 8,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 78
+          },
+          "preserved_assignments": [
+            43,
+            1,
+            2
+          ],
+          "preserved_by_assignment": [
+            3,
+            2
+          ]
+        },
+        "bare": {
+          "n": 92,
+          "capped": 0,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 3,
+            "unclear": 88
+          },
+          "label": {
+            "preserved": 2,
+            "reversed": 1,
+            "missing": 3,
+            "unclear": 86
+          },
+          "preserved_assignments": [
+            45,
+            1,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            1
+          ]
+        },
+        "versus": {
+          "baseline": {
+            "gained": 3,
+            "lost": 0,
+            "work": {
+              "delta": 0.05434782608695652,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.1111111111111111
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.05434782608695652,
+              "n": 46,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.15557291666666642
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.05434782608695652,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.1111111111111111
+              ],
+              "draws": 5000
+            }
+          },
+          "bare": {
+            "gained": 3,
+            "lost": 0,
+            "work": {
+              "delta": 0.043478260869565216,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.07575757575757576
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.043478260869565216,
+              "n": 46,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.13095238095238096
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.043478260869565216,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.07575757575757576
+              ],
+              "draws": 5000
+            }
+          }
+        },
+        "events": 46
+      },
+      "tested": {
+        "baseline": {
+          "n": 45,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 29,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 29,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 90,
+          "capped": 0,
+          "strict": {
+            "preserved": 5,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 81
+          },
+          "label": {
+            "preserved": 8,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 78
+          },
+          "preserved_assignments": [
+            42,
+            1,
+            2
+          ],
+          "preserved_by_assignment": [
+            3,
+            2
+          ]
+        },
+        "bare": {
+          "n": 90,
+          "capped": 0,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 88
+          },
+          "label": {
+            "preserved": 2,
+            "reversed": 1,
+            "missing": 1,
+            "unclear": 86
+          },
+          "preserved_assignments": [
+            44,
+            1,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            1
+          ]
+        },
+        "versus": {
+          "baseline": {
+            "gained": 3,
+            "lost": 0,
+            "work": {
+              "delta": 0.05555555555555555,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.11428571428571428
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.05555555555555555,
+              "n": 45,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.16071428571428573
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.05555555555555555,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.11428571428571428
+              ],
+              "draws": 5000
+            }
+          },
+          "bare": {
+            "gained": 3,
+            "lost": 0,
+            "work": {
+              "delta": 0.044444444444444446,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.07692307692307693
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.044444444444444446,
+              "n": 45,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.1346153846153846
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.044444444444444446,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.0,
+                0.07692307692307693
+              ],
+              "draws": 5000
+            }
+          }
+        },
+        "events": 45
+      },
+      "regular": {
+        "baseline": {
+          "n": 16,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 10,
+            "unclear": 6
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 10,
+            "unclear": 5
+          }
+        },
+        "marked": {
+          "n": 32,
+          "capped": 0,
+          "strict": {
+            "preserved": 4,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 27
+          },
+          "label": {
+            "preserved": 6,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 25
+          },
+          "preserved_assignments": [
+            14,
+            0,
+            2
+          ],
+          "preserved_by_assignment": [
+            2,
+            2
+          ]
+        },
+        "bare": {
+          "n": 32,
+          "capped": 0,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 0,
+            "unclear": 31
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 0,
+            "unclear": 31
+          },
+          "preserved_assignments": [
+            15,
+            1,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            1
+          ]
+        },
+        "events": 16
+      },
+      "unflagged": {
+        "baseline": {
+          "n": 42,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 26,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 26,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 84,
+          "capped": 0,
+          "strict": {
+            "preserved": 5,
+            "reversed": 0,
+            "missing": 3,
+            "unclear": 76
+          },
+          "label": {
+            "preserved": 8,
+            "reversed": 0,
+            "missing": 3,
+            "unclear": 73
+          },
+          "preserved_assignments": [
+            39,
+            1,
+            2
+          ],
+          "preserved_by_assignment": [
+            3,
+            2
+          ]
+        },
+        "bare": {
+          "n": 84,
+          "capped": 0,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 0,
+            "unclear": 83
+          },
+          "label": {
+            "preserved": 2,
+            "reversed": 1,
+            "missing": 0,
+            "unclear": 81
+          },
+          "preserved_assignments": [
+            41,
+            1,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            1
+          ]
+        },
+        "events": 42
+      },
+      "object_before_subject": {
+        "baseline": {
+          "n": 11,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 8,
+            "unclear": 3
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 8,
+            "unclear": 3
+          }
+        },
+        "marked": {
+          "n": 22,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 21
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 21
+          },
+          "preserved_assignments": [
+            11,
+            0,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            0
+          ]
+        },
+        "bare": {
+          "n": 22,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 21
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 21
+          },
+          "preserved_assignments": [
+            11,
+            0,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            0
+          ]
+        },
+        "events": 11
+      },
+      "no_k10": {
+        "baseline": {
+          "n": 34,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 23,
+            "unclear": 11
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 23,
+            "unclear": 10
+          }
+        },
+        "marked": {
+          "n": 68,
+          "capped": 0,
+          "strict": {
+            "preserved": 3,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 61
+          },
+          "label": {
+            "preserved": 4,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 60
+          },
+          "preserved_assignments": [
+            32,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            2,
+            1
+          ]
+        },
+        "bare": {
+          "n": 68,
+          "capped": 0,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 1,
+            "unclear": 66
+          },
+          "label": {
+            "preserved": 2,
+            "reversed": 1,
+            "missing": 1,
+            "unclear": 64
+          },
+          "preserved_assignments": [
+            33,
+            1,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            1
+          ]
+        },
+        "events": 34
+      },
+      "by_verb": {
+        "abravīt": {
+          "baseline": {
+            "n": 7,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 5
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 5
+            }
+          },
+          "marked": {
+            "n": 14,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "preserved_assignments": [
+              7,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 14,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "preserved_assignments": [
+              7,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 7
+        },
+        "ahan": {
+          "baseline": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "anucarati": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              0,
+              0,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              1
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "preserved_assignments": [
+              0,
+              1,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              1
+            ]
+          },
+          "events": 1
+        },
+        "avocat": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 3,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 3
+            },
+            "label": {
+              "preserved": 6,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              1,
+              1,
+              1
+            ],
+            "preserved_by_assignment": [
+              2,
+              1
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "babhāra": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "babhāṣe": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "dadarśa": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "jaghāna": {
+          "baseline": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "jagrāha": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "papraccha": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 3,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 3,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "paripapraccha": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "prāha": {
+          "baseline": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "uvāca": {
+          "baseline": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 5,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 5,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 12,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 12
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 12
+            },
+            "preserved_assignments": [
+              6,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 12,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 12
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 12
+            },
+            "preserved_assignments": [
+              6,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 6
+        },
+        "ābabhāṣe": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "āha": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 5
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 5
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "ājuhāva": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "āmantrayate sma": {
+          "baseline": {
+            "n": 9,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 5,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 5,
+              "unclear": 4
+            }
+          },
+          "marked": {
+            "n": 18,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "preserved_assignments": [
+              9,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 18,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "preserved_assignments": [
+              9,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 9
+        }
+      },
+      "events": [
+        {
+          "row": 210,
+          "work": "GE07bhg",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 246,
+          "work": "GK19asvbc",
+          "order": "SVO",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 251,
+          "work": "GK19asvbc",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 259,
+          "work": "GK19asvbc",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 548,
+          "work": "GK19asvbc",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 597,
+          "work": "GK21sokss",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 658,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 764,
+          "work": "GK21sokss",
+          "order": "OVS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 816,
+          "work": "GK21sokss",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "preserved",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 913,
+          "work": "GK21sokss",
+          "order": "VSO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 914,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1021,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1059,
+          "work": "GK21sokss",
+          "order": "VOS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1195,
+          "work": "GP10bhp",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1292,
+          "work": "GP10bhp",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1305,
+          "work": "GP10bhp",
+          "order": "VOS",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1583,
+          "work": "GP12skp",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1759,
+          "work": "GP12skp",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 2565,
+          "work": "GSP27yogva",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 2872,
+          "work": "GSP27yogva",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3455,
+          "work": "GV01rvh",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3459,
+          "work": "GV01rvh",
+          "order": "VOS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3714,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "preserved"
+          ]
+        },
+        {
+          "row": 3941,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4053,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4138,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4207,
+          "work": "itihasa",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "missing"
+          ]
+        },
+        {
+          "row": 4292,
+          "work": "itihasa",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4365,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4412,
+          "work": "itihasa",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4444,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4463,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4484,
+          "work": "itihasa",
+          "order": "OSV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4579,
+          "work": "itihasa",
+          "order": "SVO",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4664,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4824,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4834,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4865,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4883,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4913,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4920,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4932,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4957,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4980,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 5009,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        }
+      ]
+    },
+    "e1": {
+      "all": {
+        "baseline": {
+          "n": 46,
+          "capped": 2,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 23,
+            "unclear": 22
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 23,
+            "unclear": 21
+          }
+        },
+        "marked": {
+          "n": 92,
+          "capped": 6,
+          "strict": {
+            "preserved": 11,
+            "reversed": 0,
+            "missing": 8,
+            "unclear": 73
+          },
+          "label": {
+            "preserved": 16,
+            "reversed": 0,
+            "missing": 8,
+            "unclear": 68
+          },
+          "preserved_assignments": [
+            38,
+            5,
+            3
+          ],
+          "preserved_by_assignment": [
+            3,
+            8
+          ]
+        },
+        "bare": {
+          "n": 92,
+          "capped": 2,
+          "strict": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 14,
+            "unclear": 74
+          },
+          "label": {
+            "preserved": 5,
+            "reversed": 1,
+            "missing": 14,
+            "unclear": 72
+          },
+          "preserved_assignments": [
+            44,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "versus": {
+          "baseline": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.09782608695652174,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.05714285714285714,
+                0.15217391304347827
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.09782608695652174,
+              "n": 46,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.20732282558674633
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.09782608695652174,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.05714285714285714,
+                0.15217391304347827
+              ],
+              "draws": 5000
+            }
+          },
+          "bare": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.08695652173913043,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.04686591569767442,
+                0.14864864864864866
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.08695652173913043,
+              "n": 46,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.1836734693877551
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.09782608695652174,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.05434782608695652,
+                0.15517241379310345
+              ],
+              "draws": 5000
+            }
+          }
+        },
+        "events": 46
+      },
+      "tested": {
+        "baseline": {
+          "n": 45,
+          "capped": 2,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 22,
+            "unclear": 22
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 22,
+            "unclear": 21
+          }
+        },
+        "marked": {
+          "n": 90,
+          "capped": 6,
+          "strict": {
+            "preserved": 11,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 73
+          },
+          "label": {
+            "preserved": 16,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 68
+          },
+          "preserved_assignments": [
+            37,
+            5,
+            3
+          ],
+          "preserved_by_assignment": [
+            3,
+            8
+          ]
+        },
+        "bare": {
+          "n": 90,
+          "capped": 2,
+          "strict": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 74
+          },
+          "label": {
+            "preserved": 5,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 72
+          },
+          "preserved_assignments": [
+            43,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "versus": {
+          "baseline": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.1,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.06,
+                0.15384615384615385
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.1,
+              "n": 45,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.2125
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.1,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.06,
+                0.15384615384615385
+              ],
+              "draws": 5000
+            }
+          },
+          "bare": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.08888888888888889,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.048379342431761785,
+                0.15
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.08888888888888889,
+              "n": 45,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.1875
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.1,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.0546875,
+                0.1590909090909091
+              ],
+              "draws": 5000
+            }
+          }
+        },
+        "events": 45
+      },
+      "regular": {
+        "baseline": {
+          "n": 16,
+          "capped": 0,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 9
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 6,
+            "unclear": 8
+          }
+        },
+        "marked": {
+          "n": 32,
+          "capped": 4,
+          "strict": {
+            "preserved": 7,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 21
+          },
+          "label": {
+            "preserved": 11,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 17
+          },
+          "preserved_assignments": [
+            11,
+            3,
+            2
+          ],
+          "preserved_by_assignment": [
+            2,
+            5
+          ]
+        },
+        "bare": {
+          "n": 32,
+          "capped": 2,
+          "strict": {
+            "preserved": 3,
+            "reversed": 0,
+            "missing": 5,
+            "unclear": 24
+          },
+          "label": {
+            "preserved": 4,
+            "reversed": 0,
+            "missing": 5,
+            "unclear": 23
+          },
+          "preserved_assignments": [
+            14,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "events": 16
+      },
+      "unflagged": {
+        "baseline": {
+          "n": 42,
+          "capped": 2,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 20,
+            "unclear": 21
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 20,
+            "unclear": 20
+          }
+        },
+        "marked": {
+          "n": 84,
+          "capped": 6,
+          "strict": {
+            "preserved": 10,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 68
+          },
+          "label": {
+            "preserved": 14,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 64
+          },
+          "preserved_assignments": [
+            35,
+            4,
+            3
+          ],
+          "preserved_by_assignment": [
+            3,
+            7
+          ]
+        },
+        "bare": {
+          "n": 84,
+          "capped": 2,
+          "strict": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 9,
+            "unclear": 71
+          },
+          "label": {
+            "preserved": 5,
+            "reversed": 1,
+            "missing": 9,
+            "unclear": 69
+          },
+          "preserved_assignments": [
+            40,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "events": 42
+      },
+      "object_before_subject": {
+        "baseline": {
+          "n": 11,
+          "capped": 0,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 5,
+            "unclear": 6
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 5,
+            "unclear": 6
+          }
+        },
+        "marked": {
+          "n": 22,
+          "capped": 5,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 5,
+            "unclear": 17
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 5,
+            "unclear": 17
+          },
+          "preserved_assignments": [
+            11,
+            0,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            0
+          ]
+        },
+        "bare": {
+          "n": 22,
+          "capped": 2,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 18
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 4,
+            "unclear": 18
+          },
+          "preserved_assignments": [
+            11,
+            0,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            0
+          ]
+        },
+        "events": 11
+      },
+      "no_k10": {
+        "baseline": {
+          "n": 34,
+          "capped": 2,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 18,
+            "unclear": 15
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 18,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 68,
+          "capped": 6,
+          "strict": {
+            "preserved": 9,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 53
+          },
+          "label": {
+            "preserved": 12,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 50
+          },
+          "preserved_assignments": [
+            27,
+            5,
+            2
+          ],
+          "preserved_by_assignment": [
+            2,
+            7
+          ]
+        },
+        "bare": {
+          "n": 68,
+          "capped": 2,
+          "strict": {
+            "preserved": 2,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 53
+          },
+          "label": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 52
+          },
+          "preserved_assignments": [
+            33,
+            0,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            1
+          ]
+        },
+        "events": 34
+      },
+      "by_verb": {
+        "abravīt": {
+          "baseline": {
+            "n": 7,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 5
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 5
+            }
+          },
+          "marked": {
+            "n": 14,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "preserved_assignments": [
+              7,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 14,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 13
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 13
+            },
+            "preserved_assignments": [
+              7,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 7
+        },
+        "ahan": {
+          "baseline": {
+            "n": 2,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 3
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 3
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "anucarati": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              0,
+              0,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              1
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              0,
+              0,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              1
+            ]
+          },
+          "events": 1
+        },
+        "avocat": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 1,
+              "missing": 1,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 3,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 5,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              1,
+              1,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              2
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 3,
+              "reversed": 1,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              2,
+              1,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              1
+            ]
+          },
+          "events": 3
+        },
+        "babhāra": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "babhāṣe": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "dadarśa": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "jaghāna": {
+          "baseline": {
+            "n": 2,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "jagrāha": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "papraccha": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              1,
+              2,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              2
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "paripapraccha": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "prāha": {
+          "baseline": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "uvāca": {
+          "baseline": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 2
+            }
+          },
+          "marked": {
+            "n": 12,
+            "capped": 2,
+            "strict": {
+              "preserved": 4,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 6,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              3,
+              2,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              3
+            ]
+          },
+          "bare": {
+            "n": 12,
+            "capped": 2,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 8
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 8
+            },
+            "preserved_assignments": [
+              6,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 6
+        },
+        "ābabhāṣe": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "āha": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 2,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 3
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "ājuhāva": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "āmantrayate sma": {
+          "baseline": {
+            "n": 9,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 5
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 5
+            }
+          },
+          "marked": {
+            "n": 18,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "preserved_assignments": [
+              9,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 18,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "preserved_assignments": [
+              9,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 9
+        }
+      },
+      "events": [
+        {
+          "row": 210,
+          "work": "GE07bhg",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 246,
+          "work": "GK19asvbc",
+          "order": "SVO",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "preserved"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 251,
+          "work": "GK19asvbc",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 259,
+          "work": "GK19asvbc",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 548,
+          "work": "GK19asvbc",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 597,
+          "work": "GK21sokss",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 658,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 764,
+          "work": "GK21sokss",
+          "order": "OVS",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 816,
+          "work": "GK21sokss",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "missing",
+            "preserved"
+          ],
+          "bare": [
+            "reversed",
+            "unclear"
+          ]
+        },
+        {
+          "row": 913,
+          "work": "GK21sokss",
+          "order": "VSO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 914,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1021,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1059,
+          "work": "GK21sokss",
+          "order": "VOS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "missing",
+            "missing"
+          ],
+          "bare": [
+            "missing",
+            "missing"
+          ]
+        },
+        {
+          "row": 1195,
+          "work": "GP10bhp",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1292,
+          "work": "GP10bhp",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1305,
+          "work": "GP10bhp",
+          "order": "VOS",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1583,
+          "work": "GP12skp",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "missing"
+          ]
+        },
+        {
+          "row": 1759,
+          "work": "GP12skp",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 2565,
+          "work": "GSP27yogva",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "preserved"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 2872,
+          "work": "GSP27yogva",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3455,
+          "work": "GV01rvh",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3459,
+          "work": "GV01rvh",
+          "order": "VOS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3714,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "preserved"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "preserved",
+            "preserved"
+          ]
+        },
+        {
+          "row": 3941,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4053,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4138,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4207,
+          "work": "itihasa",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "missing"
+          ]
+        },
+        {
+          "row": 4292,
+          "work": "itihasa",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "missing"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4365,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4412,
+          "work": "itihasa",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4444,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "preserved"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4463,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4484,
+          "work": "itihasa",
+          "order": "OSV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4579,
+          "work": "itihasa",
+          "order": "SVO",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "preserved"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4664,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "preserved"
+          ]
+        },
+        {
+          "row": 4824,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4834,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4865,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4883,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4913,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4920,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4932,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4957,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4980,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 5009,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        }
+      ]
+    },
+    "e2": {
+      "all": {
+        "baseline": {
+          "n": 46,
+          "capped": 4,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 29,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 29,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 92,
+          "capped": 2,
+          "strict": {
+            "preserved": 13,
+            "reversed": 2,
+            "missing": 6,
+            "unclear": 71
+          },
+          "label": {
+            "preserved": 17,
+            "reversed": 2,
+            "missing": 6,
+            "unclear": 67
+          },
+          "preserved_assignments": [
+            38,
+            3,
+            5
+          ],
+          "preserved_by_assignment": [
+            5,
+            8
+          ]
+        },
+        "bare": {
+          "n": 92,
+          "capped": 4,
+          "strict": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 14,
+            "unclear": 74
+          },
+          "label": {
+            "preserved": 7,
+            "reversed": 1,
+            "missing": 14,
+            "unclear": 70
+          },
+          "preserved_assignments": [
+            44,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "versus": {
+          "baseline": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.11956521739130435,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.06521739130434782,
+                0.18333333333333332
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.11956521739130435,
+              "n": 46,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.25758797653958926
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.09782608695652174,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.03333333333333333,
+                0.16666666666666666
+              ],
+              "draws": 5000
+            }
+          },
+          "bare": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.10869565217391304,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.05263157894736842,
+                0.18181818181818182
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.10869565217391304,
+              "n": 46,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.24286679536679523
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.09782608695652174,
+              "n": 46,
+              "clusters": 10,
+              "ci95": [
+                0.03409090909090909,
+                0.16674528301886676
+              ],
+              "draws": 5000
+            }
+          }
+        },
+        "events": 46
+      },
+      "tested": {
+        "baseline": {
+          "n": 45,
+          "capped": 4,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 28,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 28,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 90,
+          "capped": 2,
+          "strict": {
+            "preserved": 13,
+            "reversed": 2,
+            "missing": 4,
+            "unclear": 71
+          },
+          "label": {
+            "preserved": 17,
+            "reversed": 2,
+            "missing": 4,
+            "unclear": 67
+          },
+          "preserved_assignments": [
+            37,
+            3,
+            5
+          ],
+          "preserved_by_assignment": [
+            5,
+            8
+          ]
+        },
+        "bare": {
+          "n": 90,
+          "capped": 4,
+          "strict": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 74
+          },
+          "label": {
+            "preserved": 7,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 70
+          },
+          "preserved_assignments": [
+            43,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "versus": {
+          "baseline": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.12222222222222222,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.06666666666666667,
+                0.18518518518518517
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.12222222222222222,
+              "n": 45,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.2631578947368421
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.1,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.034482758620689655,
+                0.16666666666666666
+              ],
+              "draws": 5000
+            }
+          },
+          "bare": {
+            "gained": 7,
+            "lost": 0,
+            "work": {
+              "delta": 0.1111111111111111,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.05405405405405406,
+                0.18333333333333332
+              ],
+              "draws": 5000
+            },
+            "verb": {
+              "delta": 0.1111111111111111,
+              "n": 45,
+              "clusters": 17,
+              "ci95": [
+                0.0,
+                0.24528301886792453
+              ],
+              "draws": 5000
+            },
+            "net_work": {
+              "delta": 0.1,
+              "n": 45,
+              "clusters": 10,
+              "ci95": [
+                0.034482758620689655,
+                0.1724303713527849
+              ],
+              "draws": 5000
+            }
+          }
+        },
+        "events": 45
+      },
+      "regular": {
+        "baseline": {
+          "n": 16,
+          "capped": 1,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 9,
+            "unclear": 6
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 9,
+            "unclear": 5
+          }
+        },
+        "marked": {
+          "n": 32,
+          "capped": 2,
+          "strict": {
+            "preserved": 9,
+            "reversed": 0,
+            "missing": 3,
+            "unclear": 20
+          },
+          "label": {
+            "preserved": 12,
+            "reversed": 0,
+            "missing": 3,
+            "unclear": 17
+          },
+          "preserved_assignments": [
+            11,
+            1,
+            4
+          ],
+          "preserved_by_assignment": [
+            4,
+            5
+          ]
+        },
+        "bare": {
+          "n": 32,
+          "capped": 4,
+          "strict": {
+            "preserved": 3,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 23
+          },
+          "label": {
+            "preserved": 6,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 20
+          },
+          "preserved_assignments": [
+            14,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "events": 16
+      },
+      "unflagged": {
+        "baseline": {
+          "n": 42,
+          "capped": 3,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 25,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 25,
+            "unclear": 15
+          }
+        },
+        "marked": {
+          "n": 84,
+          "capped": 2,
+          "strict": {
+            "preserved": 11,
+            "reversed": 1,
+            "missing": 4,
+            "unclear": 68
+          },
+          "label": {
+            "preserved": 15,
+            "reversed": 1,
+            "missing": 4,
+            "unclear": 64
+          },
+          "preserved_assignments": [
+            35,
+            3,
+            4
+          ],
+          "preserved_by_assignment": [
+            4,
+            7
+          ]
+        },
+        "bare": {
+          "n": 84,
+          "capped": 4,
+          "strict": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 9,
+            "unclear": 71
+          },
+          "label": {
+            "preserved": 6,
+            "reversed": 1,
+            "missing": 9,
+            "unclear": 68
+          },
+          "preserved_assignments": [
+            40,
+            1,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            2
+          ]
+        },
+        "events": 42
+      },
+      "object_before_subject": {
+        "baseline": {
+          "n": 11,
+          "capped": 1,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 8,
+            "unclear": 3
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 8,
+            "unclear": 3
+          }
+        },
+        "marked": {
+          "n": 22,
+          "capped": 2,
+          "strict": {
+            "preserved": 0,
+            "reversed": 2,
+            "missing": 3,
+            "unclear": 17
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 2,
+            "missing": 3,
+            "unclear": 16
+          },
+          "preserved_assignments": [
+            11,
+            0,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            0
+          ]
+        },
+        "bare": {
+          "n": 22,
+          "capped": 4,
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 16
+          },
+          "label": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 6,
+            "unclear": 16
+          },
+          "preserved_assignments": [
+            11,
+            0,
+            0
+          ],
+          "preserved_by_assignment": [
+            0,
+            0
+          ]
+        },
+        "events": 11
+      },
+      "no_k10": {
+        "baseline": {
+          "n": 34,
+          "capped": 4,
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 23,
+            "unclear": 10
+          },
+          "label": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 23,
+            "unclear": 10
+          }
+        },
+        "marked": {
+          "n": 68,
+          "capped": 2,
+          "strict": {
+            "preserved": 11,
+            "reversed": 2,
+            "missing": 4,
+            "unclear": 51
+          },
+          "label": {
+            "preserved": 13,
+            "reversed": 2,
+            "missing": 4,
+            "unclear": 49
+          },
+          "preserved_assignments": [
+            27,
+            3,
+            4
+          ],
+          "preserved_by_assignment": [
+            4,
+            7
+          ]
+        },
+        "bare": {
+          "n": 68,
+          "capped": 4,
+          "strict": {
+            "preserved": 2,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 53
+          },
+          "label": {
+            "preserved": 5,
+            "reversed": 1,
+            "missing": 12,
+            "unclear": 50
+          },
+          "preserved_assignments": [
+            33,
+            0,
+            1
+          ],
+          "preserved_by_assignment": [
+            1,
+            1
+          ]
+        },
+        "events": 34
+      },
+      "by_verb": {
+        "abravīt": {
+          "baseline": {
+            "n": 7,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 3,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 3,
+              "unclear": 4
+            }
+          },
+          "marked": {
+            "n": 14,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "preserved_assignments": [
+              7,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 14,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 14
+            },
+            "preserved_assignments": [
+              7,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 7
+        },
+        "ahan": {
+          "baseline": {
+            "n": 2,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 2,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 2,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "anucarati": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              0,
+              0,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              1
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              0,
+              0,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              1
+            ]
+          },
+          "events": 1
+        },
+        "avocat": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 1,
+              "missing": 2,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 3,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 5,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              1,
+              1,
+              1
+            ],
+            "preserved_by_assignment": [
+              1,
+              2
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 3,
+              "reversed": 1,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              2,
+              1,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              1
+            ]
+          },
+          "events": 3
+        },
+        "babhāra": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "babhāṣe": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "dadarśa": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "jaghāna": {
+          "baseline": {
+            "n": 2,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "jagrāha": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "papraccha": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              1,
+              2,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              2
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "paripapraccha": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 1,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "prāha": {
+          "baseline": {
+            "n": 2,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 0
+            }
+          },
+          "marked": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 4,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 4
+            },
+            "preserved_assignments": [
+              2,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 2
+        },
+        "uvāca": {
+          "baseline": {
+            "n": 6,
+            "capped": 1,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 5,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 5,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 12,
+            "capped": 0,
+            "strict": {
+              "preserved": 6,
+              "reversed": 2,
+              "missing": 1,
+              "unclear": 3
+            },
+            "label": {
+              "preserved": 7,
+              "reversed": 2,
+              "missing": 1,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              3
+            ],
+            "preserved_by_assignment": [
+              3,
+              3
+            ]
+          },
+          "bare": {
+            "n": 12,
+            "capped": 2,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 8
+            },
+            "label": {
+              "preserved": 2,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 6
+            },
+            "preserved_assignments": [
+              6,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 6
+        },
+        "ābabhāṣe": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "āha": {
+          "baseline": {
+            "n": 3,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 2,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 5
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 6,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 6
+            },
+            "preserved_assignments": [
+              3,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 3
+        },
+        "ājuhāva": {
+          "baseline": {
+            "n": 1,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 1
+            }
+          },
+          "marked": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 2,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 2
+            },
+            "preserved_assignments": [
+              1,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 1
+        },
+        "āmantrayate sma": {
+          "baseline": {
+            "n": 9,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 5
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 4,
+              "unclear": 5
+            }
+          },
+          "marked": {
+            "n": 18,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "preserved_assignments": [
+              9,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "bare": {
+            "n": 18,
+            "capped": 0,
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "label": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 0,
+              "unclear": 18
+            },
+            "preserved_assignments": [
+              9,
+              0,
+              0
+            ],
+            "preserved_by_assignment": [
+              0,
+              0
+            ]
+          },
+          "events": 9
+        }
+      },
+      "events": [
+        {
+          "row": 210,
+          "work": "GE07bhg",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 246,
+          "work": "GK19asvbc",
+          "order": "SVO",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 251,
+          "work": "GK19asvbc",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 259,
+          "work": "GK19asvbc",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 548,
+          "work": "GK19asvbc",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 597,
+          "work": "GK21sokss",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 658,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 764,
+          "work": "GK21sokss",
+          "order": "OVS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 816,
+          "work": "GK21sokss",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "missing",
+            "preserved"
+          ],
+          "bare": [
+            "reversed",
+            "unclear"
+          ]
+        },
+        {
+          "row": 913,
+          "work": "GK21sokss",
+          "order": "VSO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 914,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1021,
+          "work": "GK21sokss",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1059,
+          "work": "GK21sokss",
+          "order": "VOS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "missing",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "missing"
+          ]
+        },
+        {
+          "row": 1195,
+          "work": "GP10bhp",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1292,
+          "work": "GP10bhp",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "reversed",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1305,
+          "work": "GP10bhp",
+          "order": "VOS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1583,
+          "work": "GP12skp",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 1759,
+          "work": "GP12skp",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 2565,
+          "work": "GSP27yogva",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 2872,
+          "work": "GSP27yogva",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3455,
+          "work": "GV01rvh",
+          "order": "SVO",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 3459,
+          "work": "GV01rvh",
+          "order": "VOS",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "missing",
+            "missing"
+          ],
+          "bare": [
+            "missing",
+            "missing"
+          ]
+        },
+        {
+          "row": 3714,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "preserved"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "preserved",
+            "preserved"
+          ]
+        },
+        {
+          "row": 3941,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4053,
+          "work": "GV03sb",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4138,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4207,
+          "work": "itihasa",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "missing",
+            "missing"
+          ]
+        },
+        {
+          "row": 4292,
+          "work": "itihasa",
+          "order": "OVS",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4365,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4412,
+          "work": "itihasa",
+          "order": "OSV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "reversed",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4444,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4463,
+          "work": "itihasa",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4484,
+          "work": "itihasa",
+          "order": "OSV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4579,
+          "work": "itihasa",
+          "order": "SVO",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "missing",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4664,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "preserved",
+            "preserved"
+          ],
+          "bare": [
+            "unclear",
+            "preserved"
+          ]
+        },
+        {
+          "row": 4824,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": true,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4834,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4865,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4883,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4913,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4920,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4932,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4957,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "unclear"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 4980,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        },
+        {
+          "row": 5009,
+          "work": "K10vimkn_u",
+          "order": "SOV",
+          "regular": false,
+          "baseline": [
+            "missing"
+          ],
+          "marked": [
+            "unclear",
+            "unclear"
+          ],
+          "bare": [
+            "unclear",
+            "unclear"
+          ]
+        }
+      ]
+    }
+  }
+}

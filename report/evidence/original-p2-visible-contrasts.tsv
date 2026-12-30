@@ -1,0 +1,11 @@
+k	genre	metric	comparison	mean_paired_difference	ci95_lower	ci95_upper	n_pairs
+5	epic	sentence_chrF	E1 - E0	0.159271	-1.766282	1.913093	30
+5	epic	sentence_chrF	E2 - E0	1.295651	-0.726142	3.210222	30
+5	epic	sentence_chrF	E2 - E1	1.136380	-0.803372	3.163509	30
+5	epic	BLEURT	E1 - E0	-0.007982	-0.034337	0.014426	30
+5	epic	BLEURT	E2 - E0	0.015507	-0.003673	0.035088	30
+10	vedic	sentence_chrF	E2 - E0	6.547383	2.208293	11.410777	29
+10	vedic	sentence_chrF	E2 - E1	1.334524	-1.804942	5.132862	29
+10	vedic	BLEURT	E1 - E0	0.010585	-0.016268	0.040695	29
+10	vedic	BLEURT	E2 - E0	0.024703	-0.009384	0.061360	29
+10	vedic	BLEURT	E2 - E1	0.014118	-0.004480	0.034128	29

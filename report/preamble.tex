@@ -1,0 +1,28 @@
+% The linked NLP Course Template uses a plain, single-column article.
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage{mathtext}
+  \usepackage[T2A,T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+\fi
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{booktabs,array,microtype}
+\usepackage[round,authoryear]{natbib}
+\usepackage[hidelinks]{hyperref}
+\hypersetup{
+  pdfauthor={Rafail Davar and Yulia Vasilyeva},
+  pdfsubject={Sanskrit to English machine translation},
+  bookmarksopen=true,bookmarksopenlevel=1,bookmarksnumbered=true
+}
+\pagestyle{plain}
+\setlength{\emergencystretch}{1.6em}
+\setlength{\tabcolsep}{3.2pt}
+\widowpenalty=10000
+\clubpenalty=10000
+\raggedbottom
+
+\newcommand{\record}[2]{\href{https://github.com/Rafaildavar/Sanskrit-English-Machine-Translation/blob/d3e0901045f34e58ee015e4a4bcfe10c3f7e5723/history/#1}{#2}}
+\newcommand{\finding}[2]{%
+  \par\smallskip\begingroup\small\noindent\textbf{#1}\enspace #2\par\endgroup}

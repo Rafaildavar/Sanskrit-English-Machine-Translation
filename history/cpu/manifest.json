@@ -1,0 +1,3938 @@
+{
+  "c1": {
+    "run_id": "4d4af823b6314667a42d32adc5da1ca8",
+    "summary_sha256": "bb8ff7805fef9b7f63a0c988d053a3e7e1f5f74ba58b92dca00b4e91bfe002a0",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "751c9214494359851773d292395f9c515f030b5db70162819e4f4fa7fe465356",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": "e1-0384",
+      "batch": 8,
+      "max_new_tokens": 256,
+      "per_file": 30,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "draws": 2000,
+      "precision_check": "8 per available stratum, upcast merged weights"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df"
+    },
+    "implementation": {
+      "git_commit": "a07946e73ba3088bf1cef848fbe8244efbe1a18f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/scripts.py",
+      "module_sha256": "167b77ea52bcb87b4cfa895690ad5ebb55ebee94fc28ed6f0d00ffda97389f2c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c1b": {
+    "run_id": "e443b90cdb8842119dea576a368f36be",
+    "summary_sha256": "2753a282f2a12869c183303f13d68034d3f8f710c85e56ee02510164aa684736",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "950e6d2184f2244be3f342ec22992f8953af698bfea7c452f2fee51fe18a10de",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": "e1-0384",
+      "batch": 24,
+      "max_new_tokens": 256,
+      "unique_context_radius": 3,
+      "random_control_per_verse": 1,
+      "draws": 2000,
+      "regex_version": "2026.11.19",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8"
+    },
+    "implementation": {
+      "git_commit": "cb0e39c7e31ac6238a46a9199b16d85e86355316",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/boundaries.py",
+      "module_sha256": "2109729dbf24eda47269f3f09d2bc3b034bf94f27688e05073d4fd96a4ec5aaa",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c1c": {
+    "run_id": "a9c8ca6a77d442e19baadeb18c3bf2c4",
+    "summary_sha256": "315b2bc16599c11c08fe389cdcd7ac164e4ea6d92c562d909167d10d3efba24c",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "63a0c5c049980a2fdd808b38a1c0538cd95eccc733a060a9ae02fada510602bb",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": "e1-0384",
+      "script": "iast",
+      "batch": 24,
+      "max_new_tokens": 256,
+      "draws": 2000,
+      "no_repeat_ngram_size": 3,
+      "loop_min_unknown": 128,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "unknown_id": 3
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8"
+    },
+    "implementation": {
+      "git_commit": "2e3d43d48d42c9ed542feb56084f3871f86eeb6b",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/unknown.py",
+      "module_sha256": "7458e0e3ad57ddab55f69b05145b90168465757ab3b4a6f2c00d248d37c0cc06",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c2": {
+    "run_id": "e5bdb11e754c40299231fbe0182388cf",
+    "summary_sha256": "5a13ebe6d7f6ef5c77e56ee63a16b24e5121e0cf84dff1b50bf90e247502102d",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ba44f108e27d37f677544040649fc5dd3b19ece5cbbc908a47f6f62aa825303a",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "encoders": {
+        "nllb": {
+          "weights": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+          "pool": "masked mean",
+          "dtype": "float16",
+          "prefix": "language",
+          "batch": 16,
+          "limit": 512
+        },
+        "e5": {
+          "weights": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+          "pool": "masked mean",
+          "dtype": "float32",
+          "prefix": "query: ",
+          "batch": 16,
+          "limit": 512
+        }
+      },
+      "centering": [
+        "none",
+        "pool",
+        "other_works_deva"
+      ],
+      "missing_pair_alarm_budget": 39,
+      "draws": 2000,
+      "median_train_length_ratio": 0.5508982035928144,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "e5/config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "e5/model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "e5/sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "e5/special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+      "e5/tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "e5/tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    },
+    "implementation": {
+      "git_commit": "fb46b9007ac253e269990a299cfa605ad63f61c7",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/matching.py",
+      "module_sha256": "4a9d49108ff890aef65e2a15ebbff5d5a3a7bd0e02dd69cd986ce8be2b70080d",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c3": {
+    "run_id": "d7c6fe36c29a413ab7c2595e9416f11a",
+    "summary_sha256": "ed62be10c3744abad35af95265998e081ed51d319e48d6676956029af4fc6229",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "1a5f88bb377138bc87da9967808a6632e8ea00c56e2066663d5eb239f5c2a87e",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "steps": [
+        384,
+        512
+      ],
+      "copies": 3,
+      "max_period": 12,
+      "risk": "trigram_fraction",
+      "budget_per_work": 0.2,
+      "train_mod": 13,
+      "trees": 64,
+      "min_leaf": 20,
+      "draws": 2000,
+      "selection": "lower risk, E1 on ties",
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "tokenizer": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8"
+    },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/routing.py",
+      "module_sha256": "69fcef4ad1d321f9fd5ae71542d4bf8e504eabeeb237e53693af926e0883bdcf",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c3b": {
+    "run_id": "970fe7133b2e4089a96f5f0d74c1ef22",
+    "summary_sha256": "a8aadcae89702b398308c3d7ba6b3ebe384d4e10644ce83f543b03d1c721e875",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "47d4e24a1ff3e85fd09df34f18a8d573a0b0fb759d73d926308508ba7d673a8f",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "order": [
+        [
+          "e1",
+          384
+        ],
+        [
+          "e2",
+          384
+        ],
+        [
+          "e1",
+          512
+        ],
+        [
+          "e2",
+          512
+        ],
+        [
+          "e1",
+          256
+        ],
+        [
+          "e2",
+          256
+        ],
+        [
+          "e1",
+          128
+        ],
+        [
+          "e2",
+          128
+        ]
+      ],
+      "copies": 3,
+      "max_period": 12,
+      "draws": 2000,
+      "rules": [
+        "repeat",
+        "consensus",
+        "weighted"
+      ],
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e",
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/ensemble.py",
+      "module_sha256": "d5368d153a2feeb6a3973a7424d1fcdaeb1f79b49e7d275650dec83c23cceb7e",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c3c": {
+    "run_id": "8384f6c3c8fc4af5a7ae691fc6b764dc",
+    "summary_sha256": "1943113dfcd7b45e50147b545bc15344fc65f43870a2fc35390bb6bd515ba9bc",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "3b741d9f4b44340905702f63016eb388d076978b907c7701a61ce04074d5ab44",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "order": [
+        [
+          "e1",
+          384
+        ],
+        [
+          "e2",
+          384
+        ],
+        [
+          "e1",
+          512
+        ],
+        [
+          "e2",
+          512
+        ],
+        [
+          "e1",
+          256
+        ],
+        [
+          "e2",
+          256
+        ],
+        [
+          "e1",
+          128
+        ],
+        [
+          "e2",
+          128
+        ]
+      ],
+      "thresholds": [
+        0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "caps": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "trials": 250,
+      "draws": 2000,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e"
+    },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/cascade.py",
+      "module_sha256": "e3947d7fa58d090c6b56c384b89e8e38a6c223db16c226c4b6f2f5889d013332",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c3e": {
+    "run_id": "ea9bc66092e1490a8d5b5a0e9eb3456e",
+    "summary_sha256": "5767fddcabbcd825893245c0bc793daacf4acd1f7148ff4db077d25a3ad2bd01",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "f22785e9549415f541310508bafaa48957f42640cbc498660abe8cdac19211b1",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "order": [
+        [
+          "e1",
+          384
+        ],
+        [
+          "e2",
+          384
+        ],
+        [
+          "e1",
+          512
+        ],
+        [
+          "e2",
+          512
+        ],
+        [
+          "e1",
+          256
+        ],
+        [
+          "e2",
+          256
+        ],
+        [
+          "e1",
+          128
+        ],
+        [
+          "e2",
+          128
+        ]
+      ],
+      "thresholds": [
+        0,
+        0.05,
+        0.1,
+        0.2
+      ],
+      "permutations": 40320,
+      "draws": 2000,
+      "split": "hold out whole file and remove matching Devanagari inputs from calibration",
+      "tie_break": "fewer calls, lower threshold, lexical permutation of C3c indices",
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e"
+    },
+    "implementation": {
+      "git_commit": "c7bf96f60009484330970dae07c712b54f6be861",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/orders.py",
+      "module_sha256": "ef9c903872caa0aca5e93c1398e22c956670564ad17fdeb07e245c250f54488a",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4": {
+    "run_id": "2d878fa429e54a14ab9a6feb470baa62",
+    "summary_sha256": "7559b55b307ed8eda101be8e393f7a0150d1fc8c895eaa1376b603f90be9cf7a",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "71bb1d6b43e16c0973ceeec5cdcf05afec66f53aedf8e0d9a0fae36dabda620f",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "versions": [
+        "M",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "trigrams": "IAST, Jaccard within chapter",
+      "similarity_max_exclusive": 0.8,
+      "resampling": "pair",
+      "draws": 5000,
+      "length_ratio": [
+        0.8,
+        1.25
+      ],
+      "strict_errors": true,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203"
+    },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/references.py",
+      "module_sha256": "f30631ccfc0d94a76b261ecd2903298386146f78b5a95b58e43d6a30183f6d48",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4b": {
+    "run_id": "235925ee3e034ccf89c4fde1f7c182c6",
+    "summary_sha256": "09dec1df7a92d44b1cd80caab6efe12b70a8a0c903d626a693f941bc78af4485",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a0df68cfc17e34da3bd4d283ba99b4597ce1650a4cf6d1c99161cd31f73a88bc",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "original": [
+        "M",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "alternative": [
+        "M",
+        "16",
+        "19",
+        "20",
+        "21"
+      ],
+      "metric": "chrF2",
+      "similarity_max_exclusive": 0.8,
+      "resampling": "pair",
+      "draws": 5000
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
+    },
+    "implementation": {
+      "git_commit": "da55fb4fd8ad2b174bafab3bfc325987f8b53244",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/duplicate_refs.py",
+      "module_sha256": "a3291d9740e48c4e7618cf0efc580b3b5d8caa44376c1d47fc2fcbb45c577759",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4c": {
+    "run_id": "8a753dfc765f4816b99482a7774b4824",
+    "summary_sha256": "7469aeca18b908c08ab9f2e1a79c1ffa2dce7be9a440ec923970d07c047daf99",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "7caa182146dcac871794ae341029ecf95b094ddb43822d546ff9b1c0590b7009",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "threads": 2,
+      "draws": 2000,
+      "ner": "dslim/distilbert-NER",
+      "voices": [
+        "active",
+        "passive"
+      ],
+      "additional_control": "casefold and remove final period on both sides",
+      "cosine": "uncentered, query prefix on both sides, blank answers included",
+      "roles_tolerance": 1e-08,
+      "threshold": 0.2,
+      "order": [
+        [
+          "e1",
+          384
+        ],
+        [
+          "e2",
+          384
+        ],
+        [
+          "e1",
+          512
+        ],
+        [
+          "e2",
+          512
+        ],
+        [
+          "e1",
+          256
+        ],
+        [
+          "e2",
+          256
+        ],
+        [
+          "e1",
+          128
+        ],
+        [
+          "e2",
+          128
+        ]
+      ],
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44",
+      "encoders": {
+        "e5": {
+          "weights": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+          "pool": "masked mean",
+          "dtype": "float32",
+          "prefix": "query: ",
+          "batch": 16,
+          "limit": 512
+        }
+      }
+    },
+    "inputs": {
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e",
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650",
+      "ner/config.json": "50c882556c3e52ce6112a5685c260030118f7a278261f4f3f0020dd9cf533957",
+      "ner/model.safetensors": "235ecd699f650ca36513b122d11ce5a80339be1388f06c33c2278368b99914e1",
+      "ner/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "ner/tokenizer.json": "cb26b43c98e8266ae3e99c2a583cf8315d73b33a17e6b20b4df7ff1f22392d34",
+      "ner/tokenizer_config.json": "691492f0a7e19d8dbfe3faa984eb5cba80237c54b2d54cbd264d478d83dddb0d",
+      "ner/vocab.txt": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+      "e5/config.json": "69137736cab8b8903a07fe8afaafdda25aac55415a12a55d1bffa9f581abf959",
+      "e5/model.safetensors": "1a55775f53449dac10a2bcbc312469fac40b96d53198c407081a831f81c98477",
+      "e5/sentencepiece.bpe.model": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "e5/special_tokens_map.json": "d05497f1da52c5e09554c0cd874037a083e1dc1b9cfd48034d1c717f1afc07a7",
+      "e5/tokenizer.json": "0b44a9d7b51c3c62626640cda0e2c2f70fdacdc25bbbd68038369d14ebdf4c39",
+      "e5/tokenizer_config.json": "a1d6bc8734a6f635dc158508bef000f8e2e5a759c7d92f984b2c86e5ff53425b"
+    },
+    "implementation": {
+      "git_commit": "50307cf8ebb74a03f9bde1f3f507073e1b8db64d",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/content.py",
+      "module_sha256": "458b9ddd5cb9d7a1aca643e9a6082d98a862e820dba6f795440d1f493e0136d7",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4e": {
+    "run_id": "2fb0f8c4122a48069160747b4d869332",
+    "summary_sha256": "1b226e43a410b20b86d6c32396e66bc1ff5414281b7bd77aed0bc54406cb5d87",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "2f8ecfb219127df0700fda8472458684abe1726d67c3abb9a5c678c10df28edf",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "versions": [
+        "M",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "metric": "chrF2",
+      "ngrams": 3,
+      "boundary": "unconstrained max Dice across 1-3 verses",
+      "length_ratio": [
+        0.8,
+        1.25
+      ],
+      "no_formula": "\\b(?:[Oo] [A-ZĀĪŚṚḌṬṢ]|[Ss]aid\\b|[Ss]poke\\b)",
+      "max_english_exclusive": 0.8,
+      "sensitivities": [
+        0.7,
+        0.9
+      ],
+      "resampling": "verse pair",
+      "draws": 5000
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
+    },
+    "implementation": {
+      "git_commit": "97dfe6b869cf1de65ead9eb64419b94f0e2c6404",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/verse_audit.py",
+      "module_sha256": "9f7a27a33a4ab9cd4a4dbf7592aac744b5c50e37542d63bfc29262d1c1ffbc2b",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4f": {
+    "run_id": "8953a90d19fd430cb6f1522b73625d8d",
+    "summary_sha256": "51c3de77febaf732d58e38e482f5e4f01c3806f595ba3ac710fd41616c78644b",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "9c3dc23a48158ebd0e8c9c3e5b2ffc6834bbbd6025891dda869dccdcbdddb8fe",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "metric": "chrF2",
+      "panel": [
+        "16",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "calibration": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "quantiles": [
+        10,
+        25,
+        50
+      ],
+      "draws": 5000,
+      "similarity_max_exclusive": 0.8,
+      "ties": "C4: first loses strictly"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "14095337e6fa33464818d49b5dfabcc38c05da84",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_budget.py",
+      "module_sha256": "57ec607154bd50cb70a7ac34dd5d50ea0d77f1829fdb39ae6b599e75e37add13",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4g": {
+    "run_id": "83642e1450714021ad1fa90853aaf8d0",
+    "summary_sha256": "e4226979493006413b07277c1b83cac7c8d8ca5cba8a5a65896ae7a8cb76af21",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a1530c3627908f129e6c1cd643742b62d67e0b91e3fc6288f2232d8338fba7c5",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "steps": [
+        128,
+        256,
+        384,
+        512
+      ],
+      "primary": 384,
+      "source_threshold": 11.363349193634676,
+      "draws": 5000,
+      "metric": "chrF2",
+      "target": "sign of three disjoint mean gaps",
+      "budget": 0.25,
+      "panel": [
+        "M",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "c4f.json": "51c3de77febaf732d58e38e482f5e4f01c3806f595ba3ac710fd41616c78644b",
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8"
+    },
+    "implementation": {
+      "git_commit": "8cb94c6bac5142b672299d78676f92fdaf3b0066",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_transfer.py",
+      "module_sha256": "ccd07226ffa3dae998c0a81499247468be71827401bc5f795d97e03a195efc07",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4h": {
+    "run_id": "d86d118929704e3f955ed60b0274099f",
+    "summary_sha256": "fc5a7cddab7276215fb89d53437636022dd39cba214f41a8a82a51d02e969078",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "fa313c14bc2a7be7ed0e2559417676f1127c61a48b3fdcafd41b4745ff470793",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "steps": [
+        128,
+        256,
+        384,
+        512
+      ],
+      "panel": [
+        "M",
+        "16",
+        "18",
+        "19",
+        "21"
+      ],
+      "quota": 46,
+      "draws": 5000,
+      "cost": "per distinct verse",
+      "priority": "mean reverse midrank if outputs differ"
+    },
+    "inputs": {
+      "gaps-128.jsonl": "3f6941f44ea60c09f8923eb1ebaad0228af72dea22cb4c79def23d972b923640",
+      "gaps-256.jsonl": "5424c92db4f3dce5361f9a384ded0c39f555c89a1e3d04275fde97485f3b7e74",
+      "gaps-384.jsonl": "81e15626e2d9e1da0f80e368d5da214c5de0f6e1587adb82d0f5d4df8a55c868",
+      "gaps-512.jsonl": "37266dfef90cc0ea7bb6836054dddb1c5058ecbb8f2d536e75a529ff7409ed3b"
+    },
+    "implementation": {
+      "git_commit": "8569700e59ab2546643c6ee9699fbaa17ec0625d",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_reuse.py",
+      "module_sha256": "a4d17159aee3f2610241a10844e50a84df20caea492c4927c9a1653ad4957160",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4i": {
+    "run_id": "745b8680494c4cc38ee9f017c6bc5b12",
+    "summary_sha256": "9fe3a54e65f03b2946ee137e7311fe388cff5151f67a027d6c0df1f3993a8617",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "fb2872d0618a55e3214f9308851debe1fe65e4d982fc02aac42b86246c99202f",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "calibration": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "methods": [
+        "chrf",
+        "chrfpp",
+        "idf",
+        "blend"
+      ],
+      "versions": [
+        "16",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "idf": "1+log((N+1)/(df+1))",
+      "tie": "half",
+      "draws": 5000
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "c4d5ad7cea55db8d0bae4610d30723d31cd7f014",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_weight.py",
+      "module_sha256": "5e72aa9403695b638dd7d9feee66fed6daf2d3bedf3ec91355f0d174bb0b1a95",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4j": {
+    "run_id": "a4d25bb6c6954354aa099b89f1669546",
+    "summary_sha256": "12f45caab72fbd80467a9143210f63c2ff22b18cb4044bc0ac11fc48bfb45630",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "43ff6dea16aefc1a59293b263e8f8481f99fa7838316e41565465c0eaf313555",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "versions": [
+        "16",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "split": "other 11 chapters as in C4f",
+      "draws": 5000,
+      "cost": "two disjoint reference versions",
+      "metric": "mean of insertion and deletion error"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "7b83555aa57b8d7ac294e9b1f48cac903e75574d",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/negation_guard.py",
+      "module_sha256": "75f108135242e0b82d5ef5d0219c57265fb1cd8597182fe077cd40f4b32fe703",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4k": {
+    "run_id": "0e5ef178f3094ff48d93739ce9832f40",
+    "summary_sha256": "822a437b58b8ea003e82dd6b868aac17b912372713a35a08cc4d32ef82db6dd2",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "0f1c1b53da21af26f31fb4e45ac1bb06aa50aedea150a865080b3216ae6dc5d6",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "plans": {
+        "flat": [
+          25,
+          0
+        ],
+        "staged": [
+          20,
+          5
+        ],
+        "deeper": [
+          15,
+          10
+        ]
+      },
+      "primary": "chrf, 20+5 vs 25+0",
+      "extras_per_100": 25,
+      "ties": "half, held ties excluded after spend",
+      "draws": 5000,
+      "step": 384
+    },
+    "inputs": {
+      "c4i-contrasts": "c54eb9a6d26cd426114cbb0868214143907720fdf8483d6529544733b36605b6",
+      "c4g-gaps-384": "81e15626e2d9e1da0f80e368d5da214c5de0f6e1587adb82d0f5d4df8a55c868"
+    },
+    "implementation": {
+      "git_commit": "0f70e4ee6ca910dd4840d243c8c24bae92d40357",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_stages.py",
+      "module_sha256": "700d5e6d568e85f16557ffc7446139bb8be4a43e18e68ece313aebbbe934defc",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4l": {
+    "run_id": "abfe6d4fedec47d2a8d702b8fd3f2ab0",
+    "summary_sha256": "8f5fbe6ee90ab8eaca0bde71e6969d1d788c3c28b333ba6c516b2a00f40d217b",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "430dc7f73f9406e76ec07b1a01e22e7759a12855257bba6faac90ec3b42c46bf",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "steps": [
+        128,
+        256,
+        384,
+        512
+      ],
+      "primary": 384,
+      "rule": "defer iff first and second gaps both zero",
+      "second": 0.2,
+      "third": 0.05,
+      "draws": 5000,
+      "metric": "chrF2"
+    },
+    "inputs": {
+      "c4i-contrasts": "c54eb9a6d26cd426114cbb0868214143907720fdf8483d6529544733b36605b6",
+      "c4g-gaps-128": "3f6941f44ea60c09f8923eb1ebaad0228af72dea22cb4c79def23d972b923640",
+      "c4g-gaps-256": "5424c92db4f3dce5361f9a384ded0c39f555c89a1e3d04275fde97485f3b7e74",
+      "c4g-gaps-384": "81e15626e2d9e1da0f80e368d5da214c5de0f6e1587adb82d0f5d4df8a55c868",
+      "c4g-gaps-512": "37266dfef90cc0ea7bb6836054dddb1c5058ecbb8f2d536e75a529ff7409ed3b"
+    },
+    "implementation": {
+      "git_commit": "9c0d20d5c66ba2cb9c2eb571f7361dc18b2f6a3f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_ties.py",
+      "module_sha256": "3ab2e79f8e9e4f48432cb6e38d0095ccc93d03153a32aad9d9427867d377da4e",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4m": {
+    "run_id": "e9a4d5638f594a93ba7a50bbf45e87ce",
+    "summary_sha256": "b7c8f9e4f950632ffa667d532e5ff48a97f8cd0d078c9cecf0226e54f18a93b5",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "0724b67763e1072187f891e084e7e5a8bffc43c4c9c18e0497de85d3cc8d07d8",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "calibration": [
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "versions": [
+        "16",
+        "18",
+        "19",
+        "20",
+        "21"
+      ],
+      "metric": "chrF2",
+      "priority": "calibration errors asc, ID asc",
+      "cost": "one outside version",
+      "ties": "half"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "c4f-comparisons": "41c2a3f5cf88d5e37fd080e7384eadddebbaff16dd1a4e34761fc43f817e5ee1"
+    },
+    "implementation": {
+      "git_commit": "e07b4fe12753d0d4dc76de9c7c0be97040c1f27a",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_choice.py",
+      "module_sha256": "e1694401749363f441561b3a33ae46541dace921f85d75c60cf3b4ccd278f34c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4n": {
+    "run_id": "bf91e6a777684bd9b64b133c6661cd09",
+    "summary_sha256": "e466446848def45e5fd408a8e3c654b06f6acb7a7dc7fc90a15738219d1ffa93",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "276060da3944e776813cb9f075c5c2869a538952999a621cf83a46ab90d91c66",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "primary": 384,
+      "steps": [
+        128,
+        256,
+        384,
+        512
+      ],
+      "metric": "chrF2",
+      "cost": 0.25,
+      "priority": "abs(gap)/(100 - symmetric chrF2), zero distance last",
+      "control": "other three references",
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "gaps-128.jsonl": "3f6941f44ea60c09f8923eb1ebaad0228af72dea22cb4c79def23d972b923640",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e",
+      "gaps-256.jsonl": "5424c92db4f3dce5361f9a384ded0c39f555c89a1e3d04275fde97485f3b7e74",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "gaps-384.jsonl": "81e15626e2d9e1da0f80e368d5da214c5de0f6e1587adb82d0f5d4df8a55c868",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "gaps-512.jsonl": "37266dfef90cc0ea7bb6836054dddb1c5058ecbb8f2d536e75a529ff7409ed3b",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8"
+    },
+    "implementation": {
+      "git_commit": "e07b4fe12753d0d4dc76de9c7c0be97040c1f27a",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/reference_distance.py",
+      "module_sha256": "32bebf4915d8fac800bfe0f015888eab10299db20c8eb13b4cf71c797d412d21",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c4o": {
+    "run_id": "ac1ef34f33074842abd3723bd7dadd1d",
+    "summary_sha256": "3d038421b38b56c7bff29b6e20b1a50e19af7f757cd4a812a6a2367fc32df887",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "57f01659acc23ccbe9178178e5fa294dfd29a1c8bd0cb6991f88c2286d853406",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "forms": [
+        "न",
+        "नैव",
+        "नहि"
+      ],
+      "cost": "two references + Sanskrit",
+      "primary": "macro error across C4j edits",
+      "rule": "override if all three cues agree"
+    },
+    "inputs": {
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3"
+    },
+    "implementation": {
+      "git_commit": "e07b4fe12753d0d4dc76de9c7c0be97040c1f27a",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/negation_source.py",
+      "module_sha256": "a3724fb4353987756aa3f777f4dba017e5abc3937eb6a0d23ba12d72ddb5dfdc",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5": {
+    "run_id": "f71c8fa1def94b06954d141a444ed771",
+    "summary_sha256": "24e6bf92faf655485b9b373259c99881dd250722996839a65b1560985a7e1b15",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "88c0b987106e011af2de078d15986668e8a4a585aedfb10b6e4570ce4af8323f",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "batch": 8,
+      "free_batch": 24,
+      "free_limit": 64,
+      "sample_pairs_per_verb_and_vocabulary": 2,
+      "control": "crossed lexicons and verbs, bare stems both orders, natural verb only",
+      "score": "sum log p excluding language tag, including EOS",
+      "checkpoint": 384,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c"
+    },
+    "implementation": {
+      "git_commit": "f0060f36f0c21dccf4cfda81ad475f0897f502ae",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/roles.py",
+      "module_sha256": "564fa64ca4c928f9a42fcc84597328e61cf50893543fed6059379a2765c1513f",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5b": {
+    "run_id": "c26ed5f16aa7426bb4685226c3681642",
+    "summary_sha256": "feb96605b2db159499fdceccb6fb8d3314b66e8b9aef29fd9ffc634814276e00",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "7ab1e2437e38412328d52a8e0b9f85eab949f81f998e5a1ce9086cf7afd65934",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "parent_run": "f71c8fa1def94b06954d141a444ed771",
+      "sample": "free synthetic clauses only",
+      "variants": {
+        "student": "disciple",
+        "doctor": "physician",
+        "boy": "child",
+        "teacher": "guru",
+        "bhima": "bhim",
+        "rama": "ram",
+        "gopala": "gopal",
+        "govinda": "govind",
+        "shiva": "siva",
+        "krishna": "krsna"
+      },
+      "deduplicate_on": [
+        "id",
+        "prediction"
+      ]
+    },
+    "inputs": {
+      "c5-translations.jsonl": "b76cf84737edf961adc43ba20e12729c9faa7b90ff194b578f4ad4ed4d697c87"
+    },
+    "implementation": {
+      "git_commit": "f4a6fc93f80a04ac56c9bfdbfbc00fad3b67ee29",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/voice.py",
+      "module_sha256": "8cfad56a39af61c4634da35827f3648c5b11069e591d752a3f9fc5f2e975d3ec",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5c": {
+    "run_id": "5b18f94aad6140009d69800ff1f44772",
+    "summary_sha256": "01a832ceabc790f1535c6c17e880e72f29592768c91b2bdcbe556cd5e06d1b71",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a78767eb6181d51b57ab1add8e93f99a73795396d58259659f233a7530758f5d",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "batch": 8,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "score": "log p from first English token to EOS",
+      "draws": 2000,
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "cpu-role-order.tsv": "62a6ad8de96a2bef6d3ec6e72641116c08c52d14d3dbbc787d2db5e001e63da6",
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c"
+    },
+    "implementation": {
+      "git_commit": "1eccaea7a1a96cb744a2e85f7e7bce0cede3dee1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/frame_order.py",
+      "module_sha256": "5c6246108f4f01b431761d20779aa2c7de2415939acb870a49882ce8c2e73a4c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5d": {
+    "run_id": "da5e06ec96f34f3989d1b373cfa26353",
+    "summary_sha256": "3c9bd8bee1f482d430693de0d5ddb0c23989f1c14ee3d89b78f3f2cc41a1f5e0",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "bed37a2019e35109066587c66373c3d5048b7f8490556ea72d66fe3e114a98c8",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "parent_run": "f71c8fa1def94b06954d141a444ed771",
+      "reviewer": "AI only, masked direction and system, prior exposure to C5b",
+      "references": "sentence chrF2, active template or full original",
+      "draws": 2000,
+      "denominator": "all responses, including missing and unclear"
+    },
+    "inputs": {
+      "c5-events.jsonl": "3126b328c778b66fefd742e591ffc95f9d07e7008d2bc86c8ad5d69d327aced9",
+      "c5-translations.jsonl": "b76cf84737edf961adc43ba20e12729c9faa7b90ff194b578f4ad4ed4d697c87",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c"
+    },
+    "implementation": {
+      "git_commit": "d7969175a09261a30e5241fa301295fccb5dc0ae",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/role_panel.py",
+      "module_sha256": "574e7a65549a089314ae96827ff817fbec90c3b80d19e6e147461df685d96c49",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5e": {
+    "run_id": "f9f4e15ec93a49439987c54faedfc464",
+    "summary_sha256": "c280aff5e66a031b0c7f8f1b79247e350cdc5a542435f22a896e5743346b896b",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ad0b035529095ac03bbab871ebc7adcbec184a994ad5d60cce8a80ce71455330",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "batch": 24,
+      "limit": 64,
+      "sampling": "greedy",
+      "sample": "all C5c frames",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44",
+      "draws": 2000,
+      "group": "work",
+      "reviewer": "AI only, masked prompts as in C5d",
+      "metric": "share with explicitly preserved event among all rows"
+    },
+    "inputs": {
+      "cpu-role-order.tsv": "62a6ad8de96a2bef6d3ec6e72641116c08c52d14d3dbbc787d2db5e001e63da6",
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "c5c-b0-order.jsonl": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5c-e1-order.jsonl": "e50ced3131106e687d67f62f8e866bd3ffbf429a980d556e0532d7192104ae78",
+      "c5c-e2-order.jsonl": "29e6b43448df10c5d0a163d8e85bd99676c6e7465d47a01475491c785b79533c"
+    },
+    "implementation": {
+      "git_commit": "72e1440c206989b733ea7b78f09e142f44f24a20",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/short_roles.py",
+      "module_sha256": "b5c8b54f7b394b8f46da8c9e4f90fec5f30802e8d3e3e31ca15ebcf683276d7f",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5f": {
+    "run_id": "ac2ccc5b2b2441509db5b85b1b16b1ae",
+    "summary_sha256": "d38e42ee837bb4c695cf5d5bbe4eea6056f4d2de98708dd01a86bec8458f6709",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "7aed7f30aff530cc158d7e93e4804c48cf0f49277afbb9de1a45549b0d4576a7",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "weights": [
+        0,
+        0.25,
+        0.5,
+        0.75,
+        1,
+        1.25,
+        1.5
+      ],
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "draws": 5000,
+      "tie": "miss",
+      "fit": "maximize total on initial only, smallest coefficient on ties",
+      "parent": "c5",
+      "matching_summary_run": "f71c8fa1def94b06954d141a444ed771"
+    },
+    "inputs": {
+      "c5-b0-contrast.jsonl": "470b3be44e7606ed1a9f4ab865a42879355d31d86d3a09418bc0d61d353e936e",
+      "c5-e1-contrast.jsonl": "22f4d52b29c70cb8f0a715dbca6a2b8abd07e9a97ce1a459526138cec256687e",
+      "c5-e2-contrast.jsonl": "8fa1f4bb1f5a95e64cf53666088a664bb900ccceb02b5a907fc5232728e5f6dd"
+    },
+    "implementation": {
+      "git_commit": "855e1d321d6e528a1cfee1a186931e04ccb12e25",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/case_controls.py",
+      "module_sha256": "ea1b517918b3e9c3f4f85732d077ea4d88c12eb9dce67a15aca0ee7619eae43c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5g": {
+    "run_id": "53d1f538f34c4aea95a614f936bf9335",
+    "summary_sha256": "397de9b4e2c12af0ebab55d8745784938e178ef997d50ad90148d5f8282a3bf3",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "3ba7224a36f28b72c0949be0ff3e770ad4125f11f0e3a712471779b38daa4df0",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "batch": 8,
+      "draws": 5000,
+      "coefficient": 1,
+      "exchange": "only aḥ/am",
+      "fallback": "unmodified original margin",
+      "tie": "miss",
+      "parent": "c5c",
+      "matching_summary_run": "5b18f94aad6140009d69800ff1f44772",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "cpu-role-order.tsv": "62a6ad8de96a2bef6d3ec6e72641116c08c52d14d3dbbc787d2db5e001e63da6",
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "c5c-b0-order.jsonl": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5c-e1-order.jsonl": "e50ced3131106e687d67f62f8e866bd3ffbf429a980d556e0532d7192104ae78",
+      "c5c-e2-order.jsonl": "29e6b43448df10c5d0a163d8e85bd99676c6e7465d47a01475491c785b79533c",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c"
+    },
+    "implementation": {
+      "git_commit": "8cb94c6bac5142b672299d78676f92fdaf3b0066",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/case_transfer.py",
+      "module_sha256": "f784de0a96c96cfa20dc997f08a71feaed23a8bbe899f63dd1c5e5db4674b3ac",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5h": {
+    "run_id": "6659574b286341748cd0596b71d660c3",
+    "summary_sha256": "07c64a664e724d085098b02b55bf75f8cc2ca1d031e0465bf890f36e3594207a",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "0bb95a218277df8bc20b59a88f0ed3dc9160b9770e18adb7865dc665830e78ac",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "batch": 24,
+      "limit": 64,
+      "sampling": "greedy",
+      "order": "observed",
+      "marker": "unique terminal m",
+      "names": [
+        [
+          "rāma",
+          "Rama"
+        ],
+        [
+          "kṛṣṇa",
+          "Krishna"
+        ]
+      ],
+      "approaches": [
+        "marked",
+        "bare"
+      ],
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44",
+      "draws": 5000,
+      "readout": "masked AI, borderline to unclear",
+      "primary": "e1",
+      "baseline": "c5e observed"
+    },
+    "inputs": {
+      "cpu-role-order.tsv": "62a6ad8de96a2bef6d3ec6e72641116c08c52d14d3dbbc787d2db5e001e63da6",
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "c5e-ratings.jsonl": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed"
+    },
+    "implementation": {
+      "git_commit": "6d41ef5168f2e1b0017ebf0712d5d4df1408cab5",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/case_decoding.py",
+      "module_sha256": "19e3946a26cf7051d1f30e25b7493c873967193e21e3f49a60ecf21688ae2762",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5i": {
+    "run_id": "30300558bba54c6885f23931bb10a505",
+    "summary_sha256": "5de5520e98c2605a05b9e8897d67c5d5b1a85406f9bb0484699b80680d1d8d59",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "fc7a7d305b1b8ee37162262e0e10ca395ebbfb68d7528df600e2440b31b1f019",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "batch": 24,
+      "limit": 64,
+      "sampling": "greedy",
+      "orders": [
+        "observed",
+        "canonical",
+        "reverse"
+      ],
+      "marker": "unique terminal m",
+      "names": {
+        "original": [
+          [
+            "rāma",
+            "Rama"
+          ],
+          [
+            "kṛṣṇa",
+            "Krishna"
+          ]
+        ],
+        "additional": [
+          [
+            "arjuna",
+            "Arjuna"
+          ],
+          [
+            "bhīma",
+            "Bhima"
+          ]
+        ]
+      },
+      "parent": "c5h",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44",
+      "draws": 5000,
+      "readout": "masked AI, borderline to unclear",
+      "primary": "e1, object first"
+    },
+    "inputs": {
+      "c5h-translations": "ab4036cdfa789da2e9ee9e9e22b0f6b33661150d8e03976ef3a91bb89c6f4f44",
+      "cpu-role-order.tsv": "62a6ad8de96a2bef6d3ec6e72641116c08c52d14d3dbbc787d2db5e001e63da6",
+      "cpu-role-frames.tsv": "4d1ca0f29795444124fde31861d4a2d06567a48230e50a21ea0f5508f715cf4f",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "c5h-ratings": "a535d4bbf71b2634a5a661c177cacb6b3fd2c13ee502c79436100e74102d4c5a"
+    },
+    "implementation": {
+      "git_commit": "f50e02cb4305db9cd2a535d9fc931d2bacefa86d",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/canonical_roles.py",
+      "module_sha256": "69d34ca3a4d09996e1aafc65ecf980e1ac87ec076f866082632772de0afd05da",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5j": {
+    "run_id": "4f52f26c42b0442294ac6100d72f9f78",
+    "summary_sha256": "4aa8d9336c8eaf5f45b425fd6c55c5d326fbeda967dfd86d5e4d4dbe2e78498a",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a3fa2ac413941a04103657a33349a62e7a32db5cd53da9e742a86c3232720ffb",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 5000,
+      "readout": "masked AI, borderline to unclear",
+      "primary": "e1 cross_pair",
+      "prior": "c5i canonical",
+      "fallback": "c5e observed",
+      "rules": [
+        "cross_pair",
+        "any_two",
+        "other_events"
+      ]
+    },
+    "inputs": {
+      "c5c-b0-order.jsonl": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations.jsonl": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations.jsonl": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed"
+    },
+    "implementation": {
+      "git_commit": "d401c788729bd8ad1221f023bc0d12818b7e006f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/restoration.py",
+      "module_sha256": "7daa54a0d247265d6c39b016e57306623c643ae6c7c69950f9822a02f30406fd",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5k": {
+    "run_id": "c767c3cb956647eb8bc30ebaaf6dd3eb",
+    "summary_sha256": "3c402f2babc9577d91b813c74f56ac4c91d65b36eb99e1707dbfe05b9f6faf56",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ee4dea39ade8ba5c9a2656f3b45050563755fb1352c5e64711feabdfc43de9c3",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 5000,
+      "readout": "masked AI, uncertain to unclear",
+      "primary": "e1 attested",
+      "policies": [
+        "attested",
+        "together",
+        "all"
+      ],
+      "prior": "c5i canonical + uncapped c5e",
+      "fallback": "c5e observed",
+      "terms": "source-only"
+    },
+    "inputs": {
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed"
+    },
+    "implementation": {
+      "git_commit": "a17f9385de8ed0811e51e47455c6e512c5d9436d",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/rendered_roles.py",
+      "module_sha256": "f8928e54c6f852ebb175c53bfcac2ebd06ab40a4015d915af1f32a49665b1983",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5l": {
+    "run_id": "3748b17756164ad4aee834e9e746ac11",
+    "summary_sha256": "6ba7d250b27d7a4f7e080ed04192a355a2238d40bc5904b9f3cb9a51d5ec68e4",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "901bdffd1920573f4803f8cdffb11b08719d2c6d1ee39dce23dd3bbc42c907b4",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "checkpoint": 384,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "limit": 16,
+      "batch": 12,
+      "sampling": "greedy",
+      "input": "isolated participant original and stripped",
+      "policies": [
+        "original",
+        "stripped",
+        "either",
+        "stable"
+      ],
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44",
+      "draws": 5000,
+      "readout": "masked AI, uncertain to unclear",
+      "primary": "e1 original",
+      "prior": "c5i canonical + terms",
+      "fallback": "c5e observed"
+    },
+    "inputs": {
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "cpu-role-isolated-ai.tsv": "c6aa445a4af012474ec0ca9ecfd130e3518e8cbf89c7eb1adc118a06fcb2a680",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed"
+    },
+    "implementation": {
+      "git_commit": "9449d5423dd1e32e018826d66f279ce7b6f5b215",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/isolated_roles.py",
+      "module_sha256": "12ac383760ee573473340c218a9c423b43318ce674fd04f6af3a8d39c83b36dc",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5m": {
+    "run_id": "7620eb59716b42e2bd0ca429c09c002d",
+    "summary_sha256": "35e58bec02627ccb0d8eacb52dd6a1d6652849de27944f85638ac99c6d02f9ab",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "0bd7c1253e574e044f6e2b2f8caca36a6a6a317cf3d46507b9a043aed2071423",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 5000,
+      "readout": "masked AI, uncertain to unclear",
+      "primary": "e1 dice",
+      "policies": [
+        "dice",
+        "other_works",
+        "exact",
+        "min10"
+      ],
+      "prior": "c5i canonical + eligible train word counts",
+      "fallback": "c5e observed",
+      "minimum": 3,
+      "alternative": 10
+    },
+    "inputs": {
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_train": "fb9ffbf17b199efd8e2ec299a348cc363eade45bc703a238e5dd5ccf9e321171",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "cpu-role-isolated-ai.tsv": "c6aa445a4af012474ec0ca9ecfd130e3518e8cbf89c7eb1adc118a06fcb2a680",
+      "cpu-role-counts-ai.tsv": "920bd6d0904b953795d7697a7195ca1f5509d79092b12a2e547a5d45b212bf2c",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed"
+    },
+    "implementation": {
+      "git_commit": "5a174933c9f7e35b1a4e784bae649ea4b4dce5ef",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/term_roles.py",
+      "module_sha256": "686ab6651ef6efba7871182e4fe4aa893adefa947b5ebeeb6bb5ba33bf8cb65c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5n": {
+    "run_id": "67cfd83dade24e1daf22d423c2261370",
+    "summary_sha256": "64896f3d044a49a52fdbd1315d18a824cbbea9a61f30bd356ea2e6bf055b59e9",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "18d32883dcfb04ca9a46c399207b21f31d9357e970d2d8aca98c1af91c589f7a",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 5000,
+      "readout": "masked AI, uncertain to unclear",
+      "primary": "e1 plurality",
+      "policies": [
+        "plurality",
+        "any_two",
+        "other_works",
+        "supported",
+        "supplied"
+      ],
+      "ranking": "frequency, length, generation order",
+      "prior": "c5m dice",
+      "fallback": "c5e observed"
+    },
+    "inputs": {
+      "c5m-words": "b546293badf6b9b2342c9da4f108422562120bd784244b9127ad7807935895c8",
+      "c5l-terms": "5f75da8e68a28a267ef2878ebcf46f7965903043abd0e54163aff113fcc7e358",
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "cpu-role-isolated-ai.tsv": "c6aa445a4af012474ec0ca9ecfd130e3518e8cbf89c7eb1adc118a06fcb2a680",
+      "cpu-role-counts-ai.tsv": "920bd6d0904b953795d7697a7195ca1f5509d79092b12a2e547a5d45b212bf2c",
+      "cpu-role-relaxed-ai.tsv": "29813fc33c3af7b9734939735b8acc994fd10559c735a73657f495b5d8a4b325",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed",
+      "c5m-ratings": "bb10229ffe79369a6f14da4673e7e64729a56d3083e86b3b0fd235db22a18067"
+    },
+    "implementation": {
+      "git_commit": "34e5c4f262cb4c3faa63bf4aa208e717d95fded7",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/relaxed_roles.py",
+      "module_sha256": "74843492f81315d64c00305b53fd5846eb041ff52b9db2b90658dbbedf7b6a26",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5o": {
+    "run_id": "520b658dfedc435fbe7f03144bddb969",
+    "summary_sha256": "6a38e55f5dbb6fe68372ac0ee78bb64de15fe04c6c95e78ea5a8b6864c50eb27",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "1a38e7aac0672cddafd4ce47f5eaf43bf474fc603d8d834a8c64fd6585aefd28",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "verbs": {
+        "paśyati": [
+          "sees",
+          "seen"
+        ],
+        "rakṣati": [
+          "protects",
+          "protected"
+        ],
+        "jayati": [
+          "defeats",
+          "defeated"
+        ],
+        "tyajati": [
+          "abandons",
+          "abandoned"
+        ],
+        "nayati": [
+          "leads",
+          "led"
+        ],
+        "tāḍayati": [
+          "strikes",
+          "struck"
+        ]
+      },
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "draws": 10000,
+      "batch": 8,
+      "inputs_per_system": 2592,
+      "primary_system": "e1",
+      "primary_orders": [
+        "OSV",
+        "OVS",
+        "VOS"
+      ],
+      "score": "full active log probability, forced tag excluded, EOS included",
+      "intervention": "exchange case endings at fixed stem positions",
+      "tie": "miss",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "mixed-panel": "bbbc55408951b6a392dce6c68941d628e87d00d8d12e5efec4a20830a9254c3e",
+      "b0-queries": "fca7221178cb1ed309afd2d3f15f02845c3ee77b1baf14487b23d646d75419fc",
+      "b0-scores": "b586be767555f331af5e3a4434bcf1671069954010a86875efa18e3c7ef5ca18",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e1-queries": "fca7221178cb1ed309afd2d3f15f02845c3ee77b1baf14487b23d646d75419fc",
+      "e1-scores": "ed7e3afa63249a2b26333ce61127b163cac445b2611670847b736c63aed2e3d4",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "e2-queries": "fca7221178cb1ed309afd2d3f15f02845c3ee77b1baf14487b23d646d75419fc",
+      "e2-scores": "b720449b0b7c65031fa7cdb78456ddf7df8a1988cf0ea1bbfab9aa4a6ed33f9e"
+    },
+    "implementation": {
+      "git_commit": "f9eddcbb560bd1058dd859c4c415783cf929effa",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/mixed_cases.py",
+      "module_sha256": "e1ad4173c173e68d1918315f74dfdf2b58a5394d7637fc162acb7fc1e92d4b44",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5p": {
+    "run_id": "4b75c6c989174d969853bc054ca490c4",
+    "summary_sha256": "a0876b1620aed469bdfac54e19a253b7a7818d6d230010c6e3c4c57de7c7bc1e",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "73198a806a7935a3961d3b4aedbf635ec7c7fd0910ede9af5428c06cc6107bd9",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "verbs": {
+        "paśyati": [
+          "sees",
+          "seen"
+        ],
+        "rakṣati": [
+          "protects",
+          "protected"
+        ],
+        "jayati": [
+          "defeats",
+          "defeated"
+        ],
+        "tyajati": [
+          "abandons",
+          "abandoned"
+        ],
+        "nayati": [
+          "leads",
+          "led"
+        ],
+        "tāḍayati": [
+          "strikes",
+          "struck"
+        ]
+      },
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "draws": 10000,
+      "batch": 8,
+      "inputs_per_system": 2592,
+      "primary_system": "e1",
+      "primary_orders": [
+        "OSV",
+        "OVS",
+        "VOS"
+      ],
+      "score": "logaddexp over voice within each direction",
+      "prior": "C5o active",
+      "tie": "miss",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "mixed-panel": "bbbc55408951b6a392dce6c68941d628e87d00d8d12e5efec4a20830a9254c3e",
+      "b0-active.jsonl": "8427c795c7a6c3acd6f3e0a1a58abfa258faad7d63ec4ce16ce9c1e9f5111b51",
+      "b0-queries": "810f914808bcec405d535b73b21379f17c0a06827b51c0c285844b8f6e477fdd",
+      "b0-scores": "7cd8293c03547bbf7811bfb0857df1135971f76a7c283ad0b73aea5ccf88b38a",
+      "e1-active.jsonl": "b49e2989c68c6045c055f832a32056180774aed65609523ba82c424ce7f4d8d8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e1-queries": "810f914808bcec405d535b73b21379f17c0a06827b51c0c285844b8f6e477fdd",
+      "e1-scores": "eb92e455ffcfb0ba22624805634bf521292a3d9f6585ae03b665c274806d74be",
+      "e2-active.jsonl": "6f292ace373880ecf420d5348cbcdef80ead2d6e85a53c917376369c91396ddf",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "e2-queries": "810f914808bcec405d535b73b21379f17c0a06827b51c0c285844b8f6e477fdd",
+      "e2-scores": "534a40940ad0bb67b697e4bd35c6a932e2e4c8fc6a3413635cb8f817ae6ec4af"
+    },
+    "implementation": {
+      "git_commit": "a55756eb699c6caa683b25bf8071a78f43ae304b",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/mixed_voice.py",
+      "module_sha256": "13d34e2e5a33059a5a962d9a8e00013477e2eb89edce8a0614650825eb7aea42",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5q": {
+    "run_id": "7971fd69faa6469d960dd0cfed48b966",
+    "summary_sha256": "5c17b810585bc13f568932756c2c04612367468f17861cfdce6e94abb994b005",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "63457158ca6a96c7644c817b01efe47898765bf8f01d445bc4e4e826f6628e06",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "orders": [
+        "SOV",
+        "SVO",
+        "OSV",
+        "OVS",
+        "VSO",
+        "VOS"
+      ],
+      "verbs": {
+        "paśyati": [
+          "sees",
+          "seen"
+        ],
+        "rakṣati": [
+          "protects",
+          "protected"
+        ],
+        "jayati": [
+          "defeats",
+          "defeated"
+        ],
+        "tyajati": [
+          "abandons",
+          "abandoned"
+        ],
+        "nayati": [
+          "leads",
+          "led"
+        ],
+        "tāḍayati": [
+          "strikes",
+          "struck"
+        ]
+      },
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "draws": 10000,
+      "batch": 24,
+      "inputs_per_system": 2592,
+      "primary_system": "e1",
+      "primary_orders": [
+        "OSV",
+        "OVS",
+        "VOS"
+      ],
+      "limit": 64,
+      "sampling": "greedy",
+      "grammar": "C5b strict with six fixed mixed verb forms",
+      "intervention": "swap O and S when m precedes visarga, preserve verb position",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "mixed-panel": "bbbc55408951b6a392dce6c68941d628e87d00d8d12e5efec4a20830a9254c3e",
+      "b0-active.jsonl": "8427c795c7a6c3acd6f3e0a1a58abfa258faad7d63ec4ce16ce9c1e9f5111b51",
+      "e1-active.jsonl": "b49e2989c68c6045c055f832a32056180774aed65609523ba82c424ce7f4d8d8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e2-active.jsonl": "6f292ace373880ecf420d5348cbcdef80ead2d6e85a53c917376369c91396ddf",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c"
+    },
+    "implementation": {
+      "git_commit": "738dbd740b6e6fb1231e8bbe28a8d618d4a98761",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/mixed_free.py",
+      "module_sha256": "4c07a08a69d922e85f7e2e29427d9dd8c0222a2000bd8fda333f32305ff0d3a0",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c5r": {
+    "run_id": "3f5d338918ce43bf88708825b84a2dfe",
+    "summary_sha256": "b43ae3311562539bb8e9672daa49740927b5c2867254210d886750b5af2a3824",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "eaec71dee6d3160d33193b6c030a12a45582e97585cb608fccd313db41938c3e",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "systems": [
+        "b0",
+        "e1",
+        "e2"
+      ],
+      "checkpoint": 384,
+      "batch": 8,
+      "policies": [
+        "dice",
+        "direct",
+        "contrast"
+      ],
+      "top": 5,
+      "minimum": 3,
+      "null": "।",
+      "primary": "e1 both terms vs dice",
+      "rank": "log probability difference of exact target, include EOS",
+      "role_evaluation": "masked AI, secondary",
+      "model": {
+        "repo": "facebook/nllb-200-distilled-600M",
+        "revision": "f8d333a098d19b4fd9a8b18f94170487ad3f821d",
+        "source_lang": "san_Deva",
+        "target_lang": "eng_Latn",
+        "weights_bytes": 2460457927,
+        "weights_sha256": "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42",
+        "tokenizer_sha256": "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+      },
+      "dtype": "float16",
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "c5c-b0-order": "21301634f440bf651fb7146a1ad11227b402dae36954617ab16cd1ac3c681efa",
+      "c5e-translations": "ebea3cf2e516efdabadf40a6d913fb1f39d1be4e7d562166364141553a1bfd0d",
+      "c5i-translations": "28c5846ba6177e8c9458be3fa64db322f893642e76f71001fc9bb7baea44046a",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "c5m-words": "b546293badf6b9b2342c9da4f108422562120bd784244b9127ad7807935895c8",
+      "shortlist": "0be613f09bb0158528177ba9abd07619156f041b982bef7708dea4d0b2ec7c30",
+      "b0-queries": "a291ea28e24ebc80f6d3e8cb35fe631ea12798222a6d9aaad2aa238b9c43df93",
+      "b0-scores": "c807f70db5c2a73f3325c2ccfb96c987fe3dc3bd1f9b0cce54bfbe59cb421a0f",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_model.safetensors": "50079b505aefadbcc1ffba10712119819f60fde6937dbb4f107859732cb07195",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/adapter_config.json": "bab20d2c7433e8c1a564169ffc86cf4981f4aeeba11081bebcde750f4e52f4a8",
+      "e1-queries": "a291ea28e24ebc80f6d3e8cb35fe631ea12798222a6d9aaad2aa238b9c43df93",
+      "e1-scores": "ccf79d8c3d3452cf35e6c543537f7dcdb30c39d2a7ca8cd41786f9bbcd403bdb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_model.safetensors": "7f9c97905d5917a45a83a69d00cfa40fb46fafea7437c6866c7e0a54a78f1e9e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/adapter_config.json": "2d59f8113fcfcb75b8221f42a9e3070a11b7d988dbd738f3184fdc10c607144c",
+      "e2-queries": "a291ea28e24ebc80f6d3e8cb35fe631ea12798222a6d9aaad2aa238b9c43df93",
+      "e2-scores": "269c0350a190a53f89910946bf9f214adfd50ff1af041f924ca2afc3d1a064bf",
+      "cpu-role-ai.tsv": "ed71be935b5d6ade7802515b70f3b5457078b6cf96e829ed8b657714d5f3ae9c",
+      "cpu-role-short-ai.tsv": "8e9e279f7ebbd37a8dbdbdcaed25c959f1806db77c213f77fb152b305b0e5c10",
+      "cpu-role-substitution-ai.tsv": "e2e9511ee3fd1eddb18925b3105e6e8ee6291061f9cc00a88c52269f8cbd8f5d",
+      "cpu-role-canonical-ai.tsv": "442d30d66b2586371a58265ae68ae6c46aa0ec2c71d2404b041fbc77039048b6",
+      "cpu-role-restoration-ai.tsv": "060c9d4c67e6ea17e789fb4b904dc6314799822016e27f27864155544b93fcce",
+      "cpu-role-rendered-ai.tsv": "d9a43c7ce5a907cfe69cbb43a848d7959ec90fca1754e91f179acbc9f74bcb5f",
+      "cpu-role-isolated-ai.tsv": "c6aa445a4af012474ec0ca9ecfd130e3518e8cbf89c7eb1adc118a06fcb2a680",
+      "cpu-role-counts-ai.tsv": "920bd6d0904b953795d7697a7195ca1f5509d79092b12a2e547a5d45b212bf2c",
+      "cpu-role-relaxed-ai.tsv": "29813fc33c3af7b9734939735b8acc994fd10559c735a73657f495b5d8a4b325",
+      "cpu-role-rerank-ai.tsv": "01b32eabc575ecf0a30d49a61e261bbb0836534e06fb0948591bd9d96a3b9859",
+      "c5j-ratings": "00c08463bf46fee836699ed61571159acf84899ee59e6d8971ff00171ad86354",
+      "c5e-ratings": "6a408e702c0a39a875718e3f01f5a300b55543f8bbfd9243fac82ef6638f57ed",
+      "c5n-ratings": "c7699e28460492b86c3028db620884c3fc3c9d3a44bbeb33164aa59e72e67dad"
+    },
+    "implementation": {
+      "git_commit": "738dbd740b6e6fb1231e8bbe28a8d618d4a98761",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/term_rerank.py",
+      "module_sha256": "34c2677d7c36ed5bea2d08650a0513aca2ac17de06cd26462b733f63027ffc10",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6": {
+    "run_id": "090672f350374f4c9c5946b3b555b746",
+    "summary_sha256": "d9afd4cafba2ec429882d22d9ba6feda8381cc1430aa095e2a7e1b5fc7acb7ea",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "b3f1a2a7b83949dd1b034d7e6ccef09193a8ce729fd5de0baa16d9c40d176572",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "tokenization": "en_tokens, skip punctuation",
+      "main": "qwen35-9b-mitra",
+      "others": [
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "threshold": 3,
+      "gold_minimum": 2,
+      "ties": "exact expectation",
+      "draws": 2000,
+      "unit": "work"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "5f1b1180385f0e0577b02b0e8f64ca09a633b6e1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review.py",
+      "module_sha256": "3698bd96b90e419f49db2e2b4ef8a5f7f5efd2fbb7cc27a97b734132d1907b04",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6b": {
+    "run_id": "161f929b6c1849b192c0e4fa9f5d6b2d",
+    "summary_sha256": "21164810c4aa7a1a1b09344feebfa50fb15b24b5b5608012928cb88e6277e478",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "bf1b00e0d82f7c7220a169032c64cc95179b07cb1f5a35db460f074c362507af",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "ner": "dslim/distilbert-NER",
+      "dtype": "float32",
+      "limit": 512,
+      "batch": 16,
+      "bio": "first piece, merge I of matching type",
+      "threshold": 2,
+      "draws": 2000,
+      "network_max_names_sensitivity": 10,
+      "threads": 4,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "ner/config.json": "50c882556c3e52ce6112a5685c260030118f7a278261f4f3f0020dd9cf533957",
+      "ner/model.safetensors": "235ecd699f650ca36513b122d11ce5a80339be1388f06c33c2278368b99914e1",
+      "ner/special_tokens_map.json": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3",
+      "ner/tokenizer.json": "cb26b43c98e8266ae3e99c2a583cf8315d73b33a17e6b20b4df7ff1f22392d34",
+      "ner/tokenizer_config.json": "691492f0a7e19d8dbfe3faa984eb5cba80237c54b2d54cbd264d478d83dddb0d",
+      "ner/vocab.txt": "eeaa9875b23b04b4c54ef759d03db9d1ba1554838f8fb26c5d96fa551df93d02",
+      "lex-baseline_links.jsonl": "b70ccaba103040ff4d49fbd566b96dac7590102b1174344890f66dce02e2720c",
+      "lex-genre.json": "355f33bdd431b398165c458cb62ba08e7c0a2a91b4361ba64b441bf6d2e98170",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203"
+    },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/entities.py",
+      "module_sha256": "89ac4e3cd7ce5d43af8f1da2a9c4847a5eddf525eed36296080ef25c12d8388c",
+      "common_sha256": "4f7653405612e751b3d5c789f819aabcccbd1621ef2cadb7ac391e92a5b6e799"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6c": {
+    "run_id": "7776010b460e4a1bba7a512b9ba3276a",
+    "summary_sha256": "292f30e1967b9eb88eb8409cd42570e866edc51b36e6294c1ae47a3e8cc2e868",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "d711f9b84d4fd63d413583059acadd2958a73077b8108bb106662eaba6235afe",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "main": "qwen35-9b-mitra",
+      "others": [
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "thresholds": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "budget": 67,
+      "ties": "uniform random permutation without replacement",
+      "draws": 10000,
+      "gold_minimum": 2,
+      "tokenization": "en_tokens, skip punctuation"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "1eccaea7a1a96cb744a2e85f7e7bce0cede3dee1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/expert_cases.py",
+      "module_sha256": "16da9dda26b4a299085d211e3ee82b9710fa955bd1ef779e358c811fe30231ee",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6d": {
+    "run_id": "fc1cb3591f1648c7b87ce25e7b181971",
+    "summary_sha256": "8e32faa0f864686e885d02e0cf53df72152f9cac422b9c82dafde2da9590a779",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ffe1452b6a964b5ab9d66c84b98ac14791f9955b96e8408904903e2a3f5f500c",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "main": "qwen35-9b-mitra",
+      "others": [
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "dataset": "train",
+      "gold_minimum": 2,
+      "main_rule": "support_alt",
+      "budget": 67,
+      "draws": 5000,
+      "tokenization": "en_tokens, skip punctuation",
+      "ties": "uniform expectation"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "172b2c93a9d9b378f47729bc5c40bd95a0e7e1c1",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_empty.py",
+      "module_sha256": "1b6e798c8f1005c0a8a8b58b953210a38be619c8a8c2b138e4a328bfa792bbff",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6e": {
+    "run_id": "44dbe2d28cc34d4da115c13de9967c3e",
+    "summary_sha256": "1abd5f181b7e40db09fe43c3d5a50bfdb31a0f1ae91e4cd509f992ff8d9d583d",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "c9e37e11d965ded27a76a85d9a2b8a5eb08faf3100a8e15b943a2c604b1f85d1",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "folds": 5,
+      "features": {
+        "vote_fit": [
+          "votes",
+          "available",
+          "alt",
+          "distinct",
+          "empty",
+          "overlap",
+          "fraction",
+          "proposed",
+          "mean_width"
+        ],
+        "structure": [
+          "votes",
+          "available",
+          "alt",
+          "distinct",
+          "empty",
+          "overlap",
+          "fraction",
+          "proposed",
+          "mean_width",
+          "width",
+          "stack",
+          "size",
+          "english_size",
+          "length",
+          "position",
+          "conflict"
+        ],
+        "full": [
+          "votes",
+          "available",
+          "alt",
+          "distinct",
+          "empty",
+          "overlap",
+          "fraction",
+          "proposed",
+          "mean_width",
+          "width",
+          "stack",
+          "size",
+          "english_size",
+          "length",
+          "position",
+          "conflict",
+          "conf"
+        ]
+      },
+      "regularization_C": 0.1,
+      "model": "standardized logistic regression",
+      "quota": "largest remainder by number of tokens",
+      "budgets": [
+        29,
+        67,
+        139
+      ],
+      "primary": 67,
+      "split": "largest file first",
+      "repeats": 20,
+      "draws": 5000
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "6e24f86be44e38b998bcdd903049ede00c96c592",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_fit.py",
+      "module_sha256": "2a7279daf03d793c24354e658a5c6b21a9914c037d9ac737eefca2b9a84f3584",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6f": {
+    "run_id": "2fa185f1164544a69f0b6e7845dd1da6",
+    "summary_sha256": "4cb9e3d95e2a12d8b93d84c0a8149e3bb13fbc7b330a85a43d3e19f6a7dcf89c",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a0901ed1b0ba62cc2ec4ad14c474be1841b4e3a9abeefe26c0efac2e4d0196ca",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "budgets": [
+        67,
+        139
+      ],
+      "prices": [
+        0,
+        1,
+        2,
+        4,
+        8
+      ],
+      "primary_price": 2,
+      "priority": "C6e full out-of-file risk",
+      "cost": "1 per word plus fixed first opening of sentence within fold"
+    },
+    "inputs": {
+      "c6e/words.jsonl": "b5f3e4b38e6d28f2dfb9b02d13a4f34529d76af2f08f290b523940a99d883dbb",
+      "c6e/all-holdout.jsonl": "9ca58ea91d437dcf5023db7bb4775303e42223989adeef5ea3014554efe6822b"
+    },
+    "implementation": {
+      "git_commit": "ab9b77e0803ceb6008dfc1ff5aad1eb7269cca3b",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_cost.py",
+      "module_sha256": "7a6b55214dd5d6ecb4c59a805e0a0f7cd84eedf0d663b378530002224e793ca7",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6g": {
+    "run_id": "8abc8d6625ba4e33864f3050b923c802",
+    "summary_sha256": "aa22a81142ed436cd0a76e7bf080d8b25e875a5c0aeac8785394cb4c0188ce4a",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "5c21b7dad132e7c46049d0216b47b33777b321e6770ce76ddb40690540d8f5ca",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "folds": 5,
+      "features": [
+        "votes",
+        "available",
+        "alt",
+        "distinct",
+        "empty",
+        "overlap",
+        "fraction",
+        "proposed",
+        "mean_width",
+        "width",
+        "stack",
+        "size",
+        "english_size",
+        "length",
+        "position",
+        "conflict",
+        "conf"
+      ],
+      "budget": 67,
+      "draws": 5000,
+      "scheme": "resample complete files inside original folds, refit StandardScaler + logistic C=0.1"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "466ec41a8ddd7d4e32aa7b76eddd44ff658b0b7a",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_refit.py",
+      "module_sha256": "5aeebb6430859c06cdf9a5c50a6be893d73030ff630c480cf6a70de99445849d",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6h": {
+    "run_id": "17c07775a1dd4a90a4cc3361bf728090",
+    "summary_sha256": "9eb5974ab0ed16c4c0bddee305b4987a568f53aaae7c8dbb493c5d21189fc075",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "d4a4530b17fe5c6fc5f4d253e717b0a35b9433ee8c613e7adff7002367031487",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "shifts": [
+        1,
+        2,
+        3
+      ],
+      "primary_shift": 2,
+      "budgets": [
+        29,
+        67,
+        139,
+        240
+      ],
+      "budget": 67,
+      "draws": 5000,
+      "priority": "support minus shift for a collision, then descending alternative support"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "6c14ac180bfcc0c8d54174b571cea426fc1def4a",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_collision.py",
+      "module_sha256": "acf365197d1e2a53e5eea11b016eddd0f29870a1fa69ba07e67223983b3e5ef0",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6i": {
+    "run_id": "e9ac18ceac7e409296348048b7eff293",
+    "summary_sha256": "61aae228e78149be9bfc5e5d895c2608ab92e3c165902648ee3440645113b706",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "3d38e2a6fa1ff723b5d112685b133ab61c1c8a9f935d5cde534f3ba1419008d4",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "budget": 67,
+      "draws": 5000,
+      "rank": "collision first then C6d",
+      "segmentation": [
+        "annotation",
+        "regex"
+      ],
+      "regression": "C6e, original block IDs with quotas rebalanced"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "55a179d4f0c9ccafee75d1d04c07bd5667eec0df",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_concentration.py",
+      "module_sha256": "6d58ddbac0eb8a5fea1a75a4749a69f072851a4a798bbcab9c494f837ca4bb74",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6j": {
+    "run_id": "2fb3f19575634e72a33d7a7d84f0bed9",
+    "summary_sha256": "8829344d13da3746c57e980183507e13c05008d4594accb8cadc29925c8435ac",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "29469ef971ce0acb4d4837e2405047e1e3b75067e737a6e44907b368dbf3261b",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "budgets": [
+        67,
+        139
+      ],
+      "primary": 67,
+      "empty": "round(share*budget), half up",
+      "ranking": "C6i within offered + C6d within empty",
+      "draws": 5000,
+      "ties": "uniform, separate hash queue"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "f5e75dafa1dc7e54105d83c6c90ec48292bc8f88",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_reserve.py",
+      "module_sha256": "29515d8df1858bb49f0001bd035edf57cd0e39cb04dd4787e08f0e50b5eb280c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6k": {
+    "run_id": "c92379d4fef5455eb66ca34a6170d2f1",
+    "summary_sha256": "ce0a3ccce20c37d66b6cc422827cfdf11f55e6ec7530f4f8c32ac54347e2d645",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "baa7898ddbe0871a9577baa15996863f0ef978459ffadbbfc5099d41363be1c9",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "folds": 5,
+      "features": [
+        "votes",
+        "available",
+        "alt",
+        "distinct",
+        "empty",
+        "overlap",
+        "fraction",
+        "proposed",
+        "mean_width",
+        "width",
+        "stack",
+        "size",
+        "english_size",
+        "length",
+        "position",
+        "conflict",
+        "conf"
+      ],
+      "budgets": [
+        67,
+        139
+      ],
+      "primary": "C6e vs C6j, matched folds",
+      "repeats": 20,
+      "draws": 5000,
+      "methods": [
+        "ordinary",
+        "priority",
+        "protected",
+        "full",
+        "reserved_fit"
+      ],
+      "outcomes": [
+        "error",
+        "omission",
+        "offered_error",
+        "partial"
+      ]
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650",
+      "c6g-refits": "6e916255d2bf4bdf5f2e8013b2bf054a6f8ca7d4a507d81ecc3792681ad276b7"
+    },
+    "implementation": {
+      "git_commit": "d827d3fcec804537aed814ea3d275a665c1af3b6",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_matched.py",
+      "module_sha256": "07c2bf3093eb28ab903713bea8a43350ac25cfb5d2f24d55434a9449ee79c39e",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6l": {
+    "run_id": "490a3f443a10453a87450b339f32983f",
+    "summary_sha256": "3f72c7bad3af64fd43a00283a28678740d42f51f471e289e12a2bb7fc322c27a",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "59684e3538e344e6d30623fed6979048c55358b1dc525b6a7893d4cf43da8138",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "folds": 5,
+      "budgets": [
+        67,
+        139
+      ],
+      "primary": 139,
+      "methods": [
+        "full",
+        "protected",
+        "as_model",
+        "half",
+        "two_thirds"
+      ],
+      "measures": [
+        "error",
+        "omission",
+        "offered_error",
+        "partial",
+        "empty"
+      ],
+      "draws": 5000
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650",
+      "c6k-point": "ce0a3ccce20c37d66b6cc422827cfdf11f55e6ec7530f4f8c32ac54347e2d645",
+      "c6k-draws": "c8c7615f3ff1612289c7a68bddbf3c7e9153fb473d805dfd65a1a17d2ec0a628"
+    },
+    "implementation": {
+      "git_commit": "398d5211e2058169981f8de97cbd78d18c3112a4",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_allocation.py",
+      "module_sha256": "e3f89b5e9b00dfed8142123970cde42a7ff557583f805dbba987b090a697bee4",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6m": {
+    "run_id": "a2d2bd4720764b05ab319b0b50f1cb1c",
+    "summary_sha256": "8f6053de54f96af6bc0539cf7e79ab166962674265c41c8c9620d6b3b0c95c57",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "a527984849bd4175b23e8297f1e275147cdad9c8c8c03853f799f5e6120951d8",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "budgets": [
+        67,
+        139
+      ],
+      "primary": "gemma2-9b-mitra",
+      "models": [
+        "qwen35-9b-mitra",
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "population": "all tokens with usable main, plus common sentences",
+      "ranking": "C6j vs C6d",
+      "tokenization": "annotation tokens excluding punctuation"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "b02f44698f4419d5d6b542f52a69f67d0173a26f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_rotation.py",
+      "module_sha256": "03260c8a0bbcf98f19900d99aadddd1de2df3e00e532b7509afe6b2790a9886c",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6n": {
+    "run_id": "89353d4fe016467ba11f442bafee9c31",
+    "summary_sha256": "465ed211552ae391224b694658da4ddbd4332e9e9ce1a1855f912ba3bd168d93",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "b686ef4fa47bad22f8a6c69fa4d3f109636945a5ffeb8f6ac3c46042ab421467",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "primary": 3,
+      "thresholds": [
+        3,
+        4,
+        5
+      ],
+      "main": "qwen35-9b-mitra",
+      "voters": [
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra-3ep",
+        "qwen35-2b-mitra",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "metric": "strict confirmations per 959 tokens",
+      "policy": "replay only, empty votes allowed"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "b02f44698f4419d5d6b542f52a69f67d0173a26f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_repair.py",
+      "module_sha256": "6d3d978bdfa0a7bc32374756aeddfa85cb8f5f43469c1ce0baf2225fb295aa9e",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c6o": {
+    "run_id": "202ad369951149a9bd40c05c091f5721",
+    "summary_sha256": "1179c87c4271236292f6e39b929062e8c5dcb243a77f1ae0407a864cb93397c7",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "04102bc30660d4ba2f458f3df71a92e0ae771d3fcebe3a2cf3c634cb97c4d79f",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "draws": 10000,
+      "main": "qwen35-9b-mitra",
+      "first": [
+        "gemma2-9b-mitra",
+        "qwen35-2b-mitra"
+      ],
+      "extra": [
+        "qwen35-2b-mitra-3ep",
+        "qwen35-9b-mitra-3ep",
+        "qwen35-9b-vanilla"
+      ],
+      "budgets": [
+        67,
+        139
+      ],
+      "request": "ceil(n_sentences/4) by non-unanimity",
+      "rank": "overlaps, support fraction, alternate fraction",
+      "random_control": "fixed sample, redraw the quarter",
+      "cost": "requested predictions beyond primary"
+    },
+    "inputs": {
+      "lex-items.json": "e3344b56aa782f4b23f7b878cba59dff70618089e77b1280dff6b33b8e85ab53",
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "lex-sa-en_gold_alignments.jsonl": "83c63ace2288ff44859b7a3d68b8f7332e4be4161befffb7b4c6b3c30f86d194",
+      "lex-qwen35-9b-mitra.ndjson": "4f1dbd389e51bbe8063a858f1a7d0d5bf230e5451de4d66abf812f0b4b1c7592",
+      "lex-gemma2-9b-mitra.ndjson": "1b9974a0a9178165f42e991a7106dc9330f8394ab3672d4b7b148661f6e4dfb9",
+      "lex-qwen35-2b-mitra-3ep.ndjson": "df5d89a8d17e7c9a13e1e7e5f3505ba83f30279a9b7a4669d71a58b4ed7bac33",
+      "lex-qwen35-2b-mitra.ndjson": "609ca78e00e1e7806e54ee7e4938b96081565fadf5c2d53aa97f9a4c33eb06b9",
+      "lex-qwen35-9b-mitra-3ep.ndjson": "a3d934507c2d1a25458a4da8fc15982ae2e4502d54266c300aada2c055f5bc9f",
+      "lex-qwen35-9b-vanilla.ndjson": "f1926e90fd3c86554347833eee91cb26a238adb04f623078a6f366a32151d650"
+    },
+    "implementation": {
+      "git_commit": "b02f44698f4419d5d6b542f52a69f67d0173a26f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/review_stages.py",
+      "module_sha256": "00fa260968604a4410869a211b63715ef06a50e8eda35475e549b5162e1426f2",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c7": {
+    "run_id": "ec4cd91027bb4c08bff3df6af49b0b75",
+    "summary_sha256": "f0c8a17e24fc35753cc68f78410aaaaa84571cefa6544c9d994c04d46d0e7b36",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "7575ce0e3c4387dea2b08cc569bacb2f2cf966c33fc1b6c50591381ad29b15b2",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "cap_per_work": 150,
+      "folds": 5,
+      "char_ngrams": "3-5",
+      "max_features": 18000,
+      "min_df": 3,
+      "C": 4,
+      "class_weight": "balanced",
+      "solver": "lbfgs",
+      "tol": 1e-05,
+      "draws": 2000,
+      "lda_topics": 10,
+      "lda_iterations": 10,
+      "lda_sensitivity": [
+        [
+          5,
+          42
+        ],
+        [
+          10,
+          73
+        ],
+        [
+          20,
+          42
+        ]
+      ]
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_train": "fb9ffbf17b199efd8e2ec299a348cc363eade45bc703a238e5dd5ccf9e321171",
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
+    },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/genres.py",
+      "module_sha256": "164190de76ffdadb3741cd9d8f648e5d4961f9adefed0cc8250ae901413dad59",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c7b": {
+    "run_id": "bab3732cfa7e40768b477dfe9429dc43",
+    "summary_sha256": "3419d474d6aa72ec0d62a8d54e3b0759df8325fb7ef3ac5a36ba770af27545c8",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "f1a2053b45d5086dcee69b61e0188730841be76571fd563939d7768923ec873e",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "cap_per_work": 150,
+      "folds": 5,
+      "max_features": 18000,
+      "min_df": 3,
+      "ngrams": "3-5",
+      "C": 4,
+      "class_weight": "balanced",
+      "solver": "lbfgs",
+      "tolerance": 1e-05,
+      "draws": 2000,
+      "lda_topics": 10,
+      "excluded_chapter": 8
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_train": "fb9ffbf17b199efd8e2ec299a348cc363eade45bc703a238e5dd5ccf9e321171",
+      "gita-verse.json": "bb599e666e552bd65080f1f8da6d488f067237f64091ab265978861cf3fadec7",
+      "gita-translation.json": "92354e876e9a48112e352d0c7ed573ef6ebc802f8ef6d3369edf92ede33391e3",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501"
+    },
+    "implementation": {
+      "git_commit": "4062d8b7ea51b6b4b27ff3384d0ded16986d239f",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/layout.py",
+      "module_sha256": "23020f4aca97fc4d0353974383baa684620a78085bc865f35a912db89c41e0aa",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  },
+  "c8": {
+    "run_id": "f6e53a44c9484b3ea73e3660331f8d8c",
+    "summary_sha256": "60fb0930e6df9397d0b78f189697fa89f82cf538c9763e3997d68822c16a6a22",
+    "sources_sha256": "1747cf7dc0430ab82be45222813130b98d75cfe588cfd511b04fe043ff81b88b",
+    "note_sha256": "ab24994c652c5263f3df832f7172adb87a4acff65d06a38da13b5191d13c1b06",
+    "params": {
+      "device": "cpu",
+      "seed": 42,
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "min_letters_marks": 40,
+      "n": 5,
+      "thresholds": [
+        0.6,
+        0.8,
+        0.9,
+        1.0
+      ],
+      "train_mod": 53,
+      "trees": 64,
+      "min_leaf": 8,
+      "threshold": 0.5,
+      "e1_run": "132e8411c7fc4955b6b1a46c1b05951f",
+      "e2_run": "051e74cd9ab943d6829efc9cbaee5a44"
+    },
+    "inputs": {
+      "corpus": "1e0ca8a08a1717250087a22874ab10329e4fb269a99091a2400a9d924fc7954c",
+      "links_validation": "aba18b1d8c05ca19c4830776ec943da979340c9673e2ca051c327f0243aa1bdb",
+      "validation_ids": "89171f874fab08b41c6fb2b5242511f07c456300c35c976a832b90b928076501",
+      "links_train": "fb9ffbf17b199efd8e2ec299a348cc363eade45bc703a238e5dd5ccf9e321171",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0384/validation-predictions.jsonl": "d3ea34aafdc10f5418972b54ea3ddb2947c36f5b3cebe37d8c7a15635ed252df",
+      "recipe": "28225ce00f346bebbbaca34c7a4865f1bdd805f6bfacb7eb064470af034cf2eb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0384/validation-predictions.jsonl": "2cb6a3b753a28c5cfb555b271c502afaedc942f9bd6ddb9927ecb8eaabfa8203",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0512/validation-predictions.jsonl": "184cf2c04e86971cf3258b3f83848e7f1d533b46ea51717802bd3ac13b81b87e",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0512/validation-predictions.jsonl": "b9b0318354b8febc34c37e3c4f4679a8b7425a018c880dbe9a936b9425f32bb8",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0256/validation-predictions.jsonl": "b99767bd69ecb935bb9d2f8bedb9a2cd4b5907b42885bf759b526ac4ff24288d",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0256/validation-predictions.jsonl": "467e36225bddf1fc7e25be0d131e8a573ac567653817a7d22c3e30fd82eb63ce",
+      "bundles/kaggle-e1/sanskrit-experiments/work/series-559c0c410aebc678/runs/e1/checkpoint-0128/validation-predictions.jsonl": "da6ac2b41d7f157253dfd6afaac5b8df0dad0349332bd24121179a5ee08873bb",
+      "bundles/kaggle-e2/sanskrit-experiments/work/series-649936de32c359c7/runs/e2/checkpoint-0128/validation-predictions.jsonl": "92f8ab1393d40cbbc6a6c68d83a8d43a612822971f0812ae594e07a733b8222e"
+    },
+    "implementation": {
+      "git_commit": "6620e16761f4e80301b6d4888d70d0ba6e391caf",
+      "git_dirty": true,
+      "module": "sanskrit_mt/cpu/audit.py",
+      "module_sha256": "b836c89df4a22aa6e5a171691c5814173116d83e7c8b2536a3a1b773d67fc2a2",
+      "common_sha256": "61e5728f155e7afaceebb2e338ec8efb900a80c0b72c38df6490e5c25479e151"
+    },
+    "python": "3.12.9",
+    "packages": {
+      "matplotlib": "3.11.2",
+      "mlflow": "3.18.0",
+      "numpy": "2.5.5",
+      "peft": "0.22.0",
+      "sacrebleu": "2.6.0",
+      "scikit-learn": "1.9.1",
+      "scipy": "1.18.1",
+      "tokenizers": "0.23.3",
+      "torch": "2.14.0",
+      "transformers": "5.17.0"
+    }
+  }
+}

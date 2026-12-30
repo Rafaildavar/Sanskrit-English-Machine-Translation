@@ -1,0 +1,325 @@
+\section{Results}
+\label{sec:results}
+\subsection{Adapted translation models}
+
+\subsubsection{Training and dictionary input}
+
+Appending dictionary glosses to the IndicTrans2 input reduced test
+chrF2 by 8.95 points (Table~\ref{tab:baselines}).  The best validation
+loss was 4.2653 without glosses and 4.2773 with them.  An inflected
+word can fail an exact lookup, a matched form can return several senses,
+and an appended gloss consumes part of the 256-token input budget.
+Our comparison measures their combined effect.  It cannot identify
+which mechanism accounts for the decline.
+
+\begin{table}[!htbp]
+  \centering\small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+    \toprule
+    Comparison & Condition & chrF2 & BLEU \\
+    \midrule
+    IndicTrans2 test & A0, passage alone & 15.1245 & 0.8585 \\
+    $n=5{,}552$ & A4, appended glosses & 6.1783 & 0.2964 \\
+    \midrule
+    NLLB validation & Ordinary sampling & 15.9132 & -- \\
+    Step 512 & E1, length filtering & 16.1092 & -- \\
+    $n=5{,}587$ & E2, genre sampling & 15.9725 & -- \\
+    \midrule
+    NLLB validation & Greedy & 16.1037 & 0.8071 \\
+    E1, step 384, CPU & Collapse loops afterwards & 17.9743 & 1.8628 \\
+    $n=5{,}587$ & Block repeated token triples & 22.1741 & 2.3355 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Project scores.  Compare conditions within each block.
+    Both implementations use character orders one to six and $\beta=2$.
+    Dashes indicate unreported scores.}
+  \label{tab:baselines}
+\end{table}
+
+At step 512, length filtering added 0.1960 chrF2 and genre balancing
+added 0.0593 over ordinary sampling.  E1 peaked at 16.1114 at step 384 after 24,576 training exposures.
+Repeating greedy decoding on CPU yielded 16.1037.  The CPU run provides
+the control for the two decoding interventions.
+
+\subsubsection{What changes when repetition stops?}
+
+With E1 fixed, blocking added 6.0704 chrF2 over greedy search and
+4.1998 over deleting loops.  Unfinished outputs fell from 1,583 to 13.
+The mean share of repeated word trigrams fell from 38.97\% to 0.90\%.
+Table~\ref{tab:example} shows why a higher score can coexist with
+a serious error.
+
+\begin{table}[!htbp]
+  \centering\small
+  \renewcommand{\arraystretch}{1.16}
+  \begin{tabular}{@{}p{0.20\linewidth}p{\dimexpr0.80\linewidth-2\tabcolsep\relax}@{}}
+    \toprule
+    Sanskrit (IAST) &
+    \emph{patram pu\d{s}pam phalam toyam ya\d{h} me bhakty\=a
+    prayacchati tat aham bhakti upah\d{r}tam a\'{s}n\=ami prayata
+    \=atmana\d{h}} \\
+    \midrule
+    Reference sense & The speaker accepts a leaf, flower, fruit or water
+    offered with devotion. \\
+    Greedy & Let me give you a letter, a flower, a fruit, and I will
+    give you a letter, and I will give you a letter, \ldots \\
+    Block triples & Let me give you a letter, a flower, a fruit, and I
+    will give you the fruit of the spirit, if you seek me with devotion. \\
+    \bottomrule
+  \end{tabular}
+  \caption{An illustration from validation row 129 (zero-based,
+    \texttt{GE07bhg}).  We paraphrase the reference and shorten only
+    the greedy output.  Both outputs come from E1 on CPU.}
+  \label{tab:example}
+\end{table}
+
+Blocking produced a complete sentence in 35 tokens.  Greedy decoding
+used all 256.  Sentence chrF2 rose from 12.13 to 41.06, yet both outputs
+rendered \emph{patram} as \emph{letter} and made the speaker the giver.
+In the reference, the speaker receives the offering.
+
+The constructed role contrasts in Section~\ref{sec:inference} reveal
+a related risk.  Out of 72 contrasts, COMET preferred the correct
+paraphrase once, BLEURT 40 times and MetricX 65 times.  These counts
+measure sensitivity to a specific error under a change of voice.
+They do not estimate how often the translator reverses roles.
+
+\subsubsection{Repetition control on new passages}
+
+On the first general sample, blocking triples beat deleting loops on
+both primary metrics (Table~\ref{tab:general}).  The COMET gain was
+$0.04071$ with a 97.5\% interval of $[0.03433,0.04806]$.  The reduction
+in MetricX loss was $0.9512$ with interval $[0.6680,1.1988]$.  The COMET
+gain was positive in all 20 families.  Adding the E1 adapter
+to the pretrained model under greedy search gave mixed results.
+BLEURT rose but COMET fell.
+
+\begin{table}[!htbp]
+  \centering\small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrr@{}}
+    \toprule
+    Round & System & chrF2 & BLEURT & COMET & MetricX $\downarrow$ \\
+    \midrule
+    First & Pretrained, greedy & 14.5448 & 0.35062 & 0.46367 & 18.2326 \\
+          & E1, greedy & 14.8885 & 0.39236 & 0.43915 & 17.9418 \\
+          & E1, delete loops & 17.3513 & 0.36958 & 0.47701 & 18.1500 \\
+          & E1, block triples & 21.6620 & 0.39754 & 0.51773 & 17.1988 \\
+    \midrule
+    Second & E1, greedy & 14.6804 & 0.39197 & 0.43541 & 18.4210 \\
+           & E1, block triples & 20.6702 & 0.39904 & 0.51599 & 17.5261 \\
+           & E1, 32-token window & 19.9449 & 0.40290 & 0.50904 & 17.6857 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{General samples of 480 passages each.  In round one, COMET
+    and BLEURT use 479 shared cases each.  The two metrics excluded
+    different overlength cases from an additional E2 condition.  All
+    other columns and the entire second round use 480 cases.}
+  \label{tab:general}
+\end{table}
+
+In round two, blocking triples globally reduced the number of outputs
+reaching the limit from 161 to two.  Restricting the ban to 32 tokens
+allowed 23 outputs to reach it.  BLEURT favoured the shorter window,
+while COMET and MetricX both favoured global blocking.
+
+\subsubsection{When does a sense prediction change the translation?}
+
+Across 344 labelled occurrences in 308 validation passages, frequency
+identified 251 reference senses and context identified 265.  One work
+accounted for 13 of the 14 extra matches.  With the target family
+excluded, the counts were 257 and 263.  Including book identity as a
+feature reduced the original context score from 265 to 264.
+
+In 205 of the 344 cases, none of the eight archived E1 and E2 outputs
+contained the reference sense.  On the first lexical sample, context
+and frequency selected identical translations on all 400 passages.
+Only 72 lists contained a match and both rules selected 71.
+
+\begin{table}[!htbp]
+  \centering\small
+  \setlength{\tabcolsep}{3pt}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrrrrr@{}}
+    \toprule
+    Search & Ranking & Available & Selected & BLEURT & COMET & MetricX $\downarrow$ \\
+    \midrule
+    Ordinary & Frequency & 83 & 81 & 0.43271 & 0.55608 & 15.5264 \\
+    Ordinary & Context & 83 & 81 & 0.43272 & 0.55601 & 15.5265 \\
+    Guided & Frequency & 164 & 142 & 0.43360 & 0.56004 & 15.5791 \\
+    Guided & Context & 164 & 150 & 0.43437 & 0.56073 & 15.5229 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Second lexical sample.  Glossary counts use 197 references
+    with one identifiable sense.  Neural scores use all 400 passages.}
+  \label{tab:guided}
+\end{table}
+
+The primary H2.1 comparison changed the ranker on the guided list.
+Context changed 24 outputs and added eight matches. Its gains of
+0.00069 COMET and 0.05619 in MetricX loss reduction both had intervals
+including zero. A secondary comparison held context ranking fixed
+and changed the list (Table~\ref{tab:guided}). Guidance added 69 net
+matches and 0.00472 COMET. The intervals for MetricX loss reduction
+($[-0.13564,0.14606]$) and BLEURT gain ($[-0.00175,0.00478]$)
+included zero. Of 72 new matches, 13 occurred in translations that
+scored worse on both COMET and MetricX.
+
+\subsubsection{Paired replication}
+Table~\ref{tab:paired} reports the four main systems.  Guided generation
+with triple blocking produced the most glossary matches.  Pair blocking
+with guidance scored highest on COMET and BLEURT, while ordinary search
+with pair blocking had the lowest MetricX loss.
+
+\begin{table}[!htbp]
+  \centering
+  \small
+  \setlength{\tabcolsep}{2.8pt}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrrr@{}}
+    \toprule
+    System & chrF2 & chrF++ & BLEU & BLEURT & COMET & MetricX $\downarrow$ & Matches \\
+    \midrule
+    A3 & 21.8095 & 20.5050 & \textbf{2.3442} & 0.42077 & 0.55161 & 16.1428 & 74/160 \\
+    B3 & \textbf{22.2459} & \textbf{20.8876} & 2.3195 & 0.42145 & 0.55385 & 16.2748 & \textbf{123/160} \\
+    A2 & 21.7087 & 20.4044 & 2.2386 & 0.42157 & 0.55862 & \textbf{15.9432} & 69/160 \\
+    B2 & 21.7879 & 20.4992 & 2.2257 & \textbf{0.42518} & \textbf{0.56176} & 16.1040 & 118/160 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{NLLB on 340 passages.  A denotes ordinary search and B guided
+    search.  The digit gives the length of the blocked sequence.  Bold
+    marks the best value in each column.  Only the glossary counts use
+    the smaller denominator.}
+  \label{tab:paired}
+\end{table}
+
+At fixed triple blocking, guidance produced 51 new matches and lost two.
+The net increase was 30.63 percentage points (97.5\% interval
+$[23.03,40.13]$).  The gain was positive in 16 families and zero in
+one.  Of the 49 extra matches, 47 came from the most frequent sense.  On exactly the same guided lists, replacing the context
+classifier with frequency changed ten outputs and reduced matches by
+one, from 123 to 122.
+
+\begin{table}[!htbp]
+  \centering
+  \small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}llrr@{}}
+    \toprule
+    Change & Outcome & Estimate & 97.5\% interval \\
+    \midrule
+    A3 to B3 & COMET gain & $+0.00224$ & $[-0.00082,\,+0.00534]$ \\
+    Add guidance & MetricX loss reduction & $-0.13198$ & $[-0.26261,\,+0.01425]$ \\
+    \midrule
+    B3 to B2 & COMET gain & $+0.00792$ & $[+0.00417,\,+0.01122]$ \\
+    Block pairs & MetricX loss reduction & $+0.17080$ & $[-0.04131,\,+0.36823]$ \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Planned paired effects across 17 work families.  Positive values
+    favour the new condition for both outcomes.}
+  \label{tab:effects}
+\end{table}
+
+Neither change met the joint criterion in Section~\ref{sec:inference}
+(Table~\ref{tab:effects}).
+With guidance, the COMET gain from blocking pairs was positive throughout
+its interval, but the MetricX interval included zero.  Adding guidance
+under triple blocking improved chrF2 by 0.4363, even as BLEU fell by
+0.0247.  Removing target expressions
+from both the output and reference reduced this gain to 0.0884
+($[-0.2154,0.3965]$).  The change suggests that direct lexical overlap
+accounts for much of the gain.  Removal can disrupt grammar, so the
+difference cannot quantify how much meaning survived.
+
+\subsubsection{What the candidate lists contain}
+
+All four lists together contained 6,800 positions and 5,582 distinct
+passage--candidate pairs.  With triple blocking, ordinary search selected
+all 74 available matches.  Guidance increased availability to 135 and
+selected matches to 123.
+
+Of the 160 identifiable references, 127 used the most frequent sense.
+With guidance and triple blocking (B3), the reference sense appeared
+in 118 of those lists and the ranker selected it in 117.  Among 33
+less frequent readings, the ranker selected six of the 17 available matches.
+Improving the ranker could therefore recover at most eleven additional
+less frequent readings from these lists.  For the other sixteen cases,
+the generator would need to produce different alternatives.
+
+
+\subsubsection{Does the translation preserve the claim?}
+\begin{figure}[!htbp]
+  \centering
+  \small
+  % The lengths share a 0--100 percent scale and come directly from the counts.
+  \newcommand{\resultbar}[2]{%
+    \begingroup
+    \setlength{\fboxsep}{0pt}\setlength{\fboxrule}{.35pt}%
+    \makebox[7.4em][l]{%
+      \fbox{\makebox[7.1em][l]{\rule{\dimexpr 7.1em*#1/#2\relax}{0.68em}}}%
+    }\makebox[3.9em][r]{#1/#2}%
+    \endgroup}
+  \renewcommand{\arraystretch}{1.38}
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lll@{}}
+    \toprule
+    Outcome & \textbf{Ordinary (A3)} &
+              \textbf{Guided (B3)} \\
+    \midrule
+    Glossary match & \resultbar{74}{160} & \resultbar{123}{160}\\
+    Recognizable term & \resultbar{46}{77} & \resultbar{58}{77}\\
+    At least one claim & \resultbar{16}{85} & \resultbar{16}{85}\\
+    Specific relation & \resultbar{2}{77} & \resultbar{0}{77}\\
+    \bottomrule
+  \end{tabular*}
+  \caption{Term recognition and recovery of meaning under triple blocking.
+    Each bar shows the share of cases meeting the criterion in its row.
+    The first row uses a dictionary.  The remaining rows use masked AI
+    judgments.  Compare systems within a row.}
+  \label{fig:meaning}
+\end{figure}
+
+On the 85 reserved passages, guidance changed 53 selected translations
+under triple blocking.  The masked AI review recorded three gains and
+three losses in the ability to recover at least one reference claim
+(Figure~\ref{fig:meaning}).  Both systems scored 16/85.  The 97.5\%
+interval for the difference was $[-5.88,5.88]$ percentage points.
+No output met the stricter criterion of recovering the entire central
+claim with its participants and qualifications.
+
+The source-based review identified a specific relation in 77 of the
+85 inputs.  Term recognition rose from 46 to 58, while two ordinary
+outputs and no selected guided outputs clearly preserved the relation.
+The counts are too small to infer a decline.  In the example from
+Section~\ref{sec:introduction}, context ranking lost the link between
+yoga and liberation.  Frequency ranking retained it on the same list.
+
+Under pair blocking, the reviewer recovered a claim in 14 of
+85 outputs for each system. Recognizable terms rose from 45 to 60
+of 77, with one clear relation in each condition. The 340 reviewed
+positions across the four systems corresponded to 258 distinct
+passage--output pairs. We scored identical outputs for one passage
+only once.
+
+\paragraph{A deliberately mismatched control.}
+The review also included a translation of another passage with the
+same target lemma. It contained a recognizable term in 58 of 77 cases,
+exactly the B3 count, and conveyed none of the required relations.
+A term match can therefore survive even when the passage is wrong.
+
+The reviewer could also identify 62 of the 77 source relations in
+the English references.  In 57 of these 62 cases, none of the
+candidates across the four lists clearly conveyed the relation.  Even
+perfect selection among the candidates would leave those cases unresolved.
+
+
+\subsubsection{How far can a different ranker go?}
+
+Suppose a reader had access to every saved NLLB translation and
+could always pick the most faithful one. The review suggests a concrete
+limit. Only five of the 62 supported relations could be recovered from
+the entire pool. We therefore ask two separate questions in the next
+study. How high could a selector score if it knew the English reference?
+What changes if we allow a new system to translate from the Sanskrit?
+
+\finding{Why the distinction matters.}{For a term such as \emph{dharma},
+the glossary groups \emph{duty} with \emph{righteousness} and
+\emph{teaching} with \emph{doctrine}. Equation~\ref{eq:selection}
+can favour a candidate with the expected meaning of \emph{duty}.
+It gives no additional credit for identifying who owes that duty
+or to whom.}

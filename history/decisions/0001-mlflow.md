@@ -8,4 +8,4 @@
 
 Основой сравнения вариантов выбора терминов станет общий замороженный B1. Все три условия получат один файл кандидатных переводов и будут оценены на одних и тех же ID. Это позволяет связать различия в результате с выбором кандидата.
 
-[Техническое задание](../../Sanskrit_MT_Codex_Task.md) · [Документация MLflow Tracking](https://mlflow.org/docs/latest/tracking/server/)
+[Техническое задание](../initial-plan.md) · [Документация MLflow Tracking](https://mlflow.org/docs/latest/tracking/server/)

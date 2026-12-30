@@ -1,0 +1,55 @@
+\section{Conclusion}
+\label{sec:conclusion}
+
+\subsection{Which changes earned their place?}
+
+Blocking repeated triples gave NLLB its largest gain. At the selected
+checkpoint it added 6.07 validation chrF2 points over greedy search,
+versus 1.87 for deleting loops afterwards. Both primary learned metrics
+also improved on a separate general sample. Blocking can still suppress
+valid repetition in verse.
+
+Appending dictionary entries hurt IndicTrans2 in the small training run.
+Guided NLLB search supplied more desired expressions, especially frequent
+senses. In the replication, changing the candidate list added 49 matches.
+Switching from frequency to context on that list added one. Most missing
+relations were absent from every candidate, beyond the reach of a ranker.
+
+Switching translators produced the largest gains on learned metrics.
+Direct translation passed the H4 mean BLEURT target on both lexical
+samples and the validation subset. Showing a draft gave no detectable
+further gain. Retrieval improved Qwen3's average overlap on held-out
+works. Contrastive decoding changed many answers but retained both known
+copies. A retry removed the visible symptom. All three inspected
+replacements still contained errors.
+
+\subsection{Limits on interpretation}
+
+\paragraph{Samples and training.}
+We trained one adapter per condition. Cluster intervals capture
+variation across works only. The lexical samples share families,
+validation guided model selection, and P2 repartitioned prepared data.
+Only IndicTrans2 used the cleaned official test for evaluation.
+Scores across these splits cannot establish a system ranking.
+
+\paragraph{Judgment and reproducibility.}
+A single reference may omit context or use a synonym. The interactive
+assistant had shared history and may have recognized familiar texts.
+We cannot reproduce its outputs exactly. It also judged its own
+translations in the H4 relation check. No independent experts assessed
+the adequacy of the competing translations.
+
+\subsection{The next discriminating experiment}
+
+Reserve whole works before choosing prompts. Screen for near-duplicates
+and vary one retrieval or decoding choice at a time. Compare greedy
+decoding, flagged retries and direct translation on identical inputs.
+Have independent bilingual readers identify actions, participants,
+polarity and quantities in Sanskrit before seeing anonymous translations
+in random order. Report agreement, disagreements and uncertainty by work.
+A correct term earns no credit for a reversed action.
+
+\finding{Bottom line.}{Our experiments reliably measure whether an
+answer is complete and whether it uses a target term. Establishing
+whether it preserves a claim requires independent reading against
+the Sanskrit.}

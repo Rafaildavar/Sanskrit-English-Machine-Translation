@@ -1,0 +1,89 @@
+{
+  "assessment": "AI",
+  "basis": "single English reference",
+  "blind_methods": true,
+  "cases": 85,
+  "distinct_answers": 258,
+  "distinct_grades": {
+    "L": 217,
+    "P": 41
+  },
+  "draws": 10000,
+  "families": 17,
+  "positions": 340,
+  "seed": 42,
+  "systems": {
+    "A2": {
+      "grades": {
+        "?": 0,
+        "C": 0,
+        "L": 71,
+        "P": 14
+      },
+      "issues": {
+        "action": 70,
+        "addition": 49,
+        "negation": 9,
+        "omission": 28,
+        "other": 0,
+        "roles": 46
+      },
+      "known": 85,
+      "partial_or_better": 14
+    },
+    "A3": {
+      "grades": {
+        "?": 0,
+        "C": 0,
+        "L": 69,
+        "P": 16
+      },
+      "issues": {
+        "action": 67,
+        "addition": 49,
+        "negation": 8,
+        "omission": 24,
+        "other": 0,
+        "roles": 52
+      },
+      "known": 85,
+      "partial_or_better": 16
+    },
+    "B2": {
+      "grades": {
+        "?": 0,
+        "C": 0,
+        "L": 71,
+        "P": 14
+      },
+      "issues": {
+        "action": 70,
+        "addition": 47,
+        "negation": 9,
+        "omission": 29,
+        "other": 0,
+        "roles": 49
+      },
+      "known": 85,
+      "partial_or_better": 14
+    },
+    "B3": {
+      "grades": {
+        "?": 0,
+        "C": 0,
+        "L": 69,
+        "P": 16
+      },
+      "issues": {
+        "action": 67,
+        "addition": 46,
+        "negation": 8,
+        "omission": 24,
+        "other": 0,
+        "roles": 57
+      },
+      "known": 85,
+      "partial_or_better": 16
+    }
+  }
+}

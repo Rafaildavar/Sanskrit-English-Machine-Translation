@@ -1,0 +1,2574 @@
+{
+  "models": {
+    "qwen35-9b-mitra": {
+      "all": {
+        "n": 959,
+        "sentences": 80,
+        "works": 26,
+        "errors": 125,
+        "omissions": 57,
+        "disputed": 22,
+        "offered": 559,
+        "colliding_sentences": 4,
+        "colliding": 14,
+        "colliding_errors": 13,
+        "budgets": {
+          "67": {
+            "n": 959,
+            "budget": 67,
+            "empty": 28,
+            "errors": 125,
+            "ordinary": {
+              "error": 28.64285714285714,
+              "partial": 25.642857142857142,
+              "offered_error": 19.71428571428571,
+              "omission": 8.928571428571427,
+              "unresolved_empty": 0.0,
+              "no_majority": 2.7857142857142856,
+              "proposed": 43.14285714285714
+            },
+            "priority": {
+              "error": 34.7037037037037,
+              "partial": 31.703703703703702,
+              "offered_error": 27.85185185185185,
+              "omission": 6.851851851851851,
+              "unresolved_empty": 0.0,
+              "no_majority": 2.3703703703703702,
+              "proposed": 47.29629629629629
+            },
+            "split": {
+              "error": 28.904761904761905,
+              "partial": 25.904761904761905,
+              "offered_error": 18.333333333333332,
+              "omission": 10.285714285714285,
+              "unresolved_empty": 0.2857142857142857,
+              "no_majority": 2.841269841269841,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 36.07142857142857,
+              "partial": 33.07142857142857,
+              "offered_error": 25.5,
+              "omission": 10.285714285714285,
+              "unresolved_empty": 0.2857142857142857,
+              "no_majority": 2.2857142857142856,
+              "proposed": 39.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  0.8927759740259736,
+                  15.14727845683728
+                ],
+                "ci995": [
+                  -0.5769807692307725,
+                  17.577346254355415
+                ],
+                "delta": 7.428571428571431
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -0.8333333333333321,
+                  4.128901515151513
+                ],
+                "ci995": [
+                  -2.545515151515151,
+                  5.769278135657457
+                ],
+                "delta": 1.3571428571428577
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -0.9644432773109252,
+                  13.76316985645933
+                ],
+                "ci995": [
+                  -2.575169642857142,
+                  16.329792502179615
+                ],
+                "delta": 5.785714285714288
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  1.0999909420289833,
+                  16.4130818402389
+                ],
+                "ci995": [
+                  -0.45914999999999756,
+                  18.68819024547803
+                ],
+                "delta": 7.428571428571427
+              }
+            }
+          },
+          "139": {
+            "n": 959,
+            "budget": 139,
+            "empty": 58,
+            "errors": 125,
+            "ordinary": {
+              "error": 49.9375,
+              "partial": 44.20833333333333,
+              "offered_error": 27.64583333333333,
+              "omission": 18.5625,
+              "unresolved_empty": 3.7291666666666665,
+              "no_majority": 9.1875,
+              "proposed": 85.95833333333333
+            },
+            "priority": {
+              "error": 56.5,
+              "partial": 51.0,
+              "offered_error": 36.5,
+              "omission": 16.5,
+              "unresolved_empty": 3.5,
+              "no_majority": 8.5,
+              "proposed": 91.0
+            },
+            "split": {
+              "error": 51.23776223776224,
+              "partial": 45.6993006993007,
+              "offered_error": 26.692307692307693,
+              "omission": 20.590909090909093,
+              "unresolved_empty": 3.9545454545454546,
+              "no_majority": 9.031468531468532,
+              "proposed": 81.0
+            },
+            "protected": {
+              "error": 59.12237762237763,
+              "partial": 54.00699300699301,
+              "offered_error": 34.57692307692308,
+              "omission": 20.590909090909093,
+              "unresolved_empty": 3.9545454545454546,
+              "no_majority": 8.185314685314685,
+              "proposed": 81.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  0.9299163360358804,
+                  24.104167232153234
+                ],
+                "ci995": [
+                  -0.9064195756688962,
+                  31.105659615384774
+                ],
+                "delta": 9.184877622377627
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -1.9730115864527626,
+                  7.0
+                ],
+                "ci995": [
+                  -3.8608248560087164,
+                  10.000062500000013
+                ],
+                "delta": 2.0284090909090935
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  0.31168972365853215,
+                  19.137954980842913
+                ],
+                "ci995": [
+                  -1.233087719298243,
+                  24.666666666666664
+                ],
+                "delta": 6.931089743589752
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  0.9611191843130955,
+                  25.756762029588117
+                ],
+                "ci995": [
+                  -1.1757759740259774,
+                  32.25737273238385
+                ],
+                "delta": 9.798659673659678
+              }
+            }
+          }
+        }
+      },
+      "common": {
+        "n": 792,
+        "sentences": 67,
+        "works": 24,
+        "errors": 102,
+        "omissions": 45,
+        "disputed": 19,
+        "offered": 456,
+        "colliding_sentences": 3,
+        "colliding": 10,
+        "colliding_errors": 10,
+        "budgets": {
+          "67": {
+            "n": 792,
+            "budget": 67,
+            "empty": 28,
+            "errors": 102,
+            "ordinary": {
+              "error": 29.5,
+              "partial": 26.0,
+              "offered_error": 20.5,
+              "omission": 8.5,
+              "unresolved_empty": 0.5,
+              "no_majority": 3.5,
+              "proposed": 45.0
+            },
+            "priority": {
+              "error": 34.25925925925926,
+              "partial": 31.25925925925926,
+              "offered_error": 26.62962962962963,
+              "omission": 7.62962962962963,
+              "unresolved_empty": 0.0,
+              "no_majority": 2.925925925925926,
+              "proposed": 47.74074074074074
+            },
+            "split": {
+              "error": 30.818181818181817,
+              "partial": 27.81818181818182,
+              "offered_error": 19.0,
+              "omission": 10.636363636363637,
+              "unresolved_empty": 1.1818181818181819,
+              "no_majority": 4.015151515151516,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 35.87700534759358,
+              "partial": 32.87700534759358,
+              "offered_error": 24.058823529411764,
+              "omission": 10.636363636363637,
+              "unresolved_empty": 1.1818181818181819,
+              "no_majority": 3.593582887700535,
+              "proposed": 39.0
+            }
+          },
+          "139": {
+            "n": 792,
+            "budget": 139,
+            "empty": 59,
+            "errors": 102,
+            "ordinary": {
+              "error": 50.55813953488372,
+              "partial": 44.52325581395349,
+              "offered_error": 27.209302325581394,
+              "omission": 20.27906976744186,
+              "unresolved_empty": 3.0697674418604652,
+              "no_majority": 9.069767441860465,
+              "proposed": 88.60465116279067
+            },
+            "priority": {
+              "error": 55.85714285714286,
+              "partial": 50.142857142857146,
+              "offered_error": 33.714285714285715,
+              "omission": 19.42857142857143,
+              "unresolved_empty": 2.7142857142857144,
+              "no_majority": 8.428571428571429,
+              "proposed": 90.85714285714286
+            },
+            "split": {
+              "error": 51.86363636363636,
+              "partial": 46.5,
+              "offered_error": 26.363636363636363,
+              "omission": 22.0,
+              "unresolved_empty": 3.5,
+              "no_majority": 8.863636363636363,
+              "proposed": 80.0
+            },
+            "protected": {
+              "error": 57.92307692307692,
+              "partial": 53.03846153846154,
+              "offered_error": 32.42307692307693,
+              "omission": 22.0,
+              "unresolved_empty": 3.5,
+              "no_majority": 8.26923076923077,
+              "proposed": 80.0
+            }
+          }
+        }
+      },
+      "without": {
+        "n": 913,
+        "sentences": 76,
+        "works": 26,
+        "errors": 109,
+        "omissions": 55,
+        "disputed": 22,
+        "offered": 529,
+        "colliding_sentences": 0,
+        "colliding": 0,
+        "colliding_errors": 0,
+        "budgets": {
+          "67": {
+            "n": 913,
+            "budget": 67,
+            "empty": 28,
+            "errors": 109,
+            "ordinary": {
+              "error": 28.0,
+              "partial": 25.0,
+              "offered_error": 18.0,
+              "omission": 10.0,
+              "unresolved_empty": 0.0,
+              "no_majority": 3.0,
+              "proposed": 42.0
+            },
+            "priority": {
+              "error": 28.0,
+              "partial": 25.0,
+              "offered_error": 18.0,
+              "omission": 10.0,
+              "unresolved_empty": 0.0,
+              "no_majority": 3.0,
+              "proposed": 42.0
+            },
+            "split": {
+              "error": 27.91964285714286,
+              "partial": 24.919642857142858,
+              "offered_error": 17.0625,
+              "omission": 10.428571428571429,
+              "unresolved_empty": 0.42857142857142855,
+              "no_majority": 3.2410714285714284,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 27.91964285714286,
+              "partial": 24.919642857142858,
+              "offered_error": 17.0625,
+              "omission": 10.428571428571429,
+              "unresolved_empty": 0.42857142857142855,
+              "no_majority": 3.2410714285714284,
+              "proposed": 39.0
+            }
+          },
+          "139": {
+            "n": 913,
+            "budget": 139,
+            "empty": 58,
+            "errors": 109,
+            "ordinary": {
+              "error": 49.3695652173913,
+              "partial": 43.47826086956522,
+              "offered_error": 25.45652173913043,
+              "omission": 20.02173913043478,
+              "unresolved_empty": 3.891304347826087,
+              "no_majority": 9.673913043478262,
+              "proposed": 84.28260869565219
+            },
+            "priority": {
+              "error": 49.3695652173913,
+              "partial": 43.47826086956522,
+              "offered_error": 25.45652173913043,
+              "omission": 20.02173913043478,
+              "unresolved_empty": 3.891304347826087,
+              "no_majority": 9.673913043478262,
+              "proposed": 84.28260869565219
+            },
+            "split": {
+              "error": 50.3,
+              "partial": 44.54,
+              "offered_error": 24.799999999999997,
+              "omission": 21.428571428571427,
+              "unresolved_empty": 4.071428571428571,
+              "no_majority": 9.59142857142857,
+              "proposed": 81.0
+            },
+            "protected": {
+              "error": 50.3,
+              "partial": 44.54,
+              "offered_error": 24.799999999999997,
+              "omission": 21.428571428571427,
+              "unresolved_empty": 4.071428571428571,
+              "no_majority": 9.59142857142857,
+              "proposed": 81.0
+            }
+          }
+        }
+      },
+      "omitted": {
+        "G14garsa-eng": 7.202380952380956,
+        "GE07hv_conpu": 7.558333333333337,
+        "GK16dkavy": 6.951058201058196,
+        "GP12visnup": 6.359999999999999,
+        "GS38kautil": 6.503759398496243,
+        "GSD36manu_train": 7.428571428571431,
+        "GSD36visnu": 6.423280423280421,
+        "GSD37gautdh_u": 7.428571428571427,
+        "GSP28tantrava": 7.142857142857139,
+        "GSP29nyamanu": 7.044117647058819,
+        "GSP30tantralu2": 5.979166666666668,
+        "GSP31iskamatu": 7.428571428571431,
+        "GSP33jimuvi": 7.838624338624342,
+        "GSP33vacbhamu": 7.428571428571427,
+        "GSP36sadha": 7.4285714285714235,
+        "GV03sb_train": 6.829365079365083,
+        "GV05chupsau": 3.1031746031746046,
+        "GVKyajurvedu": 7.285714285714285,
+        "GVsyajurvedu": 6.876373626373631,
+        "Kv": 5.666666666666668,
+        "T06sthmavt1": 7.428571428571431,
+        "T06sthmavt_u": 7.142857142857139,
+        "T06sthtvbh": 7.11904761904761,
+        "T06vmvkbh_u": 7.428571428571431,
+        "T07vakobhku": 7.923280423280421,
+        "T09hjatm": 6.50842490842491
+      }
+    },
+    "gemma2-9b-mitra": {
+      "all": {
+        "n": 946,
+        "sentences": 79,
+        "works": 26,
+        "errors": 164,
+        "omissions": 69,
+        "disputed": 22,
+        "offered": 559,
+        "colliding_sentences": 5,
+        "colliding": 14,
+        "colliding_errors": 13,
+        "budgets": {
+          "67": {
+            "n": 946,
+            "budget": 67,
+            "empty": 27,
+            "errors": 164,
+            "ordinary": {
+              "error": 51.42857142857143,
+              "partial": 43.85714285714286,
+              "offered_error": 31.71428571428571,
+              "omission": 17.714285714285715,
+              "unresolved_empty": 2.0,
+              "no_majority": 6.571428571428571,
+              "proposed": 43.71428571428571
+            },
+            "priority": {
+              "error": 54.888888888888886,
+              "partial": 48.44444444444444,
+              "offered_error": 39.111111111111114,
+              "omission": 14.88888888888889,
+              "unresolved_empty": 0.8888888888888888,
+              "no_majority": 4.333333333333334,
+              "proposed": 49.333333333333336
+            },
+            "split": {
+              "error": 50.833333333333336,
+              "partial": 44.0,
+              "offered_error": 28.833333333333336,
+              "omission": 20.0,
+              "unresolved_empty": 2.0,
+              "no_majority": 5.833333333333334,
+              "proposed": 40.0
+            },
+            "protected": {
+              "error": 55.57142857142857,
+              "partial": 51.142857142857146,
+              "offered_error": 33.57142857142857,
+              "omission": 20.0,
+              "unresolved_empty": 2.0,
+              "no_majority": 3.7142857142857144,
+              "proposed": 40.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -0.4026785714285766,
+                  7.709713203463201
+                ],
+                "ci995": [
+                  -1.8095653396311369,
+                  9.500006243756244
+                ],
+                "delta": 4.142857142857139
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -0.28701036866359164,
+                  6.553621031746033
+                ],
+                "ci995": [
+                  -1.650833333333331,
+                  8.076968864468874
+                ],
+                "delta": 2.2857142857142847
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -4.0,
+                  4.757683982683978
+                ],
+                "ci995": [
+                  -6.0,
+                  6.722345238095262
+                ],
+                "delta": 1.8571428571428577
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  1.4078759398496283,
+                  13.885246003995999
+                ],
+                "ci995": [
+                  0.14998684210526175,
+                  18.000164141414174
+                ],
+                "delta": 7.285714285714285
+              }
+            }
+          },
+          "139": {
+            "n": 946,
+            "budget": 139,
+            "empty": 57,
+            "errors": 164,
+            "ordinary": {
+              "error": 90.88888888888889,
+              "partial": 79.44444444444443,
+              "offered_error": 54.33333333333333,
+              "omission": 33.55555555555556,
+              "unresolved_empty": 3.0,
+              "no_majority": 10.222222222222221,
+              "proposed": 91.55555555555554
+            },
+            "priority": {
+              "error": 97.71428571428572,
+              "partial": 86.85714285714286,
+              "offered_error": 62.85714285714286,
+              "omission": 32.0,
+              "unresolved_empty": 2.857142857142857,
+              "no_majority": 9.714285714285715,
+              "proposed": 96.14285714285714
+            },
+            "split": {
+              "error": 92.23333333333332,
+              "partial": 81.9,
+              "offered_error": 52.33333333333333,
+              "omission": 36.900000000000006,
+              "unresolved_empty": 3.0,
+              "no_majority": 9.333333333333334,
+              "proposed": 82.0
+            },
+            "protected": {
+              "error": 99.19999999999999,
+              "partial": 90.1,
+              "offered_error": 59.3,
+              "omission": 36.900000000000006,
+              "unresolved_empty": 3.0,
+              "no_majority": 9.0,
+              "proposed": 82.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  1.4999198717948723,
+                  13.952428571428568
+                ],
+                "ci995": [
+                  -0.10427203341014289,
+                  17.395864973262125
+                ],
+                "delta": 8.311111111111103
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  0.0,
+                  8.633499999999998
+                ],
+                "ci995": [
+                  -1.060167910447767,
+                  11.053680640243908
+                ],
+                "delta": 3.3444444444444485
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -3.6428921568627413,
+                  11.080745341614904
+                ],
+                "ci995": [
+                  -7.0159999999999965,
+                  15.112074184536405
+                ],
+                "delta": 4.966666666666669
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  2.3008368102485774,
+                  15.915568764568764
+                ],
+                "ci995": [
+                  0.3261412796125567,
+                  19.05469654735512
+                ],
+                "delta": 10.655555555555566
+              }
+            }
+          }
+        }
+      },
+      "common": {
+        "n": 792,
+        "sentences": 67,
+        "works": 24,
+        "errors": 126,
+        "omissions": 55,
+        "disputed": 19,
+        "offered": 454,
+        "colliding_sentences": 3,
+        "colliding": 8,
+        "colliding_errors": 8,
+        "budgets": {
+          "67": {
+            "n": 792,
+            "budget": 67,
+            "empty": 29,
+            "errors": 126,
+            "ordinary": {
+              "error": 48.25,
+              "partial": 41.25,
+              "offered_error": 28.5,
+              "omission": 17.75,
+              "unresolved_empty": 2.0,
+              "no_majority": 6.25,
+              "proposed": 42.75
+            },
+            "priority": {
+              "error": 51.0,
+              "partial": 44.25,
+              "offered_error": 33.25,
+              "omission": 15.75,
+              "unresolved_empty": 2.0,
+              "no_majority": 6.0,
+              "proposed": 45.25
+            },
+            "split": {
+              "error": 49.44444444444444,
+              "partial": 42.44444444444444,
+              "offered_error": 26.0,
+              "omission": 21.444444444444443,
+              "unresolved_empty": 2.0,
+              "no_majority": 6.0,
+              "proposed": 38.0
+            },
+            "protected": {
+              "error": 51.111111111111114,
+              "partial": 46.44444444444444,
+              "offered_error": 27.666666666666664,
+              "omission": 21.444444444444443,
+              "unresolved_empty": 2.0,
+              "no_majority": 4.666666666666666,
+              "proposed": 38.0
+            }
+          },
+          "139": {
+            "n": 792,
+            "budget": 139,
+            "empty": 59,
+            "errors": 126,
+            "ordinary": {
+              "error": 75.42222222222222,
+              "partial": 66.51111111111112,
+              "offered_error": 41.733333333333334,
+              "omission": 31.68888888888889,
+              "unresolved_empty": 2.0,
+              "no_majority": 7.955555555555556,
+              "proposed": 85.88888888888889
+            },
+            "priority": {
+              "error": 79.6888888888889,
+              "partial": 71.04444444444445,
+              "offered_error": 46.93333333333334,
+              "omission": 30.755555555555556,
+              "unresolved_empty": 2.0,
+              "no_majority": 7.822222222222222,
+              "proposed": 88.55555555555557
+            },
+            "split": {
+              "error": 75.79058823529411,
+              "partial": 67.35058823529411,
+              "offered_error": 40.31999999999999,
+              "omission": 32.35294117647059,
+              "unresolved_empty": 3.1176470588235294,
+              "no_majority": 8.837647058823528,
+              "proposed": 80.0
+            },
+            "protected": {
+              "error": 80.35058823529411,
+              "partial": 72.39058823529412,
+              "offered_error": 44.88,
+              "omission": 32.35294117647059,
+              "unresolved_empty": 3.1176470588235294,
+              "no_majority": 8.59764705882353,
+              "proposed": 80.00000000000001
+            }
+          }
+        }
+      },
+      "without": {
+        "n": 892,
+        "sentences": 74,
+        "works": 26,
+        "errors": 134,
+        "omissions": 60,
+        "disputed": 22,
+        "offered": 524,
+        "colliding_sentences": 0,
+        "colliding": 0,
+        "colliding_errors": 0,
+        "budgets": {
+          "67": {
+            "n": 892,
+            "budget": 67,
+            "empty": 28,
+            "errors": 134,
+            "ordinary": {
+              "error": 50.57142857142857,
+              "partial": 43.142857142857146,
+              "offered_error": 31.142857142857146,
+              "omission": 17.42857142857143,
+              "unresolved_empty": 2.0,
+              "no_majority": 7.0,
+              "proposed": 43.14285714285714
+            },
+            "priority": {
+              "error": 50.57142857142857,
+              "partial": 43.142857142857146,
+              "offered_error": 31.142857142857146,
+              "omission": 17.42857142857143,
+              "unresolved_empty": 2.0,
+              "no_majority": 7.0,
+              "proposed": 43.14285714285714
+            },
+            "split": {
+              "error": 49.25,
+              "partial": 43.25,
+              "offered_error": 27.0,
+              "omission": 20.25,
+              "unresolved_empty": 2.0,
+              "no_majority": 6.0,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 49.25,
+              "partial": 43.25,
+              "offered_error": 27.0,
+              "omission": 20.25,
+              "unresolved_empty": 2.0,
+              "no_majority": 6.0,
+              "proposed": 39.0
+            }
+          },
+          "139": {
+            "n": 892,
+            "budget": 139,
+            "empty": 57,
+            "errors": 134,
+            "ordinary": {
+              "error": 80.86046511627907,
+              "partial": 69.65116279069767,
+              "offered_error": 47.627906976744185,
+              "omission": 30.232558139534884,
+              "unresolved_empty": 3.0,
+              "no_majority": 10.604651162790699,
+              "proposed": 90.51162790697674
+            },
+            "priority": {
+              "error": 80.86046511627907,
+              "partial": 69.65116279069767,
+              "offered_error": 47.627906976744185,
+              "omission": 30.232558139534884,
+              "unresolved_empty": 3.0,
+              "no_majority": 10.604651162790699,
+              "proposed": 90.51162790697674
+            },
+            "split": {
+              "error": 81.875,
+              "partial": 71.375,
+              "offered_error": 45.5,
+              "omission": 33.25,
+              "unresolved_empty": 3.125,
+              "no_majority": 10.375,
+              "proposed": 82.0
+            },
+            "protected": {
+              "error": 81.875,
+              "partial": 71.375,
+              "offered_error": 45.5,
+              "omission": 33.25,
+              "unresolved_empty": 3.125,
+              "no_majority": 10.375,
+              "proposed": 82.0
+            }
+          }
+        }
+      },
+      "omitted": {
+        "G14garsa-eng": 4.142857142857153,
+        "GE07hv_conpu": 2.0714285714285694,
+        "GK16dkavy": 3.857142857142854,
+        "GP12visnup": 2.3769841269841265,
+        "GS38kautil": 2.3333333333333286,
+        "GSD36manu_train": 4.206349206349202,
+        "GSD36visnu": 3.6349206349206327,
+        "GSD37gautdh_u": 4.063492063492063,
+        "GSP28tantrava": 4.142857142857139,
+        "GSP29nyamanu": 3.698412698412696,
+        "GSP30tantralu2": 3.4945054945055034,
+        "GSP31iskamatu": 4.206349206349202,
+        "GSP33jimuvi": 4.3035714285714235,
+        "GSP33vacbhamu": 4.206349206349202,
+        "GSP36sadha": 3.2857142857142776,
+        "GV03sb_train": 4.035714285714278,
+        "GV05chupsau": 2.857142857142861,
+        "GVKyajurvedu": 4.206349206349202,
+        "GVsyajurvedu": 3.3333333333333286,
+        "Kv": 3.1666666666666714,
+        "T06sthmavt1": 3.999999999999993,
+        "T06sthmavt_u": 4.285714285714278,
+        "T06sthtvbh": 2.841269841269842,
+        "T06vmvkbh_u": 4.206349206349209,
+        "T07vakobhku": 4.206349206349202,
+        "T09hjatm": 2.0
+      }
+    },
+    "qwen35-2b-mitra-3ep": {
+      "all": {
+        "n": 889,
+        "sentences": 74,
+        "works": 24,
+        "errors": 198,
+        "omissions": 96,
+        "disputed": 20,
+        "offered": 479,
+        "colliding_sentences": 2,
+        "colliding": 8,
+        "colliding_errors": 7,
+        "budgets": {
+          "67": {
+            "n": 889,
+            "budget": 67,
+            "empty": 31,
+            "errors": 198,
+            "ordinary": {
+              "error": 64.20000000000002,
+              "partial": 51.900000000000006,
+              "offered_error": 38.400000000000006,
+              "omission": 23.0,
+              "unresolved_empty": 2.8,
+              "no_majority": 4.8,
+              "proposed": 39.3
+            },
+            "priority": {
+              "error": 63.73333333333332,
+              "partial": 53.3,
+              "offered_error": 41.13333333333334,
+              "omission": 20.333333333333332,
+              "unresolved_empty": 2.2666666666666666,
+              "no_majority": 4.266666666666667,
+              "proposed": 42.766666666666666
+            },
+            "split": {
+              "error": 64.29411764705883,
+              "partial": 53.352941176470594,
+              "offered_error": 35.294117647058826,
+              "omission": 26.0,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 36.0
+            },
+            "protected": {
+              "error": 63.76470588235294,
+              "partial": 56.11764705882353,
+              "offered_error": 34.76470588235294,
+              "omission": 26.0,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 36.0
+            },
+            "paired": {
+              "works": 24,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -3.0,
+                  2.631439393939389
+                ],
+                "ci995": [
+                  -4.8572794117647025,
+                  4.475012500000004
+                ],
+                "delta": -0.43529411764707504
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -5.097045454545455,
+                  8.697138047138044
+                ],
+                "ci995": [
+                  -9.000227272727273,
+                  11.809666666666697
+                ],
+                "delta": 3.0
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -11.0,
+                  6.282436974789913
+                ],
+                "ci995": [
+                  -14.095243902439025,
+                  9.930610119047632
+                ],
+                "delta": -3.6352941176470637
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  -1.0,
+                  9.973289473684215
+                ],
+                "ci995": [
+                  -3.2729670231729058,
+                  13.265854243795445
+                ],
+                "delta": 4.217647058823523
+              }
+            }
+          },
+          "139": {
+            "n": 889,
+            "budget": 139,
+            "empty": 64,
+            "errors": 198,
+            "ordinary": {
+              "error": 118.27272727272728,
+              "partial": 101.9090909090909,
+              "offered_error": 58.272727272727266,
+              "omission": 52.81818181818181,
+              "unresolved_empty": 7.181818181818182,
+              "no_majority": 9.363636363636363,
+              "proposed": 65.0
+            },
+            "priority": {
+              "error": 120.23076923076923,
+              "partial": 104.30769230769232,
+              "offered_error": 63.769230769230774,
+              "omission": 50.53846153846153,
+              "unresolved_empty": 5.923076923076923,
+              "no_majority": 7.923076923076923,
+              "proposed": 70.61538461538461
+            },
+            "split": {
+              "error": 116.625,
+              "partial": 98.625,
+              "offered_error": 64.0,
+              "omission": 47.25,
+              "unresolved_empty": 5.375,
+              "no_majority": 8.375,
+              "proposed": 75.0
+            },
+            "protected": {
+              "error": 119.17045454545453,
+              "partial": 102.44318181818181,
+              "offered_error": 66.54545454545453,
+              "omission": 47.25,
+              "unresolved_empty": 5.375,
+              "no_majority": 7.738636363636363,
+              "proposed": 75.0
+            },
+            "paired": {
+              "works": 24,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -7.670644930340566,
+                  6.220435615525573
+                ],
+                "ci995": [
+                  -11.133952100236645,
+                  10.436486596736609
+                ],
+                "delta": 0.8977272727272521
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -11.913074534161488,
+                  5.50613278886872
+                ],
+                "ci995": [
+                  -14.403769474637684,
+                  10.16668859649123
+                ],
+                "delta": -5.568181818181813
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -7.15492511520738,
+                  14.661296853944947
+                ],
+                "ci995": [
+                  -13.833429487179483,
+                  18.703973665223717
+                ],
+                "delta": 8.272727272727266
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  -8.173605263157892,
+                  6.843869485294116
+                ],
+                "ci995": [
+                  -11.729798881308016,
+                  11.128300116550133
+                ],
+                "delta": 0.5340909090909065
+              }
+            }
+          }
+        }
+      },
+      "common": {
+        "n": 792,
+        "sentences": 67,
+        "works": 24,
+        "errors": 168,
+        "omissions": 80,
+        "disputed": 19,
+        "offered": 425,
+        "colliding_sentences": 1,
+        "colliding": 4,
+        "colliding_errors": 4,
+        "budgets": {
+          "67": {
+            "n": 792,
+            "budget": 67,
+            "empty": 31,
+            "errors": 168,
+            "ordinary": {
+              "error": 63.857142857142854,
+              "partial": 52.71428571428571,
+              "offered_error": 37.42857142857143,
+              "omission": 23.428571428571427,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 38.57142857142857
+            },
+            "priority": {
+              "error": 64.2,
+              "partial": 53.900000000000006,
+              "offered_error": 39.4,
+              "omission": 22.0,
+              "unresolved_empty": 2.8,
+              "no_majority": 4.8,
+              "proposed": 40.3
+            },
+            "split": {
+              "error": 64.11764705882354,
+              "partial": 53.94117647058824,
+              "offered_error": 35.11764705882353,
+              "omission": 26.0,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 36.0
+            },
+            "protected": {
+              "error": 64.35294117647058,
+              "partial": 55.82352941176471,
+              "offered_error": 35.35294117647059,
+              "omission": 26.0,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 36.0
+            }
+          },
+          "139": {
+            "n": 792,
+            "budget": 139,
+            "empty": 64,
+            "errors": 168,
+            "ordinary": {
+              "error": 111.18181818181819,
+              "partial": 96.60606060606062,
+              "offered_error": 53.515151515151516,
+              "omission": 50.87878787878788,
+              "unresolved_empty": 6.787878787878788,
+              "no_majority": 9.575757575757576,
+              "proposed": 61.66666666666667
+            },
+            "priority": {
+              "error": 113.0,
+              "partial": 98.66666666666666,
+              "offered_error": 56.666666666666664,
+              "omission": 49.666666666666664,
+              "unresolved_empty": 6.666666666666666,
+              "no_majority": 9.333333333333332,
+              "proposed": 64.33333333333334
+            },
+            "split": {
+              "error": 107.5,
+              "partial": 92.25,
+              "offered_error": 56.5,
+              "omission": 44.81818181818181,
+              "unresolved_empty": 6.181818181818182,
+              "no_majority": 9.181818181818182,
+              "proposed": 75.0
+            },
+            "protected": {
+              "error": 110.58823529411765,
+              "partial": 95.44117647058823,
+              "offered_error": 59.58823529411765,
+              "omission": 44.81818181818181,
+              "unresolved_empty": 6.181818181818182,
+              "no_majority": 9.181818181818182,
+              "proposed": 75.0
+            }
+          }
+        }
+      },
+      "without": {
+        "n": 863,
+        "sentences": 72,
+        "works": 24,
+        "errors": 187,
+        "omissions": 93,
+        "disputed": 20,
+        "offered": 466,
+        "colliding_sentences": 0,
+        "colliding": 0,
+        "colliding_errors": 0,
+        "budgets": {
+          "67": {
+            "n": 863,
+            "budget": 67,
+            "empty": 31,
+            "errors": 187,
+            "ordinary": {
+              "error": 64.13333333333334,
+              "partial": 51.60000000000001,
+              "offered_error": 38.93333333333334,
+              "omission": 22.333333333333336,
+              "unresolved_empty": 2.8666666666666667,
+              "no_majority": 4.866666666666667,
+              "proposed": 39.866666666666674
+            },
+            "priority": {
+              "error": 64.13333333333334,
+              "partial": 51.60000000000001,
+              "offered_error": 38.93333333333334,
+              "omission": 22.333333333333336,
+              "unresolved_empty": 2.8666666666666667,
+              "no_majority": 4.866666666666667,
+              "proposed": 39.866666666666674
+            },
+            "split": {
+              "error": 64.29411764705883,
+              "partial": 53.35294117647059,
+              "offered_error": 35.294117647058826,
+              "omission": 26.0,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 36.0
+            },
+            "protected": {
+              "error": 64.29411764705883,
+              "partial": 53.35294117647059,
+              "offered_error": 35.294117647058826,
+              "omission": 26.0,
+              "unresolved_empty": 3.0,
+              "no_majority": 5.0,
+              "proposed": 36.0
+            }
+          },
+          "139": {
+            "n": 863,
+            "budget": 139,
+            "empty": 64,
+            "errors": 187,
+            "ordinary": {
+              "error": 118.625,
+              "partial": 102.0,
+              "offered_error": 59.1875,
+              "omission": 52.125,
+              "unresolved_empty": 7.3125,
+              "no_majority": 9.625,
+              "proposed": 65.4375
+            },
+            "priority": {
+              "error": 118.625,
+              "partial": 102.0,
+              "offered_error": 59.1875,
+              "omission": 52.125,
+              "unresolved_empty": 7.3125,
+              "no_majority": 9.625,
+              "proposed": 65.4375
+            },
+            "split": {
+              "error": 117.25,
+              "partial": 99.25,
+              "offered_error": 64.0,
+              "omission": 47.5,
+              "unresolved_empty": 5.75,
+              "no_majority": 8.75,
+              "proposed": 75.0
+            },
+            "protected": {
+              "error": 117.25,
+              "partial": 99.25,
+              "offered_error": 64.0,
+              "omission": 47.5,
+              "unresolved_empty": 5.75,
+              "no_majority": 8.75,
+              "proposed": 75.0
+            }
+          }
+        }
+      },
+      "omitted": {
+        "G14garsa-eng": -0.30425963488843166,
+        "GE07hv_conpu": -0.7333333333333414,
+        "GK16dkavy": -0.36862745098039795,
+        "GP12visnup": -0.9000000000000057,
+        "GS38kautil": -0.1282051282051313,
+        "GSD36manu_train": -0.3214285714285694,
+        "GSD36visnu": -0.43529411764706083,
+        "GSD37gautdh_u": -0.41960784313725696,
+        "GSP28tantrava": -0.3042596348884459,
+        "GSP29nyamanu": -0.1833333333333229,
+        "GSP30tantralu2": -0.0384615384615401,
+        "GSP31iskamatu": -0.43529411764707504,
+        "GSP33jimuvi": -0.25,
+        "GSP33vacbhamu": -0.36862745098039795,
+        "GSP36sadha": -0.43529411764706083,
+        "GV03sb_train": -0.43529411764706083,
+        "GV05chupsau": -0.5960784313725469,
+        "GVsyajurvedu": -0.3189655172413808,
+        "Kv": 0.5375000000000014,
+        "T06sthmavt1": -0.43529411764707504,
+        "T06sthmavt_u": -0.43529411764706794,
+        "T06sthtvbh": -0.3380952380952209,
+        "T07vakobhku": -0.43529411764706083,
+        "T09hjatm": -0.0625
+      }
+    },
+    "qwen35-2b-mitra": {
+      "all": {
+        "n": 873,
+        "sentences": 73,
+        "works": 25,
+        "errors": 189,
+        "omissions": 68,
+        "disputed": 20,
+        "offered": 512,
+        "colliding_sentences": 4,
+        "colliding": 8,
+        "colliding_errors": 8,
+        "budgets": {
+          "67": {
+            "n": 873,
+            "budget": 67,
+            "empty": 28,
+            "errors": 189,
+            "ordinary": {
+              "error": 59.848484848484844,
+              "partial": 45.484848484848484,
+              "offered_error": 51.484848484848484,
+              "omission": 8.363636363636363,
+              "unresolved_empty": 0.0,
+              "no_majority": 4.3939393939393945,
+              "proposed": 56.24242424242424
+            },
+            "priority": {
+              "error": 61.78787878787879,
+              "partial": 48.878787878787875,
+              "offered_error": 54.87878787878788,
+              "omission": 6.909090909090908,
+              "unresolved_empty": 0.0,
+              "no_majority": 4.151515151515151,
+              "proposed": 57.93939393939394
+            },
+            "split": {
+              "error": 59.118181818181824,
+              "partial": 49.018181818181816,
+              "offered_error": 37.3,
+              "omission": 20.818181818181817,
+              "unresolved_empty": 1.0,
+              "no_majority": 4.4,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 59.90909090909091,
+              "partial": 52.18181818181819,
+              "offered_error": 38.09090909090909,
+              "omission": 20.818181818181817,
+              "unresolved_empty": 1.0,
+              "no_majority": 2.909090909090909,
+              "proposed": 39.0
+            },
+            "paired": {
+              "works": 25,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -3.2502155172413794,
+                  4.38466386554622
+                ],
+                "ci995": [
+                  -4.930461636828649,
+                  6.258096438172049
+                ],
+                "delta": 0.06060606060606233
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  3.538157894736844,
+                  18.6
+                ],
+                "ci995": [
+                  0.0,
+                  21.333333333333332
+                ],
+                "delta": 12.454545454545453
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -20.150096153846153,
+                  -2.285564435564437
+                ],
+                "ci995": [
+                  -23.058379807692305,
+                  2.750195135746646
+                ],
+                "delta": -13.393939393939391
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  2.0,
+                  11.515606060606054
+                ],
+                "ci995": [
+                  -0.01964215686274145,
+                  13.957978174603177
+                ],
+                "delta": 6.696969696969703
+              }
+            }
+          },
+          "139": {
+            "n": 873,
+            "budget": 139,
+            "empty": 57,
+            "errors": 189,
+            "ordinary": {
+              "error": 112.18181818181819,
+              "partial": 93.18181818181819,
+              "offered_error": 81.45454545454547,
+              "omission": 29.72727272727273,
+              "unresolved_empty": 1.0,
+              "no_majority": 7.0,
+              "proposed": 99.45454545454547
+            },
+            "priority": {
+              "error": 112.63636363636364,
+              "partial": 93.63636363636364,
+              "offered_error": 85.0909090909091,
+              "omission": 26.545454545454543,
+              "unresolved_empty": 1.0,
+              "no_majority": 7.0,
+              "proposed": 103.0909090909091
+            },
+            "split": {
+              "error": 109.3957219251337,
+              "partial": 90.39572192513369,
+              "offered_error": 71.94117647058823,
+              "omission": 36.45454545454545,
+              "unresolved_empty": 1.0,
+              "no_majority": 6.117647058823529,
+              "proposed": 82.0
+            },
+            "protected": {
+              "error": 110.45454545454545,
+              "partial": 91.78787878787878,
+              "offered_error": 73.0,
+              "omission": 36.45454545454545,
+              "unresolved_empty": 1.0,
+              "no_majority": 6.0,
+              "proposed": 82.0
+            },
+            "paired": {
+              "works": 25,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -9.064156036168132,
+                  6.416824712643666
+                ],
+                "ci995": [
+                  -13.398265998707174,
+                  8.952430555555576
+                ],
+                "delta": -1.7272727272727337
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  0.03518804342233537,
+                  22.536952119178505
+                ],
+                "ci995": [
+                  -1.5000256497948017,
+                  29.204893939393987
+                ],
+                "delta": 6.727272727272723
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -27.182272727272732,
+                  3.9166666666666643
+                ],
+                "ci995": [
+                  -33.50002906976744,
+                  6.891801552106431
+                ],
+                "delta": -8.454545454545467
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  -5.6209460037933745,
+                  8.983386363636363
+                ],
+                "ci995": [
+                  -9.673218304843301,
+                  12.431110742705584
+                ],
+                "delta": -1.3939393939394051
+              }
+            }
+          }
+        }
+      },
+      "common": {
+        "n": 792,
+        "sentences": 67,
+        "works": 24,
+        "errors": 162,
+        "omissions": 55,
+        "disputed": 19,
+        "offered": 468,
+        "colliding_sentences": 3,
+        "colliding": 6,
+        "colliding_errors": 6,
+        "budgets": {
+          "67": {
+            "n": 792,
+            "budget": 67,
+            "empty": 27,
+            "errors": 162,
+            "ordinary": {
+              "error": 59.666666666666664,
+              "partial": 45.66666666666667,
+              "offered_error": 50.66666666666667,
+              "omission": 9.0,
+              "unresolved_empty": 0.0,
+              "no_majority": 3.6666666666666665,
+              "proposed": 55.33333333333333
+            },
+            "priority": {
+              "error": 61.12121212121211,
+              "partial": 48.21212121212121,
+              "offered_error": 53.212121212121204,
+              "omission": 7.909090909090909,
+              "unresolved_empty": 0.0,
+              "no_majority": 3.484848484848485,
+              "proposed": 56.6060606060606
+            },
+            "split": {
+              "error": 60.18881118881119,
+              "partial": 49.727272727272734,
+              "offered_error": 39.46153846153846,
+              "omission": 19.727272727272727,
+              "unresolved_empty": 1.0,
+              "no_majority": 4.076923076923077,
+              "proposed": 40.0
+            },
+            "protected": {
+              "error": 60.727272727272734,
+              "partial": 52.155844155844164,
+              "offered_error": 40.0,
+              "omission": 19.727272727272727,
+              "unresolved_empty": 1.0,
+              "no_majority": 3.857142857142857,
+              "proposed": 40.0
+            }
+          },
+          "139": {
+            "n": 792,
+            "budget": 139,
+            "empty": 57,
+            "errors": 162,
+            "ordinary": {
+              "error": 104.23333333333332,
+              "partial": 85.33333333333333,
+              "offered_error": 76.69999999999999,
+              "omission": 26.53333333333333,
+              "unresolved_empty": 1.0,
+              "no_majority": 7.9,
+              "proposed": 98.39999999999999
+            },
+            "priority": {
+              "error": 106.20689655172414,
+              "partial": 87.65517241379311,
+              "offered_error": 79.13793103448276,
+              "omission": 26.06896551724138,
+              "unresolved_empty": 1.0,
+              "no_majority": 7.551724137931034,
+              "proposed": 99.79310344827587
+            },
+            "split": {
+              "error": 101.45098039215688,
+              "partial": 84.45098039215686,
+              "offered_error": 68.11764705882354,
+              "omission": 32.074074074074076,
+              "unresolved_empty": 1.2592592592592593,
+              "no_majority": 6.0239651416122,
+              "proposed": 82.0
+            },
+            "protected": {
+              "error": 104.13333333333334,
+              "partial": 87.13333333333334,
+              "offered_error": 70.80000000000001,
+              "omission": 32.074074074074076,
+              "unresolved_empty": 1.2592592592592593,
+              "no_majority": 5.725925925925926,
+              "proposed": 82.0
+            }
+          }
+        }
+      },
+      "without": {
+        "n": 820,
+        "sentences": 69,
+        "works": 25,
+        "errors": 166,
+        "omissions": 60,
+        "disputed": 20,
+        "offered": 479,
+        "colliding_sentences": 0,
+        "colliding": 0,
+        "colliding_errors": 0,
+        "budgets": {
+          "67": {
+            "n": 820,
+            "budget": 67,
+            "empty": 28,
+            "errors": 166,
+            "ordinary": {
+              "error": 60.25,
+              "partial": 45.90625,
+              "offered_error": 51.4375,
+              "omission": 8.8125,
+              "unresolved_empty": 0.0,
+              "no_majority": 4.46875,
+              "proposed": 56.71875
+            },
+            "priority": {
+              "error": 60.25,
+              "partial": 45.90625,
+              "offered_error": 51.4375,
+              "omission": 8.8125,
+              "unresolved_empty": 0.0,
+              "no_majority": 4.46875,
+              "proposed": 56.71875
+            },
+            "split": {
+              "error": 59.3909090909091,
+              "partial": 49.29090909090909,
+              "offered_error": 37.3,
+              "omission": 21.090909090909093,
+              "unresolved_empty": 1.0,
+              "no_majority": 4.4,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 59.3909090909091,
+              "partial": 49.29090909090909,
+              "offered_error": 37.3,
+              "omission": 21.090909090909093,
+              "unresolved_empty": 1.0,
+              "no_majority": 4.4,
+              "proposed": 39.0
+            }
+          },
+          "139": {
+            "n": 820,
+            "budget": 139,
+            "empty": 58,
+            "errors": 166,
+            "ordinary": {
+              "error": 107.71428571428572,
+              "partial": 88.53571428571428,
+              "offered_error": 78.14285714285714,
+              "omission": 28.57142857142857,
+              "unresolved_empty": 1.0,
+              "no_majority": 8.178571428571427,
+              "proposed": 98.67857142857142
+            },
+            "priority": {
+              "error": 107.71428571428572,
+              "partial": 88.53571428571428,
+              "offered_error": 78.14285714285714,
+              "omission": 28.57142857142857,
+              "unresolved_empty": 1.0,
+              "no_majority": 8.178571428571427,
+              "proposed": 98.67857142857142
+            },
+            "split": {
+              "error": 104.2051282051282,
+              "partial": 86.2051282051282,
+              "offered_error": 69.53846153846153,
+              "omission": 33.592592592592595,
+              "unresolved_empty": 1.074074074074074,
+              "no_majority": 6.381766381766382,
+              "proposed": 81.0
+            },
+            "protected": {
+              "error": 104.2051282051282,
+              "partial": 86.2051282051282,
+              "offered_error": 69.53846153846153,
+              "omission": 33.592592592592595,
+              "unresolved_empty": 1.074074074074074,
+              "no_majority": 6.381766381766382,
+              "proposed": 81.0
+            }
+          }
+        }
+      },
+      "omitted": {
+        "G14garsa-eng": -0.15835777126100936,
+        "GE07hv_conpu": 0.7648745519713316,
+        "GK16dkavy": 0.23636363636364166,
+        "GP12visnup": 0.9750000000000014,
+        "GS38kautil": 0.0,
+        "GSD36manu_train": 0.06744868035190876,
+        "GSD36visnu": -0.13030303030302548,
+        "GSD37gautdh_u": -0.009090909090907928,
+        "GSP28tantrava": 0.1730205278592436,
+        "GSP29nyamanu": 0.4388714733542187,
+        "GSP30tantralu2": 0.3448275862068968,
+        "GSP31iskamatu": 0.06060606060606233,
+        "GSP33jimuvi": 0.38787878787878327,
+        "GSP33vacbhamu": 0.060606060606069434,
+        "GSP36sadha": -0.2471590909090935,
+        "GV03sb_train": 0.3333333333333357,
+        "GV05chupsau": -0.230303030303034,
+        "GVKyajurvedu": 0.6969696969697026,
+        "GVsyajurvedu": -0.05909090909091219,
+        "Kv": 0.39393939393939803,
+        "T06sthmavt1": 0.3333333333333428,
+        "T06sthmavt_u": -0.6107954545454533,
+        "T06sthtvbh": 0.019941348973617323,
+        "T07vakobhku": 0.44242424242424505,
+        "T09hjatm": 1.3909090909090907
+      }
+    },
+    "qwen35-9b-mitra-3ep": {
+      "all": {
+        "n": 944,
+        "sentences": 79,
+        "works": 26,
+        "errors": 126,
+        "omissions": 57,
+        "disputed": 22,
+        "offered": 548,
+        "colliding_sentences": 2,
+        "colliding": 10,
+        "colliding_errors": 9,
+        "budgets": {
+          "67": {
+            "n": 944,
+            "budget": 67,
+            "empty": 28,
+            "errors": 126,
+            "ordinary": {
+              "error": 35.714285714285715,
+              "partial": 28.714285714285715,
+              "offered_error": 19.142857142857142,
+              "omission": 14.857142857142858,
+              "unresolved_empty": 1.7142857142857144,
+              "no_majority": 4.714285714285714,
+              "proposed": 41.42857142857143
+            },
+            "priority": {
+              "error": 41.14285714285714,
+              "partial": 34.14285714285714,
+              "offered_error": 26.178571428571427,
+              "omission": 13.57142857142857,
+              "unresolved_empty": 1.3928571428571428,
+              "no_majority": 4.392857142857142,
+              "proposed": 45.285714285714285
+            },
+            "split": {
+              "error": 36.27083333333333,
+              "partial": 29.270833333333332,
+              "offered_error": 18.6875,
+              "omission": 15.666666666666666,
+              "unresolved_empty": 1.9166666666666665,
+              "no_majority": 4.916666666666666,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 42.583333333333336,
+              "partial": 35.58333333333333,
+              "offered_error": 25.0,
+              "omission": 15.666666666666666,
+              "unresolved_empty": 1.9166666666666665,
+              "no_majority": 4.916666666666666,
+              "proposed": 39.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  0.26422992716095567,
+                  12.32468287526427
+                ],
+                "ci995": [
+                  -0.9244451871657721,
+                  15.00971212121215
+                ],
+                "delta": 6.86904761904762
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -1.608031674208146,
+                  4.324742822966507
+                ],
+                "ci995": [
+                  -4.000178571428571,
+                  6.600125000000025
+                ],
+                "delta": 0.8095238095238084
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -2.46679361179361,
+                  12.365896506262361
+                ],
+                "ci995": [
+                  -4.870952797202798,
+                  15.470604072398192
+                ],
+                "delta": 5.857142857142858
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  0.5,
+                  13.307833200847904
+                ],
+                "ci995": [
+                  -0.7267663043478269,
+                  16.041060606060633
+                ],
+                "delta": 6.869047619047613
+              }
+            }
+          },
+          "139": {
+            "n": 944,
+            "budget": 139,
+            "empty": 58,
+            "errors": 126,
+            "ordinary": {
+              "error": 56.480000000000004,
+              "partial": 47.7,
+              "offered_error": 28.46,
+              "omission": 23.240000000000002,
+              "unresolved_empty": 4.78,
+              "no_majority": 9.34,
+              "proposed": 85.06
+            },
+            "priority": {
+              "error": 61.6,
+              "partial": 53.0,
+              "offered_error": 35.199999999999996,
+              "omission": 21.799999999999997,
+              "unresolved_empty": 4.6,
+              "no_majority": 8.8,
+              "proposed": 89.19999999999999
+            },
+            "split": {
+              "error": 57.01610305958132,
+              "partial": 48.38647342995169,
+              "offered_error": 27.40740740740741,
+              "omission": 24.652173913043477,
+              "unresolved_empty": 4.956521739130435,
+              "no_majority": 9.215780998389693,
+              "proposed": 81.0
+            },
+            "protected": {
+              "error": 62.68276972624798,
+              "partial": 54.38647342995169,
+              "offered_error": 33.07407407407407,
+              "omission": 24.652173913043477,
+              "unresolved_empty": 4.956521739130435,
+              "no_majority": 8.549114331723027,
+              "proposed": 80.99999999999999
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -0.05044050664503374,
+                  19.206148353544318
+                ],
+                "ci995": [
+                  -2.0787367584522842,
+                  25.03709444444445
+                ],
+                "delta": 6.202769726247979
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -2.3075048076923053,
+                  6.268955750224616
+                ],
+                "ci995": [
+                  -4.417685645604396,
+                  9.172717777049487
+                ],
+                "delta": 1.4121739130434747
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -2.5797688644024612,
+                  17.625284090909087
+                ],
+                "ci995": [
+                  -5.33002958318382,
+                  23.81552325581405
+                ],
+                "delta": 4.614074074074068
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  0.04702836312793351,
+                  19.971293290043285
+                ],
+                "ci995": [
+                  -2.4904173189283463,
+                  25.727282168186417
+                ],
+                "delta": 6.68647342995169
+              }
+            }
+          }
+        }
+      },
+      "common": {
+        "n": 792,
+        "sentences": 67,
+        "works": 24,
+        "errors": 105,
+        "omissions": 47,
+        "disputed": 19,
+        "offered": 453,
+        "colliding_sentences": 1,
+        "colliding": 6,
+        "colliding_errors": 6,
+        "budgets": {
+          "67": {
+            "n": 792,
+            "budget": 67,
+            "empty": 29,
+            "errors": 105,
+            "ordinary": {
+              "error": 31.333333333333336,
+              "partial": 24.88888888888889,
+              "offered_error": 17.88888888888889,
+              "omission": 12.0,
+              "unresolved_empty": 1.4444444444444444,
+              "no_majority": 3.4444444444444446,
+              "proposed": 44.111111111111114
+            },
+            "priority": {
+              "error": 34.71428571428571,
+              "partial": 28.714285714285715,
+              "offered_error": 21.892857142857146,
+              "omission": 11.857142857142858,
+              "unresolved_empty": 0.9642857142857143,
+              "no_majority": 2.9642857142857144,
+              "proposed": 45.42857142857143
+            },
+            "split": {
+              "error": 32.39402173913044,
+              "partial": 26.394021739130437,
+              "offered_error": 16.4375,
+              "omission": 13.73913043478261,
+              "unresolved_empty": 2.217391304347826,
+              "no_majority": 4.217391304347826,
+              "proposed": 38.0
+            },
+            "protected": {
+              "error": 36.45652173913044,
+              "partial": 30.456521739130437,
+              "offered_error": 20.5,
+              "omission": 13.73913043478261,
+              "unresolved_empty": 2.217391304347826,
+              "no_majority": 4.217391304347826,
+              "proposed": 38.0
+            }
+          },
+          "139": {
+            "n": 792,
+            "budget": 139,
+            "empty": 59,
+            "errors": 105,
+            "ordinary": {
+              "error": 54.294117647058826,
+              "partial": 45.411764705882355,
+              "offered_error": 27.764705882352942,
+              "omission": 22.647058823529413,
+              "unresolved_empty": 3.8823529411764706,
+              "no_majority": 8.764705882352942,
+              "proposed": 87.58823529411765
+            },
+            "priority": {
+              "error": 57.52941176470588,
+              "partial": 48.94117647058823,
+              "offered_error": 32.17647058823529,
+              "omission": 21.764705882352942,
+              "unresolved_empty": 3.588235294117647,
+              "no_majority": 8.176470588235293,
+              "proposed": 89.05882352941177
+            },
+            "split": {
+              "error": 55.075,
+              "partial": 46.825,
+              "offered_error": 26.5,
+              "omission": 24.224999999999998,
+              "unresolved_empty": 4.35,
+              "no_majority": 8.6,
+              "proposed": 80.0
+            },
+            "protected": {
+              "error": 59.05648148148148,
+              "partial": 51.13055555555555,
+              "offered_error": 30.48148148148148,
+              "omission": 24.224999999999998,
+              "unresolved_empty": 4.35,
+              "no_majority": 8.20185185185185,
+              "proposed": 80.0
+            }
+          }
+        }
+      },
+      "without": {
+        "n": 918,
+        "sentences": 77,
+        "works": 26,
+        "errors": 115,
+        "omissions": 55,
+        "disputed": 22,
+        "offered": 534,
+        "colliding_sentences": 0,
+        "colliding": 0,
+        "colliding_errors": 0,
+        "budgets": {
+          "67": {
+            "n": 918,
+            "budget": 67,
+            "empty": 28,
+            "errors": 115,
+            "ordinary": {
+              "error": 34.653846153846146,
+              "partial": 28.653846153846153,
+              "offered_error": 18.423076923076923,
+              "omission": 14.423076923076923,
+              "unresolved_empty": 1.8076923076923077,
+              "no_majority": 4.8076923076923075,
+              "proposed": 41.92307692307692
+            },
+            "priority": {
+              "error": 34.653846153846146,
+              "partial": 28.653846153846153,
+              "offered_error": 18.423076923076923,
+              "omission": 14.423076923076923,
+              "unresolved_empty": 1.8076923076923077,
+              "no_majority": 4.8076923076923075,
+              "proposed": 41.92307692307692
+            },
+            "split": {
+              "error": 35.125,
+              "partial": 29.125,
+              "offered_error": 17.875,
+              "omission": 15.0,
+              "unresolved_empty": 2.25,
+              "no_majority": 5.25,
+              "proposed": 39.0
+            },
+            "protected": {
+              "error": 35.125,
+              "partial": 29.125,
+              "offered_error": 17.875,
+              "omission": 15.0,
+              "unresolved_empty": 2.25,
+              "no_majority": 5.25,
+              "proposed": 39.0
+            }
+          },
+          "139": {
+            "n": 918,
+            "budget": 139,
+            "empty": 58,
+            "errors": 115,
+            "ordinary": {
+              "error": 55.71428571428572,
+              "partial": 47.85714285714286,
+              "offered_error": 28.0,
+              "omission": 22.85714285714286,
+              "unresolved_empty": 4.857142857142858,
+              "no_majority": 9.571428571428573,
+              "proposed": 86.14285714285715
+            },
+            "priority": {
+              "error": 55.71428571428572,
+              "partial": 47.85714285714286,
+              "offered_error": 28.0,
+              "omission": 22.85714285714286,
+              "unresolved_empty": 4.857142857142858,
+              "no_majority": 9.571428571428573,
+              "proposed": 86.14285714285715
+            },
+            "split": {
+              "error": 56.58974358974359,
+              "partial": 48.92307692307692,
+              "offered_error": 26.666666666666664,
+              "omission": 24.769230769230766,
+              "unresolved_empty": 5.153846153846153,
+              "no_majority": 9.487179487179485,
+              "proposed": 81.0
+            },
+            "protected": {
+              "error": 56.58974358974359,
+              "partial": 48.92307692307692,
+              "offered_error": 26.666666666666664,
+              "omission": 24.769230769230766,
+              "unresolved_empty": 5.153846153846153,
+              "no_majority": 9.487179487179485,
+              "proposed": 81.0
+            }
+          }
+        }
+      },
+      "omitted": {
+        "G14garsa-eng": 6.770833333333329,
+        "GE07hv_conpu": 6.3885714285714315,
+        "GK16dkavy": 6.585185185185182,
+        "GP12visnup": 5.910256410256409,
+        "GS38kautil": 6.399999999999999,
+        "GSD36manu_train": 6.86904761904762,
+        "GSD36visnu": 7.027777777777779,
+        "GSD37gautdh_u": 6.86904761904762,
+        "GSP28tantrava": 6.672619047619044,
+        "GSP29nyamanu": 6.770833333333336,
+        "GSP30tantralu2": 6.138461538461527,
+        "GSP31iskamatu": 6.86904761904762,
+        "GSP33jimuvi": 7.5462962962962905,
+        "GSP33vacbhamu": 6.86904761904762,
+        "GSP36sadha": 6.86904761904762,
+        "GV03sb_train": 6.657407407407412,
+        "GV05chupsau": 2.5809523809523824,
+        "GVKyajurvedu": 6.770833333333329,
+        "GVsyajurvedu": 6.738461538461543,
+        "Kv": 5.131428571428572,
+        "T06sthmavt1": 6.86904761904762,
+        "T06sthmavt_u": 6.770833333333336,
+        "T06sthtvbh": 6.869047619047613,
+        "T06vmvkbh_u": 6.901785714285722,
+        "T07vakobhku": 7.398148148148145,
+        "T09hjatm": 6.388461538461534
+      }
+    },
+    "qwen35-9b-vanilla": {
+      "all": {
+        "n": 948,
+        "sentences": 79,
+        "works": 26,
+        "errors": 173,
+        "omissions": 77,
+        "disputed": 21,
+        "offered": 544,
+        "colliding_sentences": 2,
+        "colliding": 8,
+        "colliding_errors": 7,
+        "budgets": {
+          "67": {
+            "n": 948,
+            "budget": 67,
+            "empty": 29,
+            "errors": 173,
+            "ordinary": {
+              "error": 54.0,
+              "partial": 44.0,
+              "offered_error": 34.0,
+              "omission": 20.0,
+              "unresolved_empty": 0.0,
+              "no_majority": 2.0,
+              "proposed": 44.0
+            },
+            "priority": {
+              "error": 55.91666666666667,
+              "partial": 46.5,
+              "offered_error": 38.833333333333336,
+              "omission": 17.083333333333336,
+              "unresolved_empty": 0.0,
+              "no_majority": 1.4166666666666667,
+              "proposed": 48.083333333333336
+            },
+            "split": {
+              "error": 54.260504201680675,
+              "partial": 45.54621848739496,
+              "offered_error": 31.142857142857142,
+              "omission": 22.94117647058824,
+              "unresolved_empty": 0.17647058823529413,
+              "no_majority": 1.1764705882352942,
+              "proposed": 38.0
+            },
+            "protected": {
+              "error": 54.34841628959276,
+              "partial": 47.80995475113122,
+              "offered_error": 31.23076923076923,
+              "omission": 22.94117647058824,
+              "unresolved_empty": 0.17647058823529413,
+              "no_majority": 1.1764705882352942,
+              "proposed": 38.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -3.745568181818186,
+                  3.8333450046685433
+                ],
+                "ci995": [
+                  -6.000017482517483,
+                  5.888914141414143
+                ],
+                "delta": 0.3484162895927625
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -4.087987012987012,
+                  9.133333333333333
+                ],
+                "ci995": [
+                  -7.34573061497326,
+                  11.458352217348931
+                ],
+                "delta": 2.941176470588239
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -11.33370535714286,
+                  5.5238455988456
+                ],
+                "ci995": [
+                  -14.615384615384613,
+                  8.550092391304364
+                ],
+                "delta": -2.76923076923077
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  -1.3787597696421192,
+                  7.573065476190472
+                ],
+                "ci995": [
+                  -3.6688545722627097,
+                  9.675018382352942
+                ],
+                "delta": 3.8099547511312224
+              }
+            }
+          },
+          "139": {
+            "n": 948,
+            "budget": 139,
+            "empty": 59,
+            "errors": 173,
+            "ordinary": {
+              "error": 94.0217391304348,
+              "partial": 80.30434782608697,
+              "offered_error": 51.39130434782609,
+              "omission": 40.39130434782609,
+              "unresolved_empty": 2.2391304347826084,
+              "no_majority": 5.9565217391304355,
+              "proposed": 78.97826086956523
+            },
+            "priority": {
+              "error": 96.82608695652175,
+              "partial": 83.56521739130436,
+              "offered_error": 55.86956521739131,
+              "omission": 38.86956521739131,
+              "unresolved_empty": 2.0869565217391304,
+              "no_majority": 5.3478260869565215,
+              "proposed": 82.17391304347828
+            },
+            "split": {
+              "error": 93.89523809523808,
+              "partial": 80.0552380952381,
+              "offered_error": 51.8,
+              "omission": 39.90476190476191,
+              "unresolved_empty": 2.1904761904761907,
+              "no_majority": 6.030476190476191,
+              "proposed": 80.0
+            },
+            "protected": {
+              "error": 97.09523809523809,
+              "partial": 84.09523809523809,
+              "offered_error": 55.0,
+              "omission": 39.90476190476191,
+              "unresolved_empty": 2.1904761904761907,
+              "no_majority": 5.190476190476191,
+              "proposed": 80.0
+            },
+            "paired": {
+              "works": 26,
+              "error": {
+                "draws": 10000,
+                "ci95": [
+                  -2.5431868437427068,
+                  8.466669960474311
+                ],
+                "ci995": [
+                  -6.6669347826087,
+                  11.109193181818203
+                ],
+                "delta": 3.073498964803292
+              },
+              "omission": {
+                "draws": 10000,
+                "ci95": [
+                  -6.5052914254946845,
+                  7.598333333333331
+                ],
+                "ci995": [
+                  -8.965288461538464,
+                  12.6924287749288
+                ],
+                "delta": -0.48654244306418093
+              },
+              "offered_error": {
+                "draws": 10000,
+                "ci95": [
+                  -4.568072441742653,
+                  10.767801268498934
+                ],
+                "ci995": [
+                  -12.22753787878787,
+                  14.135031055900626
+                ],
+                "delta": 3.608695652173907
+              },
+              "partial": {
+                "draws": 10000,
+                "ci95": [
+                  -2.931695241892612,
+                  9.994732205778705
+                ],
+                "ci995": [
+                  -7.000502232142857,
+                  12.836793889578207
+                ],
+                "delta": 3.79089026915112
+              }
+            }
+          }
+        }
+      },
+      "common": {
+        "n": 792,
+        "sentences": 67,
+        "works": 24,
+        "errors": 137,
+        "omissions": 61,
+        "disputed": 19,
+        "offered": 450,
+        "colliding_sentences": 1,
+        "colliding": 4,
+        "colliding_errors": 4,
+        "budgets": {
+          "67": {
+            "n": 792,
+            "budget": 67,
+            "empty": 29,
+            "errors": 137,
+            "ordinary": {
+              "error": 52.92857142857143,
+              "partial": 45.92857142857143,
+              "offered_error": 31.214285714285715,
+              "omission": 21.07142857142857,
+              "unresolved_empty": 0.6428571428571429,
+              "no_majority": 2.642857142857143,
+              "proposed": 41.07142857142857
+            },
+            "priority": {
+              "error": 54.10714285714286,
+              "partial": 47.10714285714286,
+              "offered_error": 33.67857142857143,
+              "omission": 19.892857142857142,
+              "unresolved_empty": 0.5357142857142857,
+              "no_majority": 2.5357142857142856,
+              "proposed": 42.89285714285714
+            },
+            "split": {
+              "error": 53.700534759358284,
+              "partial": 46.700534759358284,
+              "offered_error": 29.81818181818182,
+              "omission": 23.058823529411764,
+              "unresolved_empty": 0.8235294117647058,
+              "no_majority": 2.8235294117647056,
+              "proposed": 38.0
+            },
+            "protected": {
+              "error": 55.336898395721924,
+              "partial": 48.336898395721924,
+              "offered_error": 31.454545454545453,
+              "omission": 23.058823529411764,
+              "unresolved_empty": 0.8235294117647058,
+              "no_majority": 2.8235294117647056,
+              "proposed": 38.0
+            }
+          },
+          "139": {
+            "n": 792,
+            "budget": 139,
+            "empty": 60,
+            "errors": 137,
+            "ordinary": {
+              "error": 87.11764705882352,
+              "partial": 75.76470588235294,
+              "offered_error": 45.705882352941174,
+              "omission": 39.05882352941177,
+              "unresolved_empty": 2.3529411764705883,
+              "no_majority": 7.705882352941177,
+              "proposed": 79.52941176470588
+            },
+            "priority": {
+              "error": 89.05882352941177,
+              "partial": 77.88235294117646,
+              "offered_error": 48.35294117647059,
+              "omission": 38.529411764705884,
+              "unresolved_empty": 2.176470588235294,
+              "no_majority": 7.352941176470588,
+              "proposed": 80.76470588235293
+            },
+            "split": {
+              "error": 87.31428571428572,
+              "partial": 76.01428571428572,
+              "offered_error": 45.6,
+              "omission": 39.28571428571429,
+              "unresolved_empty": 2.4285714285714284,
+              "no_majority": 7.728571428571429,
+              "proposed": 79.0
+            },
+            "protected": {
+              "error": 89.71428571428572,
+              "partial": 78.71428571428572,
+              "offered_error": 48.0,
+              "omission": 39.28571428571429,
+              "unresolved_empty": 2.4285714285714284,
+              "no_majority": 7.428571428571429,
+              "proposed": 79.0
+            }
+          }
+        }
+      },
+      "without": {
+        "n": 922,
+        "sentences": 77,
+        "works": 26,
+        "errors": 162,
+        "omissions": 75,
+        "disputed": 21,
+        "offered": 529,
+        "colliding_sentences": 0,
+        "colliding": 0,
+        "colliding_errors": 0,
+        "budgets": {
+          "67": {
+            "n": 922,
+            "budget": 67,
+            "empty": 29,
+            "errors": 162,
+            "ordinary": {
+              "error": 54.5,
+              "partial": 44.5,
+              "offered_error": 34.25,
+              "omission": 20.25,
+              "unresolved_empty": 0.0,
+              "no_majority": 2.0,
+              "proposed": 44.25
+            },
+            "priority": {
+              "error": 54.5,
+              "partial": 44.5,
+              "offered_error": 34.25,
+              "omission": 20.25,
+              "unresolved_empty": 0.0,
+              "no_majority": 2.0,
+              "proposed": 44.25
+            },
+            "split": {
+              "error": 54.82352941176471,
+              "partial": 45.82352941176471,
+              "offered_error": 31.0,
+              "omission": 23.58823529411765,
+              "unresolved_empty": 0.23529411764705882,
+              "no_majority": 1.2352941176470589,
+              "proposed": 38.0
+            },
+            "protected": {
+              "error": 54.82352941176471,
+              "partial": 45.82352941176471,
+              "offered_error": 31.0,
+              "omission": 23.58823529411765,
+              "unresolved_empty": 0.23529411764705882,
+              "no_majority": 1.2352941176470589,
+              "proposed": 38.0
+            }
+          },
+          "139": {
+            "n": 922,
+            "budget": 139,
+            "empty": 59,
+            "errors": 162,
+            "ordinary": {
+              "error": 93.30434782608695,
+              "partial": 79.26086956521738,
+              "offered_error": 50.47826086956521,
+              "omission": 40.47826086956522,
+              "unresolved_empty": 2.3478260869565215,
+              "no_majority": 6.391304347826086,
+              "proposed": 78.69565217391303
+            },
+            "priority": {
+              "error": 93.30434782608695,
+              "partial": 79.26086956521738,
+              "offered_error": 50.47826086956521,
+              "omission": 40.47826086956522,
+              "unresolved_empty": 2.3478260869565215,
+              "no_majority": 6.391304347826086,
+              "proposed": 78.69565217391303
+            },
+            "split": {
+              "error": 93.14285714285714,
+              "partial": 78.94285714285714,
+              "offered_error": 51.0,
+              "omission": 39.85714285714286,
+              "unresolved_empty": 2.2857142857142856,
+              "no_majority": 6.485714285714286,
+              "proposed": 80.0
+            },
+            "protected": {
+              "error": 93.14285714285714,
+              "partial": 78.94285714285714,
+              "offered_error": 51.0,
+              "omission": 39.85714285714286,
+              "unresolved_empty": 2.2857142857142856,
+              "no_majority": 6.485714285714286,
+              "proposed": 80.0
+            }
+          }
+        }
+      },
+      "omitted": {
+        "G14garsa-eng": -0.09313725490196134,
+        "GE07hv_conpu": 1.0285714285714178,
+        "GK16dkavy": 0.5848416289592677,
+        "GP12visnup": -0.2445054945054892,
+        "GS38kautil": 0.7759615384615373,
+        "GSD36manu_train": 0.3484162895927625,
+        "GSD36visnu": 0.4807692307692264,
+        "GSD37gautdh_u": 0.3122171945701382,
+        "GSP28tantrava": 0.6617647058823479,
+        "GSP29nyamanu": 0.18616677440207496,
+        "GSP30tantralu2": 1.9660633484162844,
+        "GSP31iskamatu": 0.3484162895927625,
+        "GSP33jimuvi": 0.6666666666666714,
+        "GSP33vacbhamu": 0.4445701357466021,
+        "GSP36sadha": 0.3484162895927625,
+        "GV03sb_train": 0.3894230769230802,
+        "GV05chupsau": 0.487179487179489,
+        "GVKyajurvedu": 0.30429864253393646,
+        "GVsyajurvedu": 0.4791666666666714,
+        "Kv": 0.9500000000000028,
+        "T06sthmavt1": 0.48868778280542813,
+        "T06sthmavt_u": 0.4445701357466092,
+        "T06sthtvbh": -0.6709760827407862,
+        "T06vmvkbh_u": 0.4445701357466163,
+        "T07vakobhku": 0.4807692307692335,
+        "T09hjatm": 1.212121212121211
+      }
+    }
+  },
+  "primary": {
+    "before": 51.42857142857143,
+    "after": 55.57142857142857,
+    "higher": true,
+    "unit": "count",
+    "scale": 1,
+    "delta": 4.142857142857139,
+    "ci95": [
+      -0.4026785714285766,
+      7.709713203463201
+    ],
+    "ci995": [
+      -1.8095653396311369,
+      9.500006243756244
+    ],
+    "draws": 10000
+  }
+}

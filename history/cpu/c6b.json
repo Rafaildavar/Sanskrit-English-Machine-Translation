@@ -1,0 +1,1078 @@
+{
+  "train_projection": {
+    "n_mentions": 55,
+    "aligned": 40,
+    "sentences": 34,
+    "systems": {
+      "fast_align": {
+        "true": 41,
+        "predicted": 49,
+        "tp": 34,
+        "precision": 0.6938775510204082,
+        "recall": 0.8292682926829268,
+        "f1": 0.7555555555555555
+      },
+      "mgiza": {
+        "true": 41,
+        "predicted": 59,
+        "tp": 33,
+        "precision": 0.559322033898305,
+        "recall": 0.8048780487804879,
+        "f1": 0.66
+      },
+      "eflomal": {
+        "true": 41,
+        "predicted": 44,
+        "tp": 33,
+        "precision": 0.75,
+        "recall": 0.8048780487804879,
+        "f1": 0.7764705882352941
+      },
+      "qwen35-9b-mitra": {
+        "true": 41,
+        "predicted": 47,
+        "tp": 41,
+        "precision": 0.8723404255319149,
+        "recall": 1.0,
+        "f1": 0.9318181818181818
+      },
+      "gemma2-9b-mitra": {
+        "true": 41,
+        "predicted": 47,
+        "tp": 40,
+        "precision": 0.851063829787234,
+        "recall": 0.975609756097561,
+        "f1": 0.9090909090909091
+      },
+      "qwen35-2b-mitra-3ep": {
+        "true": 41,
+        "predicted": 42,
+        "tp": 34,
+        "precision": 0.8095238095238095,
+        "recall": 0.8292682926829268,
+        "f1": 0.8192771084337349
+      },
+      "qwen35-2b-mitra": {
+        "true": 41,
+        "predicted": 45,
+        "tp": 36,
+        "precision": 0.8,
+        "recall": 0.8780487804878049,
+        "f1": 0.8372093023255814
+      },
+      "qwen35-9b-mitra-3ep": {
+        "true": 41,
+        "predicted": 44,
+        "tp": 41,
+        "precision": 0.9318181818181818,
+        "recall": 1.0,
+        "f1": 0.9647058823529412
+      },
+      "qwen35-9b-vanilla": {
+        "true": 41,
+        "predicted": 46,
+        "tp": 39,
+        "precision": 0.8478260869565217,
+        "recall": 0.9512195121951219,
+        "f1": 0.896551724137931
+      }
+    },
+    "genre": {
+      "epic": {
+        "fast_align": {
+          "true": 1,
+          "predicted": 6,
+          "tp": 1,
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857
+        },
+        "mgiza": {
+          "true": 1,
+          "predicted": 4,
+          "tp": 1,
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4
+        },
+        "eflomal": {
+          "true": 1,
+          "predicted": 3,
+          "tp": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "qwen35-9b-mitra": {
+          "true": 1,
+          "predicted": 2,
+          "tp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "gemma2-9b-mitra": {
+          "true": 1,
+          "predicted": 2,
+          "tp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 1,
+          "predicted": 3,
+          "tp": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "qwen35-2b-mitra": {
+          "true": 1,
+          "predicted": 3,
+          "tp": 1,
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 1,
+          "predicted": 1,
+          "tp": 1,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-vanilla": {
+          "true": 1,
+          "predicted": 2,
+          "tp": 1,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        }
+      },
+      "purana": {
+        "fast_align": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mgiza": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "eflomal": {
+          "true": 4,
+          "predicted": 5,
+          "tp": 4,
+          "precision": 0.8,
+          "recall": 1.0,
+          "f1": 0.8888888888888888
+        },
+        "qwen35-9b-mitra": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "gemma2-9b-mitra": {
+          "true": 4,
+          "predicted": 3,
+          "tp": 3,
+          "precision": 1.0,
+          "recall": 0.75,
+          "f1": 0.8571428571428571
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-2b-mitra": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-vanilla": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "rel_script": {
+        "fast_align": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 7,
+          "precision": 0.6363636363636364,
+          "recall": 0.7,
+          "f1": 0.6666666666666666
+        },
+        "mgiza": {
+          "true": 10,
+          "predicted": 15,
+          "tp": 7,
+          "precision": 0.4666666666666667,
+          "recall": 0.7,
+          "f1": 0.56
+        },
+        "eflomal": {
+          "true": 10,
+          "predicted": 10,
+          "tp": 7,
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7
+        },
+        "qwen35-9b-mitra": {
+          "true": 10,
+          "predicted": 12,
+          "tp": 10,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091
+        },
+        "gemma2-9b-mitra": {
+          "true": 10,
+          "predicted": 12,
+          "tp": 10,
+          "precision": 0.8333333333333334,
+          "recall": 1.0,
+          "f1": 0.9090909090909091
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 9,
+          "precision": 0.8181818181818182,
+          "recall": 0.9,
+          "f1": 0.8571428571428571
+        },
+        "qwen35-2b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 8,
+          "precision": 0.7272727272727273,
+          "recall": 0.8,
+          "f1": 0.7619047619047619
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-vanilla": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        }
+      },
+      "treatises": {
+        "fast_align": {
+          "true": 16,
+          "predicted": 17,
+          "tp": 12,
+          "precision": 0.7058823529411765,
+          "recall": 0.75,
+          "f1": 0.7272727272727273
+        },
+        "mgiza": {
+          "true": 16,
+          "predicted": 26,
+          "tp": 14,
+          "precision": 0.5384615384615384,
+          "recall": 0.875,
+          "f1": 0.6666666666666666
+        },
+        "eflomal": {
+          "true": 16,
+          "predicted": 15,
+          "tp": 11,
+          "precision": 0.7333333333333333,
+          "recall": 0.6875,
+          "f1": 0.7096774193548387
+        },
+        "qwen35-9b-mitra": {
+          "true": 16,
+          "predicted": 18,
+          "tp": 16,
+          "precision": 0.8888888888888888,
+          "recall": 1.0,
+          "f1": 0.9411764705882353
+        },
+        "gemma2-9b-mitra": {
+          "true": 16,
+          "predicted": 19,
+          "tp": 16,
+          "precision": 0.8421052631578947,
+          "recall": 1.0,
+          "f1": 0.9142857142857143
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 16,
+          "predicted": 15,
+          "tp": 12,
+          "precision": 0.8,
+          "recall": 0.75,
+          "f1": 0.7741935483870968
+        },
+        "qwen35-2b-mitra": {
+          "true": 16,
+          "predicted": 16,
+          "tp": 13,
+          "precision": 0.8125,
+          "recall": 0.8125,
+          "f1": 0.8125
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 16,
+          "predicted": 17,
+          "tp": 16,
+          "precision": 0.9411764705882353,
+          "recall": 1.0,
+          "f1": 0.9696969696969697
+        },
+        "qwen35-9b-vanilla": {
+          "true": 16,
+          "predicted": 18,
+          "tp": 14,
+          "precision": 0.7777777777777778,
+          "recall": 0.875,
+          "f1": 0.8235294117647058
+        }
+      },
+      "vedic": {
+        "fast_align": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "mgiza": {
+          "true": 10,
+          "predicted": 10,
+          "tp": 7,
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7
+        },
+        "eflomal": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "gemma2-9b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 10,
+          "predicted": 9,
+          "tp": 8,
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578947
+        },
+        "qwen35-2b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-vanilla": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        }
+      }
+    },
+    "period": {
+      "Classical": {
+        "fast_align": {
+          "true": 24,
+          "predicted": 26,
+          "tp": 17,
+          "precision": 0.6538461538461539,
+          "recall": 0.7083333333333334,
+          "f1": 0.68
+        },
+        "mgiza": {
+          "true": 24,
+          "predicted": 39,
+          "tp": 19,
+          "precision": 0.48717948717948717,
+          "recall": 0.7916666666666666,
+          "f1": 0.6031746031746031
+        },
+        "eflomal": {
+          "true": 24,
+          "predicted": 24,
+          "tp": 16,
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666
+        },
+        "qwen35-9b-mitra": {
+          "true": 24,
+          "predicted": 28,
+          "tp": 24,
+          "precision": 0.8571428571428571,
+          "recall": 1.0,
+          "f1": 0.9230769230769231
+        },
+        "gemma2-9b-mitra": {
+          "true": 24,
+          "predicted": 28,
+          "tp": 23,
+          "precision": 0.8214285714285714,
+          "recall": 0.9583333333333334,
+          "f1": 0.8846153846153846
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 24,
+          "predicted": 24,
+          "tp": 20,
+          "precision": 0.8333333333333334,
+          "recall": 0.8333333333333334,
+          "f1": 0.8333333333333334
+        },
+        "qwen35-2b-mitra": {
+          "true": 24,
+          "predicted": 26,
+          "tp": 20,
+          "precision": 0.7692307692307693,
+          "recall": 0.8333333333333334,
+          "f1": 0.8
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 24,
+          "predicted": 26,
+          "tp": 24,
+          "precision": 0.9230769230769231,
+          "recall": 1.0,
+          "f1": 0.96
+        },
+        "qwen35-9b-vanilla": {
+          "true": 24,
+          "predicted": 27,
+          "tp": 22,
+          "precision": 0.8148148148148148,
+          "recall": 0.9166666666666666,
+          "f1": 0.8627450980392157
+        }
+      },
+      "Epic": {
+        "fast_align": {
+          "true": 3,
+          "predicted": 8,
+          "tp": 3,
+          "precision": 0.375,
+          "recall": 1.0,
+          "f1": 0.5454545454545454
+        },
+        "mgiza": {
+          "true": 3,
+          "predicted": 6,
+          "tp": 3,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666
+        },
+        "eflomal": {
+          "true": 3,
+          "predicted": 5,
+          "tp": 3,
+          "precision": 0.6,
+          "recall": 1.0,
+          "f1": 0.75
+        },
+        "qwen35-9b-mitra": {
+          "true": 3,
+          "predicted": 4,
+          "tp": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "gemma2-9b-mitra": {
+          "true": 3,
+          "predicted": 4,
+          "tp": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 3,
+          "predicted": 5,
+          "tp": 2,
+          "precision": 0.4,
+          "recall": 0.6666666666666666,
+          "f1": 0.5
+        },
+        "qwen35-2b-mitra": {
+          "true": 3,
+          "predicted": 4,
+          "tp": 2,
+          "precision": 0.5,
+          "recall": 0.6666666666666666,
+          "f1": 0.5714285714285714
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 3,
+          "predicted": 3,
+          "tp": 3,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-vanilla": {
+          "true": 3,
+          "predicted": 4,
+          "tp": 3,
+          "precision": 0.75,
+          "recall": 1.0,
+          "f1": 0.8571428571428571
+        }
+      },
+      "Medieval": {
+        "fast_align": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "mgiza": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "eflomal": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-mitra": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "gemma2-9b-mitra": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-2b-mitra": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "qwen35-9b-vanilla": {
+          "true": 4,
+          "predicted": 4,
+          "tp": 4,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "Vedic": {
+        "fast_align": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "mgiza": {
+          "true": 10,
+          "predicted": 10,
+          "tp": 7,
+          "precision": 0.7,
+          "recall": 0.7,
+          "f1": 0.7
+        },
+        "eflomal": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "gemma2-9b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-2b-mitra-3ep": {
+          "true": 10,
+          "predicted": 9,
+          "tp": 8,
+          "precision": 0.8888888888888888,
+          "recall": 0.8,
+          "f1": 0.8421052631578947
+        },
+        "qwen35-2b-mitra": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-mitra-3ep": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        },
+        "qwen35-9b-vanilla": {
+          "true": 10,
+          "predicted": 11,
+          "tp": 10,
+          "precision": 0.9090909090909091,
+          "recall": 1.0,
+          "f1": 0.9523809523809523
+        }
+      }
+    },
+    "works": 17,
+    "f1_difference_ci95": {
+      "qwen35-9b-mitra_minus_eflomal": {
+        "ci95": [
+          0.027787594136361823,
+          0.28593751244067694
+        ],
+        "valid_draws": 2000
+      },
+      "qwen35-9b-mitra_minus_fast_align": {
+        "ci95": [
+          0.04219077894476836,
+          0.3084079023216462
+        ],
+        "valid_draws": 2000
+      },
+      "qwen35-9b-mitra-3ep_minus_qwen35-9b-mitra": {
+        "ci95": [
+          0.0,
+          0.08436554286376569
+        ],
+        "valid_draws": 2000
+      }
+    }
+  },
+  "validation_types": {
+    "ORG": 201,
+    "PER": 5256,
+    "MISC": 1613,
+    "LOC": 672
+  },
+  "truncated": 0,
+  "people": {
+    "exact": {
+      "nodes": 1311,
+      "edges": 6563,
+      "recurring": 495,
+      "long_lists": 15,
+      "edges_without_long_lists": 2713,
+      "recurring_without_long_lists": 415,
+      "single_character_occurrences": 63,
+      "strata": {
+        "genre": {
+          "unknown": {
+            "nodes": 637,
+            "edges": 4112,
+            "occurrences": 1811
+          },
+          "poetry": {
+            "nodes": 163,
+            "edges": 502,
+            "occurrences": 624
+          },
+          "purana": {
+            "nodes": 270,
+            "edges": 1328,
+            "occurrences": 976
+          },
+          "rel_script": {
+            "nodes": 196,
+            "edges": 375,
+            "occurrences": 592
+          },
+          "vedic": {
+            "nodes": 201,
+            "edges": 285,
+            "occurrences": 779
+          },
+          "treatises": {
+            "nodes": 13,
+            "edges": 7,
+            "occurrences": 21
+          }
+        },
+        "period": {
+          "unknown": {
+            "nodes": 637,
+            "edges": 4112,
+            "occurrences": 1811
+          },
+          "Medieval": {
+            "nodes": 163,
+            "edges": 502,
+            "occurrences": 624
+          },
+          "Classical": {
+            "nodes": 360,
+            "edges": 1506,
+            "occurrences": 1328
+          },
+          "Epic": {
+            "nodes": 112,
+            "edges": 205,
+            "occurrences": 261
+          },
+          "Vedic": {
+            "nodes": 201,
+            "edges": 285,
+            "occurrences": 779
+          }
+        }
+      },
+      "denominator": 4803,
+      "e1_hits": 315,
+      "e2_hits": 308,
+      "e1_rate": 0.0655840099937539,
+      "e2_rate": 0.06412658754944826,
+      "books": {
+        "GE07bhg": {
+          "unique_mentions": 178,
+          "e1": 27,
+          "e2": 25
+        },
+        "GK19asvbc": {
+          "unique_mentions": 55,
+          "e1": 1,
+          "e2": 1
+        },
+        "GK21sokss": {
+          "unique_mentions": 624,
+          "e1": 11,
+          "e2": 8
+        },
+        "GP10bhp": {
+          "unique_mentions": 721,
+          "e1": 26,
+          "e2": 21
+        },
+        "GP12skp": {
+          "unique_mentions": 976,
+          "e1": 71,
+          "e2": 58
+        },
+        "GSD36manu": {
+          "unique_mentions": 261,
+          "e1": 6,
+          "e2": 11
+        },
+        "GSP27yogva": {
+          "unique_mentions": 331,
+          "e1": 33,
+          "e2": 33
+        },
+        "GV01rvh": {
+          "unique_mentions": 477,
+          "e1": 93,
+          "e2": 95
+        },
+        "GV03sb": {
+          "unique_mentions": 302,
+          "e1": 9,
+          "e2": 14
+        },
+        "itihasa": {
+          "unique_mentions": 655,
+          "e1": 34,
+          "e2": 38
+        },
+        "K10vimkn_u": {
+          "unique_mentions": 202,
+          "e1": 4,
+          "e2": 4
+        },
+        "T04tat": {
+          "unique_mentions": 21,
+          "e1": 0,
+          "e2": 0
+        }
+      },
+      "e2_minus_e1": {
+        "delta": -0.0014574224443056423,
+        "n": 4803,
+        "clusters": 12,
+        "ci95": [
+          -0.007046200238636301,
+          0.005664464505592941
+        ],
+        "draws": 2000
+      }
+    },
+    "folded": {
+      "nodes": 1182,
+      "edges": 6379,
+      "recurring": 536,
+      "long_lists": 15,
+      "edges_without_long_lists": 2607,
+      "recurring_without_long_lists": 454,
+      "single_character_occurrences": 63,
+      "strata": {
+        "genre": {
+          "unknown": {
+            "nodes": 564,
+            "edges": 3987,
+            "occurrences": 1805
+          },
+          "poetry": {
+            "nodes": 163,
+            "edges": 502,
+            "occurrences": 624
+          },
+          "purana": {
+            "nodes": 260,
+            "edges": 1297,
+            "occurrences": 974
+          },
+          "rel_script": {
+            "nodes": 196,
+            "edges": 375,
+            "occurrences": 592
+          },
+          "vedic": {
+            "nodes": 197,
+            "edges": 283,
+            "occurrences": 779
+          },
+          "treatises": {
+            "nodes": 13,
+            "edges": 7,
+            "occurrences": 21
+          }
+        },
+        "period": {
+          "unknown": {
+            "nodes": 564,
+            "edges": 3987,
+            "occurrences": 1805
+          },
+          "Medieval": {
+            "nodes": 163,
+            "edges": 502,
+            "occurrences": 624
+          },
+          "Classical": {
+            "nodes": 344,
+            "edges": 1475,
+            "occurrences": 1326
+          },
+          "Epic": {
+            "nodes": 112,
+            "edges": 205,
+            "occurrences": 261
+          },
+          "Vedic": {
+            "nodes": 197,
+            "edges": 283,
+            "occurrences": 779
+          }
+        }
+      },
+      "denominator": 4795,
+      "e1_hits": 461,
+      "e2_hits": 441,
+      "e1_rate": 0.09614181438998957,
+      "e2_rate": 0.09197080291970802,
+      "books": {
+        "GE07bhg": {
+          "unique_mentions": 178,
+          "e1": 28,
+          "e2": 27
+        },
+        "GK19asvbc": {
+          "unique_mentions": 55,
+          "e1": 1,
+          "e2": 1
+        },
+        "GK21sokss": {
+          "unique_mentions": 624,
+          "e1": 22,
+          "e2": 16
+        },
+        "GP10bhp": {
+          "unique_mentions": 721,
+          "e1": 39,
+          "e2": 32
+        },
+        "GP12skp": {
+          "unique_mentions": 974,
+          "e1": 105,
+          "e2": 93
+        },
+        "GSD36manu": {
+          "unique_mentions": 261,
+          "e1": 8,
+          "e2": 14
+        },
+        "GSP27yogva": {
+          "unique_mentions": 331,
+          "e1": 39,
+          "e2": 36
+        },
+        "GV01rvh": {
+          "unique_mentions": 477,
+          "e1": 102,
+          "e2": 102
+        },
+        "GV03sb": {
+          "unique_mentions": 302,
+          "e1": 9,
+          "e2": 15
+        },
+        "itihasa": {
+          "unique_mentions": 649,
+          "e1": 102,
+          "e2": 99
+        },
+        "K10vimkn_u": {
+          "unique_mentions": 202,
+          "e1": 5,
+          "e2": 5
+        },
+        "T04tat": {
+          "unique_mentions": 21,
+          "e1": 1,
+          "e2": 1
+        }
+      },
+      "e2_minus_e1": {
+        "delta": -0.004171011470281543,
+        "n": 4795,
+        "clusters": 12,
+        "ci95": [
+          -0.008762557603014242,
+          0.0035718176235104877
+        ],
+        "draws": 2000
+      }
+    }
+  }
+}

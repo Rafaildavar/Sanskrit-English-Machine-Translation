@@ -1,0 +1,77 @@
+\section{Dataset}
+\label{sec:data}
+
+We use Mitrasa\d{m}graha~\citep{nehrdich2026mitra}.  The
+\href{https://github.com/dharmamitra/mitrasamgraha-dataset}{authors' repository}
+lists the works, periods, genres, splits and licences.  We used only the public portion of the training data
+for adaptation.
+
+\subsection{Data preparation}
+
+For NLLB we fixed the
+\href{https://huggingface.co/datasets/buddhist-nlp/mitrasamgraha-released-data-only/tree/12d9143a9f483116e68791fa7f683f52ba60199c}{corpus revision}
+at \texttt{12d9143a9f48}.  We counted 391,541 training rows, seven fewer
+than the published 391,548.  We normalized Unicode, converted Sanskrit
+from the International Alphabet of Sanskrit Transliteration (IAST) to
+Devanagari, and removed eight incomplete training pairs and 954 training
+rows whose normalized source appeared in validation or test.
+For the overlap check we also collapsed whitespace and folded case.  The two
+official evaluation splits retain five shared source keys.
+
+\begin{table}[!htbp]
+  \centering\small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+    \toprule
+    Preparation & Train & Validation & Test \\
+    \midrule
+    Public release at the pinned revision & 391,541 & 5,587 & 5,552 \\
+    NLLB after exclusions & 390,579 & 5,587 & 5,552 \\
+    IndicTrans2 notebook sample & 1,580 & 1,000 & 5,552 \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Parallel pairs by split.  The NLLB training count is the
+    available pool.  Each run drew 32,768 examples from it.  Only the
+    IndicTrans2 experiments report project scores on the test split.}
+  \label{tab:splits}
+\end{table}
+
+The IndicTrans2 notebook cleans the authors' files independently,
+removing verse numbers and English footnote markers.  It deduplicates
+training pairs, limits each side to 80 words and rejects word-count
+ratios above nine in either direction.  A throughput measurement on a
+Tesla T4 determined the training sample size.  Both conditions used the
+same sampled rows and the entire cleaned test split.
+
+\subsection{Passages for paired NLLB experiments}
+
+We drew additional passages from the training partition, excluding
+examples seen by the adapters.  We treat related works as one family
+when sampling or estimating uncertainty.  Each of the first two rounds
+contained a general sample and a lexical sample with a marked term
+(Table~\ref{tab:panels}).  The rounds shared no passages.
+
+\begin{table}[!htbp]
+  \centering\small
+  \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrl@{}}
+    \toprule
+    Round & General & Lexical & Families & Comparison \\
+    \midrule
+    First (H1, H2) & 480 & 400 & 20 & Blocking and ranking \\
+    Second (H1.1, H2.1) & 480 & 400 & 20 & Local blocking and guidance \\
+    Replication (H3) & -- & 340 & 17 & Guidance with two constraints \\
+    \bottomrule
+  \end{tabular*}
+  \caption{Distinct source passages and families per sample.  The 85 passages reserved for
+    qualitative review are part of the 340 in the last row.}
+  \label{tab:panels}
+\end{table}
+
+The replication used 20 passages per family, each with 50--185
+Devanagari characters and one occurrence from a glossary of 15 lemmas.
+We excluded validation families and screened against 37,157 distinct
+training exposures, the 5,587 validation inputs, all 1,760 earlier
+passages and other selected sources.  We rejected matches with Jaccard
+similarity of at least 0.60 between sets of normalized character
+five-grams.  Fifteen families also occurred in the preceding lexical
+study.  We fixed the inputs and sense predictions before attaching the
+English references for evaluation.

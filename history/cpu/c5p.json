@@ -1,0 +1,1976 @@
+{
+  "systems": {
+    "b0": {
+      "all": {
+        "n": 2592,
+        "correct": {
+          "active": 1556,
+          "passive": 1642,
+          "mixed": 1663,
+          "balanced": 1786,
+          "dominant": 1625,
+          "per_token": 1762
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 2592,
+          "clusters": 36,
+          "delta": 0.04128086419753087,
+          "draws": 10000,
+          "ci95": [
+            0.030864197530864196,
+            0.05246913580246913
+          ],
+          "ci995": [
+            0.02700617283950617,
+            0.058256172839506175
+          ],
+          "before": 1556,
+          "after": 1663,
+          "gains": 172,
+          "losses": 65,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 2592,
+            "delta": 0.04128086419753087,
+            "draws": 10000,
+            "ci95": [
+              0.011188271604938271,
+              0.0744598765432099
+            ],
+            "ci995": [
+              0.0015432098765432098,
+              0.09645158179012364
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 365,
+          "median_passive_mass": 0.07569901076306727,
+          "opposite": 1306,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "early": {
+        "n": 1296,
+        "correct": {
+          "active": 497,
+          "passive": 902,
+          "mixed": 608,
+          "balanced": 724,
+          "dominant": 577,
+          "per_token": 694
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.08564814814814815,
+          "draws": 10000,
+          "ci95": [
+            0.06558641975308642,
+            0.10725308641975309
+          ],
+          "ci995": [
+            0.05787037037037037,
+            0.11728587962963001
+          ],
+          "before": 497,
+          "after": 608,
+          "gains": 139,
+          "losses": 28,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.08564814814814815,
+            "draws": 10000,
+            "ci95": [
+              0.027777777777777776,
+              0.15277777777777782
+            ],
+            "ci995": [
+              0.007716049382716049,
+              0.18827160493827158
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 221,
+          "median_passive_mass": 0.11333428940577134,
+          "opposite": 727,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "late": {
+        "n": 1296,
+        "correct": {
+          "active": 1059,
+          "passive": 740,
+          "mixed": 1055,
+          "balanced": 1062,
+          "dominant": 1048,
+          "per_token": 1068
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": -0.0030864197530864196,
+          "draws": 10000,
+          "ci95": [
+            -0.014660493827160493,
+            0.009278549382715768
+          ],
+          "ci995": [
+            -0.019290123456790122,
+            0.015432098765432098
+          ],
+          "before": 1059,
+          "after": 1055,
+          "gains": 33,
+          "losses": 37,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": -0.0030864197530864196,
+            "draws": 10000,
+            "ci95": [
+              -0.03240740740740741,
+              0.030864197530864196
+            ],
+            "ci995": [
+              -0.05401427469135802,
+              0.0671315586419757
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 144,
+          "median_passive_mass": 0.05393317122739274,
+          "opposite": 579,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "SOV": {
+        "n": 432,
+        "correct": {
+          "active": 415,
+          "passive": 280,
+          "mixed": 420,
+          "balanced": 417,
+          "dominant": 417,
+          "per_token": 418
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 17,
+          "median_passive_mass": 0.022922746137272562,
+          "opposite": 165,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "SVO": {
+        "n": 432,
+        "correct": {
+          "active": 402,
+          "passive": 229,
+          "mixed": 400,
+          "balanced": 389,
+          "dominant": 397,
+          "per_token": 397
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 42,
+          "median_passive_mass": 0.04624650409829855,
+          "opposite": 207,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "OSV": {
+        "n": 432,
+        "correct": {
+          "active": 95,
+          "passive": 320,
+          "mixed": 162,
+          "balanced": 220,
+          "dominant": 152,
+          "per_token": 197
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 91,
+          "median_passive_mass": 0.11655989243403068,
+          "opposite": 271,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "correct": {
+          "active": 200,
+          "passive": 326,
+          "mixed": 223,
+          "balanced": 272,
+          "dominant": 209,
+          "per_token": 264
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 45,
+          "median_passive_mass": 0.0866813923750315,
+          "opposite": 218,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "correct": {
+          "active": 242,
+          "passive": 231,
+          "mixed": 235,
+          "balanced": 256,
+          "dominant": 234,
+          "per_token": 253
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 85,
+          "median_passive_mass": 0.12318098328547389,
+          "opposite": 207,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "VOS": {
+        "n": 432,
+        "correct": {
+          "active": 202,
+          "passive": 256,
+          "mixed": 223,
+          "balanced": 232,
+          "dominant": 216,
+          "per_token": 233
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 85,
+          "median_passive_mass": 0.13842791845944852,
+          "opposite": 238,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "correct": {
+          "active": 52,
+          "passive": 134,
+          "mixed": 64,
+          "balanced": 99,
+          "dominant": 56,
+          "per_token": 85
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 4,
+          "median_passive_mass": 0.02383340763807039,
+          "opposite": 148,
+          "active_tokens": 7.333333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "correct": {
+          "active": 126,
+          "passive": 160,
+          "mixed": 145,
+          "balanced": 156,
+          "dominant": 137,
+          "per_token": 156
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 40,
+          "median_passive_mass": 0.14791217224300818,
+          "opposite": 90,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "correct": {
+          "active": 89,
+          "passive": 149,
+          "mixed": 104,
+          "balanced": 126,
+          "dominant": 103,
+          "per_token": 121
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 36,
+          "median_passive_mass": 0.21515855999535846,
+          "opposite": 118,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "correct": {
+          "active": 84,
+          "passive": 150,
+          "mixed": 129,
+          "balanced": 131,
+          "dominant": 125,
+          "per_token": 127
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 112,
+          "median_passive_mass": 0.513624579514419,
+          "opposite": 118,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "correct": {
+          "active": 67,
+          "passive": 153,
+          "mixed": 76,
+          "balanced": 90,
+          "dominant": 69,
+          "per_token": 84
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 7,
+          "median_passive_mass": 0.04528225603888396,
+          "opposite": 138,
+          "active_tokens": 7.333333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "correct": {
+          "active": 79,
+          "passive": 156,
+          "mixed": 90,
+          "balanced": 122,
+          "dominant": 87,
+          "per_token": 121
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 22,
+          "median_passive_mass": 0.06802249026581496,
+          "opposite": 115,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "correct": {
+          "active": 319,
+          "passive": 608,
+          "mixed": 399,
+          "balanced": 469,
+          "dominant": 384,
+          "per_token": 453
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.09259259259259259,
+          "draws": 10000,
+          "ci95": [
+            0.06712962962962964,
+            0.11921296296296297
+          ],
+          "ci995": [
+            0.05787037037037037,
+            0.13194444444444445
+          ],
+          "before": 319,
+          "after": 399,
+          "gains": 105,
+          "losses": 25,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.09259259259259259,
+            "draws": 10000,
+            "ci95": [
+              0.019675925925925923,
+              0.18518518518518515
+            ],
+            "ci995": [
+              0.0,
+              0.23727141203703764
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 177,
+          "median_passive_mass": 0.1492315362693879,
+          "opposite": 489,
+          "active_tokens": 8.083333333333334,
+          "passive_tokens": 10.083333333333334
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "correct": {
+          "active": 178,
+          "passive": 294,
+          "mixed": 209,
+          "balanced": 255,
+          "dominant": 193,
+          "per_token": 241
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 44,
+          "median_passive_mass": 0.06308812300412936,
+          "opposite": 238,
+          "active_tokens": 7.833333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "correct": {
+          "active": 285,
+          "passive": 399,
+          "mixed": 322,
+          "balanced": 350,
+          "dominant": 311,
+          "per_token": 342
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 93,
+          "median_passive_mass": 0.10570726964739746,
+          "opposite": 312,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "correct": {
+          "active": 212,
+          "passive": 503,
+          "mixed": 286,
+          "balanced": 374,
+          "dominant": 266,
+          "per_token": 352
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 128,
+          "median_passive_mass": 0.13639904933090977,
+          "opposite": 415,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "perfect": {
+        "n": 216,
+        "correct": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 1,
+          "dominant": 0,
+          "per_token": 2
+        }
+      }
+    },
+    "e1": {
+      "all": {
+        "n": 2592,
+        "correct": {
+          "active": 2203,
+          "passive": 2068,
+          "mixed": 2258,
+          "balanced": 2269,
+          "dominant": 2229,
+          "per_token": 2265
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 2592,
+          "clusters": 36,
+          "delta": 0.021219135802469136,
+          "draws": 10000,
+          "ci95": [
+            0.011188271604938271,
+            0.031635802469135804
+          ],
+          "ci995": [
+            0.006558641975308642,
+            0.036265432098765434
+          ],
+          "before": 2203,
+          "after": 2258,
+          "gains": 93,
+          "losses": 38,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 2592,
+            "delta": 0.021219135802469136,
+            "draws": 10000,
+            "ci95": [
+              0.0,
+              0.045138888888888895
+            ],
+            "ci995": [
+              -0.015818865740740734,
+              0.05787037037037037
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 373,
+          "median_passive_mass": 0.16345409368902042,
+          "opposite": 655,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "early": {
+        "n": 1296,
+        "correct": {
+          "active": 1013,
+          "passive": 1160,
+          "mixed": 1082,
+          "balanced": 1125,
+          "dominant": 1054,
+          "per_token": 1113
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.05324074074074074,
+          "draws": 10000,
+          "ci95": [
+            0.037037037037037035,
+            0.07021604938271606
+          ],
+          "ci995": [
+            0.030864197530864196,
+            0.07716049382716049
+          ],
+          "before": 1013,
+          "after": 1082,
+          "gains": 81,
+          "losses": 12,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.05324074074074074,
+            "draws": 10000,
+            "ci95": [
+              0.016203703703703703,
+              0.09876543209876543
+            ],
+            "ci995": [
+              0.0030844907407407422,
+              0.1257716049382716
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 277,
+          "median_passive_mass": 0.24116855621670402,
+          "opposite": 291,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "late": {
+        "n": 1296,
+        "correct": {
+          "active": 1190,
+          "passive": 908,
+          "mixed": 1176,
+          "balanced": 1144,
+          "dominant": 1175,
+          "per_token": 1152
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": -0.010802469135802469,
+          "draws": 10000,
+          "ci95": [
+            -0.021604938271604937,
+            0.0
+          ],
+          "ci995": [
+            -0.026234567901234566,
+            0.004629629629629629
+          ],
+          "before": 1190,
+          "after": 1176,
+          "gains": 12,
+          "losses": 26,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": -0.010802469135802469,
+            "draws": 10000,
+            "ci95": [
+              -0.044753086419753084,
+              0.015432098765432098
+            ],
+            "ci995": [
+              -0.06558641975308642,
+              0.030864197530864196
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 96,
+          "median_passive_mass": 0.11258383102425801,
+          "opposite": 364,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "SOV": {
+        "n": 432,
+        "correct": {
+          "active": 431,
+          "passive": 319,
+          "mixed": 431,
+          "balanced": 428,
+          "dominant": 431,
+          "per_token": 428
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 13,
+          "median_passive_mass": 0.04929528142423049,
+          "opposite": 112,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "SVO": {
+        "n": 432,
+        "correct": {
+          "active": 414,
+          "passive": 350,
+          "mixed": 418,
+          "balanced": 415,
+          "dominant": 412,
+          "per_token": 417
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 37,
+          "median_passive_mass": 0.1364837163280568,
+          "opposite": 86,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "OSV": {
+        "n": 432,
+        "correct": {
+          "active": 341,
+          "passive": 415,
+          "mixed": 370,
+          "balanced": 388,
+          "dominant": 357,
+          "per_token": 385
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 147,
+          "median_passive_mass": 0.36954520270334335,
+          "opposite": 80,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "correct": {
+          "active": 409,
+          "passive": 394,
+          "mixed": 415,
+          "balanced": 417,
+          "dominant": 409,
+          "per_token": 417
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 27,
+          "median_passive_mass": 0.15248879371725585,
+          "opposite": 49,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "correct": {
+          "active": 345,
+          "passive": 239,
+          "mixed": 327,
+          "balanced": 301,
+          "dominant": 332,
+          "per_token": 307
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 46,
+          "median_passive_mass": 0.15825792918567239,
+          "opposite": 166,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "VOS": {
+        "n": 432,
+        "correct": {
+          "active": 263,
+          "passive": 351,
+          "mixed": 297,
+          "balanced": 320,
+          "dominant": 288,
+          "per_token": 311
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 103,
+          "median_passive_mass": 0.2387842110057924,
+          "opposite": 162,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "correct": {
+          "active": 157,
+          "passive": 183,
+          "mixed": 160,
+          "balanced": 177,
+          "dominant": 158,
+          "per_token": 174
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 14,
+          "median_passive_mass": 0.09639552603823781,
+          "opposite": 52,
+          "active_tokens": 7.333333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "correct": {
+          "active": 206,
+          "passive": 209,
+          "mixed": 210,
+          "balanced": 211,
+          "dominant": 206,
+          "per_token": 211
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 47,
+          "median_passive_mass": 0.25503869089983855,
+          "opposite": 9,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "correct": {
+          "active": 160,
+          "passive": 199,
+          "mixed": 180,
+          "balanced": 185,
+          "dominant": 178,
+          "per_token": 183
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 74,
+          "median_passive_mass": 0.4199290063234485,
+          "opposite": 57,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "correct": {
+          "active": 168,
+          "passive": 191,
+          "mixed": 188,
+          "balanced": 195,
+          "dominant": 182,
+          "per_token": 193
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 88,
+          "median_passive_mass": 0.43040752132173876,
+          "opposite": 57,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "correct": {
+          "active": 143,
+          "passive": 175,
+          "mixed": 157,
+          "balanced": 158,
+          "dominant": 146,
+          "per_token": 157
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 34,
+          "median_passive_mass": 0.2035077270528183,
+          "opposite": 70,
+          "active_tokens": 7.333333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "correct": {
+          "active": 179,
+          "passive": 203,
+          "mixed": 187,
+          "balanced": 199,
+          "dominant": 184,
+          "per_token": 195
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 20,
+          "median_passive_mass": 0.16510479839382897,
+          "opposite": 46,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "correct": {
+          "active": 650,
+          "passive": 768,
+          "mixed": 712,
+          "balanced": 737,
+          "dominant": 690,
+          "per_token": 728
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.07175925925925926,
+          "draws": 10000,
+          "ci95": [
+            0.04976851851851852,
+            0.09490740740740741
+          ],
+          "ci995": [
+            0.04050925925925926,
+            0.10532407407407407
+          ],
+          "before": 650,
+          "after": 712,
+          "gains": 73,
+          "losses": 11,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.07175925925925926,
+            "draws": 10000,
+            "ci95": [
+              0.02662037037037037,
+              0.12152777777777779
+            ],
+            "ci995": [
+              0.003472222222222222,
+              0.15046296296296297
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 216,
+          "median_passive_mass": 0.29396353515690854,
+          "opposite": 230,
+          "active_tokens": 8.083333333333334,
+          "passive_tokens": 10.083333333333334
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "correct": {
+          "active": 363,
+          "passive": 392,
+          "mixed": 370,
+          "balanced": 388,
+          "dominant": 364,
+          "per_token": 385
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 61,
+          "median_passive_mass": 0.15870836201229988,
+          "opposite": 61,
+          "active_tokens": 7.833333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "correct": {
+          "active": 547,
+          "passive": 623,
+          "mixed": 589,
+          "balanced": 613,
+          "dominant": 569,
+          "per_token": 610
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 166,
+          "median_passive_mass": 0.2815313205168656,
+          "opposite": 108,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "correct": {
+          "active": 466,
+          "passive": 537,
+          "mixed": 493,
+          "balanced": 512,
+          "dominant": 485,
+          "per_token": 503
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 111,
+          "median_passive_mass": 0.21726071648965334,
+          "opposite": 183,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "perfect": {
+        "n": 216,
+        "correct": {
+          "active": 41,
+          "passive": 36,
+          "mixed": 54,
+          "balanced": 58,
+          "dominant": 51,
+          "per_token": 56
+        }
+      }
+    },
+    "e2": {
+      "all": {
+        "n": 2592,
+        "correct": {
+          "active": 2222,
+          "passive": 2083,
+          "mixed": 2271,
+          "balanced": 2283,
+          "dominant": 2251,
+          "per_token": 2285
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 2592,
+          "clusters": 36,
+          "delta": 0.01890432098765432,
+          "draws": 10000,
+          "ci95": [
+            0.008873456790123456,
+            0.028935185185185185
+          ],
+          "ci995": [
+            0.005401234567901234,
+            0.03356481481481482
+          ],
+          "before": 2222,
+          "after": 2271,
+          "gains": 88,
+          "losses": 39,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 2592,
+            "delta": 0.01890432098765432,
+            "draws": 10000,
+            "ci95": [
+              -0.0038580246913580245,
+              0.04629629629629629
+            ],
+            "ci995": [
+              -0.018134645061728395,
+              0.06288676697530884
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 347,
+          "median_passive_mass": 0.15878337220768488,
+          "opposite": 645,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "early": {
+        "n": 1296,
+        "correct": {
+          "active": 1015,
+          "passive": 1173,
+          "mixed": 1084,
+          "balanced": 1132,
+          "dominant": 1052,
+          "per_token": 1124
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": 0.05324074074074074,
+          "draws": 10000,
+          "ci95": [
+            0.037037037037037035,
+            0.07021604938271606
+          ],
+          "ci995": [
+            0.031635802469135804,
+            0.0787037037037037
+          ],
+          "before": 1015,
+          "after": 1084,
+          "gains": 81,
+          "losses": 12,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": 0.05324074074074074,
+            "draws": 10000,
+            "ci95": [
+              0.013117283950617283,
+              0.10493827160493828
+            ],
+            "ci995": [
+              0.0,
+              0.13425925925925924
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 270,
+          "median_passive_mass": 0.2543053345687764,
+          "opposite": 286,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "late": {
+        "n": 1296,
+        "correct": {
+          "active": 1207,
+          "passive": 910,
+          "mixed": 1187,
+          "balanced": 1151,
+          "dominant": 1199,
+          "per_token": 1161
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 1296,
+          "clusters": 36,
+          "delta": -0.015432098765432098,
+          "draws": 10000,
+          "ci95": [
+            -0.02546296296296296,
+            -0.005401234567901234
+          ],
+          "ci995": [
+            -0.029322916666666664,
+            -0.0007716049382716049
+          ],
+          "before": 1207,
+          "after": 1187,
+          "gains": 7,
+          "losses": 27,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              6
+            ],
+            "n": 1296,
+            "delta": -0.015432098765432098,
+            "draws": 10000,
+            "ci95": [
+              -0.04783950617283948,
+              0.009259259259259259
+            ],
+            "ci995": [
+              -0.07021797839506173,
+              0.023148148148148147
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 77,
+          "median_passive_mass": 0.09783320861374666,
+          "opposite": 359,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "SOV": {
+        "n": 432,
+        "correct": {
+          "active": 431,
+          "passive": 325,
+          "mixed": 431,
+          "balanced": 428,
+          "dominant": 431,
+          "per_token": 428
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 10,
+          "median_passive_mass": 0.04348215026189155,
+          "opposite": 106,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "SVO": {
+        "n": 432,
+        "correct": {
+          "active": 421,
+          "passive": 349,
+          "mixed": 421,
+          "balanced": 417,
+          "dominant": 422,
+          "per_token": 419
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 28,
+          "median_passive_mass": 0.12029996351602198,
+          "opposite": 90,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "OSV": {
+        "n": 432,
+        "correct": {
+          "active": 340,
+          "passive": 416,
+          "mixed": 371,
+          "balanced": 388,
+          "dominant": 356,
+          "per_token": 384
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 148,
+          "median_passive_mass": 0.3931312933427664,
+          "opposite": 84,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "OVS": {
+        "n": 432,
+        "correct": {
+          "active": 413,
+          "passive": 401,
+          "mixed": 421,
+          "balanced": 422,
+          "dominant": 413,
+          "per_token": 422
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 27,
+          "median_passive_mass": 0.15573707999151076,
+          "opposite": 42,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "VSO": {
+        "n": 432,
+        "correct": {
+          "active": 355,
+          "passive": 236,
+          "mixed": 335,
+          "balanced": 306,
+          "dominant": 346,
+          "per_token": 314
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 39,
+          "median_passive_mass": 0.1501096769826712,
+          "opposite": 163,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "VOS": {
+        "n": 432,
+        "correct": {
+          "active": 262,
+          "passive": 356,
+          "mixed": 292,
+          "balanced": 322,
+          "dominant": 283,
+          "per_token": 318
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 95,
+          "median_passive_mass": 0.24527955915787525,
+          "opposite": 160,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "paśyati": {
+        "n": 216,
+        "correct": {
+          "active": 161,
+          "passive": 190,
+          "mixed": 163,
+          "balanced": 181,
+          "dominant": 163,
+          "per_token": 183
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 10,
+          "median_passive_mass": 0.10208207590863061,
+          "opposite": 45,
+          "active_tokens": 7.333333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "rakṣati": {
+        "n": 216,
+        "correct": {
+          "active": 206,
+          "passive": 210,
+          "mixed": 210,
+          "balanced": 211,
+          "dominant": 206,
+          "per_token": 211
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 49,
+          "median_passive_mass": 0.2899167542821804,
+          "opposite": 8,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "jayati": {
+        "n": 216,
+        "correct": {
+          "active": 157,
+          "passive": 199,
+          "mixed": 180,
+          "balanced": 185,
+          "dominant": 171,
+          "per_token": 181
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 59,
+          "median_passive_mass": 0.37513725184183844,
+          "opposite": 60,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "tyajati": {
+        "n": 216,
+        "correct": {
+          "active": 167,
+          "passive": 194,
+          "mixed": 187,
+          "balanced": 194,
+          "dominant": 180,
+          "per_token": 194
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 91,
+          "median_passive_mass": 0.4471772019853363,
+          "opposite": 61,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "nayati": {
+        "n": 216,
+        "correct": {
+          "active": 144,
+          "passive": 178,
+          "mixed": 154,
+          "balanced": 162,
+          "dominant": 147,
+          "per_token": 159
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 39,
+          "median_passive_mass": 0.2417432266921375,
+          "opposite": 70,
+          "active_tokens": 7.333333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "tāḍayati": {
+        "n": 216,
+        "correct": {
+          "active": 180,
+          "passive": 202,
+          "mixed": 190,
+          "balanced": 199,
+          "dominant": 185,
+          "per_token": 196
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 22,
+          "median_passive_mass": 0.16931720629926966,
+          "opposite": 42,
+          "active_tokens": 8.333333333333334,
+          "passive_tokens": 10.333333333333334
+        }
+      },
+      "fresh": {
+        "n": 864,
+        "correct": {
+          "active": 648,
+          "passive": 773,
+          "mixed": 711,
+          "balanced": 740,
+          "dominant": 683,
+          "per_token": 730
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "comparison": {
+          "n": 864,
+          "clusters": 36,
+          "delta": 0.07291666666666667,
+          "draws": 10000,
+          "ci95": [
+            0.05092592592592592,
+            0.09606481481481481
+          ],
+          "ci995": [
+            0.04282407407407408,
+            0.1076388888888889
+          ],
+          "before": 648,
+          "after": 711,
+          "gains": 74,
+          "losses": 11,
+          "crossed": {
+            "shape": [
+              6,
+              6,
+              4
+            ],
+            "n": 864,
+            "delta": 0.07291666666666667,
+            "draws": 10000,
+            "ci95": [
+              0.02199074074074074,
+              0.13078703703703703
+            ],
+            "ci995": [
+              -2.893518518517617e-06,
+              0.1608825231481488
+            ]
+          }
+        },
+        "voice": {
+          "passive_dominant": 211,
+          "median_passive_mass": 0.29558567525848983,
+          "opposite": 233,
+          "active_tokens": 8.083333333333334,
+          "passive_tokens": 10.083333333333334
+        }
+      },
+      "familiar": {
+        "n": 432,
+        "correct": {
+          "active": 367,
+          "passive": 400,
+          "mixed": 373,
+          "balanced": 392,
+          "dominant": 369,
+          "per_token": 394
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 59,
+          "median_passive_mass": 0.1582685994972886,
+          "opposite": 53,
+          "active_tokens": 7.833333333333333,
+          "passive_tokens": 9.333333333333334
+        }
+      },
+      "name_agent": {
+        "n": 648,
+        "correct": {
+          "active": 545,
+          "passive": 625,
+          "mixed": 593,
+          "balanced": 616,
+          "dominant": 569,
+          "per_token": 616
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 161,
+          "median_passive_mass": 0.2829586282186845,
+          "opposite": 110,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "name_patient": {
+        "n": 648,
+        "correct": {
+          "active": 470,
+          "passive": 548,
+          "mixed": 491,
+          "balanced": 516,
+          "dominant": 483,
+          "per_token": 508
+        },
+        "ties": {
+          "active": 0,
+          "passive": 0,
+          "mixed": 0,
+          "balanced": 0,
+          "dominant": 0,
+          "per_token": 0
+        },
+        "voice": {
+          "passive_dominant": 109,
+          "median_passive_mass": 0.21846554056425654,
+          "opposite": 176,
+          "active_tokens": 8.0,
+          "passive_tokens": 9.833333333333334
+        }
+      },
+      "perfect": {
+        "n": 216,
+        "correct": {
+          "active": 50,
+          "passive": 38,
+          "mixed": 56,
+          "balanced": 61,
+          "dominant": 59,
+          "per_token": 61
+        }
+      }
+    }
+  },
+  "inputs": 2592,
+  "scores": 15552,
+  "primary": {
+    "before": 0.7816358024691358,
+    "after": 0.8348765432098766,
+    "higher": true,
+    "unit": "rate",
+    "scale": 100,
+    "delta": 0.05324074074074074,
+    "ci95": [
+      0.037037037037037035,
+      0.07021604938271606
+    ],
+    "ci995": [
+      0.030864197530864196,
+      0.07716049382716049
+    ],
+    "draws": 10000
+  }
+}

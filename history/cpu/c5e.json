@@ -1,0 +1,2857 @@
+{
+  "n": 828,
+  "unique": 667,
+  "reused": 0,
+  "codes": {
+    "U": 206,
+    "M": 445,
+    "B": 6,
+    "A": 10
+  },
+  "borderline": 14,
+  "totals": {
+    "n": 828,
+    "labels": {
+      "preserved": 17,
+      "reversed": 13,
+      "missing": 538,
+      "unclear": 260
+    },
+    "strict": {
+      "preserved": 5,
+      "reversed": 0,
+      "missing": 538,
+      "unclear": 285
+    },
+    "forced": 604,
+    "both": 36,
+    "capped": 57,
+    "mean_sentence_chrf": 18.587299271660868
+  },
+  "forced_correct": {
+    "preserved": 16,
+    "reversed": 6,
+    "missing": 381,
+    "unclear": 201
+  },
+  "both_terms": {
+    "preserved": 5,
+    "reversed": 0,
+    "missing": 0,
+    "unclear": 31
+  },
+  "uncapped": {
+    "preserved": 17,
+    "reversed": 13,
+    "missing": 487,
+    "unclear": 254
+  },
+  "by_event": [
+    {
+      "index": 210,
+      "work": "GE07bhg",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 5,
+        "unclear": 13
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 5,
+        "unclear": 13
+      },
+      "forced": 11,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 21.361935484472838
+    },
+    {
+      "index": 246,
+      "work": "GK19asvbc",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 13,
+      "both": 0,
+      "capped": 2,
+      "mean_sentence_chrf": 15.796462286732156
+    },
+    {
+      "index": 251,
+      "work": "GK19asvbc",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 15,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 13.003140329201244
+    },
+    {
+      "index": 259,
+      "work": "GK19asvbc",
+      "observed": "OVS",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 11,
+        "unclear": 7
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 11,
+        "unclear": 7
+      },
+      "forced": 12,
+      "both": 0,
+      "capped": 4,
+      "mean_sentence_chrf": 17.201058959677727
+    },
+    {
+      "index": 548,
+      "work": "GK19asvbc",
+      "observed": "OSV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 10,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 12.998202054855053
+    },
+    {
+      "index": 597,
+      "work": "GK21sokss",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 7,
+        "unclear": 11
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 7,
+        "unclear": 11
+      },
+      "forced": 12,
+      "both": 4,
+      "capped": 2,
+      "mean_sentence_chrf": 26.8538420825827
+    },
+    {
+      "index": 658,
+      "work": "GK21sokss",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 14,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 8.02354711549814
+    },
+    {
+      "index": 661,
+      "work": "GK21sokss",
+      "observed": "OSV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 13,
+        "unclear": 5
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 13,
+        "unclear": 5
+      },
+      "forced": 17,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 30.146417855433
+    },
+    {
+      "index": 764,
+      "work": "GK21sokss",
+      "observed": "OVS",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 2,
+        "reversed": 0,
+        "missing": 6,
+        "unclear": 10
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 6,
+        "unclear": 12
+      },
+      "forced": 11,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 29.227063719504145
+    },
+    {
+      "index": 816,
+      "work": "GK21sokss",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 17,
+        "unclear": 1
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 17,
+        "unclear": 1
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 15.471981662686535
+    },
+    {
+      "index": 913,
+      "work": "GK21sokss",
+      "observed": "VSO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 18.772450892641775
+    },
+    {
+      "index": 914,
+      "work": "GK21sokss",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 2,
+        "unclear": 16
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 2,
+        "unclear": 16
+      },
+      "forced": 15,
+      "both": 8,
+      "capped": 2,
+      "mean_sentence_chrf": 23.573907468988306
+    },
+    {
+      "index": 1021,
+      "work": "GK21sokss",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "forced": 9,
+      "both": 0,
+      "capped": 2,
+      "mean_sentence_chrf": 24.01034338317986
+    },
+    {
+      "index": 1059,
+      "work": "GK21sokss",
+      "observed": "VOS",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 0,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 12.76806034057697
+    },
+    {
+      "index": 1195,
+      "work": "GP10bhp",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 17,
+        "unclear": 1
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 17,
+        "unclear": 1
+      },
+      "forced": 2,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 15.159071393969796
+    },
+    {
+      "index": 1292,
+      "work": "GP10bhp",
+      "observed": "OSV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 9,
+        "unclear": 9
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 9,
+        "unclear": 9
+      },
+      "forced": 13,
+      "both": 0,
+      "capped": 8,
+      "mean_sentence_chrf": 7.584461241051787
+    },
+    {
+      "index": 1305,
+      "work": "GP10bhp",
+      "observed": "VOS",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 3,
+        "unclear": 15
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 3,
+        "unclear": 15
+      },
+      "forced": 16,
+      "both": 12,
+      "capped": 3,
+      "mean_sentence_chrf": 26.609632941738695
+    },
+    {
+      "index": 1583,
+      "work": "GP12skp",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 16,
+        "unclear": 2
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 16,
+        "unclear": 2
+      },
+      "forced": 11,
+      "both": 0,
+      "capped": 4,
+      "mean_sentence_chrf": 14.37649415919357
+    },
+    {
+      "index": 1759,
+      "work": "GP12skp",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 11,
+      "both": 0,
+      "capped": 4,
+      "mean_sentence_chrf": 14.725373949015268
+    },
+    {
+      "index": 2565,
+      "work": "GSP27yogva",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 13.324484690433676
+    },
+    {
+      "index": 2872,
+      "work": "GSP27yogva",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 4,
+        "unclear": 14
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 4,
+        "unclear": 14
+      },
+      "forced": 8,
+      "both": 1,
+      "capped": 1,
+      "mean_sentence_chrf": 22.21446995075889
+    },
+    {
+      "index": 3455,
+      "work": "GV01rvh",
+      "observed": "SVO",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "forced": 4,
+      "both": 0,
+      "capped": 6,
+      "mean_sentence_chrf": 6.796091332805918
+    },
+    {
+      "index": 3459,
+      "work": "GV01rvh",
+      "observed": "VOS",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 9,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 20.36194370798068
+    },
+    {
+      "index": 3714,
+      "work": "GV03sb",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 14,
+        "reversed": 0,
+        "missing": 0,
+        "unclear": 4
+      },
+      "strict": {
+        "preserved": 5,
+        "reversed": 0,
+        "missing": 0,
+        "unclear": 13
+      },
+      "forced": 16,
+      "both": 7,
+      "capped": 0,
+      "mean_sentence_chrf": 67.90430500531475
+    },
+    {
+      "index": 3941,
+      "work": "GV03sb",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 17,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 9.776811301657535
+    },
+    {
+      "index": 4053,
+      "work": "GV03sb",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 17,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 12.484976247176139
+    },
+    {
+      "index": 4138,
+      "work": "itihasa",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 10,
+        "unclear": 8
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 10,
+        "unclear": 8
+      },
+      "forced": 14,
+      "both": 4,
+      "capped": 5,
+      "mean_sentence_chrf": 18.44626817255762
+    },
+    {
+      "index": 4207,
+      "work": "itihasa",
+      "observed": "OVS",
+      "check": "shared_object",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 16,
+        "unclear": 2
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 16,
+        "unclear": 2
+      },
+      "forced": 10,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 17.791616449894
+    },
+    {
+      "index": 4292,
+      "work": "itihasa",
+      "observed": "OVS",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 17,
+        "unclear": 1
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 17,
+        "unclear": 1
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 18.724749155627496
+    },
+    {
+      "index": 4365,
+      "work": "itihasa",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 4,
+        "unclear": 14
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 4,
+        "unclear": 14
+      },
+      "forced": 12,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 30.255427445745042
+    },
+    {
+      "index": 4412,
+      "work": "itihasa",
+      "observed": "OSV",
+      "check": "shared_object",
+      "n": 18,
+      "labels": {
+        "preserved": 1,
+        "reversed": 0,
+        "missing": 8,
+        "unclear": 9
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 8,
+        "unclear": 10
+      },
+      "forced": 9,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 30.117475812020974
+    },
+    {
+      "index": 4444,
+      "work": "itihasa",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 10,
+        "unclear": 8
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 10,
+        "unclear": 8
+      },
+      "forced": 17,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 18.892127578593037
+    },
+    {
+      "index": 4463,
+      "work": "itihasa",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 5,
+        "unclear": 13
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 5,
+        "unclear": 13
+      },
+      "forced": 16,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 16.50092048356924
+    },
+    {
+      "index": 4484,
+      "work": "itihasa",
+      "observed": "OSV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 7,
+        "unclear": 11
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 7,
+        "unclear": 11
+      },
+      "forced": 14,
+      "both": 0,
+      "capped": 2,
+      "mean_sentence_chrf": 19.45878854422058
+    },
+    {
+      "index": 4579,
+      "work": "itihasa",
+      "observed": "SVO",
+      "check": "two_mentions",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 1,
+      "mean_sentence_chrf": 15.122547434448252
+    },
+    {
+      "index": 4664,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 13,
+        "missing": 4,
+        "unclear": 1
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 4,
+        "unclear": 14
+      },
+      "forced": 9,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 18.055846744423814
+    },
+    {
+      "index": 4824,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "forced": 10,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 12.19374441969715
+    },
+    {
+      "index": 4834,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 6,
+        "unclear": 12
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 6,
+        "unclear": 12
+      },
+      "forced": 16,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 15.84306417630719
+    },
+    {
+      "index": 4865,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 5,
+        "unclear": 13
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 5,
+        "unclear": 13
+      },
+      "forced": 13,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 16.43486517655647
+    },
+    {
+      "index": 4883,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 12,
+        "unclear": 6
+      },
+      "forced": 16,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 15.441445157467571
+    },
+    {
+      "index": 4913,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 0,
+        "unclear": 18
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 0,
+        "unclear": 18
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 18.723969121343995
+    },
+    {
+      "index": 4920,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 12,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 13.829877687578797
+    },
+    {
+      "index": 4932,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 12.916055553235408
+    },
+    {
+      "index": 4957,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 0,
+        "unclear": 18
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 0,
+        "unclear": 18
+      },
+      "forced": 18,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 22.735498124478553
+    },
+    {
+      "index": 4980,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 16,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 10.50829922123991
+    },
+    {
+      "index": 5009,
+      "work": "K10vimkn_u",
+      "observed": "SOV",
+      "check": "ok",
+      "n": 18,
+      "labels": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "strict": {
+        "preserved": 0,
+        "reversed": 0,
+        "missing": 18,
+        "unclear": 0
+      },
+      "forced": 13,
+      "both": 0,
+      "capped": 0,
+      "mean_sentence_chrf": 12.496650480267727
+    }
+  ],
+  "systems": {
+    "b0": {
+      "fixed": {
+        "SOV": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 27,
+            "unclear": 18
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 27,
+            "unclear": 19
+          },
+          "forced": 39,
+          "both": 1,
+          "capped": 1,
+          "mean_sentence_chrf": 16.939849912319218
+        },
+        "SVO": {
+          "n": 46,
+          "labels": {
+            "preserved": 2,
+            "reversed": 0,
+            "missing": 31,
+            "unclear": 13
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 31,
+            "unclear": 15
+          },
+          "forced": 37,
+          "both": 2,
+          "capped": 0,
+          "mean_sentence_chrf": 16.815409719079206
+        },
+        "OSV": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 31,
+            "unclear": 13
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 31,
+            "unclear": 15
+          },
+          "forced": 15,
+          "both": 2,
+          "capped": 0,
+          "mean_sentence_chrf": 17.251587584615354
+        },
+        "OVS": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 33,
+            "unclear": 11
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 33,
+            "unclear": 13
+          },
+          "forced": 17,
+          "both": 1,
+          "capped": 0,
+          "mean_sentence_chrf": 16.822361322357754
+        },
+        "VSO": {
+          "n": 46,
+          "labels": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 33,
+            "unclear": 13
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 33,
+            "unclear": 13
+          },
+          "forced": 31,
+          "both": 2,
+          "capped": 0,
+          "mean_sentence_chrf": 16.51483051824776
+        },
+        "VOS": {
+          "n": 46,
+          "labels": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 37,
+            "unclear": 9
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 37,
+            "unclear": 9
+          },
+          "forced": 23,
+          "both": 1,
+          "capped": 0,
+          "mean_sentence_chrf": 14.532240562362999
+        }
+      },
+      "all": {
+        "conditions": {
+          "observed": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 30,
+              "unclear": 15
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 30,
+              "unclear": 16
+            },
+            "forced": 33,
+            "both": 1,
+            "capped": 0,
+            "mean_sentence_chrf": 16.48882269524554
+          },
+          "front": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 28,
+              "unclear": 17
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 28,
+              "unclear": 18
+            },
+            "forced": 38,
+            "both": 2,
+            "capped": 0,
+            "mean_sentence_chrf": 17.227704365498518
+          },
+          "SOV": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 27,
+              "unclear": 18
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 27,
+              "unclear": 19
+            },
+            "forced": 39,
+            "both": 1,
+            "capped": 1,
+            "mean_sentence_chrf": 16.939849912319218
+          },
+          "OSV": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 31,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 31,
+              "unclear": 15
+            },
+            "forced": 15,
+            "both": 2,
+            "capped": 0,
+            "mean_sentence_chrf": 17.251587584615354
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "unflagged": {
+        "conditions": {
+          "observed": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 27,
+              "unclear": 15
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 27,
+              "unclear": 16
+            },
+            "forced": 32,
+            "both": 1,
+            "capped": 0,
+            "mean_sentence_chrf": 16.46844542445579
+          },
+          "front": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 17
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 18
+            },
+            "forced": 35,
+            "both": 2,
+            "capped": 0,
+            "mean_sentence_chrf": 16.997425111506832
+          },
+          "SOV": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 18
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 19
+            },
+            "forced": 36,
+            "both": 1,
+            "capped": 1,
+            "mean_sentence_chrf": 16.893287393815385
+          },
+          "OSV": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 28,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 28,
+              "unclear": 15
+            },
+            "forced": 14,
+            "both": 2,
+            "capped": 0,
+            "mean_sentence_chrf": 17.390875368677822
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "without_k10": {
+        "conditions": {
+          "observed": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 10
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 11
+            },
+            "forced": 23,
+            "both": 1,
+            "capped": 0,
+            "mean_sentence_chrf": 17.97485051986599
+          },
+          "front": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 22,
+              "unclear": 12
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 22,
+              "unclear": 13
+            },
+            "forced": 28,
+            "both": 2,
+            "capped": 0,
+            "mean_sentence_chrf": 18.94595214362705
+          },
+          "SOV": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 14
+            },
+            "forced": 29,
+            "both": 1,
+            "capped": 1,
+            "mean_sentence_chrf": 18.567629148019968
+          },
+          "OSV": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 9
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 10
+            },
+            "forced": 12,
+            "both": 2,
+            "capped": 0,
+            "mean_sentence_chrf": 18.70146560614104
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "object_before_subject": {
+        "conditions": {
+          "observed": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 9,
+              "unclear": 3
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 9,
+              "unclear": 3
+            },
+            "forced": 4,
+            "both": 0,
+            "capped": 0,
+            "mean_sentence_chrf": 16.349404424032652
+          },
+          "front": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 7,
+              "unclear": 5
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 7,
+              "unclear": 5
+            },
+            "forced": 9,
+            "both": 1,
+            "capped": 0,
+            "mean_sentence_chrf": 19.34092105980687
+          },
+          "SOV": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 7,
+              "unclear": 5
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 7,
+              "unclear": 5
+            },
+            "forced": 9,
+            "both": 0,
+            "capped": 0,
+            "mean_sentence_chrf": 18.902017454044888
+          },
+          "OSV": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 8,
+              "unclear": 4
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 8,
+              "unclear": 4
+            },
+            "forced": 3,
+            "both": 1,
+            "capped": 0,
+            "mean_sentence_chrf": 17.70617303031469
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "e1": {
+      "fixed": {
+        "SOV": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 24,
+            "unclear": 20
+          },
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 24,
+            "unclear": 21
+          },
+          "forced": 43,
+          "both": 3,
+          "capped": 5,
+          "mean_sentence_chrf": 21.76679197647047
+        },
+        "SVO": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 28,
+            "unclear": 16
+          },
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 28,
+            "unclear": 17
+          },
+          "forced": 42,
+          "both": 2,
+          "capped": 4,
+          "mean_sentence_chrf": 19.368702399510703
+        },
+        "OSV": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 28,
+            "unclear": 16
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 28,
+            "unclear": 18
+          },
+          "forced": 36,
+          "both": 3,
+          "capped": 3,
+          "mean_sentence_chrf": 19.612808101232144
+        },
+        "OVS": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 26,
+            "unclear": 18
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 26,
+            "unclear": 20
+          },
+          "forced": 31,
+          "both": 2,
+          "capped": 4,
+          "mean_sentence_chrf": 20.312963885060626
+        },
+        "VSO": {
+          "n": 46,
+          "labels": {
+            "preserved": 0,
+            "reversed": 1,
+            "missing": 29,
+            "unclear": 16
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 29,
+            "unclear": 17
+          },
+          "forced": 38,
+          "both": 2,
+          "capped": 7,
+          "mean_sentence_chrf": 17.91831231746132
+        },
+        "VOS": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 32,
+            "unclear": 12
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 32,
+            "unclear": 14
+          },
+          "forced": 33,
+          "both": 2,
+          "capped": 4,
+          "mean_sentence_chrf": 19.467834479069957
+        }
+      },
+      "all": {
+        "conditions": {
+          "observed": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 23,
+              "unclear": 21
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 23,
+              "unclear": 22
+            },
+            "forced": 39,
+            "both": 3,
+            "capped": 2,
+            "mean_sentence_chrf": 22.29362889359322
+          },
+          "front": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 25,
+              "unclear": 19
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 20
+            },
+            "forced": 41,
+            "both": 2,
+            "capped": 6,
+            "mean_sentence_chrf": 20.554138315788897
+          },
+          "SOV": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 24,
+              "unclear": 20
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 21
+            },
+            "forced": 43,
+            "both": 3,
+            "capped": 5,
+            "mean_sentence_chrf": 21.76679197647047
+          },
+          "OSV": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 28,
+              "unclear": 16
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 28,
+              "unclear": 18
+            },
+            "forced": 36,
+            "both": 3,
+            "capped": 3,
+            "mean_sentence_chrf": 19.612808101232144
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "unflagged": {
+        "conditions": {
+          "observed": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 21,
+              "unclear": 20
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 21
+            },
+            "forced": 38,
+            "both": 3,
+            "capped": 2,
+            "mean_sentence_chrf": 22.159569245594394
+          },
+          "front": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 23,
+              "unclear": 18
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 23,
+              "unclear": 19
+            },
+            "forced": 38,
+            "both": 2,
+            "capped": 5,
+            "mean_sentence_chrf": 20.76271445580129
+          },
+          "SOV": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 22,
+              "unclear": 19
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 22,
+              "unclear": 20
+            },
+            "forced": 40,
+            "both": 3,
+            "capped": 4,
+            "mean_sentence_chrf": 21.95435916023884
+          },
+          "OSV": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 26,
+              "unclear": 15
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 26,
+              "unclear": 17
+            },
+            "forced": 34,
+            "both": 3,
+            "capped": 3,
+            "mean_sentence_chrf": 18.939224574499693
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "without_k10": {
+        "conditions": {
+          "observed": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 19,
+              "unclear": 15
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 19,
+              "unclear": 15
+            },
+            "forced": 28,
+            "both": 3,
+            "capped": 2,
+            "mean_sentence_chrf": 23.331465778628623
+          },
+          "front": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 13
+            },
+            "forced": 30,
+            "both": 2,
+            "capped": 6,
+            "mean_sentence_chrf": 21.0452781620858
+          },
+          "SOV": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 20,
+              "unclear": 14
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 20,
+              "unclear": 14
+            },
+            "forced": 32,
+            "both": 3,
+            "capped": 5,
+            "mean_sentence_chrf": 22.639051544695864
+          },
+          "OSV": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 23,
+              "unclear": 11
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 23,
+              "unclear": 12
+            },
+            "forced": 27,
+            "both": 3,
+            "capped": 3,
+            "mean_sentence_chrf": 20.051488255152268
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "object_before_subject": {
+        "conditions": {
+          "observed": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 6,
+              "unclear": 6
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 6,
+              "unclear": 6
+            },
+            "forced": 8,
+            "both": 1,
+            "capped": 0,
+            "mean_sentence_chrf": 24.836404995198244
+          },
+          "front": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 8,
+              "unclear": 4
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 8,
+              "unclear": 4
+            },
+            "forced": 10,
+            "both": 0,
+            "capped": 4,
+            "mean_sentence_chrf": 18.580374981850007
+          },
+          "SOV": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 7,
+              "unclear": 5
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 7,
+              "unclear": 5
+            },
+            "forced": 10,
+            "both": 1,
+            "capped": 3,
+            "mean_sentence_chrf": 20.96972564778095
+          },
+          "OSV": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 8,
+              "unclear": 4
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 8,
+              "unclear": 4
+            },
+            "forced": 7,
+            "both": 1,
+            "capped": 1,
+            "mean_sentence_chrf": 22.88242384925485
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "e2": {
+      "fixed": {
+        "SOV": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 25,
+            "unclear": 19
+          },
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 25,
+            "unclear": 20
+          },
+          "forced": 43,
+          "both": 3,
+          "capped": 4,
+          "mean_sentence_chrf": 21.949613652704958
+        },
+        "SVO": {
+          "n": 46,
+          "labels": {
+            "preserved": 3,
+            "reversed": 1,
+            "missing": 28,
+            "unclear": 14
+          },
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 28,
+            "unclear": 17
+          },
+          "forced": 43,
+          "both": 3,
+          "capped": 4,
+          "mean_sentence_chrf": 19.760356971629772
+        },
+        "OSV": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 31,
+            "unclear": 13
+          },
+          "strict": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 31,
+            "unclear": 14
+          },
+          "forced": 35,
+          "both": 4,
+          "capped": 3,
+          "mean_sentence_chrf": 20.831720886117886
+        },
+        "OVS": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 1,
+            "missing": 31,
+            "unclear": 13
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 31,
+            "unclear": 15
+          },
+          "forced": 29,
+          "both": 2,
+          "capped": 5,
+          "mean_sentence_chrf": 19.390123921038622
+        },
+        "VSO": {
+          "n": 46,
+          "labels": {
+            "preserved": 0,
+            "reversed": 1,
+            "missing": 30,
+            "unclear": 15
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 30,
+            "unclear": 16
+          },
+          "forced": 38,
+          "both": 1,
+          "capped": 9,
+          "mean_sentence_chrf": 17.394590677296385
+        },
+        "VOS": {
+          "n": 46,
+          "labels": {
+            "preserved": 1,
+            "reversed": 0,
+            "missing": 34,
+            "unclear": 11
+          },
+          "strict": {
+            "preserved": 0,
+            "reversed": 0,
+            "missing": 34,
+            "unclear": 12
+          },
+          "forced": 31,
+          "both": 0,
+          "capped": 4,
+          "mean_sentence_chrf": 17.92128800332051
+        }
+      },
+      "all": {
+        "conditions": {
+          "observed": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 29,
+              "unclear": 15
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 29,
+              "unclear": 16
+            },
+            "forced": 41,
+            "both": 2,
+            "capped": 4,
+            "mean_sentence_chrf": 20.91718846616878
+          },
+          "front": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 26,
+              "unclear": 18
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 26,
+              "unclear": 19
+            },
+            "forced": 42,
+            "both": 3,
+            "capped": 5,
+            "mean_sentence_chrf": 21.13538613038082
+          },
+          "SOV": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 25,
+              "unclear": 19
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 20
+            },
+            "forced": 43,
+            "both": 3,
+            "capped": 4,
+            "mean_sentence_chrf": 21.949613652704958
+          },
+          "OSV": {
+            "n": 46,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 31,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 31,
+              "unclear": 14
+            },
+            "forced": 35,
+            "both": 4,
+            "capped": 3,
+            "mean_sentence_chrf": 20.831720886117886
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 46,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "unflagged": {
+        "conditions": {
+          "observed": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 26,
+              "unclear": 15
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 26,
+              "unclear": 16
+            },
+            "forced": 39,
+            "both": 2,
+            "capped": 3,
+            "mean_sentence_chrf": 20.90406799512359
+          },
+          "front": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 25,
+              "unclear": 16
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 17
+            },
+            "forced": 39,
+            "both": 3,
+            "capped": 4,
+            "mean_sentence_chrf": 20.88559923821927
+          },
+          "SOV": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 24,
+              "unclear": 17
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 18
+            },
+            "forced": 40,
+            "both": 3,
+            "capped": 4,
+            "mean_sentence_chrf": 21.640793150307413
+          },
+          "OSV": {
+            "n": 43,
+            "labels": {
+              "preserved": 1,
+              "reversed": 1,
+              "missing": 28,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 28,
+              "unclear": 14
+            },
+            "forced": 32,
+            "both": 4,
+            "capped": 3,
+            "mean_sentence_chrf": 20.334064803731774
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 43,
+          "clusters": 10,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "without_k10": {
+        "conditions": {
+          "observed": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 10
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 24,
+              "unclear": 10
+            },
+            "forced": 30,
+            "both": 2,
+            "capped": 4,
+            "mean_sentence_chrf": 21.473012087266333
+          },
+          "front": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 13
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 21,
+              "unclear": 13
+            },
+            "forced": 31,
+            "both": 3,
+            "capped": 5,
+            "mean_sentence_chrf": 21.75978616023073
+          },
+          "SOV": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 20,
+              "unclear": 14
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 20,
+              "unclear": 14
+            },
+            "forced": 32,
+            "both": 3,
+            "capped": 4,
+            "mean_sentence_chrf": 22.82991376099959
+          },
+          "OSV": {
+            "n": 35,
+            "labels": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 9
+            },
+            "strict": {
+              "preserved": 1,
+              "reversed": 0,
+              "missing": 25,
+              "unclear": 9
+            },
+            "forced": 26,
+            "both": 4,
+            "capped": 3,
+            "mean_sentence_chrf": 21.772928360680815
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 35,
+          "clusters": 9,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      },
+      "object_before_subject": {
+        "conditions": {
+          "observed": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 9,
+              "unclear": 3
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 9,
+              "unclear": 3
+            },
+            "forced": 9,
+            "both": 0,
+            "capped": 1,
+            "mean_sentence_chrf": 21.571439947252156
+          },
+          "front": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 6,
+              "unclear": 6
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 6,
+              "unclear": 6
+            },
+            "forced": 10,
+            "both": 1,
+            "capped": 2,
+            "mean_sentence_chrf": 22.528363593333577
+          },
+          "SOV": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 6,
+              "unclear": 6
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 6,
+              "unclear": 6
+            },
+            "forced": 10,
+            "both": 1,
+            "capped": 2,
+            "mean_sentence_chrf": 22.692231124533176
+          },
+          "OSV": {
+            "n": 12,
+            "labels": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 9,
+              "unclear": 3
+            },
+            "strict": {
+              "preserved": 0,
+              "reversed": 0,
+              "missing": 9,
+              "unclear": 3
+            },
+            "forced": 8,
+            "both": 1,
+            "capped": 1,
+            "mean_sentence_chrf": 23.687578933205636
+          }
+        },
+        "front_minus_observed": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "strict_front_minus_observed": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        },
+        "sov_minus_osv": {
+          "delta": 0.0,
+          "n": 12,
+          "clusters": 5,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "draws": 2000,
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    }
+  }
+}

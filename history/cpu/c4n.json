@@ -1,0 +1,429 @@
+{
+  "steps": {
+    "128": {
+      "decisions": 2720,
+      "n": 2680,
+      "target_ties": 40,
+      "zero_distance": 20,
+      "policies": {
+        "raw": {
+          "queries": 680.0,
+          "on_ties": 40.0,
+          "errors": 295.0,
+          "rate": 0.11007462686567164,
+          "fixes": 97.0,
+          "losses": 50.0,
+          "unscorable_queries_at_zero_distance": 20.0,
+          "mean_distance_requested": 15.943310069095036
+        },
+        "relative": {
+          "queries": 680.0,
+          "on_ties": 20.0,
+          "errors": 274.0,
+          "rate": 0.10223880597014925,
+          "fixes": 111.0,
+          "losses": 43.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 40.00722305248793
+        },
+        "one": {
+          "queries": 0.0,
+          "on_ties": 0.0,
+          "errors": 342.0,
+          "rate": 0.12761194029850748,
+          "fixes": 0.0,
+          "losses": 0.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": null
+        },
+        "two": {
+          "queries": 2720.0,
+          "on_ties": 40.0,
+          "errors": 268.0,
+          "rate": 0.1,
+          "fixes": 140.0,
+          "losses": 66.0,
+          "unscorable_queries_at_zero_distance": 20.0,
+          "mean_distance_requested": 38.464803520180894
+        },
+        "random": {
+          "queries": 680.0,
+          "on_ties": 10.0,
+          "errors": 323.5,
+          "rate": 0.1207089552238806,
+          "fixes": 35.0,
+          "losses": 16.5,
+          "unscorable_queries_at_zero_distance": 5.0,
+          "mean_distance_requested": 38.464803520180894
+        }
+      },
+      "moves": {
+        "shifted": 276.0,
+        "fixed": 37.0,
+        "introduced": 16.0,
+        "gained_on_new": 22.0,
+        "gained_on_dropped": -1.0
+      },
+      "paired": {
+        "i": {
+          "clusters": 136,
+          "delta": -0.007835820895522387,
+          "draws": 10000,
+          "ci95": [
+            -0.017669172932330827,
+            0.0022062908496731965
+          ],
+          "ci995": [
+            -0.02269247990815155,
+            0.005882461873638366
+          ]
+        },
+        "chapter": {
+          "clusters": 7,
+          "delta": -0.007835820895522387,
+          "draws": 10000,
+          "ci95": [
+            -0.016185374753770142,
+            0.0012376237623762376
+          ],
+          "ci995": [
+            -0.017796610169491526,
+            0.002654867256637168
+          ]
+        }
+      },
+      "omit_chapter": {
+        "5": -0.007954545454545454,
+        "6": -0.0033980582524271844,
+        "7": -0.004756637168141593,
+        "8": -0.007894736842105263,
+        "9": -0.006597222222222222,
+        "10": -0.009821428571428571,
+        "11": -0.010679611650485437
+      }
+    },
+    "256": {
+      "decisions": 3160,
+      "n": 3080,
+      "target_ties": 80,
+      "zero_distance": 0,
+      "policies": {
+        "raw": {
+          "queries": 790.0,
+          "on_ties": 80.0,
+          "errors": 377.0,
+          "rate": 0.1224025974025974,
+          "fixes": 85.0,
+          "losses": 54.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 19.843526818110696
+        },
+        "relative": {
+          "queries": 790.0,
+          "on_ties": 80.0,
+          "errors": 380.0,
+          "rate": 0.12337662337662338,
+          "fixes": 94.0,
+          "losses": 66.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 40.17217200527292
+        },
+        "one": {
+          "queries": 0.0,
+          "on_ties": 0.0,
+          "errors": 408.0,
+          "rate": 0.13246753246753246,
+          "fixes": 0.0,
+          "losses": 0.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": null
+        },
+        "two": {
+          "queries": 3160.0,
+          "on_ties": 80.0,
+          "errors": 360.0,
+          "rate": 0.11688311688311688,
+          "fixes": 139.0,
+          "losses": 91.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 43.86424215578377
+        },
+        "random": {
+          "queries": 790.0,
+          "on_ties": 20.0,
+          "errors": 396.0,
+          "rate": 0.12857142857142856,
+          "fixes": 34.75,
+          "losses": 22.75,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 43.86424215578377
+        }
+      },
+      "moves": {
+        "shifted": 260.0,
+        "fixed": 23.0,
+        "introduced": 26.0,
+        "gained_on_new": 5.0,
+        "gained_on_dropped": -8.0
+      },
+      "paired": {
+        "i": {
+          "clusters": 158,
+          "delta": 0.000974025974025974,
+          "draws": 10000,
+          "ci95": [
+            -0.005732484076433121,
+            0.008169934640522876
+          ],
+          "ci995": [
+            -0.00915047729618163,
+            0.011274695239938117
+          ]
+        },
+        "chapter": {
+          "clusters": 7,
+          "delta": 0.000974025974025974,
+          "draws": 10000,
+          "ci95": [
+            -0.005833333333333334,
+            0.009872611464968152
+          ],
+          "ci995": [
+            -0.007608695652173913,
+            0.011419753086419753
+          ]
+        }
+      },
+      "omit_chapter": {
+        "5": 0.0009933774834437086,
+        "6": 0.006301652892561983,
+        "7": 0.002325581395348837,
+        "8": 0.000986842105263158,
+        "9": 0.0024,
+        "10": -0.0040650406504065045,
+        "11": -0.0014227642276422765
+      }
+    },
+    "384": {
+      "decisions": 3140,
+      "n": 3072,
+      "target_ties": 68,
+      "zero_distance": 20,
+      "policies": {
+        "raw": {
+          "queries": 785.0,
+          "on_ties": 68.0,
+          "errors": 316.0,
+          "rate": 0.10286458333333333,
+          "fixes": 86.0,
+          "losses": 50.0,
+          "unscorable_queries_at_zero_distance": 20.0,
+          "mean_distance_requested": 23.798892375664646
+        },
+        "relative": {
+          "queries": 785.0,
+          "on_ties": 44.0,
+          "errors": 325.25,
+          "rate": 0.10587565104166667,
+          "fixes": 85.75,
+          "losses": 59.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 44.16574111691213
+        },
+        "one": {
+          "queries": 0.0,
+          "on_ties": 0.0,
+          "errors": 352.0,
+          "rate": 0.11458333333333333,
+          "fixes": 0.0,
+          "losses": 0.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": null
+        },
+        "two": {
+          "queries": 3140.0,
+          "on_ties": 68.0,
+          "errors": 320.0,
+          "rate": 0.10416666666666667,
+          "fixes": 121.0,
+          "losses": 89.0,
+          "unscorable_queries_at_zero_distance": 20.0,
+          "mean_distance_requested": 44.062869898721324
+        },
+        "random": {
+          "queries": 785.0,
+          "on_ties": 17.0,
+          "errors": 344.0,
+          "rate": 0.11197916666666667,
+          "fixes": 30.25,
+          "losses": 22.25,
+          "unscorable_queries_at_zero_distance": 5.0,
+          "mean_distance_requested": 44.062869898721324
+        }
+      },
+      "moves": {
+        "shifted": 288.0,
+        "fixed": 10.0,
+        "introduced": 19.25,
+        "gained_on_new": -9.0,
+        "gained_on_dropped": -0.25
+      },
+      "paired": {
+        "i": {
+          "clusters": 157,
+          "delta": 0.0030110677083333335,
+          "draws": 10000,
+          "ci95": [
+            -0.006250406901041667,
+            0.00714974293059126
+          ],
+          "ci995": [
+            -0.009702552460476134,
+            0.009692541953982557
+          ]
+        },
+        "chapter": {
+          "clusters": 7,
+          "delta": 0.0030110677083333335,
+          "draws": 10000,
+          "ci95": [
+            -0.005064023675574308,
+            0.007575757575757576
+          ],
+          "ci995": [
+            -0.00958994708994709,
+            0.012413793103448275
+          ]
+        }
+      },
+      "omit_chapter": {
+        "5": 0.0032981530343007917,
+        "6": 0.003700657894736842,
+        "7": -0.0015267175572519084,
+        "8": 0.002638522427440633,
+        "9": 0.0,
+        "10": -0.0004078303425774878,
+        "11": 0.0033444816053511705
+      }
+    },
+    "512": {
+      "decisions": 3260,
+      "n": 3260,
+      "target_ties": 0,
+      "zero_distance": 0,
+      "policies": {
+        "raw": {
+          "queries": 815.0,
+          "on_ties": 0.0,
+          "errors": 365.75,
+          "rate": 0.11219325153374234,
+          "fixes": 123.0,
+          "losses": 56.75,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 28.97614566500615
+        },
+        "relative": {
+          "queries": 815.0,
+          "on_ties": 0.0,
+          "errors": 369.0,
+          "rate": 0.11319018404907975,
+          "fixes": 130.0,
+          "losses": 67.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 46.289766353048726
+        },
+        "one": {
+          "queries": 0.0,
+          "on_ties": 0.0,
+          "errors": 432.0,
+          "rate": 0.1325153374233129,
+          "fixes": 0.0,
+          "losses": 0.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": null
+        },
+        "two": {
+          "queries": 3260.0,
+          "on_ties": 0.0,
+          "errors": 334.0,
+          "rate": 0.10245398773006135,
+          "fixes": 178.0,
+          "losses": 80.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 48.99425914054363
+        },
+        "random": {
+          "queries": 815.0,
+          "on_ties": 0.0,
+          "errors": 407.5,
+          "rate": 0.125,
+          "fixes": 44.5,
+          "losses": 20.0,
+          "unscorable_queries_at_zero_distance": 0.0,
+          "mean_distance_requested": 48.99425914054363
+        }
+      },
+      "moves": {
+        "shifted": 280.0,
+        "fixed": 24.0,
+        "introduced": 27.25,
+        "gained_on_new": 11.75,
+        "gained_on_dropped": -15.0
+      },
+      "paired": {
+        "i": {
+          "clusters": 163,
+          "delta": 0.0009969325153374234,
+          "draws": 10000,
+          "ci95": [
+            -0.00705521472392638,
+            0.008130751533742304
+          ],
+          "ci995": [
+            -0.010122699386503068,
+            0.011733320552147278
+          ]
+        },
+        "chapter": {
+          "clusters": 7,
+          "delta": 0.0009969325153374234,
+          "draws": 10000,
+          "ci95": [
+            -0.004491017964071856,
+            0.011940298507462687
+          ],
+          "ci995": [
+            -0.00692090395480226,
+            0.01714311708860765
+          ]
+        }
+      },
+      "omit_chapter": {
+        "5": 0.0012422360248447205,
+        "6": 0.002810077519379845,
+        "7": 0.0007246376811594203,
+        "8": 0.0012422360248447205,
+        "9": -0.002255639097744361,
+        "10": 0.005859375,
+        "11": 0.000390625
+      }
+    }
+  },
+  "primary": {
+    "before": 0.10286458333333333,
+    "after": 0.10587565104166667,
+    "higher": false,
+    "unit": "rate",
+    "scale": 100,
+    "delta": 0.0030110677083333335,
+    "ci95": [
+      -0.006250406901041667,
+      0.00714974293059126
+    ],
+    "ci995": [
+      -0.009702552460476134,
+      0.009692541953982557
+    ],
+    "draws": 10000
+  }
+}

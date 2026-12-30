@@ -1,0 +1,516 @@
+{
+  "analysis": "9e68f423d6c6ac96ca2b7407a876abf8e86eb7f5f5b910f6be06c6b9f6c01618",
+  "comparisons": [
+    {
+      "candidate": "association",
+      "cap": {
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 20,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 480,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 20
+        }
+      },
+      "changed": 204,
+      "control": "e1_block2",
+      "families_changed": 20,
+      "joint": {
+        "both_down": 91,
+        "both_up": 37,
+        "other": 76,
+        "unscored": 0
+      },
+      "metrics": {
+        "bleu": {
+          "after": 1.7066114127334628,
+          "alternative": "association",
+          "before": 1.550538975670621,
+          "ci95": [
+            0.02511006840658555,
+            0.3431762048732501
+          ],
+          "ci975": [
+            0.0100541296661758,
+            0.373927798473978
+          ],
+          "control": "e1_block2",
+          "delta": 0.1560724370628419,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.18306529044949804,
+          "leave_min": 0.09513100367844696,
+          "leave_positive": 20,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 8,
+          "positive_groups": 12,
+          "raw_difference": 0.1560724370628419
+        },
+        "bleurt": {
+          "after": 0.4008937946520746,
+          "alternative": "association",
+          "before": 0.40210651472831765,
+          "ci95": [
+            -0.0036466396537920094,
+            0.0011330979596823412
+          ],
+          "ci975": [
+            -0.003966718060740606,
+            0.0014383491571061556
+          ],
+          "control": "e1_block2",
+          "delta": -0.0012127200762430679,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -0.0005588416467633417,
+          "leave_min": -0.0016378815890403797,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 13,
+          "positive_groups": 7,
+          "raw_difference": -0.0012127200762430679
+        },
+        "chrf": {
+          "after": 21.55579039769365,
+          "alternative": "association",
+          "before": 21.899839082277726,
+          "ci95": [
+            -0.5910816241769843,
+            -0.10093792544367922
+          ],
+          "ci975": [
+            -0.6280043560182509,
+            -0.06785249123587109
+          ],
+          "control": "e1_block2",
+          "delta": -0.34404868458407734,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -0.2959951998063559,
+          "leave_min": -0.3874425528184666,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 14,
+          "positive_groups": 6,
+          "raw_difference": -0.34404868458407734
+        },
+        "chrfpp": {
+          "after": 20.322366992206682,
+          "alternative": "association",
+          "before": 20.62723119381057,
+          "ci95": [
+            -0.5441927230560172,
+            -0.06969835337301575
+          ],
+          "ci975": [
+            -0.575286418655049,
+            -0.03470316295953199
+          ],
+          "control": "e1_block2",
+          "delta": -0.3048642016038876,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -0.26101871413529665,
+          "leave_min": -0.35093533430439905,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 14,
+          "positive_groups": 6,
+          "raw_difference": -0.3048642016038876
+        },
+        "comet": {
+          "after": 0.5285706112161279,
+          "alternative": "association",
+          "before": 0.5354834311331312,
+          "ci95": [
+            -0.009856345529357638,
+            -0.003997343963322534
+          ],
+          "ci975": [
+            -0.010273946401818338,
+            -0.0035773484494227028
+          ],
+          "control": "e1_block2",
+          "delta": -0.006912819917003321,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -0.006081547849533853,
+          "leave_min": -0.007536578596683996,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 17,
+          "positive_groups": 3,
+          "raw_difference": -0.006912819917003321
+        },
+        "metricx": {
+          "after": 17.103893586993216,
+          "alternative": "association",
+          "before": 16.914088994264603,
+          "ci95": [
+            -0.3370626596858094,
+            -0.043954979553818
+          ],
+          "ci975": [
+            -0.3565768481045947,
+            -0.022350320617359466
+          ],
+          "control": "e1_block2",
+          "delta": -0.18980459272861339,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -0.16174725796047085,
+          "leave_min": -0.22053463521756456,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 14,
+          "positive_groups": 6,
+          "raw_difference": 0.18980459272861339
+        }
+      }
+    },
+    {
+      "candidate": "association",
+      "cap": {
+        "after": 0,
+        "before": 0,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 20,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 480,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 20
+        }
+      },
+      "changed": 237,
+      "control": "e1_block3",
+      "families_changed": 20,
+      "joint": {
+        "both_down": 50,
+        "both_up": 87,
+        "other": 100,
+        "unscored": 0
+      },
+      "metrics": {
+        "bleu": {
+          "after": 1.7066114127334628,
+          "alternative": "association",
+          "before": 1.7237743021777021,
+          "ci95": [
+            -0.32158486091751637,
+            0.26392542975802047
+          ],
+          "ci975": [
+            -0.3683319673503081,
+            0.3094771977571771
+          ],
+          "control": "e1_block3",
+          "delta": -0.01716288944423927,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.05433373127087604,
+          "leave_min": -0.09495413349989534,
+          "leave_positive": 5,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 8,
+          "positive_groups": 12,
+          "raw_difference": -0.01716288944423927
+        },
+        "bleurt": {
+          "after": 0.4008937946520746,
+          "alternative": "association",
+          "before": 0.39776895558461545,
+          "ci95": [
+            0.0014295346817622624,
+            0.004694598518156767
+          ],
+          "ci975": [
+            0.0011851616440496282,
+            0.004912155275233123
+          ],
+          "control": "e1_block3",
+          "delta": 0.0031248390674591398,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.003611125117331193,
+          "leave_min": 0.0028071383569847064,
+          "leave_positive": 20,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 3,
+          "positive_groups": 17,
+          "raw_difference": 0.0031248390674591398
+        },
+        "chrf": {
+          "after": 21.55579039769365,
+          "alternative": "association",
+          "before": 21.661988493254633,
+          "ci95": [
+            -0.44575544682836865,
+            0.24000304103307846
+          ],
+          "ci975": [
+            -0.4970056225854594,
+            0.29397598108630374
+          ],
+          "control": "e1_block3",
+          "delta": -0.10619809556098403,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.000585272404855175,
+          "leave_min": -0.16716560320310947,
+          "leave_positive": 1,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 12,
+          "positive_groups": 8,
+          "raw_difference": -0.10619809556098403
+        },
+        "chrfpp": {
+          "after": 20.322366992206682,
+          "alternative": "association",
+          "before": 20.243546910402912,
+          "ci95": [
+            -0.22292320300619436,
+            0.3866798926843591
+          ],
+          "ci975": [
+            -0.2718337594508934,
+            0.4360905668884395
+          ],
+          "control": "e1_block3",
+          "delta": 0.07882008180376943,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.1635247784570666,
+          "leave_min": 0.019783386836103034,
+          "leave_positive": 20,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 8,
+          "positive_groups": 12,
+          "raw_difference": 0.07882008180376943
+        },
+        "comet": {
+          "after": 0.5285706112161279,
+          "alternative": "association",
+          "before": 0.5176765667274594,
+          "ci95": [
+            0.008088188217952841,
+            0.013748705132553987
+          ],
+          "ci975": [
+            0.00766802974976597,
+            0.014112797547907912
+          ],
+          "control": "e1_block3",
+          "delta": 0.010894044488668486,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.011341613243546322,
+          "leave_min": 0.010208787625295979,
+          "leave_positive": 20,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 20,
+          "raw_difference": 0.010894044488668486
+        },
+        "metricx": {
+          "after": 17.103893586993216,
+          "alternative": "association",
+          "before": 17.19880098203818,
+          "ci95": [
+            -0.00828477015098148,
+            0.20563768707215896
+          ],
+          "ci975": [
+            -0.021171866556009576,
+            0.22097725739081694
+          ],
+          "control": "e1_block3",
+          "delta": 0.09490739504496304,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.1154871070594119,
+          "leave_min": 0.06795840305194645,
+          "leave_positive": 20,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 8,
+          "positive_groups": 12,
+          "raw_difference": -0.09490739504496304
+        }
+      }
+    }
+  ],
+  "correct_source_vs_shifted": {
+    "bleurt": {
+      "ci95": [
+        -0.0014145283701105253,
+        0.0019145070259562788
+      ],
+      "ci975": [
+        -0.0016021949839260842,
+        0.0022302793957189567
+      ],
+      "delta": 0.00014904267672035404,
+      "draws": 10000,
+      "groups": 20,
+      "leave_max": 0.00040967374691489126,
+      "leave_min": -0.00043856633598344385,
+      "leave_positive": 16,
+      "matched": 0.4008937946520746,
+      "n": 480,
+      "negative_groups": 12,
+      "positive_groups": 8,
+      "shifted": 0.4007447519753542
+    },
+    "comet": {
+      "ci95": [
+        -0.0010045216661981405,
+        0.0029049933810407907
+      ],
+      "ci975": [
+        -0.0012741578090935935,
+        0.00318466052801038
+      ],
+      "delta": 0.0008643517477644824,
+      "draws": 10000,
+      "groups": 20,
+      "leave_max": 0.0012312241290744993,
+      "leave_min": 0.0002921200765852352,
+      "leave_positive": 20,
+      "matched": 0.5285706112161279,
+      "n": 480,
+      "negative_groups": 8,
+      "positive_groups": 12,
+      "shifted": 0.5277062594683634
+    },
+    "metricx": {
+      "ci95": [
+        -0.05856430302063627,
+        0.09416785273287025
+      ],
+      "ci975": [
+        -0.06863086219463085,
+        0.10569905823303602
+      ],
+      "delta": 0.016986034976111498,
+      "draws": 10000,
+      "groups": 20,
+      "leave_max": 0.033269028914602164,
+      "leave_min": -0.006805593507331738,
+      "leave_positive": 19,
+      "matched": 17.103893586993216,
+      "n": 480,
+      "negative_groups": 8,
+      "positive_groups": 12,
+      "shifted": 17.120879621969326
+    }
+  },
+  "draws": 10000,
+  "exploratory": true,
+  "families": 20,
+  "n": 480,
+  "proof": {
+    "changed_by_shift": [
+      129,
+      118,
+      118
+    ],
+    "changed_text_by_shift": [
+      129,
+      118,
+      118
+    ],
+    "choices": "36009473979ee62f4c5c5fa6282dd54b1fc5a6fecd3c693064d0ad6350cb0295",
+    "choices_by_arm": {
+      "e1_block2": 276,
+      "e1_block3": 204
+    },
+    "code": "5d89b456235ddad71befb7005cd41313870bbdb1b9df264702a292c57935dad5",
+    "compared": 4426,
+    "distinct_utility": 417,
+    "n": 480,
+    "observed": 3614,
+    "priority": [
+      "e1_block2",
+      "e1_block3"
+    ],
+    "protocol": "b95d1340dee81d154b61663550f59f1ec9ce07eb47f597250848afbb35e7fd60",
+    "raw": "58484857b907e84091ab23fb241fff0a63cc538f9c9631d9f65a0319e8909970",
+    "study": "early",
+    "training": {
+      "data": "12d9143a9f483116e68791fa7f683f52ba60199c",
+      "eligible_unique": 256677,
+      "excluded_families": 33,
+      "families": 10,
+      "ids": "92bf38cf69f2de7fe0b9092eb56a0ce25f5e1e6bbbd4623a78979e5a886cf3a1",
+      "margin": 5000,
+      "members": "31b21ea189e2dac4b700e132e2f96aca5e0a29b31d448f158568f85738d98024",
+      "plan": "b95d1340dee81d154b61663550f59f1ec9ce07eb47f597250848afbb35e7fd60",
+      "quotas": [
+        20,
+        151,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000,
+        5000
+      ],
+      "train_rows": 40171
+    }
+  },
+  "seed": 42,
+  "study": "H1.4 transfer"
+}

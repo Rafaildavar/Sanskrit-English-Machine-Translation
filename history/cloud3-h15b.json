@@ -1,0 +1,383 @@
+{
+  "analysis": "cff94a5ae424ce8a4fb9bd19e1238110fc0797087d4b3e6e81c6b7af7382f8e3",
+  "comparisons": [
+    {
+      "candidate": "na_guard",
+      "cap": {
+        "after": 2,
+        "before": 2,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 20,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 480,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 20
+        }
+      },
+      "changed": 0,
+      "control": "global3",
+      "families_changed": 0,
+      "joint": {
+        "both_down": 0,
+        "both_up": 0,
+        "other": 0,
+        "unscored": 0
+      },
+      "metrics": {
+        "bleu": {
+          "after": 1.6368483381060985,
+          "alternative": "na_guard",
+          "before": 1.6368483381060985,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci975": [
+            0.0,
+            0.0
+          ],
+          "control": "global3",
+          "delta": 0.0,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.0,
+          "leave_min": 0.0,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "raw_difference": 0.0
+        },
+        "bleurt": {
+          "after": 0.39904237631708384,
+          "alternative": "na_guard",
+          "before": 0.39904237631708384,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci975": [
+            0.0,
+            0.0
+          ],
+          "control": "global3",
+          "delta": 0.0,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.0,
+          "leave_min": 0.0,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "raw_difference": 0.0
+        },
+        "chrf": {
+          "after": 20.670193244992756,
+          "alternative": "na_guard",
+          "before": 20.670193244992756,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci975": [
+            0.0,
+            0.0
+          ],
+          "control": "global3",
+          "delta": 0.0,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.0,
+          "leave_min": 0.0,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "raw_difference": 0.0
+        },
+        "chrfpp": {
+          "after": 19.356210269074246,
+          "alternative": "na_guard",
+          "before": 19.356210269074246,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci975": [
+            0.0,
+            0.0
+          ],
+          "control": "global3",
+          "delta": 0.0,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.0,
+          "leave_min": 0.0,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "raw_difference": 0.0
+        },
+        "comet": {
+          "after": 0.5159854168693224,
+          "alternative": "na_guard",
+          "before": 0.5159854168693224,
+          "ci95": [
+            0.0,
+            0.0
+          ],
+          "ci975": [
+            0.0,
+            0.0
+          ],
+          "control": "global3",
+          "delta": 0.0,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": 0.0,
+          "leave_min": 0.0,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "raw_difference": 0.0
+        },
+        "metricx": {
+          "after": 17.52610248923302,
+          "alternative": "na_guard",
+          "before": 17.52610248923302,
+          "ci95": [
+            -0.0,
+            0.0
+          ],
+          "ci975": [
+            -0.0,
+            0.0
+          ],
+          "control": "global3",
+          "delta": -0.0,
+          "draws": 10000,
+          "families": 20,
+          "leave_max": -0.0,
+          "leave_min": -0.0,
+          "leave_positive": 0,
+          "missing": 0,
+          "n": 480,
+          "negative_groups": 0,
+          "positive_groups": 0,
+          "raw_difference": 0.0
+        }
+      }
+    }
+  ],
+  "draws": 10000,
+  "exploratory": true,
+  "families": 20,
+  "n": 480,
+  "panels": {
+    "all": {
+      "counts": {
+        "global3": {
+          "both": 77,
+          "extra": 43,
+          "gold": 124,
+          "n": 480,
+          "omitted": 47,
+          "present": 120
+        },
+        "na_guard": {
+          "both": 77,
+          "extra": 43,
+          "gold": 124,
+          "n": 480,
+          "omitted": 47,
+          "present": 120
+        }
+      },
+      "matched": {
+        "after": 390,
+        "before": 390,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 20,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 480,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 20
+        }
+      }
+    },
+    "other": {
+      "counts": {
+        "global3": {
+          "both": 24,
+          "extra": 34,
+          "gold": 69,
+          "n": 416,
+          "omitted": 45,
+          "present": 58
+        },
+        "na_guard": {
+          "both": 24,
+          "extra": 34,
+          "gold": 69,
+          "n": 416,
+          "omitted": 45,
+          "present": 58
+        }
+      },
+      "matched": {
+        "after": 337,
+        "before": 337,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 20,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 416,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 20
+        }
+      }
+    },
+    "signaled": {
+      "counts": {
+        "global3": {
+          "both": 53,
+          "extra": 9,
+          "gold": 55,
+          "n": 64,
+          "omitted": 2,
+          "present": 62
+        },
+        "na_guard": {
+          "both": 53,
+          "extra": 9,
+          "gold": 55,
+          "n": 64,
+          "omitted": 2,
+          "present": 62
+        }
+      },
+      "matched": {
+        "after": 53,
+        "before": 53,
+        "ci95": [
+          0.0,
+          0.0
+        ],
+        "ci975": [
+          0.0,
+          0.0
+        ],
+        "delta": 0.0,
+        "draws": 10000,
+        "gains": 0,
+        "groups": 19,
+        "leave_max": 0.0,
+        "leave_min": 0.0,
+        "leave_positive": 0,
+        "losses": 0,
+        "n": 64,
+        "negative_groups": 0,
+        "positive_groups": 0,
+        "signs": {
+          "informative": 0,
+          "negative": 0,
+          "p_two_sided": null,
+          "positive": 0,
+          "ties": 19
+        }
+      }
+    }
+  },
+  "proof": {
+    "choices": "ea72e5b90ea99a085aaf3a3e8a351d6c3663c5c67b4c67384c50fc0635b52998",
+    "code": "2b2abd1655e3154490aeca15001915de8c81fd72b9eca875040cae5fd2152eee",
+    "inputs": "d8474df8ccce83318ed85ead4afa939b6893c050127680b2aa9f7b9a8fe835fa",
+    "order": [
+      "global3",
+      "soft2",
+      "window32"
+    ],
+    "picked": {
+      "global3": 480
+    },
+    "protocol": "881ec05f209625e12ce2d5eea940c1a21d476c5cad8749a08d0317ddacea387e",
+    "raw": "b6492e8174b3a576996e0537435fd8aaa65b104b886ebb7a13d900206c3fedb9",
+    "reasons": {
+      "already": 62,
+      "no_signal": 416,
+      "unavailable": 2
+    }
+  },
+  "review_record": {
+    "blind": "9581311f3cdf921ed487501e253fcb9fbfbd557ec2aff94f9c860c78fb5b7210",
+    "cases": 1,
+    "graded": "bb1ba29113b601497e83cc03c33ba891bff5e2adc870b6a5d6041b3b7ad89d71"
+  },
+  "seed": 42,
+  "study": "H1.5 second",
+  "transitions": {}
+}

@@ -1,0 +1,1134 @@
+{
+  "folds": {
+    "67": {
+      "0": {
+        "budget": 67,
+        "overhead": 0,
+        "methods": {
+          "ranking": {
+            "words": 67,
+            "sentences": 42,
+            "cost": 67,
+            "predicted": 38.27148882737868,
+            "error": 37,
+            "offered_error": 22,
+            "omission": 11,
+            "unresolved_empty": 4,
+            "partial": 36
+          },
+          "ratio": {
+            "words": 67,
+            "sentences": 42,
+            "cost": 67,
+            "predicted": 38.27148882737868,
+            "error": 37,
+            "offered_error": 22,
+            "omission": 11,
+            "unresolved_empty": 4,
+            "partial": 36
+          },
+          "groups": {
+            "words": 67,
+            "sentences": 42,
+            "cost": 67,
+            "predicted": 38.27148882737868,
+            "error": 37,
+            "offered_error": 22,
+            "omission": 11,
+            "unresolved_empty": 4,
+            "partial": 36
+          }
+        },
+        "folds": [
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 6
+          },
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 6
+          },
+          {
+            "ranking": 8,
+            "ratio": 8,
+            "groups": 8
+          },
+          {
+            "ranking": 8,
+            "ratio": 8,
+            "groups": 8
+          },
+          {
+            "ranking": 9,
+            "ratio": 9,
+            "groups": 9
+          }
+        ]
+      },
+      "1": {
+        "budget": 67,
+        "overhead": 1,
+        "methods": {
+          "ranking": {
+            "words": 41,
+            "sentences": 26,
+            "cost": 67,
+            "predicted": 26.477376860929027,
+            "error": 27,
+            "offered_error": 19,
+            "omission": 6,
+            "unresolved_empty": 2,
+            "partial": 26
+          },
+          "ratio": {
+            "words": 49,
+            "sentences": 18,
+            "cost": 67,
+            "predicted": 28.174391930198006,
+            "error": 26,
+            "offered_error": 18,
+            "omission": 7,
+            "unresolved_empty": 1,
+            "partial": 25
+          },
+          "groups": {
+            "words": 49,
+            "sentences": 18,
+            "cost": 67,
+            "predicted": 28.884204908265545,
+            "error": 26,
+            "offered_error": 18,
+            "omission": 6,
+            "unresolved_empty": 2,
+            "partial": 25
+          }
+        },
+        "folds": [
+          {
+            "ranking": 4,
+            "ratio": 4,
+            "groups": 5
+          },
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 7
+          },
+          {
+            "ranking": 3,
+            "ratio": 3,
+            "groups": 3
+          },
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 5
+          },
+          {
+            "ranking": 8,
+            "ratio": 7,
+            "groups": 6
+          }
+        ]
+      },
+      "2": {
+        "budget": 67,
+        "overhead": 2,
+        "methods": {
+          "ranking": {
+            "words": 31,
+            "sentences": 18,
+            "cost": 67,
+            "predicted": 21.639126507229143,
+            "error": 22,
+            "offered_error": 17,
+            "omission": 4,
+            "unresolved_empty": 1,
+            "partial": 21
+          },
+          "ratio": {
+            "words": 43,
+            "sentences": 12,
+            "cost": 67,
+            "predicted": 23.80891114880029,
+            "error": 23,
+            "offered_error": 17,
+            "omission": 4,
+            "unresolved_empty": 2,
+            "partial": 22
+          },
+          "groups": {
+            "words": 43,
+            "sentences": 12,
+            "cost": 67,
+            "predicted": 24.54259185739108,
+            "error": 25,
+            "offered_error": 17,
+            "omission": 7,
+            "unresolved_empty": 1,
+            "partial": 25
+          }
+        },
+        "folds": [
+          {
+            "ranking": 3,
+            "ratio": 3,
+            "groups": 4
+          },
+          {
+            "ranking": 5,
+            "ratio": 5,
+            "groups": 6
+          },
+          {
+            "ranking": 3,
+            "ratio": 4,
+            "groups": 4
+          },
+          {
+            "ranking": 5,
+            "ratio": 5,
+            "groups": 5
+          },
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 6
+          }
+        ]
+      },
+      "4": {
+        "budget": 67,
+        "overhead": 4,
+        "methods": {
+          "ranking": {
+            "words": 27,
+            "sentences": 10,
+            "cost": 67,
+            "predicted": 17.51113288328211,
+            "error": 17,
+            "offered_error": 12,
+            "omission": 4,
+            "unresolved_empty": 1,
+            "partial": 17
+          },
+          "ratio": {
+            "words": 34,
+            "sentences": 8,
+            "cost": 66,
+            "predicted": 18.89831148206059,
+            "error": 18,
+            "offered_error": 13,
+            "omission": 4,
+            "unresolved_empty": 1,
+            "partial": 18
+          },
+          "groups": {
+            "words": 35,
+            "sentences": 8,
+            "cost": 67,
+            "predicted": 20.107972232794832,
+            "error": 19,
+            "offered_error": 14,
+            "omission": 5,
+            "unresolved_empty": 0,
+            "partial": 19
+          }
+        },
+        "folds": [
+          {
+            "ranking": 2,
+            "ratio": 2,
+            "groups": 2
+          },
+          {
+            "ranking": 4,
+            "ratio": 4,
+            "groups": 4
+          },
+          {
+            "ranking": 2,
+            "ratio": 2,
+            "groups": 3
+          },
+          {
+            "ranking": 4,
+            "ratio": 4,
+            "groups": 4
+          },
+          {
+            "ranking": 5,
+            "ratio": 6,
+            "groups": 6
+          }
+        ]
+      },
+      "8": {
+        "budget": 67,
+        "overhead": 8,
+        "methods": {
+          "ranking": {
+            "words": 27,
+            "sentences": 5,
+            "cost": 67,
+            "predicted": 13.746694891049577,
+            "error": 16,
+            "offered_error": 13,
+            "omission": 2,
+            "unresolved_empty": 1,
+            "partial": 15
+          },
+          "ratio": {
+            "words": 27,
+            "sentences": 5,
+            "cost": 67,
+            "predicted": 13.746694891049577,
+            "error": 16,
+            "offered_error": 13,
+            "omission": 2,
+            "unresolved_empty": 1,
+            "partial": 15
+          },
+          "groups": {
+            "words": 27,
+            "sentences": 5,
+            "cost": 67,
+            "predicted": 14.776739442893266,
+            "error": 17,
+            "offered_error": 13,
+            "omission": 4,
+            "unresolved_empty": 0,
+            "partial": 16
+          }
+        },
+        "folds": [
+          {
+            "ranking": 3,
+            "ratio": 3,
+            "groups": 3
+          },
+          {
+            "ranking": 3,
+            "ratio": 3,
+            "groups": 3
+          },
+          {
+            "ranking": 1,
+            "ratio": 1,
+            "groups": 2
+          },
+          {
+            "ranking": 4,
+            "ratio": 4,
+            "groups": 4
+          },
+          {
+            "ranking": 5,
+            "ratio": 5,
+            "groups": 5
+          }
+        ]
+      }
+    },
+    "139": {
+      "0": {
+        "budget": 139,
+        "overhead": 0,
+        "methods": {
+          "ranking": {
+            "words": 139,
+            "sentences": 64,
+            "cost": 139,
+            "predicted": 62.69753360307437,
+            "error": 63,
+            "offered_error": 29,
+            "omission": 29,
+            "unresolved_empty": 5,
+            "partial": 61
+          },
+          "ratio": {
+            "words": 139,
+            "sentences": 64,
+            "cost": 139,
+            "predicted": 62.69753360307437,
+            "error": 63,
+            "offered_error": 29,
+            "omission": 29,
+            "unresolved_empty": 5,
+            "partial": 61
+          },
+          "groups": {
+            "words": 139,
+            "sentences": 64,
+            "cost": 139,
+            "predicted": 62.69753360307437,
+            "error": 63,
+            "offered_error": 29,
+            "omission": 29,
+            "unresolved_empty": 5,
+            "partial": 61
+          }
+        },
+        "folds": [
+          {
+            "ranking": 11,
+            "ratio": 11,
+            "groups": 11
+          },
+          {
+            "ranking": 13,
+            "ratio": 13,
+            "groups": 13
+          },
+          {
+            "ranking": 13,
+            "ratio": 13,
+            "groups": 13
+          },
+          {
+            "ranking": 13,
+            "ratio": 13,
+            "groups": 13
+          },
+          {
+            "ranking": 13,
+            "ratio": 13,
+            "groups": 13
+          }
+        ]
+      },
+      "1": {
+        "budget": 139,
+        "overhead": 1,
+        "methods": {
+          "ranking": {
+            "words": 89,
+            "sentences": 50,
+            "cost": 139,
+            "predicted": 46.748023206761374,
+            "error": 45,
+            "offered_error": 24,
+            "omission": 17,
+            "unresolved_empty": 4,
+            "partial": 44
+          },
+          "ratio": {
+            "words": 102,
+            "sentences": 37,
+            "cost": 139,
+            "predicted": 48.703557701132084,
+            "error": 49,
+            "offered_error": 27,
+            "omission": 17,
+            "unresolved_empty": 5,
+            "partial": 47
+          },
+          "groups": {
+            "words": 103,
+            "sentences": 36,
+            "cost": 139,
+            "predicted": 49.94362929184323,
+            "error": 50,
+            "offered_error": 26,
+            "omission": 20,
+            "unresolved_empty": 4,
+            "partial": 49
+          }
+        },
+        "folds": [
+          {
+            "ranking": 9,
+            "ratio": 8,
+            "groups": 7
+          },
+          {
+            "ranking": 9,
+            "ratio": 11,
+            "groups": 12
+          },
+          {
+            "ranking": 9,
+            "ratio": 8,
+            "groups": 10
+          },
+          {
+            "ranking": 9,
+            "ratio": 11,
+            "groups": 12
+          },
+          {
+            "ranking": 9,
+            "ratio": 11,
+            "groups": 9
+          }
+        ]
+      },
+      "2": {
+        "budget": 139,
+        "overhead": 2,
+        "methods": {
+          "ranking": {
+            "words": 63,
+            "sentences": 38,
+            "cost": 139,
+            "predicted": 36.78499677315241,
+            "error": 33,
+            "offered_error": 21,
+            "omission": 9,
+            "unresolved_empty": 3,
+            "partial": 32
+          },
+          "ratio": {
+            "words": 87,
+            "sentences": 26,
+            "cost": 139,
+            "predicted": 40.71334744424623,
+            "error": 37,
+            "offered_error": 23,
+            "omission": 11,
+            "unresolved_empty": 3,
+            "partial": 35
+          },
+          "groups": {
+            "words": 89,
+            "sentences": 25,
+            "cost": 139,
+            "predicted": 42.5751266244121,
+            "error": 42,
+            "offered_error": 22,
+            "omission": 16,
+            "unresolved_empty": 4,
+            "partial": 41
+          }
+        },
+        "folds": [
+          {
+            "ranking": 6,
+            "ratio": 7,
+            "groups": 7
+          },
+          {
+            "ranking": 5,
+            "ratio": 9,
+            "groups": 10
+          },
+          {
+            "ranking": 5,
+            "ratio": 5,
+            "groups": 8
+          },
+          {
+            "ranking": 8,
+            "ratio": 8,
+            "groups": 10
+          },
+          {
+            "ranking": 9,
+            "ratio": 8,
+            "groups": 7
+          }
+        ]
+      },
+      "4": {
+        "budget": 139,
+        "overhead": 4,
+        "methods": {
+          "ranking": {
+            "words": 47,
+            "sentences": 23,
+            "cost": 139,
+            "predicted": 28.559813668465736,
+            "error": 29,
+            "offered_error": 19,
+            "omission": 7,
+            "unresolved_empty": 3,
+            "partial": 28
+          },
+          "ratio": {
+            "words": 71,
+            "sentences": 17,
+            "cost": 139,
+            "predicted": 31.01546176164573,
+            "error": 28,
+            "offered_error": 19,
+            "omission": 7,
+            "unresolved_empty": 2,
+            "partial": 27
+          },
+          "groups": {
+            "words": 79,
+            "sentences": 15,
+            "cost": 139,
+            "predicted": 34.343405790590964,
+            "error": 33,
+            "offered_error": 18,
+            "omission": 13,
+            "unresolved_empty": 2,
+            "partial": 32
+          }
+        },
+        "folds": [
+          {
+            "ranking": 5,
+            "ratio": 4,
+            "groups": 5
+          },
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 7
+          },
+          {
+            "ranking": 3,
+            "ratio": 5,
+            "groups": 6
+          },
+          {
+            "ranking": 7,
+            "ratio": 6,
+            "groups": 9
+          },
+          {
+            "ranking": 8,
+            "ratio": 7,
+            "groups": 6
+          }
+        ]
+      },
+      "8": {
+        "budget": 139,
+        "overhead": 8,
+        "methods": {
+          "ranking": {
+            "words": 35,
+            "sentences": 13,
+            "cost": 139,
+            "predicted": 21.303261309401723,
+            "error": 21,
+            "offered_error": 17,
+            "omission": 4,
+            "unresolved_empty": 0,
+            "partial": 20
+          },
+          "ratio": {
+            "words": 65,
+            "sentences": 9,
+            "cost": 137,
+            "predicted": 23.776766337244144,
+            "error": 24,
+            "offered_error": 16,
+            "omission": 6,
+            "unresolved_empty": 2,
+            "partial": 23
+          },
+          "groups": {
+            "words": 59,
+            "sentences": 10,
+            "cost": 139,
+            "predicted": 26.20366763191934,
+            "error": 26,
+            "offered_error": 17,
+            "omission": 9,
+            "unresolved_empty": 0,
+            "partial": 25
+          }
+        },
+        "folds": [
+          {
+            "ranking": 3,
+            "ratio": 4,
+            "groups": 4
+          },
+          {
+            "ranking": 3,
+            "ratio": 5,
+            "groups": 5
+          },
+          {
+            "ranking": 2,
+            "ratio": 3,
+            "groups": 5
+          },
+          {
+            "ranking": 6,
+            "ratio": 6,
+            "groups": 6
+          },
+          {
+            "ranking": 7,
+            "ratio": 6,
+            "groups": 6
+          }
+        ]
+      }
+    }
+  },
+  "pooled": {
+    "67": {
+      "0": {
+        "budget": 67,
+        "overhead": 0,
+        "methods": {
+          "ranking": {
+            "words": 67,
+            "sentences": 39,
+            "cost": 67,
+            "predicted": 39.14074704763563,
+            "error": 35,
+            "offered_error": 22,
+            "omission": 10,
+            "unresolved_empty": 3,
+            "partial": 34
+          },
+          "ratio": {
+            "words": 67,
+            "sentences": 39,
+            "cost": 67,
+            "predicted": 39.14074704763563,
+            "error": 35,
+            "offered_error": 22,
+            "omission": 10,
+            "unresolved_empty": 3,
+            "partial": 34
+          },
+          "groups": {
+            "words": 67,
+            "sentences": 39,
+            "cost": 67,
+            "predicted": 39.14074704763563,
+            "error": 35,
+            "offered_error": 22,
+            "omission": 10,
+            "unresolved_empty": 3,
+            "partial": 34
+          }
+        },
+        "folds": [
+          {
+            "ranking": 35,
+            "ratio": 35,
+            "groups": 35
+          }
+        ]
+      },
+      "1": {
+        "budget": 67,
+        "overhead": 1,
+        "methods": {
+          "ranking": {
+            "words": 40,
+            "sentences": 27,
+            "cost": 67,
+            "predicted": 26.964698129497535,
+            "error": 24,
+            "offered_error": 19,
+            "omission": 4,
+            "unresolved_empty": 1,
+            "partial": 23
+          },
+          "ratio": {
+            "words": 48,
+            "sentences": 19,
+            "cost": 67,
+            "predicted": 28.978956184592104,
+            "error": 26,
+            "offered_error": 18,
+            "omission": 6,
+            "unresolved_empty": 2,
+            "partial": 25
+          },
+          "groups": {
+            "words": 50,
+            "sentences": 17,
+            "cost": 67,
+            "predicted": 29.76778069858881,
+            "error": 24,
+            "offered_error": 17,
+            "omission": 5,
+            "unresolved_empty": 2,
+            "partial": 23
+          }
+        },
+        "folds": [
+          {
+            "ranking": 24,
+            "ratio": 26,
+            "groups": 24
+          }
+        ]
+      },
+      "2": {
+        "budget": 67,
+        "overhead": 2,
+        "methods": {
+          "ranking": {
+            "words": 31,
+            "sentences": 18,
+            "cost": 67,
+            "predicted": 22.21793574527712,
+            "error": 22,
+            "offered_error": 18,
+            "omission": 3,
+            "unresolved_empty": 1,
+            "partial": 21
+          },
+          "ratio": {
+            "words": 41,
+            "sentences": 13,
+            "cost": 67,
+            "predicted": 24.139632490570467,
+            "error": 21,
+            "offered_error": 16,
+            "omission": 4,
+            "unresolved_empty": 1,
+            "partial": 21
+          },
+          "groups": {
+            "words": 45,
+            "sentences": 11,
+            "cost": 67,
+            "predicted": 25.843020444571692,
+            "error": 22,
+            "offered_error": 17,
+            "omission": 5,
+            "unresolved_empty": 0,
+            "partial": 21
+          }
+        },
+        "folds": [
+          {
+            "ranking": 22,
+            "ratio": 21,
+            "groups": 22
+          }
+        ]
+      },
+      "4": {
+        "budget": 67,
+        "overhead": 4,
+        "methods": {
+          "ranking": {
+            "words": 23,
+            "sentences": 11,
+            "cost": 67,
+            "predicted": 17.722972432586797,
+            "error": 17,
+            "offered_error": 15,
+            "omission": 2,
+            "unresolved_empty": 0,
+            "partial": 17
+          },
+          "ratio": {
+            "words": 39,
+            "sentences": 7,
+            "cost": 67,
+            "predicted": 19.834375248249255,
+            "error": 18,
+            "offered_error": 15,
+            "omission": 3,
+            "unresolved_empty": 0,
+            "partial": 18
+          },
+          "groups": {
+            "words": 35,
+            "sentences": 8,
+            "cost": 67,
+            "predicted": 21.49530495594973,
+            "error": 17,
+            "offered_error": 15,
+            "omission": 2,
+            "unresolved_empty": 0,
+            "partial": 17
+          }
+        },
+        "folds": [
+          {
+            "ranking": 17,
+            "ratio": 18,
+            "groups": 17
+          }
+        ]
+      },
+      "8": {
+        "budget": 67,
+        "overhead": 8,
+        "methods": {
+          "ranking": {
+            "words": 19,
+            "sentences": 6,
+            "cost": 67,
+            "predicted": 15.081644086646673,
+            "error": 15,
+            "offered_error": 15,
+            "omission": 0,
+            "unresolved_empty": 0,
+            "partial": 15
+          },
+          "ratio": {
+            "words": 35,
+            "sentences": 4,
+            "cost": 67,
+            "predicted": 15.641775229546948,
+            "error": 16,
+            "offered_error": 14,
+            "omission": 2,
+            "unresolved_empty": 0,
+            "partial": 15
+          },
+          "groups": {
+            "words": 27,
+            "sentences": 5,
+            "cost": 67,
+            "predicted": 16.67249490741295,
+            "error": 14,
+            "offered_error": 13,
+            "omission": 1,
+            "unresolved_empty": 0,
+            "partial": 14
+          }
+        },
+        "folds": [
+          {
+            "ranking": 15,
+            "ratio": 16,
+            "groups": 14
+          }
+        ]
+      }
+    },
+    "139": {
+      "0": {
+        "budget": 139,
+        "overhead": 0,
+        "methods": {
+          "ranking": {
+            "words": 139,
+            "sentences": 60,
+            "cost": 139,
+            "predicted": 63.31588824151657,
+            "error": 64,
+            "offered_error": 28,
+            "omission": 31,
+            "unresolved_empty": 5,
+            "partial": 62
+          },
+          "ratio": {
+            "words": 139,
+            "sentences": 60,
+            "cost": 139,
+            "predicted": 63.31588824151657,
+            "error": 64,
+            "offered_error": 28,
+            "omission": 31,
+            "unresolved_empty": 5,
+            "partial": 62
+          },
+          "groups": {
+            "words": 139,
+            "sentences": 60,
+            "cost": 139,
+            "predicted": 63.31588824151657,
+            "error": 64,
+            "offered_error": 28,
+            "omission": 31,
+            "unresolved_empty": 5,
+            "partial": 62
+          }
+        },
+        "folds": [
+          {
+            "ranking": 64,
+            "ratio": 64,
+            "groups": 64
+          }
+        ]
+      },
+      "1": {
+        "budget": 139,
+        "overhead": 1,
+        "methods": {
+          "ranking": {
+            "words": 89,
+            "sentences": 50,
+            "cost": 139,
+            "predicted": 47.55014493185122,
+            "error": 44,
+            "offered_error": 23,
+            "omission": 17,
+            "unresolved_empty": 4,
+            "partial": 43
+          },
+          "ratio": {
+            "words": 104,
+            "sentences": 35,
+            "cost": 139,
+            "predicted": 50.3279792373165,
+            "error": 47,
+            "offered_error": 26,
+            "omission": 18,
+            "unresolved_empty": 3,
+            "partial": 46
+          },
+          "groups": {
+            "words": 103,
+            "sentences": 36,
+            "cost": 139,
+            "predicted": 50.92862050815288,
+            "error": 48,
+            "offered_error": 24,
+            "omission": 22,
+            "unresolved_empty": 2,
+            "partial": 47
+          }
+        },
+        "folds": [
+          {
+            "ranking": 44,
+            "ratio": 47,
+            "groups": 48
+          }
+        ]
+      },
+      "2": {
+        "budget": 139,
+        "overhead": 2,
+        "methods": {
+          "ranking": {
+            "words": 65,
+            "sentences": 37,
+            "cost": 139,
+            "predicted": 38.29940520337819,
+            "error": 34,
+            "offered_error": 22,
+            "omission": 10,
+            "unresolved_empty": 2,
+            "partial": 33
+          },
+          "ratio": {
+            "words": 87,
+            "sentences": 26,
+            "cost": 139,
+            "predicted": 41.340597299106626,
+            "error": 38,
+            "offered_error": 25,
+            "omission": 10,
+            "unresolved_empty": 3,
+            "partial": 36
+          },
+          "groups": {
+            "words": 89,
+            "sentences": 25,
+            "cost": 139,
+            "predicted": 43.59311501107251,
+            "error": 40,
+            "offered_error": 22,
+            "omission": 15,
+            "unresolved_empty": 3,
+            "partial": 39
+          }
+        },
+        "folds": [
+          {
+            "ranking": 34,
+            "ratio": 38,
+            "groups": 40
+          }
+        ]
+      },
+      "4": {
+        "budget": 139,
+        "overhead": 4,
+        "methods": {
+          "ranking": {
+            "words": 39,
+            "sentences": 25,
+            "cost": 139,
+            "predicted": 26.45127356303254,
+            "error": 24,
+            "offered_error": 19,
+            "omission": 4,
+            "unresolved_empty": 1,
+            "partial": 23
+          },
+          "ratio": {
+            "words": 75,
+            "sentences": 16,
+            "cost": 139,
+            "predicted": 30.85295126388873,
+            "error": 27,
+            "offered_error": 17,
+            "omission": 8,
+            "unresolved_empty": 2,
+            "partial": 26
+          },
+          "groups": {
+            "words": 75,
+            "sentences": 16,
+            "cost": 139,
+            "predicted": 35.466274292498376,
+            "error": 30,
+            "offered_error": 18,
+            "omission": 10,
+            "unresolved_empty": 2,
+            "partial": 29
+          }
+        },
+        "folds": [
+          {
+            "ranking": 24,
+            "ratio": 27,
+            "groups": 30
+          }
+        ]
+      },
+      "8": {
+        "budget": 139,
+        "overhead": 8,
+        "methods": {
+          "ranking": {
+            "words": 27,
+            "sentences": 14,
+            "cost": 139,
+            "predicted": 19.9654984289483,
+            "error": 19,
+            "offered_error": 16,
+            "omission": 3,
+            "unresolved_empty": 0,
+            "partial": 19
+          },
+          "ratio": {
+            "words": 67,
+            "sentences": 9,
+            "cost": 139,
+            "predicted": 24.570659377574287,
+            "error": 20,
+            "offered_error": 16,
+            "omission": 4,
+            "unresolved_empty": 0,
+            "partial": 19
+          },
+          "groups": {
+            "words": 59,
+            "sentences": 10,
+            "cost": 139,
+            "predicted": 27.790371714307174,
+            "error": 24,
+            "offered_error": 16,
+            "omission": 8,
+            "unresolved_empty": 0,
+            "partial": 24
+          }
+        },
+        "folds": [
+          {
+            "ranking": 19,
+            "ratio": 20,
+            "groups": 24
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,2364 @@
+{
+  "all": {
+    "67": {
+      "n": 959,
+      "budget": 67,
+      "empty": 28,
+      "errors": 125,
+      "ordinary": {
+        "error": 28.64285714285714,
+        "partial": 25.642857142857142,
+        "offered_error": 19.71428571428571,
+        "omission": 8.928571428571427,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.7857142857142856,
+        "proposed": 43.14285714285714
+      },
+      "priority": {
+        "error": 34.7037037037037,
+        "partial": 31.703703703703702,
+        "offered_error": 27.85185185185185,
+        "omission": 6.851851851851851,
+        "unresolved_empty": 0.0,
+        "no_majority": 2.3703703703703702,
+        "proposed": 47.29629629629629
+      },
+      "split": {
+        "error": 28.904761904761905,
+        "partial": 25.904761904761905,
+        "offered_error": 18.333333333333332,
+        "omission": 10.285714285714285,
+        "unresolved_empty": 0.2857142857142857,
+        "no_majority": 2.841269841269841,
+        "proposed": 39.0
+      },
+      "protected": {
+        "error": 36.07142857142857,
+        "partial": 33.07142857142857,
+        "offered_error": 25.5,
+        "omission": 10.285714285714285,
+        "unresolved_empty": 0.2857142857142857,
+        "no_majority": 2.2857142857142856,
+        "proposed": 39.0
+      },
+      "curve": {
+        "0": {
+          "error": 32.5,
+          "partial": 28.75,
+          "offered_error": 32.5,
+          "omission": 0.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 67.0
+        },
+        "1": {
+          "error": 33.33333333333333,
+          "partial": 29.666666666666668,
+          "offered_error": 32.33333333333333,
+          "omission": 1.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 66.0
+        },
+        "2": {
+          "error": 33.36666666666667,
+          "partial": 29.78333333333333,
+          "offered_error": 32.16666666666667,
+          "omission": 1.2,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 65.0
+        },
+        "3": {
+          "error": 33.4,
+          "partial": 29.9,
+          "offered_error": 32.0,
+          "omission": 1.4,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 64.0
+        },
+        "4": {
+          "error": 33.43333333333334,
+          "partial": 30.016666666666666,
+          "offered_error": 31.833333333333336,
+          "omission": 1.6,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 63.0
+        },
+        "5": {
+          "error": 33.46666666666667,
+          "partial": 30.133333333333333,
+          "offered_error": 31.666666666666664,
+          "omission": 1.8,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 62.0
+        },
+        "6": {
+          "error": 33.5,
+          "partial": 30.25,
+          "offered_error": 31.5,
+          "omission": 2.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 61.0
+        },
+        "7": {
+          "error": 33.583333333333336,
+          "partial": 30.416666666666668,
+          "offered_error": 31.333333333333336,
+          "omission": 2.25,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 60.0
+        },
+        "8": {
+          "error": 33.666666666666664,
+          "partial": 30.583333333333332,
+          "offered_error": 31.166666666666664,
+          "omission": 2.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 59.0
+        },
+        "9": {
+          "error": 33.75,
+          "partial": 30.75,
+          "offered_error": 31.0,
+          "omission": 2.75,
+          "unresolved_empty": 0.0,
+          "no_majority": 3.0,
+          "proposed": 58.0
+        },
+        "10": {
+          "error": 33.705882352941174,
+          "partial": 30.705882352941178,
+          "offered_error": 30.705882352941178,
+          "omission": 3.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.9411764705882355,
+          "proposed": 57.0
+        },
+        "11": {
+          "error": 33.74509803921569,
+          "partial": 30.74509803921569,
+          "offered_error": 30.411764705882355,
+          "omission": 3.3333333333333335,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.8823529411764706,
+          "proposed": 56.00000000000001
+        },
+        "12": {
+          "error": 33.78431372549019,
+          "partial": 30.784313725490193,
+          "offered_error": 30.11764705882353,
+          "omission": 3.6666666666666665,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.8235294117647056,
+          "proposed": 55.0
+        },
+        "13": {
+          "error": 33.82352941176471,
+          "partial": 30.823529411764707,
+          "offered_error": 29.82352941176471,
+          "omission": 4.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.764705882352941,
+          "proposed": 54.0
+        },
+        "14": {
+          "error": 33.86274509803921,
+          "partial": 30.86274509803922,
+          "offered_error": 29.529411764705884,
+          "omission": 4.333333333333333,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.7058823529411766,
+          "proposed": 53.0
+        },
+        "15": {
+          "error": 33.90196078431373,
+          "partial": 30.901960784313726,
+          "offered_error": 29.235294117647058,
+          "omission": 4.666666666666667,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.6470588235294117,
+          "proposed": 52.0
+        },
+        "16": {
+          "error": 33.94117647058823,
+          "partial": 30.941176470588232,
+          "offered_error": 28.941176470588232,
+          "omission": 5.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.588235294117647,
+          "proposed": 51.0
+        },
+        "17": {
+          "error": 34.147058823529406,
+          "partial": 31.147058823529413,
+          "offered_error": 28.647058823529413,
+          "omission": 5.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.5294117647058822,
+          "proposed": 50.0
+        },
+        "18": {
+          "error": 34.352941176470594,
+          "partial": 31.352941176470594,
+          "offered_error": 28.352941176470587,
+          "omission": 6.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.4705882352941178,
+          "proposed": 49.0
+        },
+        "19": {
+          "error": 34.55882352941176,
+          "partial": 31.55882352941176,
+          "offered_error": 28.058823529411768,
+          "omission": 6.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.411764705882353,
+          "proposed": 48.0
+        },
+        "20": {
+          "error": 34.76470588235294,
+          "partial": 31.764705882352942,
+          "offered_error": 27.764705882352942,
+          "omission": 7.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.3529411764705883,
+          "proposed": 47.0
+        },
+        "21": {
+          "error": 34.970588235294116,
+          "partial": 31.970588235294116,
+          "offered_error": 27.470588235294116,
+          "omission": 7.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.2941176470588234,
+          "proposed": 46.0
+        },
+        "22": {
+          "error": 35.17647058823529,
+          "partial": 32.17647058823529,
+          "offered_error": 27.176470588235293,
+          "omission": 8.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.235294117647059,
+          "proposed": 45.0
+        },
+        "23": {
+          "error": 35.38235294117647,
+          "partial": 32.38235294117647,
+          "offered_error": 26.88235294117647,
+          "omission": 8.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.176470588235294,
+          "proposed": 44.0
+        },
+        "24": {
+          "error": 35.588235294117645,
+          "partial": 32.588235294117645,
+          "offered_error": 26.588235294117645,
+          "omission": 9.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.1176470588235294,
+          "proposed": 42.99999999999999
+        },
+        "25": {
+          "error": 35.794117647058826,
+          "partial": 32.794117647058826,
+          "offered_error": 26.294117647058822,
+          "omission": 9.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.0588235294117645,
+          "proposed": 42.0
+        },
+        "26": {
+          "error": 36.0,
+          "partial": 33.0,
+          "offered_error": 26.0,
+          "omission": 10.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 2.0,
+          "proposed": 41.0
+        },
+        "27": {
+          "error": 36.035714285714285,
+          "partial": 33.035714285714285,
+          "offered_error": 25.75,
+          "omission": 10.142857142857142,
+          "unresolved_empty": 0.14285714285714285,
+          "no_majority": 2.142857142857143,
+          "proposed": 40.0
+        },
+        "28": {
+          "error": 36.07142857142857,
+          "partial": 33.07142857142857,
+          "offered_error": 25.5,
+          "omission": 10.285714285714285,
+          "unresolved_empty": 0.2857142857142857,
+          "no_majority": 2.2857142857142856,
+          "proposed": 39.0
+        },
+        "29": {
+          "error": 36.10714285714286,
+          "partial": 33.10714285714286,
+          "offered_error": 25.25,
+          "omission": 10.428571428571429,
+          "unresolved_empty": 0.42857142857142855,
+          "no_majority": 2.4285714285714284,
+          "proposed": 38.0
+        },
+        "30": {
+          "error": 36.14285714285714,
+          "partial": 33.14285714285714,
+          "offered_error": 25.0,
+          "omission": 10.571428571428571,
+          "unresolved_empty": 0.5714285714285714,
+          "no_majority": 2.571428571428571,
+          "proposed": 37.0
+        },
+        "31": {
+          "error": 36.28571428571429,
+          "partial": 33.42857142857143,
+          "offered_error": 24.857142857142858,
+          "omission": 10.714285714285715,
+          "unresolved_empty": 0.7142857142857143,
+          "no_majority": 2.7142857142857144,
+          "proposed": 36.0
+        },
+        "32": {
+          "error": 36.42857142857143,
+          "partial": 33.714285714285715,
+          "offered_error": 24.714285714285715,
+          "omission": 10.857142857142858,
+          "unresolved_empty": 0.8571428571428571,
+          "no_majority": 2.857142857142857,
+          "proposed": 35.0
+        },
+        "33": {
+          "error": 36.57142857142857,
+          "partial": 34.0,
+          "offered_error": 24.57142857142857,
+          "omission": 11.0,
+          "unresolved_empty": 1.0,
+          "no_majority": 3.0,
+          "proposed": 34.0
+        },
+        "34": {
+          "error": 37.17857142857143,
+          "partial": 34.75,
+          "offered_error": 24.42857142857143,
+          "omission": 11.25,
+          "unresolved_empty": 1.5,
+          "no_majority": 3.5,
+          "proposed": 33.0
+        },
+        "35": {
+          "error": 37.785714285714285,
+          "partial": 35.5,
+          "offered_error": 24.285714285714285,
+          "omission": 11.5,
+          "unresolved_empty": 2.0,
+          "no_majority": 4.0,
+          "proposed": 32.0
+        },
+        "36": {
+          "error": 38.39285714285714,
+          "partial": 36.25,
+          "offered_error": 24.142857142857142,
+          "omission": 11.75,
+          "unresolved_empty": 2.5,
+          "no_majority": 4.5,
+          "proposed": 31.0
+        },
+        "37": {
+          "error": 39.0,
+          "partial": 37.0,
+          "offered_error": 24.0,
+          "omission": 12.0,
+          "unresolved_empty": 3.0,
+          "no_majority": 5.0,
+          "proposed": 30.0
+        },
+        "38": {
+          "error": 38.95454545454545,
+          "partial": 37.07954545454545,
+          "offered_error": 23.5,
+          "omission": 12.409090909090908,
+          "unresolved_empty": 3.0454545454545454,
+          "no_majority": 4.920454545454545,
+          "proposed": 29.0
+        },
+        "39": {
+          "error": 38.90909090909091,
+          "partial": 37.15909090909091,
+          "offered_error": 23.0,
+          "omission": 12.818181818181817,
+          "unresolved_empty": 3.090909090909091,
+          "no_majority": 4.840909090909091,
+          "proposed": 28.0
+        },
+        "40": {
+          "error": 38.86363636363637,
+          "partial": 37.23863636363637,
+          "offered_error": 22.5,
+          "omission": 13.227272727272727,
+          "unresolved_empty": 3.1363636363636362,
+          "no_majority": 4.761363636363637,
+          "proposed": 27.0
+        },
+        "41": {
+          "error": 38.81818181818181,
+          "partial": 37.31818181818181,
+          "offered_error": 22.0,
+          "omission": 13.636363636363637,
+          "unresolved_empty": 3.1818181818181817,
+          "no_majority": 4.681818181818182,
+          "proposed": 26.0
+        },
+        "42": {
+          "error": 38.772727272727266,
+          "partial": 37.397727272727266,
+          "offered_error": 21.5,
+          "omission": 14.045454545454547,
+          "unresolved_empty": 3.227272727272727,
+          "no_majority": 4.6022727272727275,
+          "proposed": 25.0
+        },
+        "43": {
+          "error": 38.72727272727273,
+          "partial": 37.47727272727273,
+          "offered_error": 21.0,
+          "omission": 14.454545454545453,
+          "unresolved_empty": 3.2727272727272725,
+          "no_majority": 4.5227272727272725,
+          "proposed": 24.0
+        },
+        "44": {
+          "error": 38.68181818181819,
+          "partial": 37.55681818181819,
+          "offered_error": 20.5,
+          "omission": 14.863636363636363,
+          "unresolved_empty": 3.3181818181818183,
+          "no_majority": 4.443181818181818,
+          "proposed": 23.0
+        },
+        "45": {
+          "error": 38.63636363636363,
+          "partial": 37.63636363636363,
+          "offered_error": 20.0,
+          "omission": 15.272727272727273,
+          "unresolved_empty": 3.3636363636363638,
+          "no_majority": 4.363636363636363,
+          "proposed": 22.0
+        },
+        "46": {
+          "error": 38.09090909090909,
+          "partial": 38.09090909090909,
+          "offered_error": 19.0,
+          "omission": 15.681818181818183,
+          "unresolved_empty": 3.409090909090909,
+          "no_majority": 3.409090909090909,
+          "proposed": 21.0
+        },
+        "47": {
+          "error": 37.54545454545455,
+          "partial": 37.54545454545455,
+          "offered_error": 18.0,
+          "omission": 16.090909090909093,
+          "unresolved_empty": 3.4545454545454546,
+          "no_majority": 3.4545454545454546,
+          "proposed": 20.0
+        },
+        "48": {
+          "error": 37.2,
+          "partial": 37.2,
+          "offered_error": 17.2,
+          "omission": 16.5,
+          "unresolved_empty": 3.5,
+          "no_majority": 3.5,
+          "proposed": 19.0
+        },
+        "49": {
+          "error": 36.85454545454545,
+          "partial": 36.85454545454545,
+          "offered_error": 16.4,
+          "omission": 16.909090909090907,
+          "unresolved_empty": 3.5454545454545454,
+          "no_majority": 3.5454545454545454,
+          "proposed": 18.0
+        },
+        "50": {
+          "error": 36.509090909090915,
+          "partial": 36.509090909090915,
+          "offered_error": 15.6,
+          "omission": 17.318181818181817,
+          "unresolved_empty": 3.590909090909091,
+          "no_majority": 3.590909090909091,
+          "proposed": 17.0
+        },
+        "51": {
+          "error": 36.163636363636364,
+          "partial": 36.163636363636364,
+          "offered_error": 14.8,
+          "omission": 17.727272727272727,
+          "unresolved_empty": 3.6363636363636362,
+          "no_majority": 3.6363636363636362,
+          "proposed": 16.0
+        },
+        "52": {
+          "error": 35.81818181818181,
+          "partial": 35.81818181818181,
+          "offered_error": 14.0,
+          "omission": 18.136363636363633,
+          "unresolved_empty": 3.6818181818181817,
+          "no_majority": 3.6818181818181817,
+          "proposed": 15.0
+        },
+        "53": {
+          "error": 35.27272727272727,
+          "partial": 35.27272727272727,
+          "offered_error": 13.0,
+          "omission": 18.545454545454547,
+          "unresolved_empty": 3.7272727272727275,
+          "no_majority": 3.7272727272727275,
+          "proposed": 14.0
+        },
+        "54": {
+          "error": 34.72727272727273,
+          "partial": 34.72727272727273,
+          "offered_error": 12.0,
+          "omission": 18.954545454545453,
+          "unresolved_empty": 3.7727272727272725,
+          "no_majority": 3.7727272727272725,
+          "proposed": 13.0
+        },
+        "55": {
+          "error": 34.18181818181819,
+          "partial": 34.18181818181819,
+          "offered_error": 11.0,
+          "omission": 19.363636363636367,
+          "unresolved_empty": 3.8181818181818183,
+          "no_majority": 3.8181818181818183,
+          "proposed": 12.0
+        },
+        "56": {
+          "error": 33.63636363636364,
+          "partial": 33.63636363636364,
+          "offered_error": 10.0,
+          "omission": 19.772727272727273,
+          "unresolved_empty": 3.8636363636363638,
+          "no_majority": 3.8636363636363638,
+          "proposed": 11.0
+        },
+        "57": {
+          "error": 33.09090909090909,
+          "partial": 33.09090909090909,
+          "offered_error": 9.0,
+          "omission": 20.181818181818183,
+          "unresolved_empty": 3.909090909090909,
+          "no_majority": 3.909090909090909,
+          "proposed": 10.0
+        },
+        "58": {
+          "error": 32.79545454545455,
+          "partial": 32.79545454545455,
+          "offered_error": 8.25,
+          "omission": 20.590909090909093,
+          "unresolved_empty": 3.9545454545454546,
+          "no_majority": 3.9545454545454546,
+          "proposed": 9.0
+        },
+        "59": {
+          "error": 32.5,
+          "partial": 32.5,
+          "offered_error": 7.5,
+          "omission": 21.0,
+          "unresolved_empty": 4.0,
+          "no_majority": 4.0,
+          "proposed": 8.0
+        },
+        "60": {
+          "error": 32.25,
+          "partial": 32.25,
+          "offered_error": 6.75,
+          "omission": 21.428571428571427,
+          "unresolved_empty": 4.071428571428571,
+          "no_majority": 4.071428571428571,
+          "proposed": 7.0
+        },
+        "61": {
+          "error": 31.999999999999996,
+          "partial": 31.999999999999996,
+          "offered_error": 6.0,
+          "omission": 21.857142857142858,
+          "unresolved_empty": 4.142857142857142,
+          "no_majority": 4.142857142857142,
+          "proposed": 6.0
+        },
+        "62": {
+          "error": 31.499999999999996,
+          "partial": 31.499999999999996,
+          "offered_error": 5.0,
+          "omission": 22.285714285714285,
+          "unresolved_empty": 4.214285714285714,
+          "no_majority": 4.214285714285714,
+          "proposed": 5.0
+        },
+        "63": {
+          "error": 31.000000000000004,
+          "partial": 31.000000000000004,
+          "offered_error": 4.0,
+          "omission": 22.714285714285715,
+          "unresolved_empty": 4.285714285714286,
+          "no_majority": 4.285714285714286,
+          "proposed": 4.0
+        },
+        "64": {
+          "error": 30.500000000000004,
+          "partial": 30.500000000000004,
+          "offered_error": 3.0,
+          "omission": 23.142857142857142,
+          "unresolved_empty": 4.357142857142858,
+          "no_majority": 4.357142857142858,
+          "proposed": 3.0
+        },
+        "65": {
+          "error": 30.0,
+          "partial": 30.0,
+          "offered_error": 2.0,
+          "omission": 23.571428571428573,
+          "unresolved_empty": 4.428571428571429,
+          "no_majority": 4.428571428571429,
+          "proposed": 2.0
+        },
+        "66": {
+          "error": 29.5,
+          "partial": 29.5,
+          "offered_error": 1.0,
+          "omission": 24.0,
+          "unresolved_empty": 4.5,
+          "no_majority": 4.5,
+          "proposed": 1.0
+        },
+        "67": {
+          "error": 29.0,
+          "partial": 29.0,
+          "offered_error": 0.0,
+          "omission": 24.428571428571427,
+          "unresolved_empty": 4.571428571428571,
+          "no_majority": 4.571428571428571,
+          "proposed": 0.0
+        }
+      },
+      "paired": {
+        "draws": 5000,
+        "groups": 26,
+        "empty_ci": [
+          24.0,
+          31.0
+        ],
+        "vs": {
+          "ordinary": {
+            "ci95": {
+              "error": [
+                0.8333333333333321,
+                15.129482922201133
+              ],
+              "omission": [
+                -0.9011520737327174,
+                4.121306818181818
+              ],
+              "offered_error": [
+                -0.8554285714285712,
+                13.666830065359472
+              ],
+              "partial": [
+                1.0248178475935814,
+                16.188408687943255
+              ]
+            },
+            "both": 4602
+          },
+          "priority": {
+            "ci95": {
+              "error": [
+                -3.1328787878787847,
+                4.67308333333333
+              ],
+              "omission": [
+                0.14254658385093127,
+                6.620797413793102
+              ],
+              "offered_error": [
+                -7.750694444444444,
+                -0.05002415458937208
+              ],
+              "partial": [
+                -2.0910173160173184,
+                5.222261072261071
+              ]
+            },
+            "both": 3828
+          },
+          "split": {
+            "ci95": {
+              "error": [
+                0.7330555555555566,
+                14.795833333333313
+              ],
+              "omission": [
+                0.0,
+                0.0
+              ],
+              "offered_error": [
+                0.7330555555555549,
+                14.795833333333313
+              ],
+              "partial": [
+                0.8180844155844141,
+                16.155059523809513
+              ]
+            },
+            "both": 4942
+          }
+        }
+      }
+    },
+    "139": {
+      "n": 959,
+      "budget": 139,
+      "empty": 58,
+      "errors": 125,
+      "ordinary": {
+        "error": 49.9375,
+        "partial": 44.20833333333333,
+        "offered_error": 27.64583333333333,
+        "omission": 18.5625,
+        "unresolved_empty": 3.7291666666666665,
+        "no_majority": 9.1875,
+        "proposed": 85.95833333333333
+      },
+      "priority": {
+        "error": 56.5,
+        "partial": 51.0,
+        "offered_error": 36.5,
+        "omission": 16.5,
+        "unresolved_empty": 3.5,
+        "no_majority": 8.5,
+        "proposed": 91.0
+      },
+      "split": {
+        "error": 51.23776223776224,
+        "partial": 45.6993006993007,
+        "offered_error": 26.692307692307693,
+        "omission": 20.590909090909093,
+        "unresolved_empty": 3.9545454545454546,
+        "no_majority": 9.031468531468532,
+        "proposed": 81.0
+      },
+      "protected": {
+        "error": 59.12237762237763,
+        "partial": 54.00699300699301,
+        "offered_error": 34.57692307692308,
+        "omission": 20.590909090909093,
+        "unresolved_empty": 3.9545454545454546,
+        "no_majority": 8.185314685314685,
+        "proposed": 81.0
+      },
+      "curve": {
+        "0": {
+          "error": 41.0,
+          "partial": 33.0,
+          "offered_error": 41.0,
+          "omission": 0.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 139.0
+        },
+        "1": {
+          "error": 42.0,
+          "partial": 34.0,
+          "offered_error": 41.0,
+          "omission": 1.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 138.0
+        },
+        "2": {
+          "error": 42.2,
+          "partial": 34.2,
+          "offered_error": 41.0,
+          "omission": 1.2,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 137.0
+        },
+        "3": {
+          "error": 42.4,
+          "partial": 34.4,
+          "offered_error": 41.0,
+          "omission": 1.4,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 136.0
+        },
+        "4": {
+          "error": 42.6,
+          "partial": 34.6,
+          "offered_error": 41.0,
+          "omission": 1.6,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 135.0
+        },
+        "5": {
+          "error": 42.8,
+          "partial": 34.8,
+          "offered_error": 41.0,
+          "omission": 1.8,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 134.0
+        },
+        "6": {
+          "error": 43.0,
+          "partial": 35.0,
+          "offered_error": 41.0,
+          "omission": 2.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 7.0,
+          "proposed": 133.0
+        },
+        "7": {
+          "error": 43.18103448275862,
+          "partial": 35.25,
+          "offered_error": 40.93103448275862,
+          "omission": 2.25,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.9655172413793105,
+          "proposed": 132.0
+        },
+        "8": {
+          "error": 43.36206896551724,
+          "partial": 35.5,
+          "offered_error": 40.86206896551724,
+          "omission": 2.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.931034482758621,
+          "proposed": 131.0
+        },
+        "9": {
+          "error": 43.54310344827586,
+          "partial": 35.75,
+          "offered_error": 40.79310344827586,
+          "omission": 2.75,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.896551724137931,
+          "proposed": 130.0
+        },
+        "10": {
+          "error": 43.724137931034484,
+          "partial": 36.0,
+          "offered_error": 40.724137931034484,
+          "omission": 3.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.862068965517241,
+          "proposed": 129.0
+        },
+        "11": {
+          "error": 43.98850574712644,
+          "partial": 36.333333333333336,
+          "offered_error": 40.6551724137931,
+          "omission": 3.3333333333333335,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.827586206896552,
+          "proposed": 128.0
+        },
+        "12": {
+          "error": 44.25287356321839,
+          "partial": 36.666666666666664,
+          "offered_error": 40.58620689655172,
+          "omission": 3.6666666666666665,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.793103448275862,
+          "proposed": 127.0
+        },
+        "13": {
+          "error": 44.51724137931035,
+          "partial": 37.0,
+          "offered_error": 40.51724137931035,
+          "omission": 4.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.758620689655173,
+          "proposed": 126.0
+        },
+        "14": {
+          "error": 44.7816091954023,
+          "partial": 37.33333333333333,
+          "offered_error": 40.44827586206897,
+          "omission": 4.333333333333333,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.724137931034482,
+          "proposed": 125.0
+        },
+        "15": {
+          "error": 45.04597701149425,
+          "partial": 37.66666666666667,
+          "offered_error": 40.37931034482759,
+          "omission": 4.666666666666667,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.689655172413794,
+          "proposed": 124.00000000000001
+        },
+        "16": {
+          "error": 45.310344827586206,
+          "partial": 38.0,
+          "offered_error": 40.310344827586206,
+          "omission": 5.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.655172413793103,
+          "proposed": 123.0
+        },
+        "17": {
+          "error": 45.741379310344826,
+          "partial": 38.5,
+          "offered_error": 40.241379310344826,
+          "omission": 5.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.620689655172414,
+          "proposed": 122.0
+        },
+        "18": {
+          "error": 46.172413793103445,
+          "partial": 39.0,
+          "offered_error": 40.172413793103445,
+          "omission": 6.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.586206896551724,
+          "proposed": 121.0
+        },
+        "19": {
+          "error": 46.603448275862064,
+          "partial": 39.5,
+          "offered_error": 40.10344827586207,
+          "omission": 6.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.551724137931035,
+          "proposed": 120.0
+        },
+        "20": {
+          "error": 47.03448275862069,
+          "partial": 40.0,
+          "offered_error": 40.03448275862069,
+          "omission": 7.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.517241379310345,
+          "proposed": 119.00000000000001
+        },
+        "21": {
+          "error": 47.46551724137931,
+          "partial": 40.5,
+          "offered_error": 39.96551724137931,
+          "omission": 7.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.482758620689655,
+          "proposed": 117.99999999999999
+        },
+        "22": {
+          "error": 47.89655172413793,
+          "partial": 41.0,
+          "offered_error": 39.89655172413793,
+          "omission": 8.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.448275862068965,
+          "proposed": 117.0
+        },
+        "23": {
+          "error": 48.327586206896555,
+          "partial": 41.5,
+          "offered_error": 39.827586206896555,
+          "omission": 8.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.413793103448276,
+          "proposed": 116.0
+        },
+        "24": {
+          "error": 48.758620689655174,
+          "partial": 42.0,
+          "offered_error": 39.758620689655174,
+          "omission": 9.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.379310344827586,
+          "proposed": 115.0
+        },
+        "25": {
+          "error": 49.189655172413794,
+          "partial": 42.5,
+          "offered_error": 39.689655172413794,
+          "omission": 9.5,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.344827586206897,
+          "proposed": 114.0
+        },
+        "26": {
+          "error": 49.62068965517241,
+          "partial": 43.0,
+          "offered_error": 39.62068965517241,
+          "omission": 10.0,
+          "unresolved_empty": 0.0,
+          "no_majority": 6.310344827586206,
+          "proposed": 112.99999999999999
+        },
+        "27": {
+          "error": 49.837438423645324,
+          "partial": 43.285714285714285,
+          "offered_error": 39.55172413793103,
+          "omission": 10.142857142857142,
+          "unresolved_empty": 0.14285714285714285,
+          "no_majority": 6.41871921182266,
+          "proposed": 112.0
+        },
+        "28": {
+          "error": 50.05418719211823,
+          "partial": 43.57142857142857,
+          "offered_error": 39.48275862068965,
+          "omission": 10.285714285714285,
+          "unresolved_empty": 0.2857142857142857,
+          "no_majority": 6.527093596059113,
+          "proposed": 111.0
+        },
+        "29": {
+          "error": 50.27093596059113,
+          "partial": 43.85714285714286,
+          "offered_error": 39.41379310344828,
+          "omission": 10.428571428571429,
+          "unresolved_empty": 0.42857142857142855,
+          "no_majority": 6.635467980295567,
+          "proposed": 110.00000000000001
+        },
+        "30": {
+          "error": 50.48768472906404,
+          "partial": 44.14285714285714,
+          "offered_error": 39.3448275862069,
+          "omission": 10.571428571428571,
+          "unresolved_empty": 0.5714285714285714,
+          "no_majority": 6.74384236453202,
+          "proposed": 109.0
+        },
+        "31": {
+          "error": 50.70443349753695,
+          "partial": 44.42857142857143,
+          "offered_error": 39.275862068965516,
+          "omission": 10.714285714285715,
+          "unresolved_empty": 0.7142857142857143,
+          "no_majority": 6.852216748768473,
+          "proposed": 108.0
+        },
+        "32": {
+          "error": 50.92118226600985,
+          "partial": 44.714285714285715,
+          "offered_error": 39.20689655172414,
+          "omission": 10.857142857142858,
+          "unresolved_empty": 0.8571428571428571,
+          "no_majority": 6.960591133004926,
+          "proposed": 107.0
+        },
+        "33": {
+          "error": 51.13793103448276,
+          "partial": 45.0,
+          "offered_error": 39.13793103448276,
+          "omission": 11.0,
+          "unresolved_empty": 1.0,
+          "no_majority": 7.068965517241379,
+          "proposed": 106.0
+        },
+        "34": {
+          "error": 51.81896551724138,
+          "partial": 45.75,
+          "offered_error": 39.06896551724138,
+          "omission": 11.25,
+          "unresolved_empty": 1.5,
+          "no_majority": 7.5344827586206895,
+          "proposed": 105.00000000000001
+        },
+        "35": {
+          "error": 52.5,
+          "partial": 46.5,
+          "offered_error": 39.0,
+          "omission": 11.5,
+          "unresolved_empty": 2.0,
+          "no_majority": 8.0,
+          "proposed": 104.0
+        },
+        "36": {
+          "error": 53.05769230769231,
+          "partial": 47.09615384615385,
+          "offered_error": 38.80769230769231,
+          "omission": 11.75,
+          "unresolved_empty": 2.5,
+          "no_majority": 8.423076923076923,
+          "proposed": 103.0
+        },
+        "37": {
+          "error": 53.61538461538461,
+          "partial": 47.69230769230769,
+          "offered_error": 38.61538461538461,
+          "omission": 12.0,
+          "unresolved_empty": 3.0,
+          "no_majority": 8.846153846153847,
+          "proposed": 102.0
+        },
+        "38": {
+          "error": 53.87762237762237,
+          "partial": 47.99300699300699,
+          "offered_error": 38.42307692307692,
+          "omission": 12.409090909090908,
+          "unresolved_empty": 3.0454545454545454,
+          "no_majority": 8.814685314685315,
+          "proposed": 101.0
+        },
+        "39": {
+          "error": 54.13986013986014,
+          "partial": 48.29370629370629,
+          "offered_error": 38.23076923076923,
+          "omission": 12.818181818181817,
+          "unresolved_empty": 3.090909090909091,
+          "no_majority": 8.783216783216783,
+          "proposed": 100.00000000000001
+        },
+        "40": {
+          "error": 54.4020979020979,
+          "partial": 48.59440559440559,
+          "offered_error": 38.03846153846153,
+          "omission": 13.227272727272727,
+          "unresolved_empty": 3.1363636363636362,
+          "no_majority": 8.751748251748252,
+          "proposed": 99.0
+        },
+        "41": {
+          "error": 54.66433566433567,
+          "partial": 48.89510489510489,
+          "offered_error": 37.84615384615385,
+          "omission": 13.636363636363637,
+          "unresolved_empty": 3.1818181818181817,
+          "no_majority": 8.72027972027972,
+          "proposed": 98.00000000000001
+        },
+        "42": {
+          "error": 54.92657342657343,
+          "partial": 49.19580419580419,
+          "offered_error": 37.65384615384615,
+          "omission": 14.045454545454547,
+          "unresolved_empty": 3.227272727272727,
+          "no_majority": 8.68881118881119,
+          "proposed": 96.99999999999999
+        },
+        "43": {
+          "error": 55.18881118881119,
+          "partial": 49.49650349650349,
+          "offered_error": 37.46153846153847,
+          "omission": 14.454545454545453,
+          "unresolved_empty": 3.2727272727272725,
+          "no_majority": 8.657342657342657,
+          "proposed": 96.0
+        },
+        "44": {
+          "error": 55.451048951048946,
+          "partial": 49.7972027972028,
+          "offered_error": 37.26923076923077,
+          "omission": 14.863636363636363,
+          "unresolved_empty": 3.3181818181818183,
+          "no_majority": 8.625874125874125,
+          "proposed": 94.99999999999999
+        },
+        "45": {
+          "error": 55.713286713286706,
+          "partial": 50.09790209790209,
+          "offered_error": 37.07692307692308,
+          "omission": 15.272727272727273,
+          "unresolved_empty": 3.3636363636363638,
+          "no_majority": 8.594405594405593,
+          "proposed": 94.0
+        },
+        "46": {
+          "error": 55.97552447552448,
+          "partial": 50.3986013986014,
+          "offered_error": 36.88461538461539,
+          "omission": 15.681818181818183,
+          "unresolved_empty": 3.409090909090909,
+          "no_majority": 8.562937062937063,
+          "proposed": 93.0
+        },
+        "47": {
+          "error": 56.23776223776224,
+          "partial": 50.6993006993007,
+          "offered_error": 36.69230769230769,
+          "omission": 16.090909090909093,
+          "unresolved_empty": 3.4545454545454546,
+          "no_majority": 8.531468531468532,
+          "proposed": 92.0
+        },
+        "48": {
+          "error": 56.5,
+          "partial": 51.0,
+          "offered_error": 36.5,
+          "omission": 16.5,
+          "unresolved_empty": 3.5,
+          "no_majority": 8.5,
+          "proposed": 91.0
+        },
+        "49": {
+          "error": 56.76223776223776,
+          "partial": 51.3006993006993,
+          "offered_error": 36.30769230769231,
+          "omission": 16.909090909090907,
+          "unresolved_empty": 3.5454545454545454,
+          "no_majority": 8.468531468531468,
+          "proposed": 90.0
+        },
+        "50": {
+          "error": 57.02447552447552,
+          "partial": 51.6013986013986,
+          "offered_error": 36.11538461538461,
+          "omission": 17.318181818181817,
+          "unresolved_empty": 3.590909090909091,
+          "no_majority": 8.437062937062937,
+          "proposed": 89.0
+        },
+        "51": {
+          "error": 57.286713286713294,
+          "partial": 51.90209790209791,
+          "offered_error": 35.92307692307692,
+          "omission": 17.727272727272727,
+          "unresolved_empty": 3.6363636363636362,
+          "no_majority": 8.405594405594407,
+          "proposed": 88.0
+        },
+        "52": {
+          "error": 57.548951048951054,
+          "partial": 52.2027972027972,
+          "offered_error": 35.73076923076923,
+          "omission": 18.136363636363633,
+          "unresolved_empty": 3.6818181818181817,
+          "no_majority": 8.374125874125875,
+          "proposed": 87.0
+        },
+        "53": {
+          "error": 57.81118881118881,
+          "partial": 52.50349650349651,
+          "offered_error": 35.53846153846153,
+          "omission": 18.545454545454547,
+          "unresolved_empty": 3.7272727272727275,
+          "no_majority": 8.342657342657343,
+          "proposed": 86.0
+        },
+        "54": {
+          "error": 58.07342657342657,
+          "partial": 52.80419580419581,
+          "offered_error": 35.34615384615385,
+          "omission": 18.954545454545453,
+          "unresolved_empty": 3.7727272727272725,
+          "no_majority": 8.31118881118881,
+          "proposed": 85.0
+        },
+        "55": {
+          "error": 58.33566433566433,
+          "partial": 53.10489510489511,
+          "offered_error": 35.15384615384615,
+          "omission": 19.363636363636367,
+          "unresolved_empty": 3.8181818181818183,
+          "no_majority": 8.27972027972028,
+          "proposed": 84.0
+        },
+        "56": {
+          "error": 58.5979020979021,
+          "partial": 53.40559440559441,
+          "offered_error": 34.96153846153847,
+          "omission": 19.772727272727273,
+          "unresolved_empty": 3.8636363636363638,
+          "no_majority": 8.248251748251748,
+          "proposed": 83.0
+        },
+        "57": {
+          "error": 58.86013986013986,
+          "partial": 53.70629370629371,
+          "offered_error": 34.76923076923077,
+          "omission": 20.181818181818183,
+          "unresolved_empty": 3.909090909090909,
+          "no_majority": 8.216783216783217,
+          "proposed": 82.0
+        },
+        "58": {
+          "error": 59.12237762237763,
+          "partial": 54.00699300699301,
+          "offered_error": 34.57692307692308,
+          "omission": 20.590909090909093,
+          "unresolved_empty": 3.9545454545454546,
+          "no_majority": 8.185314685314685,
+          "proposed": 81.0
+        },
+        "59": {
+          "error": 59.38461538461539,
+          "partial": 54.30769230769231,
+          "offered_error": 34.38461538461539,
+          "omission": 21.0,
+          "unresolved_empty": 4.0,
+          "no_majority": 8.153846153846153,
+          "proposed": 80.0
+        },
+        "60": {
+          "error": 59.69230769230769,
+          "partial": 54.65384615384615,
+          "offered_error": 34.19230769230769,
+          "omission": 21.428571428571427,
+          "unresolved_empty": 4.071428571428571,
+          "no_majority": 8.148351648351648,
+          "proposed": 79.0
+        },
+        "61": {
+          "error": 60.0,
+          "partial": 55.0,
+          "offered_error": 34.0,
+          "omission": 21.857142857142858,
+          "unresolved_empty": 4.142857142857142,
+          "no_majority": 8.142857142857142,
+          "proposed": 78.0
+        },
+        "62": {
+          "error": 60.37500000000001,
+          "partial": 55.5,
+          "offered_error": 33.875,
+          "omission": 22.285714285714285,
+          "unresolved_empty": 4.214285714285714,
+          "no_majority": 8.089285714285715,
+          "proposed": 77.0
+        },
+        "63": {
+          "error": 60.74999999999999,
+          "partial": 56.0,
+          "offered_error": 33.75,
+          "omission": 22.714285714285715,
+          "unresolved_empty": 4.285714285714286,
+          "no_majority": 8.035714285714285,
+          "proposed": 76.0
+        },
+        "64": {
+          "error": 61.125,
+          "partial": 56.5,
+          "offered_error": 33.625,
+          "omission": 23.142857142857142,
+          "unresolved_empty": 4.357142857142858,
+          "no_majority": 7.982142857142858,
+          "proposed": 75.0
+        },
+        "65": {
+          "error": 61.5,
+          "partial": 57.0,
+          "offered_error": 33.5,
+          "omission": 23.571428571428573,
+          "unresolved_empty": 4.428571428571429,
+          "no_majority": 7.928571428571429,
+          "proposed": 74.0
+        },
+        "66": {
+          "error": 61.875,
+          "partial": 57.5,
+          "offered_error": 33.375,
+          "omission": 24.0,
+          "unresolved_empty": 4.5,
+          "no_majority": 7.875,
+          "proposed": 73.0
+        },
+        "67": {
+          "error": 62.25,
+          "partial": 58.0,
+          "offered_error": 33.25,
+          "omission": 24.428571428571427,
+          "unresolved_empty": 4.571428571428571,
+          "no_majority": 7.821428571428571,
+          "proposed": 72.0
+        },
+        "68": {
+          "error": 62.625,
+          "partial": 58.5,
+          "offered_error": 33.125,
+          "omission": 24.857142857142854,
+          "unresolved_empty": 4.642857142857142,
+          "no_majority": 7.767857142857142,
+          "proposed": 71.0
+        },
+        "69": {
+          "error": 63.00000000000001,
+          "partial": 59.0,
+          "offered_error": 33.0,
+          "omission": 25.285714285714285,
+          "unresolved_empty": 4.714285714285714,
+          "no_majority": 7.714285714285714,
+          "proposed": 70.0
+        },
+        "70": {
+          "error": 63.333333333333336,
+          "partial": 59.41666666666667,
+          "offered_error": 32.83333333333333,
+          "omission": 25.714285714285715,
+          "unresolved_empty": 4.785714285714286,
+          "no_majority": 7.785714285714286,
+          "proposed": 69.0
+        },
+        "71": {
+          "error": 63.66666666666667,
+          "partial": 59.83333333333333,
+          "offered_error": 32.66666666666667,
+          "omission": 26.142857142857146,
+          "unresolved_empty": 4.857142857142858,
+          "no_majority": 7.857142857142858,
+          "proposed": 68.0
+        },
+        "72": {
+          "error": 64.0,
+          "partial": 60.25,
+          "offered_error": 32.5,
+          "omission": 26.571428571428573,
+          "unresolved_empty": 4.928571428571429,
+          "no_majority": 7.928571428571429,
+          "proposed": 67.0
+        },
+        "73": {
+          "error": 64.33333333333333,
+          "partial": 60.666666666666664,
+          "offered_error": 32.33333333333333,
+          "omission": 27.0,
+          "unresolved_empty": 5.0,
+          "no_majority": 8.0,
+          "proposed": 66.0
+        },
+        "74": {
+          "error": 64.16666666666667,
+          "partial": 60.583333333333336,
+          "offered_error": 32.16666666666667,
+          "omission": 27.0,
+          "unresolved_empty": 5.0,
+          "no_majority": 8.0,
+          "proposed": 65.0
+        },
+        "75": {
+          "error": 64.0,
+          "partial": 60.5,
+          "offered_error": 32.0,
+          "omission": 27.0,
+          "unresolved_empty": 5.0,
+          "no_majority": 8.0,
+          "proposed": 64.0
+        },
+        "76": {
+          "error": 63.833333333333336,
+          "partial": 60.416666666666664,
+          "offered_error": 31.833333333333336,
+          "omission": 27.0,
+          "unresolved_empty": 5.0,
+          "no_majority": 8.0,
+          "proposed": 63.0
+        },
+        "77": {
+          "error": 63.91666666666667,
+          "partial": 60.58333333333334,
+          "offered_error": 31.666666666666664,
+          "omission": 27.200000000000003,
+          "unresolved_empty": 5.05,
+          "no_majority": 8.05,
+          "proposed": 62.0
+        },
+        "78": {
+          "error": 64.0,
+          "partial": 60.75,
+          "offered_error": 31.5,
+          "omission": 27.4,
+          "unresolved_empty": 5.1,
+          "no_majority": 8.1,
+          "proposed": 61.0
+        },
+        "79": {
+          "error": 64.08333333333333,
+          "partial": 60.91666666666667,
+          "offered_error": 31.333333333333336,
+          "omission": 27.6,
+          "unresolved_empty": 5.15,
+          "no_majority": 8.15,
+          "proposed": 60.0
+        },
+        "80": {
+          "error": 64.16666666666666,
+          "partial": 61.08333333333333,
+          "offered_error": 31.166666666666664,
+          "omission": 27.799999999999997,
+          "unresolved_empty": 5.2,
+          "no_majority": 8.2,
+          "proposed": 59.0
+        },
+        "81": {
+          "error": 64.25,
+          "partial": 61.25,
+          "offered_error": 31.0,
+          "omission": 28.0,
+          "unresolved_empty": 5.25,
+          "no_majority": 8.25,
+          "proposed": 58.0
+        },
+        "82": {
+          "error": 64.20588235294119,
+          "partial": 61.20588235294118,
+          "offered_error": 30.705882352941178,
+          "omission": 28.200000000000003,
+          "unresolved_empty": 5.3,
+          "no_majority": 8.241176470588236,
+          "proposed": 57.0
+        },
+        "83": {
+          "error": 64.16176470588235,
+          "partial": 61.161764705882355,
+          "offered_error": 30.411764705882355,
+          "omission": 28.4,
+          "unresolved_empty": 5.35,
+          "no_majority": 8.232352941176469,
+          "proposed": 56.00000000000001
+        },
+        "84": {
+          "error": 64.11764705882352,
+          "partial": 61.11764705882352,
+          "offered_error": 30.11764705882353,
+          "omission": 28.6,
+          "unresolved_empty": 5.4,
+          "no_majority": 8.223529411764705,
+          "proposed": 55.0
+        },
+        "85": {
+          "error": 64.0735294117647,
+          "partial": 61.073529411764696,
+          "offered_error": 29.82352941176471,
+          "omission": 28.799999999999997,
+          "unresolved_empty": 5.45,
+          "no_majority": 8.214705882352941,
+          "proposed": 54.0
+        },
+        "86": {
+          "error": 64.02941176470588,
+          "partial": 61.029411764705884,
+          "offered_error": 29.529411764705884,
+          "omission": 29.0,
+          "unresolved_empty": 5.5,
+          "no_majority": 8.205882352941178,
+          "proposed": 53.0
+        },
+        "87": {
+          "error": 63.985294117647065,
+          "partial": 60.985294117647065,
+          "offered_error": 29.235294117647058,
+          "omission": 29.200000000000003,
+          "unresolved_empty": 5.55,
+          "no_majority": 8.197058823529412,
+          "proposed": 52.0
+        },
+        "88": {
+          "error": 63.94117647058823,
+          "partial": 60.94117647058823,
+          "offered_error": 28.941176470588232,
+          "omission": 29.4,
+          "unresolved_empty": 5.6,
+          "no_majority": 8.188235294117646,
+          "proposed": 51.0
+        },
+        "89": {
+          "error": 63.89705882352941,
+          "partial": 60.89705882352941,
+          "offered_error": 28.647058823529413,
+          "omission": 29.6,
+          "unresolved_empty": 5.65,
+          "no_majority": 8.179411764705883,
+          "proposed": 50.0
+        },
+        "90": {
+          "error": 63.85294117647058,
+          "partial": 60.85294117647058,
+          "offered_error": 28.352941176470587,
+          "omission": 29.799999999999997,
+          "unresolved_empty": 5.7,
+          "no_majority": 8.170588235294117,
+          "proposed": 49.0
+        },
+        "91": {
+          "error": 63.80882352941177,
+          "partial": 60.80882352941177,
+          "offered_error": 28.058823529411768,
+          "omission": 30.0,
+          "unresolved_empty": 5.75,
+          "no_majority": 8.161764705882353,
+          "proposed": 48.0
+        },
+        "92": {
+          "error": 63.76470588235294,
+          "partial": 60.76470588235295,
+          "offered_error": 27.764705882352942,
+          "omission": 30.200000000000003,
+          "unresolved_empty": 5.8,
+          "no_majority": 8.152941176470588,
+          "proposed": 47.0
+        },
+        "93": {
+          "error": 63.72058823529412,
+          "partial": 60.72058823529412,
+          "offered_error": 27.470588235294116,
+          "omission": 30.4,
+          "unresolved_empty": 5.85,
+          "no_majority": 8.144117647058824,
+          "proposed": 46.0
+        },
+        "94": {
+          "error": 63.67647058823529,
+          "partial": 60.67647058823529,
+          "offered_error": 27.176470588235293,
+          "omission": 30.6,
+          "unresolved_empty": 5.9,
+          "no_majority": 8.13529411764706,
+          "proposed": 45.0
+        },
+        "95": {
+          "error": 63.63235294117647,
+          "partial": 60.63235294117647,
+          "offered_error": 26.88235294117647,
+          "omission": 30.799999999999997,
+          "unresolved_empty": 5.95,
+          "no_majority": 8.126470588235295,
+          "proposed": 44.0
+        },
+        "96": {
+          "error": 63.588235294117645,
+          "partial": 60.588235294117645,
+          "offered_error": 26.588235294117645,
+          "omission": 31.0,
+          "unresolved_empty": 6.0,
+          "no_majority": 8.117647058823529,
+          "proposed": 42.99999999999999
+        },
+        "97": {
+          "error": 63.544117647058826,
+          "partial": 60.544117647058826,
+          "offered_error": 26.294117647058822,
+          "omission": 31.200000000000003,
+          "unresolved_empty": 6.05,
+          "no_majority": 8.108823529411765,
+          "proposed": 42.0
+        },
+        "98": {
+          "error": 63.5,
+          "partial": 60.5,
+          "offered_error": 26.0,
+          "omission": 31.4,
+          "unresolved_empty": 6.1,
+          "no_majority": 8.1,
+          "proposed": 41.0
+        },
+        "99": {
+          "error": 63.5,
+          "partial": 60.5,
+          "offered_error": 25.75,
+          "omission": 31.6,
+          "unresolved_empty": 6.15,
+          "no_majority": 8.15,
+          "proposed": 40.0
+        },
+        "100": {
+          "error": 63.5,
+          "partial": 60.5,
+          "offered_error": 25.5,
+          "omission": 31.799999999999997,
+          "unresolved_empty": 6.2,
+          "no_majority": 8.2,
+          "proposed": 39.0
+        },
+        "101": {
+          "error": 63.5,
+          "partial": 60.5,
+          "offered_error": 25.25,
+          "omission": 32.0,
+          "unresolved_empty": 6.25,
+          "no_majority": 8.25,
+          "proposed": 38.0
+        },
+        "102": {
+          "error": 63.5,
+          "partial": 60.5,
+          "offered_error": 25.0,
+          "omission": 32.2,
+          "unresolved_empty": 6.3,
+          "no_majority": 8.3,
+          "proposed": 37.0
+        },
+        "103": {
+          "error": 63.60714285714286,
+          "partial": 60.75,
+          "offered_error": 24.857142857142858,
+          "omission": 32.4,
+          "unresolved_empty": 6.35,
+          "no_majority": 8.35,
+          "proposed": 36.0
+        },
+        "104": {
+          "error": 63.714285714285715,
+          "partial": 61.0,
+          "offered_error": 24.714285714285715,
+          "omission": 32.6,
+          "unresolved_empty": 6.4,
+          "no_majority": 8.4,
+          "proposed": 35.0
+        },
+        "105": {
+          "error": 63.82142857142857,
+          "partial": 61.25,
+          "offered_error": 24.57142857142857,
+          "omission": 32.8,
+          "unresolved_empty": 6.45,
+          "no_majority": 8.45,
+          "proposed": 34.0
+        },
+        "106": {
+          "error": 63.92857142857143,
+          "partial": 61.5,
+          "offered_error": 24.42857142857143,
+          "omission": 33.0,
+          "unresolved_empty": 6.5,
+          "no_majority": 8.5,
+          "proposed": 33.0
+        },
+        "107": {
+          "error": 64.03571428571429,
+          "partial": 61.75,
+          "offered_error": 24.285714285714285,
+          "omission": 33.2,
+          "unresolved_empty": 6.55,
+          "no_majority": 8.55,
+          "proposed": 32.0
+        },
+        "108": {
+          "error": 64.14285714285714,
+          "partial": 62.0,
+          "offered_error": 24.142857142857142,
+          "omission": 33.4,
+          "unresolved_empty": 6.6,
+          "no_majority": 8.6,
+          "proposed": 31.0
+        },
+        "109": {
+          "error": 64.25,
+          "partial": 62.25,
+          "offered_error": 24.0,
+          "omission": 33.6,
+          "unresolved_empty": 6.65,
+          "no_majority": 8.65,
+          "proposed": 30.0
+        },
+        "110": {
+          "error": 64.0,
+          "partial": 62.125,
+          "offered_error": 23.5,
+          "omission": 33.8,
+          "unresolved_empty": 6.7,
+          "no_majority": 8.575,
+          "proposed": 29.0
+        },
+        "111": {
+          "error": 63.75,
+          "partial": 62.0,
+          "offered_error": 23.0,
+          "omission": 34.0,
+          "unresolved_empty": 6.75,
+          "no_majority": 8.5,
+          "proposed": 28.0
+        },
+        "112": {
+          "error": 63.5,
+          "partial": 61.875,
+          "offered_error": 22.5,
+          "omission": 34.2,
+          "unresolved_empty": 6.8,
+          "no_majority": 8.425,
+          "proposed": 27.0
+        },
+        "113": {
+          "error": 63.25,
+          "partial": 61.75,
+          "offered_error": 22.0,
+          "omission": 34.4,
+          "unresolved_empty": 6.85,
+          "no_majority": 8.35,
+          "proposed": 26.0
+        },
+        "114": {
+          "error": 63.0,
+          "partial": 61.625,
+          "offered_error": 21.5,
+          "omission": 34.6,
+          "unresolved_empty": 6.9,
+          "no_majority": 8.275,
+          "proposed": 25.0
+        },
+        "115": {
+          "error": 62.75,
+          "partial": 61.5,
+          "offered_error": 21.0,
+          "omission": 34.8,
+          "unresolved_empty": 6.95,
+          "no_majority": 8.2,
+          "proposed": 24.0
+        },
+        "116": {
+          "error": 62.5,
+          "partial": 61.375,
+          "offered_error": 20.5,
+          "omission": 35.0,
+          "unresolved_empty": 7.0,
+          "no_majority": 8.125,
+          "proposed": 23.0
+        },
+        "117": {
+          "error": 62.135135135135144,
+          "partial": 61.135135135135144,
+          "offered_error": 20.0,
+          "omission": 35.13513513513514,
+          "unresolved_empty": 7.0,
+          "no_majority": 8.0,
+          "proposed": 22.0
+        },
+        "118": {
+          "error": 61.270270270270274,
+          "partial": 61.270270270270274,
+          "offered_error": 19.0,
+          "omission": 35.270270270270274,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 21.0
+        },
+        "119": {
+          "error": 60.4054054054054,
+          "partial": 60.4054054054054,
+          "offered_error": 18.0,
+          "omission": 35.4054054054054,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 20.0
+        },
+        "120": {
+          "error": 59.74054054054054,
+          "partial": 59.74054054054054,
+          "offered_error": 17.2,
+          "omission": 35.54054054054054,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 19.0
+        },
+        "121": {
+          "error": 59.075675675675676,
+          "partial": 59.075675675675676,
+          "offered_error": 16.4,
+          "omission": 35.67567567567568,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 18.0
+        },
+        "122": {
+          "error": 58.41081081081081,
+          "partial": 58.41081081081081,
+          "offered_error": 15.6,
+          "omission": 35.81081081081081,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 17.0
+        },
+        "123": {
+          "error": 57.74594594594595,
+          "partial": 57.74594594594595,
+          "offered_error": 14.8,
+          "omission": 35.94594594594595,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 16.0
+        },
+        "124": {
+          "error": 57.08108108108108,
+          "partial": 57.08108108108108,
+          "offered_error": 14.0,
+          "omission": 36.08108108108108,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 15.0
+        },
+        "125": {
+          "error": 56.21621621621621,
+          "partial": 56.21621621621621,
+          "offered_error": 13.0,
+          "omission": 36.21621621621621,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 14.0
+        },
+        "126": {
+          "error": 55.351351351351354,
+          "partial": 55.351351351351354,
+          "offered_error": 12.0,
+          "omission": 36.351351351351354,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 13.0
+        },
+        "127": {
+          "error": 54.486486486486484,
+          "partial": 54.486486486486484,
+          "offered_error": 11.0,
+          "omission": 36.486486486486484,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 12.0
+        },
+        "128": {
+          "error": 53.62162162162162,
+          "partial": 53.62162162162162,
+          "offered_error": 10.0,
+          "omission": 36.62162162162162,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 11.0
+        },
+        "129": {
+          "error": 52.75675675675676,
+          "partial": 52.75675675675676,
+          "offered_error": 9.0,
+          "omission": 36.75675675675676,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 10.0
+        },
+        "130": {
+          "error": 52.141891891891895,
+          "partial": 52.141891891891895,
+          "offered_error": 8.25,
+          "omission": 36.891891891891895,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 9.0
+        },
+        "131": {
+          "error": 51.527027027027025,
+          "partial": 51.527027027027025,
+          "offered_error": 7.5,
+          "omission": 37.027027027027025,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 8.0
+        },
+        "132": {
+          "error": 50.91216216216216,
+          "partial": 50.91216216216216,
+          "offered_error": 6.75,
+          "omission": 37.16216216216216,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 7.0
+        },
+        "133": {
+          "error": 50.2972972972973,
+          "partial": 50.2972972972973,
+          "offered_error": 6.0,
+          "omission": 37.2972972972973,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 6.0
+        },
+        "134": {
+          "error": 49.43243243243243,
+          "partial": 49.43243243243243,
+          "offered_error": 5.0,
+          "omission": 37.43243243243243,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 5.0
+        },
+        "135": {
+          "error": 48.56756756756757,
+          "partial": 48.56756756756757,
+          "offered_error": 4.0,
+          "omission": 37.56756756756757,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 4.0
+        },
+        "136": {
+          "error": 47.7027027027027,
+          "partial": 47.7027027027027,
+          "offered_error": 3.0,
+          "omission": 37.7027027027027,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 3.0
+        },
+        "137": {
+          "error": 46.83783783783784,
+          "partial": 46.83783783783784,
+          "offered_error": 2.0,
+          "omission": 37.83783783783784,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 2.0
+        },
+        "138": {
+          "error": 45.972972972972975,
+          "partial": 45.972972972972975,
+          "offered_error": 1.0,
+          "omission": 37.972972972972975,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 1.0
+        },
+        "139": {
+          "error": 45.108108108108105,
+          "partial": 45.108108108108105,
+          "offered_error": 0.0,
+          "omission": 38.108108108108105,
+          "unresolved_empty": 7.0,
+          "no_majority": 7.0,
+          "proposed": 0.0
+        }
+      },
+      "paired": {
+        "draws": 5000,
+        "groups": 26,
+        "empty_ci": [
+          50.0,
+          65.0
+        ],
+        "vs": {
+          "ordinary": {
+            "ci95": {
+              "error": [
+                0.9386173142526119,
+                23.839869691119628
+              ],
+              "omission": [
+                -1.973127450980392,
+                7.0
+              ],
+              "offered_error": [
+                0.4117060954816696,
+                19.038177314945095
+              ],
+              "partial": [
+                0.9528188336344946,
+                25.702563146997925
+              ]
+            },
+            "both": 4278
+          },
+          "priority": {
+            "ci95": {
+              "error": [
+                -0.6864762519427883,
+                8.94823412698412
+              ],
+              "omission": [
+                -0.8312219274977881,
+                9.379365079365076
+              ],
+              "offered_error": [
+                -4.011130952380956,
+                0.4147253511333622
+              ],
+              "partial": [
+                -0.6923469387755112,
+                9.89612213019471
+              ]
+            },
+            "both": 4581
+          },
+          "split": {
+            "ci95": {
+              "error": [
+                0.8569264069264039,
+                19.925391544117627
+              ],
+              "omission": [
+                0.0,
+                0.0
+              ],
+              "offered_error": [
+                0.8569264069264074,
+                19.925391544117634
+              ],
+              "partial": [
+                0.9258547008546989,
+                21.0
+              ]
+            },
+            "both": 4942
+          }
+        }
+      }
+    }
+  },
+  "without": {
+    "67": {
+      "n": 913,
+      "budget": 67,
+      "empty": 28,
+      "errors": 109,
+      "ordinary": {
+        "error": 28.0,
+        "partial": 25.0,
+        "offered_error": 18.0,
+        "omission": 10.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 42.0
+      },
+      "priority": {
+        "error": 28.0,
+        "partial": 25.0,
+        "offered_error": 18.0,
+        "omission": 10.0,
+        "unresolved_empty": 0.0,
+        "no_majority": 3.0,
+        "proposed": 42.0
+      },
+      "split": {
+        "error": 27.91964285714286,
+        "partial": 24.919642857142858,
+        "offered_error": 17.0625,
+        "omission": 10.428571428571429,
+        "unresolved_empty": 0.42857142857142855,
+        "no_majority": 3.2410714285714284,
+        "proposed": 39.0
+      },
+      "protected": {
+        "error": 27.91964285714286,
+        "partial": 24.919642857142858,
+        "offered_error": 17.0625,
+        "omission": 10.428571428571429,
+        "unresolved_empty": 0.42857142857142855,
+        "no_majority": 3.2410714285714284,
+        "proposed": 39.0
+      }
+    },
+    "139": {
+      "n": 913,
+      "budget": 139,
+      "empty": 58,
+      "errors": 109,
+      "ordinary": {
+        "error": 49.3695652173913,
+        "partial": 43.47826086956522,
+        "offered_error": 25.45652173913043,
+        "omission": 20.02173913043478,
+        "unresolved_empty": 3.891304347826087,
+        "no_majority": 9.673913043478262,
+        "proposed": 84.28260869565219
+      },
+      "priority": {
+        "error": 49.3695652173913,
+        "partial": 43.47826086956522,
+        "offered_error": 25.45652173913043,
+        "omission": 20.02173913043478,
+        "unresolved_empty": 3.891304347826087,
+        "no_majority": 9.673913043478262,
+        "proposed": 84.28260869565219
+      },
+      "split": {
+        "error": 50.3,
+        "partial": 44.54,
+        "offered_error": 24.799999999999997,
+        "omission": 21.428571428571427,
+        "unresolved_empty": 4.071428571428571,
+        "no_majority": 9.59142857142857,
+        "proposed": 81.0
+      },
+      "protected": {
+        "error": 50.3,
+        "partial": 44.54,
+        "offered_error": 24.799999999999997,
+        "omission": 21.428571428571427,
+        "unresolved_empty": 4.071428571428571,
+        "no_majority": 9.59142857142857,
+        "proposed": 81.0
+      }
+    }
+  },
+  "observed": {
+    "error": 36.0,
+    "partial": 33.0,
+    "offered_error": 25.0,
+    "omission": 11.0,
+    "unresolved_empty": 0.0,
+    "no_majority": 2.0,
+    "proposed": 39.0
+  },
+  "contexts": 41,
+  "by_file": {
+    "G14garsa-eng": {
+      "error": 7.202380952380956,
+      "omission": 1.178571428571427,
+      "offered_error": 5.738095238095237,
+      "partial": 7.202380952380956
+    },
+    "GE07hv_conpu": {
+      "error": 7.558333333333337,
+      "omission": 0.7083333333333339,
+      "offered_error": 6.141666666666666,
+      "partial": 7.558333333333337
+    },
+    "GK16dkavy": {
+      "error": 6.951058201058196,
+      "omission": 1.0264550264550252,
+      "offered_error": 5.638888888888889,
+      "partial": 6.951058201058196
+    },
+    "GP12visnup": {
+      "error": 6.359999999999999,
+      "omission": 0.1200000000000001,
+      "offered_error": 5.240000000000002,
+      "partial": 6.359999999999999
+    },
+    "GS38kautil": {
+      "error": 6.503759398496243,
+      "omission": 0.8045112781954895,
+      "offered_error": 4.894736842105264,
+      "partial": 6.556390977443613
+    },
+    "GSD36manu_train": {
+      "error": 7.428571428571431,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714285,
+      "partial": 7.428571428571427
+    },
+    "GSD36visnu": {
+      "error": 6.423280423280421,
+      "omission": 1.2116402116402103,
+      "offered_error": 4.925925925925924,
+      "partial": 6.423280423280421
+    },
+    "GSD37gautdh_u": {
+      "error": 7.428571428571427,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714285,
+      "partial": 7.428571428571427
+    },
+    "GSP28tantrava": {
+      "error": 7.142857142857139,
+      "omission": 1.0,
+      "offered_error": 5.857142857142854,
+      "partial": 7.142857142857139
+    },
+    "GSP29nyamanu": {
+      "error": 7.044117647058819,
+      "omission": 0.8214285714285694,
+      "offered_error": 5.936974789915965,
+      "partial": 7.0441176470588225
+    },
+    "GSP30tantralu2": {
+      "error": 5.979166666666668,
+      "omission": 0.8888888888888893,
+      "offered_error": 5.090277777777779,
+      "partial": 6.090277777777779
+    },
+    "GSP31iskamatu": {
+      "error": 7.428571428571431,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714288,
+      "partial": 7.428571428571427
+    },
+    "GSP33jimuvi": {
+      "error": 7.838624338624342,
+      "omission": 1.1693121693121693,
+      "offered_error": 6.2407407407407405,
+      "partial": 7.838624338624342
+    },
+    "GSP33vacbhamu": {
+      "error": 7.428571428571427,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714285,
+      "partial": 7.428571428571427
+    },
+    "GSP36sadha": {
+      "error": 7.4285714285714235,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714285,
+      "partial": 7.428571428571427
+    },
+    "GV03sb_train": {
+      "error": 6.829365079365083,
+      "omission": 0.9841269841269842,
+      "offered_error": 5.416666666666664,
+      "partial": 6.829365079365083
+    },
+    "GV05chupsau": {
+      "error": 3.1031746031746046,
+      "omission": 0.5793650793650791,
+      "offered_error": 1.9444444444444429,
+      "partial": 3.3809523809523796
+    },
+    "GVKyajurvedu": {
+      "error": 7.285714285714285,
+      "omission": 1.178571428571427,
+      "offered_error": 5.821428571428573,
+      "partial": 7.285714285714285
+    },
+    "GVsyajurvedu": {
+      "error": 6.876373626373631,
+      "omission": 1.0054945054945055,
+      "offered_error": 5.442307692307693,
+      "partial": 6.876373626373631
+    },
+    "Kv": {
+      "error": 5.666666666666668,
+      "omission": 1.0666666666666664,
+      "offered_error": 3.93333333333333,
+      "partial": 5.666666666666668
+    },
+    "T06sthmavt1": {
+      "error": 7.428571428571431,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714288,
+      "partial": 7.428571428571427
+    },
+    "T06sthmavt_u": {
+      "error": 7.142857142857139,
+      "omission": 1.0,
+      "offered_error": 5.857142857142858,
+      "partial": 7.142857142857139
+    },
+    "T06sthtvbh": {
+      "error": 7.11904761904761,
+      "omission": 1.0238095238095237,
+      "offered_error": 5.428571428571427,
+      "partial": 7.11904761904761
+    },
+    "T06vmvkbh_u": {
+      "error": 7.428571428571431,
+      "omission": 1.3571428571428577,
+      "offered_error": 5.785714285714285,
+      "partial": 7.428571428571431
+    },
+    "T07vakobhku": {
+      "error": 7.923280423280421,
+      "omission": 1.2116402116402103,
+      "offered_error": 6.425925925925924,
+      "partial": 7.923280423280421
+    },
+    "T09hjatm": {
+      "error": 6.50842490842491,
+      "omission": 0.6208791208791204,
+      "offered_error": 5.458974358974359,
+      "partial": 6.508424908424907
+    }
+  }
+}

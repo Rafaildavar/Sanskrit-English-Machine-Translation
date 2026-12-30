@@ -1,0 +1,13 @@
+[train]
+name = "pilot"
+train_limit = 4096
+sample_train = true
+validation_limit = 128
+optimizer_steps = 8
+micro_batch = 1
+grad_accumulation = 512
+world_size = 1
+warmup_steps = 2
+eval_steps = 4
+eval_batch = 1
+precision = "fp32"

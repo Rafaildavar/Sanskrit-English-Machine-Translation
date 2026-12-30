@@ -1,0 +1,45 @@
+[data]
+repo = "buddhist-nlp/mitrasamgraha-released-data-only"
+revision = "12d9143a9f483116e68791fa7f683f52ba60199c"
+published_train = 391548
+
+[data.expected_rows]
+train = 391541
+validation = 5587
+test = 5552
+
+[data.sha256]
+train = "114654039752d4e720eb0b59c53f32698f9186c76574217ce7cc4db4df0999f5"
+validation = "b1916e8d186d84193002402a5e5b308354d0aef3ec5ff3b2ce83bbd6eec07dbb"
+test = "d53ee6cb4affd55e63fa4928c2fa0bb9125ce210a4cf12041850a2938e5943a3"
+
+[model]
+repo = "facebook/nllb-200-distilled-600M"
+revision = "f8d333a098d19b4fd9a8b18f94170487ad3f821d"
+source_lang = "san_Deva"
+target_lang = "eng_Latn"
+weights_bytes = 2460457927
+weights_sha256 = "c266c2cfd19758b6d09c1fc31ecdf1e485509035f6b51dfe84f1ada83eefcc42"
+tokenizer_sha256 = "e316b82de11d0f951f370943b3c438311629547285129b0b81dadabd01bca665"
+
+[decode]
+max_source_tokens = 256
+max_target_tokens = 256
+max_new_tokens = 256
+length_penalty = 1.0
+batch_size = 4
+dtype = "float32"
+
+[train]
+name = "full"
+seed = 42
+optimizer_steps = 2000
+micro_batch = 4
+grad_accumulation = 128
+world_size = 1
+learning_rate = 0.00002
+warmup_steps = 100
+max_grad_norm = 1.0
+eval_steps = 250
+eval_batch = 4
+precision = "bf16"
