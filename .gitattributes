@@ -6,3 +6,7 @@
 # Trailing tabs in metric tables encode empty confidence-test fields.
 *.tsv text eol=lf whitespace=-blank-at-eol
 julia_results/data/genre_classification_sanskritgemma/*.npy filter=lfs diff=lfs merge=lfs -text
+julia_results/data/artifacts/sanskritgemma/run_20261222T084238Z/train_sanskritgemma_embeddings.npy filter=lfs diff=lfs merge=lfs -text
+julia_results/data/artifacts/sanskritgemma/run_20261222T084238Z/train_sanskritgemma_metadata.csv filter=lfs diff=lfs merge=lfs -text
+julia_results/data/artifacts/labse/run_20261221T070210Z/train_labse_embeddings.npy filter=lfs diff=lfs merge=lfs -text
+julia_results/data/artifacts/labse/run_20261221T070210Z/train_labse_metadata.csv filter=lfs diff=lfs merge=lfs -text

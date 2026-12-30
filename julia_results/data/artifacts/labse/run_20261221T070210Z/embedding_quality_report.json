@@ -1,0 +1,16 @@
+{
+  "training_input_rows": 391540,
+  "eligible_encoded_rows": 391535,
+  "excluded_rows": 5,
+  "excluded_reasons": {
+    "missing_or_empty_source_text": 5
+  },
+  "embedding_rows": 391535,
+  "metadata_rows": 391535,
+  "embedding_dimension": 768,
+  "dtype": "float32",
+  "invalid_vectors": 0,
+  "all_vectors_finite": true,
+  "sentence_id_order_matches": true,
+  "split_integrity_train_only": true
+}

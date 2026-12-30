@@ -1,0 +1,16 @@
+{
+  "model_id": "sentence-transformers/LaBSE",
+  "requested_revision": "main",
+  "resolved_commit_revision": null,
+  "model_local_directory": "/Users/julia/Downloads/Sanskrit new Rag/models/LaBSE",
+  "device": "mps",
+  "embedding_dimension": 768,
+  "dtype": "float32",
+  "l2_normalized": true,
+  "batch_size": 32,
+  "input_field": "source_text",
+  "target_text_embedded": false,
+  "source_split": "train",
+  "created_at_utc": "2026-12-21T11:20:25.400157+00:00",
+  "elapsed_seconds": 1716.529059334076
+}
