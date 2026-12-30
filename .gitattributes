@@ -3,6 +3,6 @@
 *.pdf binary
 *.zip binary
 *.png binary
-
 # Trailing tabs in metric tables encode empty confidence-test fields.
 *.tsv text eol=lf whitespace=-blank-at-eol
+julia_results/data/genre_classification_sanskritgemma/*.npy filter=lfs diff=lfs merge=lfs -text

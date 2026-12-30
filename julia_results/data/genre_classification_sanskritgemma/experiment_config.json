@@ -1,0 +1,40 @@
+{
+  "embedding_model": "/Users/julia/Downloads/Sanskrit new Rag/models/SanskritGemma-256",
+  "embedding_dimension": 256,
+  "text_column": "source_text",
+  "label_column": "genre",
+  "id_column": "document_id",
+  "split_directories": {
+    "train": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha-dataset/data/train",
+    "val": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha-dataset/data/val",
+    "test": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha-dataset/data/test"
+  },
+  "total_rows": {
+    "train": 391535,
+    "val": 5587,
+    "test": 5552
+  },
+  "known_rows": {
+    "train": 391535,
+    "val": 3524,
+    "test": 3500
+  },
+  "unknown_rows": {
+    "train": 0,
+    "val": 2063,
+    "test": 2052
+  },
+  "classes": [
+    "epic",
+    "poetry",
+    "purana",
+    "rel_script",
+    "treatises",
+    "vedic"
+  ],
+  "confidence_threshold": 0.8,
+  "selected_model_by_validation_macro_f1": "MLP",
+  "official_splits_preserved": true,
+  "document_level_resplitting": false,
+  "unknown_used_for_supervised_fit_or_evaluation": false
+}
