@@ -1,0 +1,25 @@
+metric,value,scope
+religious_sentence_pairs,46652.0,full training Religious set
+religious_documents,8.0,full training Religious set
+sampled_sentences,2000.0,up to 250 per document; seed 42
+all_sampled_document_pairs,0.42460861802101135,sampled pairwise similarities
+within_document,0.5413002967834473,sampled pairwise similarities
+between_documents,0.408005028963089,sampled pairwise similarities
+all_sampled_document_pairs_median,0.4274722933769226,sampled pairwise similarities
+within_document_median,0.5677163600921631,sampled pairwise similarities
+between_documents_median,0.4119105935096741,sampled pairwise similarities
+all_sampled_document_pairs_std,0.1497206836938858,sampled pairwise similarities
+within_document_std,0.14918941259384155,sampled pairwise similarities
+between_documents_std,0.14221714437007904,sampled pairwise similarities
+all_sampled_document_pairs_min_observed,-0.16932055354118347,sampled pairwise similarities
+within_document_min_observed,-0.09504642337560654,sampled pairwise similarities
+between_documents_min_observed,-0.16932055354118347,sampled pairwise similarities
+all_sampled_document_pairs_max_observed,0.9999997019767761,sampled pairwise similarities
+within_document_max_observed,0.9999997019767761,sampled pairwise similarities
+between_documents_max_observed,0.8873720169067383,sampled pairwise similarities
+sanskrit_chars,90.1506259110006,sentence lengths across the full training Religious set
+sanskrit_words,10.079975135042442,sentence lengths across the full training Religious set
+english_chars,173.00117894195319,sentence lengths across the full training Religious set
+english_words,30.929349224041843,sentence lengths across the full training Religious set
+sanskrit_words_kruskal_p_value,0.0,Kruskal-Wallis across Religious documents
+english_words_kruskal_p_value,0.0,Kruskal-Wallis across Religious documents

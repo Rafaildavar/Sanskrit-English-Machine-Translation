@@ -1,0 +1,919 @@
+_source_norm,splits,sentence_ids,document_ids
+abhi su yavasam naya na nava jvāraḥ adhvane pūṣan iha kratum vidaḥ,"['test', 'train']","['train:GV01rvh:009584', 'test:GV01rvh:000006']",['GV01rvh']
+abhi tvā gotamāḥ girā jāta vedaḥ vi carṣaṇe dyumnaiḥ abhi pra nonumaḥ,"['test', 'train']","['train:GV01rvh:010756', 'test:GV01rvh:000361']",['GV01rvh']
+abhi tvā pūrva pītaye sr̥jāmi somyam madhu marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009996', 'validation:GV01rvh:000194']",['GV01rvh']
+abhivādayed vṛddhāṃś ca dadyāc caivāsanaṃ svakam kṛtāñjalir upāsīta gacchataḥ pṛṣṭhato nviyāt,"['test', 'train']","['train:GSD36manubhau:007582', 'test:GSD36manu:000252']","['GSD36manu', 'GSD36manubhau']"
+abhivādāt paraṃ vipro jyāyāṃsam abhivādayan asau nāmāham asmīti svaṃ nāma parikīrtayet,"['train', 'validation']","['train:GSD36manubhau:002595', 'validation:GSD36manu:000225']","['GSD36manu', 'GSD36manubhau']"
+abhyañjanaṃ snāpanaṃ ca gātrotsādanam eva ca gurupatnyā na kāryāṇi keśānāṃ ca prasādhanam,"['train', 'validation']","['train:GSD36manubhau:003537', 'validation:GSD36manu:000307']","['GSD36manu', 'GSD36manubhau']"
+abhyāsa yoga yuktena cetasā na anya gāminā paramam puruṣam divyam yāti pārtha anucintayan,"['train', 'validation']","['train:GE07mbh-ganguly:034110', 'validation:GE07bhg:000084']","['GE07bhg', 'GE07mbh-ganguly']"
+accha vada tanā girā jarāyai brahmaṇaḥ patim agnim mitram na darśatam,"['train', 'validation']","['train:GV01rvh:010024', 'validation:GV01rvh:000469']",['GV01rvh']
+acchidrā sūno iti sahasaḥ naḥ adya stotr̥ bhyaḥ mitra mahaḥ śarma yaccha agne gr̥ṇantam aṁhasaḥ uruṣya ūrjaḥ napāt pūḥ bhiḥ āyasībhiḥ,"['test', 'train']","['train:GV01rvh:010628', 'test:GV01rvh:000179']",['GV01rvh']
+adbhir eva dvijāgryāṇāṃ kanyādānaṃ viśiṣyate itareṣāṃ tu varṇānām itaretarakāmyayā,"['train', 'validation']","['train:GSD36manubhau:004359', 'validation:GSD36manu:000378']","['GSD36manu', 'GSD36manubhau']"
+adbhis tu prokṣaṇaṃ śaucaṃ bahūnāṃ dhānyavāsasām prakṣālanena tv alpānām adbhiḥ śaucaṃ vidhīyate,"['test', 'train']","['train:GSD36manubhau:009416', 'test:GSD36manu:000459']","['GSD36manu', 'GSD36manubhau']"
+adha svanāt marutām viśvam ā sadma pārthivam arejanta pra mānuṣāḥ,"['train', 'validation']","['train:GV01rvh:010021', 'validation:GV01rvh:000466']",['GV01rvh']
+adharmam dharmam iti yā manyate tamasā āvṛtā sarva arthān viparītān ca buddhiḥ sā pārtha tāmasī,"['test', 'train']","['train:GE07mbh-ganguly:034455', 'test:GE07bhg:000176']","['GE07bhg', 'GE07mbh-ganguly']"
+adharmeṇa ca yaḥ prāha yaś cādharmeṇa pṛcchati tayor anyataraḥ praiti vidveṣaṃ vādhigacchati,"['train', 'validation']","['train:GSD36manubhau:002505', 'validation:GSD36manu:000216']","['GSD36manu', 'GSD36manubhau']"
+adharmeṇaidhate tāvat tato bhadrāṇi paśyati tataḥ sapatnān jayati samūlas tu vinaśyati,"['test', 'train']","['train:GSD36manubhau:007670', 'test:GSD36manu:000272']","['GSD36manu', 'GSD36manubhau']"
+adhaḥ naḥ viśva saubhaga hiraṇyavāśīmat tama dhanāni su sanā kr̥dhi,"['test', 'train']","['train:GV01rvh:009582', 'test:GV01rvh:000004']",['GV01rvh']
+adhi śriyam ni dadhuḥ cārum asmin divaḥ yat akṣī iti amr̥tāḥ akr̥ṇvan adha kṣaranti sindhavaḥ na sr̥ṣṭāḥ pra nīcīḥ agne aruṣīḥ ajānan,"['test', 'train']","['train:GV01rvh:010721', 'test:GV01rvh:000326']",['GV01rvh']
+adhodṛṣṭir naiṣkṛtikaḥ svārthasādhanatatparaḥ śaṭho mithyāvinītaś ca bakavratacaro dvijaḥ,"['test', 'train']","['train:GSD36manubhau:007818', 'test:GSD36manu:000293']","['GSD36manu', 'GSD36manubhau']"
+adhyeṣyamāṇas tv ācānto yathāśāstram udaṅmukhaḥ brahmāñjalikṛto dhyāpyo laghuvāsā jitendriyaḥ,"['train', 'validation']","['train:GSD36manubhau:002040', 'validation:GSD36manu:000175']","['GSD36manu', 'GSD36manubhau']"
+adhyeṣyamāṇaṃ tu gurur nityakālam atandritaḥ adhīṣva bho iti brūyād virāmo stv iti cāramet,"['train', 'validation']","['train:GSD36manubhau:002079', 'validation:GSD36manu:000178']","['GSD36manu', 'GSD36manubhau']"
+adhyāpanaṃ brahmayajñaḥ pitṛyajñas tu tarpaṇam homo daivo balir bhauto nṛyajño tithipūjanam,"['train', 'validation']","['train:GSD36manubhau:004614', 'validation:GSD36manu:000412']","['GSD36manu', 'GSD36manubhau']"
+adrau cit asmai antaḥ duroṇe viśām na viśvaḥ amr̥taḥ su ādhīḥ,"['test', 'train']","['train:GV01rvh:010694', 'test:GV01rvh:000299']",['GV01rvh']
+adroheṇaiva bhūtānām alpadroheṇa vā punaḥ yā vṛttis tāṃ samāsthāya vipro jīved anāpadi,"['test', 'train']","['train:GSD36manubhau:006454', 'test:GSD36manu:000116']","['GSD36manu', 'GSD36manubhau']"
+adr̥śram asya ketavaḥ vi raśmayaḥ janān anu bhrājantaḥ agnayaḥ yathā,"['test', 'train']","['train:GV01rvh:009588', 'test:GV01rvh:000089']",['GV01rvh']
+adya dūtam vr̥ṇīmahe vasum agnim puru priyam dhūma ketum bhāḥ r̥jīkam vi uṣṭiṣu yajñānām adhvara śriyam,"['test', 'train']","['train:GV01rvh:010600', 'test:GV01rvh:000020']",['GV01rvh']
+aghaṃ sa kevalaṃ bhuṅkte yaḥ pacaty ātmakāraṇāt yajñaśiṣṭāśanaṃ hy etat satām annaṃ vidhīyate,"['train', 'validation']","['train:GSD36visnu:001970', 'validation:GSD36manu:000459']","['GSD36manu', 'GSD36visnu']"
+agnau prāstāhutiḥ samyag ādityam upatiṣṭhate ādityāj jāyate vṛṣṭir vṛṣṭer annaṃ tataḥ prajāḥ,"['train', 'validation']","['train:GSD36manubhau:004682', 'validation:GSD36manu:000418']","['GSD36manu', 'GSD36manubhau']"
+agne devān iha ā vaha jajñānaḥ vr̥kta barhiṣe asi hotā naḥ īḍyaḥ,"['train', 'validation']","['train:GV01rvh:010515', 'validation:GV01rvh:000113']",['GV01rvh']
+agne pūrvāḥ anu uṣasaḥ vibhāvaso itivibhāvaso dīdetha viśva darśataḥ asi grāmeṣu avitā puraḥ hitaḥ asi yajñeṣu mānuṣaḥ,"['test', 'train']","['train:GV01rvh:010607', 'test:GV01rvh:000027']",['GV01rvh']
+agne sukha tame rathe devān il̥itaḥ ā vaha asi hotā manuḥ hitaḥ,"['train', 'validation']","['train:GV01rvh:010528', 'validation:GV01rvh:000126']",['GV01rvh']
+agne vivasvat uṣasaḥ citram rādhaḥ amartya ā dāśuṣe jāta vedaḥ vaha tvam adya devām uṣaḥ budhaḥ,"['test', 'train']","['train:GV01rvh:010598', 'test:GV01rvh:000018']",['GV01rvh']
+agne vājasya gomataḥ īśānaḥ sahasaḥ yaho iti asme iti dhehi jāta vedaḥ mahi śravaḥ,"['test', 'train']","['train:GV01rvh:010764', 'test:GV01rvh:000369']",['GV01rvh']
+agne yam yajñam adhvaram viśvataḥ pari bhūḥ asi saḥ it deveṣu gacchati,"['train', 'validation']","['train:GV01rvh:009556', 'train:GV01rvh:010507', 'validation:GV01rvh:000004']",['GV01rvh']
+agne śukreṇa śociṣā viśvābhiḥ devahūti bhiḥ imam stomam juṣasva naḥ,"['train', 'validation']","['train:GV01rvh:010524', 'validation:GV01rvh:000122']",['GV01rvh']
+agneḥ somasya caivādau tayoś caiva samastayoḥ viśvebhyaś caiva devebhyo dhanvantaraya eva ca,"['train', 'validation']","['train:GSD36manubhau:004751', 'validation:GSD36manu:000426']","['GSD36manu', 'GSD36manubhau']"
+agneḥ somayamābhyāṃ ca kṛtvāpyāyanam āditaḥ havirdānena vidhivat paścāt saṃtarpayet pitṝn,"['test', 'train']","['train:GSD36manubhau:005873', 'test:GSD36manu:000044']","['GSD36manu', 'GSD36manubhau']"
+agnim agnim havīma bhiḥ sadā havanta viśpatim havya vāham puru priyam,"['train', 'validation']","['train:GV01rvh:010514', 'validation:GV01rvh:000112']",['GV01rvh']
+agnim dūtam vr̥ṇīmahe hotāram viśva vedasam asya yajñasya su kratum,"['train', 'validation']","['train:GV01rvh:010513', 'validation:GV01rvh:000111']",['GV01rvh']
+agnim viśvāḥ abhi pr̥kṣaḥ sacante samudram na sravataḥ sapta yahvīḥ na jāmibhiḥ vi cikite vayaḥ naḥ vidāḥ deveṣu pra matim cikitvān,"['test', 'train']","['train:GV01rvh:010708', 'test:GV01rvh:000313']",['GV01rvh']
+agnim īl̥e puraḥ hitam yajñasya devam r̥tvijam hotāram ratna dhātamam,"['train', 'validation']","['train:GV01rvh:009553', 'train:GV01rvh:010504', 'validation:GV01rvh:000001']",['GV01rvh']
+agninā agniḥ sam idhyate kaviḥ gr̥ha patiḥ yuvā havya vāṭ juhu āsyaḥ,"['train', 'validation']","['train:GV01rvh:010518', 'validation:GV01rvh:000116']",['GV01rvh']
+agninā rayim aśnavat poṣam eva dive dive yaśasam vīravat tamam,"['train', 'validation']","['train:GV01rvh:009555', 'train:GV01rvh:010506', 'validation:GV01rvh:000003']",['GV01rvh']
+agninā turvaśam yadum parāvataḥ ugra devam havāmahe agniḥ nayat nava vāstvam br̥hat ratham turvītim dasyave sahaḥ,"['train', 'validation']","['train:GV01rvh:010595', 'validation:GV01rvh:000439']",['GV01rvh']
+agnivāyuravibhyas tu trayaṃ brahma sanātanam dudoha yajñasiddhyartham ṛgyajuḥsāmalakṣaṇam,"['train', 'validation']","['train:GSD36manubhau:000272', 'validation:GSD36manu:000023']","['GSD36manu', 'GSD36manubhau']"
+agniḥ hotā kavi kratuḥ satyaḥ citraśravaḥ tamaḥ devaḥ devebhiḥ ā gamat,"['train', 'validation']","['train:GV01rvh:009557', 'train:GV01rvh:010508', 'validation:GV01rvh:000005']",['GV01rvh']
+agniḥ pūrvebhiḥ r̥ṣi bhiḥ īḍyaḥ nūtanaiḥ uta saḥ devān ā iha vakṣati,"['train', 'validation']","['train:GV01rvh:009554', 'train:GV01rvh:010505', 'validation:GV01rvh:000002']",['GV01rvh']
+agniḥ vavne su vīryam agniḥ kaṇvāya saubhagam agniḥ pra āvat mitrā uta medhya atithim agniḥ sātau upa stutam,"['train', 'validation']","['train:GV01rvh:010594', 'validation:GV01rvh:000438']",['GV01rvh']
+agnyabhāve tu viprasya pāṇāv evopapādayet yo hy agniḥ sa dvijo viprair mantradarśibhir ucyate,"['test', 'train']","['train:GSD36manubhau:005880', 'test:GSD36manu:000045']","['GSD36manu', 'GSD36manubhau']"
+agnīndhanaṃ bhaikṣacaryām adhaḥśayyāṃ guror hitam ā samāvartanāt kuryāt kṛtopanayano dvijaḥ,"['train', 'validation']","['train:GSD36manubhau:002474', 'validation:GSD36manu:000213']","['GSD36manu', 'GSD36manubhau']"
+agryāḥ sarveṣu vedeṣu sarvapravacaneṣu ca śrotriyānvayajāś caiva vijñeyāḥ paṅktipāvanāḥ,"['test', 'train']","['train:GSD36manubhau:005633', 'test:GSD36manu:000020']","['GSD36manu', 'GSD36manubhau']"
+agāradāhī garadaḥ kuṇḍāśī somavikrayī samudrayāyī bandī ca tailikaḥ kūṭakārakaḥ,"['train', 'validation']","['train:GSD36manubhau:005423', 'validation:GSD36manu:000497']","['GSD36manu', 'GSD36manubhau']"
+ahan ahim parvate śiśriyāṇam tvaṣṭā asmai vajram svaryam tatakṣa vāśrāḥ iva dhenavaḥ syandamānāḥ añjaḥ samudram ava jagmuḥ āpaḥ,"['train', 'validation']","['train:GV01rvh:009563', 'validation:GV01rvh:000370']",['GV01rvh']
+ahan vr̥tram vr̥tra taram vi aṁsam indraḥ vajreṇa mahatā vadhena skandhāṁsi iva kuliśena vi vr̥kṇā ahiḥ śayate upa pr̥k pr̥thivyāḥ,"['train', 'validation']","['train:GV01rvh:009566', 'validation:GV01rvh:000373']",['GV01rvh']
+aheḥ yātāram kam apaśyaḥ indra hr̥di yat te jaghnuṣaḥ bhīḥ agacchat nava ca yam navatim ca sravantīḥ śyenaḥ na bhītaḥ ataraḥ rajāṁsi,"['train', 'validation']","['train:GV01rvh:009575', 'validation:GV01rvh:000382']",['GV01rvh']
+ahiṃsayaiva bhūtānāṃ kāryaṃ śreyo nuśāsanam vāk caiva madhurā ślakṣṇā prayojyā dharmam icchatā,"['train', 'validation']","['train:GSD36manubhau:002945', 'validation:GSD36manu:000261']","['GSD36manu', 'GSD36manubhau']"
+ahnā caikena rātryā ca trirātrair eva ca tribhiḥ śavaspṛśo viśudhyanti tryahād udakadāyinaḥ,"['test', 'train']","['train:GSD36manubhau:008913', 'test:GSD36manu:000409']","['GSD36manu', 'GSD36manubhau']"
+ajaḥ na kṣām dādhāra pr̥thivīm tastambha dyām mantrebhiḥ satyaiḥ,"['test', 'train']","['train:GV01rvh:010666', 'test:GV01rvh:000270']",['GV01rvh']
+ajño bhavati vai bālaḥ pitā bhavati mantradaḥ ajñaṃ hi bālam ity āhuḥ pitety eva tu mantradam,"['train', 'validation']","['train:GSD36manubhau:002914', 'validation:GSD36manu:000255']","['GSD36manu', 'GSD36manubhau']"
+akrodhanāḥ śaucaparāḥ satataṃ brahmacāriṇaḥ nyastaśastrā mahābhāgāḥ pitaraḥ pūrvadevatāḥ,"['test', 'train']","['train:GSD36manubhau:005704', 'test:GSD36manu:000027']","['GSD36manu', 'GSD36manubhau']"
+akāraṃ cāpy ukāraṃ ca makāraṃ ca prajāpatiḥ vedatrayān niraduhad bhūr bhuvaḥ svar itīti ca,"['train', 'validation']","['train:GSD36manubhau:002125', 'train:GSD36visnu:001656', 'validation:GSD36manu:000181']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+akāraṇe parityaktā mātāpitror guros tathā brāhmair yaunaiś ca saṃbandhaiḥ saṃyogaṃ patitair gataḥ,"['train', 'validation']","['train:GSD36manubhau:005409', 'validation:GSD36manu:000496']","['GSD36manu', 'GSD36manubhau']"
+akṣāralavaṇānnāḥ syur nimajjeyuś ca te tryaham māṃsāśanaṃ ca nāśnīyuḥ śayīraṃś ca pṛthak kṣitau,"['test', 'train']","['train:GSD36manubhau:008979', 'test:GSD36manu:000417']","['GSD36manu', 'GSD36manubhau']"
+aliṅgī liṅgiveṣeṇa yo vṛttim upajīvati sa liṅgināṃ haraty enas tiryagyonau ca jāyate,"['test', 'train']","['train:GSD36manubhau:007843', 'test:GSD36manu:000297']","['GSD36manu', 'GSD36manubhau']"
+alpaṃ vā bahu vā yasya śrutasyopakaroti yaḥ tam apīha guruṃ vidyāc chrutopakriyayā tayā,"['train', 'validation']","['train:GSD36manubhau:002894', 'validation:GSD36manu:000251']","['GSD36manu', 'GSD36manubhau']"
+amāvāsyām aṣṭamīṃ ca paurṇamāsīṃ caturdaśīm brahmacārī bhaven nityam apy ṛtau snātako dvijaḥ,"['test', 'train']","['train:GSD36manubhau:007423', 'test:GSD36manu:000227']","['GSD36manu', 'GSD36manubhau']"
+anavadyaiḥ abhidyu bhiḥ makhaḥ sahasvat arcati gaṇaiḥ indrasya kāmyaiḥ,"['train', 'validation']","['train:GV01rvh:009985', 'validation:GV01rvh:000058']",['GV01rvh']
+anekāni sahasrāṇi kumārabrahmacāriṇām divaṃ gatāni viprāṇām akṛtvā kulasaṃtatim,"['test', 'train']","['train:GSD36manubhau:009747', 'test:GSD36manu:000496']","['GSD36manu', 'GSD36manubhau']"
+anena vidhinā śrāddhaṃ trir abdasyeha nirvapet hemantagrīṣmavarṣāsu pāñcayajñikam anvaham,"['test', 'train']","['train:GSD36manubhau:006397', 'test:GSD36manu:000109']","['GSD36manu', 'GSD36manubhau']"
+anena vipro vṛttena vartayan vedaśāstravit vyapetakalmaṣo nityaṃ brahmaloke mahīyate,"['test', 'train']","['train:GSD36manubhau:008255', 'test:GSD36manu:000349']","['GSD36manu', 'GSD36manubhau']"
+anu pratnasya okasaḥ huve tuvi pratim naram yam te pūrvam pitā huve,"['train', 'validation']","['train:GV00avs:002246', 'validation:GV01rvh:000337']","['GV00avs', 'GV01rvh']"
+anumantā viśasitā nihantā krayavikrayī saṃskartā copahartā ca khādakaś ceti ghātakāḥ,"['test', 'train']","['train:GSD36visnu:001584', 'test:GSD36manu:000396']","['GSD36manu', 'GSD36visnu']"
+anuṣṇābhir aphenābhir adbhis tīrthena dharmavit śaucepsuḥ sarvadācāmed ekānte prāgudaṅmukhaḥ,"['train', 'validation']","['train:GSD36manubhau:001929', 'validation:GSD36manu:000166']","['GSD36manu', 'GSD36manubhau']"
+anye kṛtayuge dharmās tretāyāṃ dvāpare pare anye kaliyuge nṝṇāṃ yugahrāsānurūpataḥ,"['train', 'validation']","['train:GSD36manubhau:000613', 'validation:GSD36manu:000076']","['GSD36manu', 'GSD36manubhau']"
+anārogyam anāyuṣyam asvargyaṃ cātibhojanam apuṇyaṃ lokavidviṣṭaṃ tasmāt tat parivarjayet,"['train', 'validation']","['train:GSD36manubhau:001879', 'validation:GSD36manu:000162']","['GSD36manu', 'GSD36manubhau']"
+anṛtāv ṛtukāle ca mantrasaṃskārakṛt patiḥ sukhasya nityaṃ dāteha paraloke ca yoṣitaḥ,"['test', 'train']","['train:GSD36manubhau:009703', 'test:GSD36manu:000490']","['GSD36manu', 'GSD36manubhau']"
+apa tyam pari panthinam muṣīvāṇam huraḥ citam dūram adhi sruteḥ aja,"['test', 'train']","['train:GV01rvh:009579', 'test:GV01rvh:000001']",['GV01rvh']
+apa tye tāyavaḥ yathā nakṣatrā yanti aktu bhiḥ sūrāya viśva cakṣase,"['test', 'train']","['train:GV01rvh:009587', 'test:GV01rvh:000088']",['GV01rvh']
+aprakāśaḥ apravṛttiḥ ca pramādaḥ mohaḥ eva ca tamasi etāni jāyante vivṛddhe kuru nandana,"['test', 'train']","['train:GE07mbh-ganguly:034336', 'test:GE07bhg:000069']","['GE07bhg', 'GE07mbh-ganguly']"
+apraṇodyo tithiḥ sāyaṃ sūryoḍho gṛhamedhinā kāle prāptas tv akāle vā nāsyānaśnan gṛhe vaset,"['train', 'validation']","['train:GSD36manubhau:004920', 'validation:GSD36manu:000446']","['GSD36manu', 'GSD36manubhau']"
+apāt ahastaḥ apr̥tanyat indram ā asya vajram adhi sānau jaghāna vr̥ṣṇaḥ vadhriḥ prati mānam bubhūṣan puru trā vr̥traḥ aśayat vi astaḥ,"['train', 'validation']","['train:GV01rvh:009568', 'validation:GV01rvh:000375']",['GV01rvh']
+apāṃ samīpe niyato naityakaṃ vidhim āsthitaḥ sāvitrīm apy adhīyīta gatvāraṇyaṃ samāhitaḥ,"['train', 'validation']","['train:GSD36manubhau:002432', 'validation:GSD36manu:000209']","['GSD36manu', 'GSD36manubhau']"
+arthakāmeṣv asaktānāṃ dharmajñānaṃ vidhīyate dharmaṃ jijñāsamānānāṃ pramāṇaṃ paramaṃ śrutiḥ,"['train', 'validation']","['train:GSD36manubhau:001203', 'validation:GSD36manu:000119']","['GSD36manu', 'GSD36manubhau']"
+arvat bhiḥ agne arvataḥ nr̥bhiḥ nr̥r̥n vīrair vīrān vanuyāmā tvotāḥ īśānāsaḥ pitr̥ vittasyar yaḥ vi sūrayaḥ śata himāḥ naḥ aśyuḥ,"['test', 'train']","['train:GV01rvh:010730', 'test:GV01rvh:000335']",['GV01rvh']
+arvāñcam daivyam janam agne yakṣva sahūti bhiḥ ayam somaḥ su dānavaḥ tam pāta tiraḥ ahnyam,"['test', 'train']","['train:GV01rvh:010621', 'test:GV01rvh:000041']",['GV01rvh']
+arādhi hotā svaḥ ni sattaḥ kr̥ṇvan viśvāni apāṁsi satyā,"['test', 'train']","['train:GV01rvh:010698', 'test:GV01rvh:000303']",['GV01rvh']
+asapiṇḍaṃ dvijaṃ pretaṃ vipro nirhṛtya bandhuvat viśudhyati trirātreṇa mātur āptāṃś ca bāndhavān,"['test', 'train']","['train:GSD36manubhau:009249', 'test:GSD36manu:000443']","['GSD36manu', 'GSD36manubhau']"
+asme iti soma śriyam adhi ni dhehi śatasya nr̥ṇām mahi śravaḥ tuvi nr̥mṇam,"['test', 'train']","['train:GV01rvh:010043', 'test:GV01rvh:000015']",['GV01rvh']
+asme iti vatsam pari santam na vindan icchantaḥ viśve amr̥tāḥ amūrāḥ śrama yuvaḥ padavyaḥ dhiyam dhāḥ tasthuḥ pade parame cāru agneḥ,"['test', 'train']","['train:GV01rvh:010713', 'test:GV01rvh:000318']",['GV01rvh']
+asmān su tatra codaya indra rāye rabhasvataḥ tuvi dyumna yaśasvataḥ,"['train', 'validation']","['train:GV00avs:002475', 'validation:GV01rvh:000086']","['GV00avs', 'GV01rvh']"
+asraṃ gamayati pretān kopo rīn anṛtaṃ śunaḥ pādasparśas tu rakṣāṃsi duṣkṛtīn avadhūnanam,"['test', 'train']","['train:GSD36manubhau:006014', 'test:GSD36manu:000062']","['GSD36manu', 'GSD36manubhau']"
+asti hi sma madāya vaḥ smasi sma vayam eṣām viśvam cit āyuḥ jīvase,"['train', 'validation']","['train:GV01rvh:010011', 'validation:GV01rvh:000456']",['GV01rvh']
+asya vīrasya barhiṣi sutaḥ somaḥ diviṣṭiṣu uktham madaḥ ca śasyate,"['test', 'train']","['train:GV01rvh:010076', 'test:GV01rvh:000450']",['GV01rvh']
+asya śroṣantu ā bhuvaḥ viśvāḥ yaḥ carṣaṇīḥ abhi sūram cit sasruṣīḥ iṣaḥ,"['test', 'train']","['train:GV01rvh:010077', 'test:GV01rvh:000451']",['GV01rvh']
+asya śāsuḥ ubhayāsaḥ sacante haviṣmantaḥ uśijaḥ ye ca martāḥ d ivaḥ cit pūrvaḥ ni asādi hotā āpr̥cchyaḥ viśpatiḥ vikṣu vedhāḥ,"['test', 'train']","['train:GV01rvh:010638', 'test:GV01rvh:000189']",['GV01rvh']
+asāmi hi pra yajyavaḥ kaṇvam dr̥ pra cetasaḥ asāmi bhiḥ marutaḥ ā naḥ ūti bhiḥ ganta vr̥ṣṭim na vi dyutaḥ,"['train', 'validation']","['train:GV01rvh:010035', 'validation:GV01rvh:000480']",['GV01rvh']
+asāmi ojaḥ bibhr̥tha su dānavaḥ asāmi dhūtayaḥ śavaḥ r̥ṣi dviṣe marutaḥ pari manyave iṣum na sr̥jata dviṣam,"['train', 'validation']","['train:GV01rvh:010036', 'validation:GV01rvh:000481']",['GV01rvh']
+ata ūrdhvaṃ trayo py ete yathākālam asaṃskṛtāḥ sāvitrīpatitā vrātyā bhavanty āryavigarhitāḥ,"['train', 'validation']","['train:GSD36visnu:001069', 'validation:GSD36manu:000144']","['GSD36manu', 'GSD36visnu']"
+ata ūrdhvaṃ tu chandāṃsi śukleṣu niyataḥ paṭhet vedāṅgāni ca sarvāṇi kṛṣṇapakṣeṣu saṃpaṭhet,"['test', 'train']","['train:GSD36manubhau:007244', 'test:GSD36manu:000204']","['GSD36manu', 'GSD36manubhau']"
+atapās tv anadhīyānaḥ pratigraharucir dvijaḥ ambhasy aśmaplaveneva saha tenaiva majjati,"['test', 'train']","['train:GSD36manubhau:007761', 'test:GSD36manu:000287']","['GSD36manu', 'GSD36manubhau']"
+ataḥ parijman ā gahi divaḥ vā rocanāt adhi sam asmin r̥ñjate giraḥ,"['train', 'validation']","['train:GV01rvh:009986', 'validation:GV01rvh:000059']",['GV01rvh']
+atha naḥ ubhayeṣām amr̥ta martyānām mithaḥ santu pra śastayaḥ,"['train', 'validation']","['train:GV01rvh:010545', 'validation:GV01rvh:000298']",['GV01rvh']
+atha samidhamabhyādadhāti,"['test', 'validation']","['validation:GV03sb:000303', 'test:GV03sb:000381']",['GV03sb']
+atha te aṅgiraḥ tama agne vedhaḥ tama priyam vocema brahma sānasi,"['test', 'train']","['train:GV01rvh:010742', 'test:GV01rvh:000347']",['GV01rvh']
+atha yathādevatam,"['test', 'validation']","['validation:GV03sb:000410', 'test:GV03sb:000269']",['GV03sb']
+ati naḥ saścataḥ naya su gā naḥ su pathā kr̥ṇu pūṣan iha kratum vidaḥ,"['test', 'train']","['train:GV01rvh:009583', 'test:GV01rvh:000005']",['GV01rvh']
+atiṣṭhantīnām ani veśanānān kāṣṭhānām madhye ni hitam śarīram vr̥trasya niṇyam vi caranti āpaḥ dīrgham tamaḥ ā aśayat indra śatruḥ,"['train', 'validation']","['train:GV01rvh:009571', 'validation:GV01rvh:000378']",['GV01rvh']
+atyaḥ na ajman sarga prataktaḥ sindhuḥ na kṣodaḥ kaḥ im varāte,"['test', 'train']","['train:GV01rvh:010647', 'test:GV01rvh:000251']",['GV01rvh']
+atyuṣṇaṃ sarvam annaṃ syād bhuñjīraṃs te ca vāgyatāḥ na ca dvijātayo brūyur dātrā pṛṣṭā havirguṇān,"['test', 'train']","['train:GSD36manubhau:006055', 'test:GSD36manu:000068']","['GSD36manu', 'GSD36manubhau']"
+ava naḥ agne ūti bhiḥ gāyatrasya pra bharmaṇi viśvāsu dhīṣu vandya,"['test', 'train']","['train:GV01rvh:010767', 'test:GV01rvh:000372']",['GV01rvh']
+ava sr̥ja vanaspate deva devebhyaḥ haviḥ pra dātuḥ astu cetanam,"['train', 'validation']","['train:GV01rvh:010535', 'validation:GV01rvh:000133']",['GV01rvh']
+avakāśeṣu cokṣeṣu jalatīreṣu caiva hi vivikteṣu ca tuṣyanti dattena pitaraḥ sadā,"['test', 'train']","['train:GSD36manubhau:005847', 'test:GSD36manu:000042']","['GSD36manu', 'GSD36manubhau']"
+avidvāṃsam alaṃ loke vidvāṃsam api vā punaḥ pramadā hy utpathaṃ netuṃ kāmakrodhavaśānugam,"['train', 'validation']","['train:GSD36manubhau:003555', 'validation:GSD36manu:000310']","['GSD36manu', 'GSD36manubhau']"
+avocāma rahūgaṇāḥ agnaye madhu mat vacaḥ dyumnaiḥ abhi pra nonumaḥ,"['test', 'train']","['train:GV01rvh:010760', 'test:GV01rvh:000365']",['GV01rvh']
+avyaṅgāṅgīṃ saumyanāmnīṃ haṃsavāraṇagāminīm tanulomakeśadaśanāṃ mṛdvaṅgīm udvahet striyam,"['train', 'validation']","['train:GSD36manubhau:004080', 'validation:GSD36manu:000353']","['GSD36manu', 'GSD36manubhau']"
+avācyo dīkṣito nāmnā yavīyān api yo bhavet bhobhavatpūrvakaṃ tv enam abhibhāṣeta dharmavit,"['train', 'validation']","['train:GSD36manubhau:002652', 'validation:GSD36manu:000231']","['GSD36manu', 'GSD36manubhau']"
+ayoddhāiva duḥ madaḥ ā hi juhve mahāvīram tuvi bādham r̥jīṣam na tārīt asya sam r̥tim vadhānām sam rujānāḥ pipiṣe indra śatruḥ,"['train', 'validation']","['train:GV01rvh:009567', 'validation:GV01rvh:000374']",['GV01rvh']
+ayudhyamānasyotpādya brāhmaṇasyāsṛg aṅgataḥ duḥkhaṃ sumahad āpnoti pretyāprājñatayā naraḥ,"['test', 'train']","['train:GSD36manubhau:007631', 'test:GSD36manu:000265']","['GSD36manu', 'GSD36manubhau']"
+ayukta sapta śundhyuvaḥ sūraḥ rathasya naptyaḥ tābhiḥ yāti svayukti bhiḥ,"['test', 'train']","['train:GV01rvh:009593', 'test:GV01rvh:000095']",['GV01rvh']
+aśvam na tvā vāra vantam vandadhyai agnim namobhiḥ sam rājantam adhvarāṇām,"['train', 'validation']","['train:GV01rvh:010547', 'validation:GV01rvh:000300']",['GV01rvh']
+aśvyaḥ vāraḥ abhavaḥ tat indra sr̥ke yat tvā prati ahan devaḥ ekaḥ ajayaḥ gāḥ ajayaḥ śūra somam ava asr̥jaḥ sartave sapta sindhūn,"['train', 'validation']","['train:GV01rvh:009573', 'validation:GV01rvh:000380']",['GV01rvh']
+aṇvyo mātrā vināśinyo daśārdhānāṃ tu yāḥ smṛtāḥ tābhiḥ sārdham idaṃ sarvaṃ saṃbhavaty anupūrvaśaḥ,"['train', 'validation']","['train:GSD36manubhau:000315', 'validation:GSD36manu:000027']","['GSD36manu', 'GSD36manubhau']"
+bhagavan sarvavarṇānāṃ yathāvad anupūrvaśaḥ antaraprabhavānāṃ ca dharmān no vaktum arhasi,"['train', 'validation']","['train:GSD36manubhau:000042', 'validation:GSD36manu:000002']","['GSD36manu', 'GSD36manubhau']"
+bhajanta viśve deva tvam nāma r̥tam sapantaḥ amr̥tam evaiḥ,"['test', 'train']","['train:GV01rvh:010675', 'test:GV01rvh:000279']",['GV01rvh']
+bhakṣyaṃ bhojyaṃ ca vividhaṃ mūlāni ca phalāni ca hṛdyāni caiva māṃsāni pānāni surabhīṇi ca,"['test', 'train']","['train:GSD36manubhau:005999', 'test:GSD36manu:000059']","['GSD36manu', 'GSD36manubhau']"
+bhava varūtham gr̥ṇate vibhāvaḥ bhava maghavan maghavat bhyaḥ śarma uruṣya agne aṁhasaḥ gr̥ṇantam prātaḥ makṣu dhiyāvasuḥ jagamyāt,"['test', 'train']","['train:GV01rvh:010629', 'test:GV01rvh:000180']",['GV01rvh']
+bhavatpūrvaṃ cared bhaikṣam upanīto dvijottamaḥ bhavanmadhyaṃ tu rājanyo vaiśyas tu bhavaduttaram,"['train', 'validation']","['train:GSD36manubhau:001767', 'validation:GSD36manu:000154']","['GSD36manu', 'GSD36manubhau']"
+bhikṣām apy udapātraṃ vā satkṛtya vidhipūrvakam vedatattvārthaviduṣe brāhmaṇāyopapādayet,"['train', 'validation']","['train:GSD36manubhau:004839', 'validation:GSD36manu:000437']","['GSD36manu', 'GSD36manubhau']"
+bhoḥśabdaṃ kīrtayed ante svasya nāmno bhivādane nāmnāṃ svarūpabhāvo hi bhobhāva ṛṣibhiḥ smṛtaḥ,"['train', 'validation']","['train:GSD36manubhau:002616', 'validation:GSD36manu:000227']","['GSD36manu', 'GSD36manubhau']"
+bhrātur mṛtasya bhāryāyāṃ yo nurajyeta kāmataḥ dharmeṇāpi niyuktāyāṃ sa jñeyo didhiṣūpatiḥ,"['test', 'train']","['train:GSD36manubhau:005563', 'test:GSD36manu:000011']","['GSD36manu', 'GSD36manubhau']"
+bhuktavatsv atha vipreṣu sveṣu bhṛtyeṣu caiva hi bhuñjīyātāṃ tataḥ paścād avaśiṣṭaṃ tu dampatī,"['train', 'validation']","['train:GSD36manubhau:005001', 'validation:GSD36manu:000457']","['GSD36manu', 'GSD36manubhau']"
+bhūmido bhūmim āpnoti dīrgham āyur hiraṇyadaḥ gṛhado gryāṇi veśmāni rūpyado rūpam uttamam,"['test', 'train']","['train:GSD36manubhau:008078', 'test:GSD36manu:000322']","['GSD36manu', 'GSD36manubhau']"
+brahma yas tv ananujñātam adhīyānād avāpnuyāt sa brahmasteyasaṃyukto narakaṃ pratipadyate,"['train', 'validation']","['train:GSD36manubhau:002551', 'validation:GSD36manu:000219']","['GSD36manu', 'GSD36manubhau']"
+brahmārambhe vasāne ca pādau grāhyau guroḥ sadā saṃhatya hastāv adhyeyaṃ sa hi brahmāñjaliḥ smṛtaḥ,"['train', 'validation']","['train:GSD36manubhau:002050', 'validation:GSD36manu:000176']","['GSD36manu', 'GSD36manubhau']"
+brāhmasya janmanaḥ kartā svadharmasya ca śāsitā bālo pi vipro vṛddhasya pitā bhavati dharmataḥ,"['train', 'validation']","['train:GSD36manubhau:002899', 'validation:GSD36manu:000252']","['GSD36manu', 'GSD36manubhau']"
+brāhmasya tu kṣapāhasya yat pramāṇaṃ samāsataḥ ekaikaśo yugānāṃ tu kramaśas tan nibodhata,"['train', 'validation']","['train:GSD36manubhau:000522', 'validation:GSD36manu:000061']","['GSD36manu', 'GSD36manubhau']"
+brāhmaṇasyaiva karmaitad upadiṣṭaṃ manīṣibhiḥ rājanyavaiśyayos tv evaṃ naitat karma vidhīyate,"['train', 'validation']","['train:GSD36manubhau:003384', 'validation:GSD36manu:000288']","['GSD36manu', 'GSD36manubhau']"
+brāhmaṇaṃ bhikṣukaṃ vāpi bhojanārtham upasthitam brāhmaṇair abhyanujñātaḥ śaktitaḥ pratipūjayet,"['test', 'train']","['train:GSD36manubhau:006111', 'test:GSD36manu:000075']","['GSD36manu', 'GSD36manubhau']"
+brāhmaṇaṃ daśavarṣaṃ tu śatavarṣaṃ tu bhūmipam pitāputrau vijānīyād brāhmaṇas tu tayoḥ pitā,"['train', 'validation']","['train:GSD36manubhau:002720', 'validation:GSD36manu:000237']","['GSD36manu', 'GSD36manubhau']"
+brāhmaṇeṣu ca vidvāṃso vidvatsu kṛtabuddhayaḥ kṛtabuddhiṣu kartāraḥ kartṛṣu brahmavedinaḥ,"['train', 'validation']","['train:GSD36manubhau:000666', 'validation:GSD36manu:000086']","['GSD36manu', 'GSD36manubhau']"
+brāhmaṇo jāyamāno hi pṛthivyām adhijāyate īśvaraḥ sarvabhūtānāṃ dharmakośasya guptaye,"['train', 'validation']","['train:GSD36manubhau:000672', 'validation:GSD36manu:000088']","['GSD36manu', 'GSD36manubhau']"
+brāhmaṇāyāvaguryaiva dvijātir vadhakāmyayā śataṃ varṣāṇi tāmisre narake parivartate,"['test', 'train']","['train:GSD36manubhau:007623', 'test:GSD36manu:000263']","['GSD36manu', 'GSD36manubhau']"
+br̥hatīivetibr̥hatī iva sūnave rodasī iti giraḥ hotā manuṣyaḥ na dakṣaḥ svaḥ vate satya śuṣmāya pūvīrḥ vaiśvānarāya nr̥ tamāya yahvīḥ,"['test', 'train']","['train:GV01rvh:010633', 'test:GV01rvh:000184']",['GV01rvh']
+buddhīndriyāṇi pañcaiṣāṃ śrotrādīny anupūrvaśaḥ karmendriyāṇi pañcaiṣāṃ pāyvādīni pracakṣate,"['train', 'validation']","['train:GSD36manubhau:002296', 'validation:GSD36manu:000196']","['GSD36manu', 'GSD36manubhau']"
+bālaḥ samānajanmā vā śiṣyo vā yajñakarmaṇi adhyāpayan gurusuto guruvan mānam arhati,"['train', 'validation']","['train:GSD36manubhau:003519', 'validation:GSD36manu:000304']","['GSD36manu', 'GSD36manubhau']"
+bāle deśāntarasthe ca pṛthakpiṇḍe ca saṃsthite savāsā jalam āplutya sadya eva viśudhyati,"['test', 'train']","['train:GSD36manubhau:009010', 'test:GSD36manu:000422']","['GSD36manu', 'GSD36manubhau']"
+cakriṇo daśamīsthasya rogiṇo bhāriṇaḥ striyāḥ snātakasya ca rājñaś ca panthā deyo varasya ca,"['train', 'validation']","['train:GSD36manubhau:002790', 'validation:GSD36manu:000240']","['GSD36manu', 'GSD36manubhau']"
+carkr̥tyam marutaḥ pr̥t su dustaram dyu mantam śuṣmam maghavat su dhattana dhana spr̥tam ukthyam viśva carṣaṇim tokam puṣyema tanayam śatam himāḥ,"['test', 'train']","['train:GV01rvh:010059', 'test:GV01rvh:000244']",['GV01rvh']
+caturo brāhmaṇasyādyān praśastān kavayo viduḥ rākṣasaṃ kṣatriyasyaikam āsuraṃ vaiśyaśūdrayoḥ,"['train', 'validation']","['train:GSD36manubhau:004221', 'validation:GSD36manu:000367']","['GSD36manu', 'GSD36manubhau']"
+caturṇām api caiteṣāṃ dvijānāṃ gṛhamedhinām jyāyān paraḥ paro jñeyo dharmato lokajittamaḥ,"['test', 'train']","['train:GSD36manubhau:006523', 'test:GSD36manu:000122']","['GSD36manu', 'GSD36manubhau']"
+chatrākaṃ viḍvarāhaṃ ca laśunaṃ grāmakukkuṭam palāṇḍuṃ gṛñjanaṃ caiva matyā jagdhvā pated dvijaḥ,"['test', 'train']","['train:GSD36manubhau:008476', 'test:GSD36manu:000366']","['GSD36manu', 'GSD36manubhau']"
+chāyāyām andhakāre vā rātrāv ahani vā dvijaḥ yathāsukhamukhaḥ kuryāt prāṇabādhabhayeṣu ca,"['test', 'train']","['train:GSD36manubhau:006894', 'test:GSD36manu:000162']","['GSD36manu', 'GSD36manubhau']"
+cirasthitam api tv ādyam asnehāktaṃ dvijātibhiḥ yavagodhūmajaṃ sarvaṃ payasaś caiva vikriyā,"['test', 'train']","['train:GSD36manubhau:008526', 'test:GSD36manu:000371']","['GSD36manu', 'GSD36manubhau']"
+citraiḥ añji bhiḥ vapuṣe vi añjate vakṣaḥ su rukmān adhi yetire śubhe aṁseṣu eṣām ni mimr̥kṣuḥ r̥ṣṭayaḥ sākam jajñire svadhayā divaḥ naraḥ,"['test', 'train']","['train:GV01rvh:010049', 'test:GV01rvh:000234']",['GV01rvh']
+citraḥ yat abhrāṭ śvetaḥ na vikṣu rathaḥ na rukmī tveṣaḥ samat su,"['test', 'train']","['train:GV01rvh:010657', 'test:GV01rvh:000261']",['GV01rvh']
+cittiḥ apām dame viśva āyuḥ sadma iva dhīrāḥ sam māya cakruḥ,"['test', 'train']","['train:GV01rvh:010671', 'test:GV01rvh:000275']",['GV01rvh']
+cāṇḍālaś ca varāhaś ca kukkuṭaḥ śvā tathaiva ca rajasvalā ca ṣaṇḍhaś ca nekṣerann aśnato dvijān,"['test', 'train']","['train:GSD36manubhau:006083', 'test:GSD36manu:000071']","['GSD36manu', 'GSD36manubhau']"
+cūḍākarma dvijātīnāṃ sarveṣām eva dharmataḥ prathame bde tṛtīye vā kartavyaṃ śruticodanāt,"['train', 'validation']","['train:GSD36manubhau:001623', 'validation:GSD36manu:000140']","['GSD36manu', 'GSD36manubhau']"
+dadhan r̥tam dhanayan asya dhītim āt it aryaḥ dadhiṣvaḥ vi bhr̥trāḥ atr̥ṣyantīḥ apasaḥ yanti accha devān janma prayasā vardhayantīḥ,"['test', 'train']","['train:GV01rvh:010704', 'test:GV01rvh:000309']",['GV01rvh']
+dadhi bhakṣyaṃ ca śukteṣu sarvaṃ ca dadhisaṃbhavam yāni caivābhiṣūyante puṣpamūlaphalaiḥ śubhaiḥ,"['test', 'train']","['train:GSD36manubhau:008366', 'test:GSD36manu:000358']","['GSD36manu', 'GSD36manubhau']"
+dadhuḥ tvā bhr̥gavaḥ mānuṣeṣu ā rayim na cārum su havam janebhyaḥ hotāram agne atithim vareṇyam mitram na śevam divyāya janmane,"['test', 'train']","['train:GV01rvh:010626', 'test:GV01rvh:000177']",['GV01rvh']
+daityadānavayakṣāṇāṃ gandharvoragarakṣasām suparṇakinnarāṇāṃ ca smṛtā barhiṣado trijāḥ,"['test', 'train']","['train:GSD36manubhau:005764', 'test:GSD36manu:000031']","['GSD36manu', 'GSD36manubhau']"
+daivapitryātitheyāni tatpradhānāni yasya tu nāśnanti pitṛdevās tan na ca svargaṃ sa gacchati,"['train', 'validation']","['train:GSD36manubhau:004171', 'validation:GSD36manu:000361']","['GSD36manu', 'GSD36manubhau']"
+daivatāny abhigacchet tu dhārmikāṃś ca dvijottamān īśvaraṃ caiva rakṣārthaṃ gurūn eva ca parvasu,"['test', 'train']","['train:GSD36manubhau:007581', 'test:GSD36manu:000251']","['GSD36manu', 'GSD36manubhau']"
+daivoḍhājaḥ sutaś caiva sapta sapta parāvarān ārṣoḍhājaḥ sutas trīṃs trīn ṣaṭ ṣaṭ kāyoḍhajaḥ sutaḥ,"['train', 'validation']","['train:GSD36manubhau:004384', 'validation:GSD36manu:000381']","['GSD36manu', 'GSD36manubhau']"
+dakṣiṇena mṛtaṃ śūdraṃ puradvāreṇa nirharet paścimottarapūrvais tu yathāyogaṃ dvijanmanaḥ,"['test', 'train']","['train:GSD36manubhau:009203', 'test:GSD36manu:000434']","['GSD36manu', 'GSD36manubhau']"
+dantajāte nujāte ca kṛtacūḍe ca saṃsthite aśuddhā bāndhavāḥ sarve sūtake ca tathocyate,"['test', 'train']","['train:GSD36manubhau:008813', 'test:GSD36manu:000403']","['GSD36manu', 'GSD36manubhau']"
+darbhāḥ pavitraṃ pūrvāhṇo haviṣyāṇi ca sarvaśaḥ pavitraṃ yac ca pūrvoktaṃ vijñeyā havyasaṃpadaḥ,"['test', 'train']","['train:GSD36manubhau:006255', 'test:GSD36manu:000086']","['GSD36manu', 'GSD36manubhau']"
+daśa pūrvān parān vaṃśyān ātmānaṃ caikaviṃśakam brāhmīputraḥ sukṛtakṛn mocayaty enasaḥ pitṝn,"['train', 'validation']","['train:GSD36manubhau:004373', 'validation:GSD36manu:000380']","['GSD36manu', 'GSD36manubhau']"
+daśasūnāsamaṃ cakraṃ daśacakrasamo dhvajaḥ daśadhvajasamo veśo daśaveśasamo nṛpaḥ,"['test', 'train']","['train:GSD36manubhau:007181', 'test:GSD36manu:000192']","['GSD36manu', 'GSD36manubhau']"
+daśābdākhyaṃ paurasakhyaṃ pañcābdākhyaṃ kalābhṛtām tryabdapūrvaṃ śrotriyāṇāṃ svalpenāpi svayoniṣu,"['train', 'validation']","['train:GSD36manubhau:002700', 'validation:GSD36manu:000236']","['GSD36manu', 'GSD36manubhau']"
+daśāhaṃ śāvam āśaucaṃ sapiṇḍeṣu vidhīyate arvāk saṃcayanād asthnāṃ tryaham ekāham eva vā,"['test', 'train']","['train:GSD36manubhau:008838', 'test:GSD36manu:000404']","['GSD36manu', 'GSD36manubhau']"
+deva yantaḥ yathā matim accha vidat vasum giraḥ mahām anūṣata śrutam,"['train', 'validation']","['train:GV01rvh:009983', 'validation:GV01rvh:000056']",['GV01rvh']
+devatānāṃ guro rājñaḥ snātakācāryayos tathā nākrāmet kāmataś chāyāṃ babhruṇo dīkṣitasya ca,"['test', 'train']","['train:GSD36manubhau:007442', 'test:GSD36manu:000229']","['GSD36manu', 'GSD36manubhau']"
+devatātithibhṛtyānāṃ pitṝṇām ātmanaś ca yaḥ na nirvapati pañcānām ucchvasan na sa jīvati,"['train', 'validation']","['train:GSD36manubhau:004656', 'train:GSD36visnu:001748', 'validation:GSD36manu:000414']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+devaḥ na yaḥ pr̥thivīm viśva dhāyāḥ upa kṣeti hita mitraḥ na rājā puraḥ sadaḥ śarma sadaḥ na vīrāḥ anavadyā patijuṣṭāiva nārī,"['test', 'train']","['train:GV01rvh:010724', 'test:GV01rvh:000329']",['GV01rvh']
+devaḥ na yaḥ savitā satya manmā kratvā ni pāti vr̥janāni viśvā puru praśastaḥ amatiḥ na satyaḥ ātmāiva śevaḥ didhiṣāyyaḥ bhūt,"['test', 'train']","['train:GV01rvh:010723', 'test:GV01rvh:000328']",['GV01rvh']
+devā ha vai yajñaṃ tanvānāḥ,"['train', 'validation']","['train:GV03sb:001128', 'train:GV03sb:001568', 'train:GV03sb:002124', 'validation:GV03sb:000441']",['GV03sb']
+devāsaḥ tvā varuṇaḥ mitraḥ aryamā sam dūtam pratnam indhate viśvam saḥ agne jayati tvayā dhanam yaḥ te dadāśa martyaḥ,"['train', 'validation']","['train:GV01rvh:010581', 'validation:GV01rvh:000425']",['GV01rvh']
+devāśca vā asurāśca,"['test', 'train']","['train:GV03sb:000207', 'test:GV03sb:000071']",['GV03sb']
+dhanuḥśarāṇāṃ kartā ca yaś cāgredidhiṣūpatiḥ mitradhrug dyūtavṛttiś ca putrācāryas tathaiva ca,"['train', 'validation']","['train:GSD36manubhau:005452', 'validation:GSD36manu:000499']","['GSD36manu', 'GSD36manubhau']"
+dharmapradhānaṃ puruṣaṃ tapasā hatakilbiṣam paralokaṃ nayaty āśu bhāsvantaṃ khaśarīriṇam,"['test', 'train']","['train:GSD36manubhau:008150', 'test:GSD36manu:000333']","['GSD36manu', 'GSD36manubhau']"
+dharmaṃ śanaiḥ saṃcinuyād valmīkam iva puttikāḥ paralokasahāyārthaṃ sarvabhūtāny apīḍayan,"['test', 'train']","['train:GSD36manubhau:008128', 'test:GSD36manu:000328']","['GSD36manu', 'GSD36manubhau']"
+dharmārthau yatra na syātāṃ śuśrūṣā vāpi tadvidhā tatra vidyā na vaptavyā śubhaṃ bījam ivoṣare,"['train', 'validation']","['train:GSD36manubhau:002512', 'validation:GSD36manu:000217']","['GSD36manu', 'GSD36manubhau']"
+divaḥ cit te br̥hataḥ jāta vedaḥ vaiśvānara pra ririce mahi tvam rājā kr̥ṣṭīnām asi mānuṣīṇām yudhā devebhyaḥ varivaḥ cakartha,"['test', 'train']","['train:GV01rvh:010634', 'test:GV01rvh:000185']",['GV01rvh']
+divā cit tamaḥ kr̥ṇvanti parjanyena uda vāhena yat pr̥thivīm vi undanti,"['train', 'validation']","['train:GV01rvh:010020', 'validation:GV01rvh:000465']",['GV01rvh']
+divākīrtim udakyāṃ ca patitaṃ sūtikāṃ tathā śavaṃ tatspṛṣṭinaṃ caiva spṛṣṭvā snānena śudhyati,"['test', 'train']","['train:GSD36manubhau:009068', 'test:GSD36manu:000428']","['GSD36manu', 'GSD36manubhau']"
+duroka śociḥ kratuḥ na nityaḥ jāyāiva yonau aram viśvasmai,"['test', 'train']","['train:GV01rvh:010656', 'test:GV01rvh:000260']",['GV01rvh']
+durācāro hi puruṣo loke bhavati ninditaḥ duḥkhabhāgī ca satataṃ vyādhito lpāyur eva ca,"['test', 'train']","['train:GSD36manubhau:007591', 'test:GSD36manu:000255']","['GSD36manu', 'GSD36manubhau']"
+dvau māsau matsyamāṃsena trīn māsān hāriṇena tu aurabhreṇātha caturaḥ śākunenātha pañca vai,"['test', 'train']","['train:GSD36manubhau:006320', 'test:GSD36manu:000097']","['GSD36manu', 'GSD36manubhau']"
+dādhāra kṣemam okaḥ na raṇvaḥ yavaḥ na pakvaḥ jetā janānām,"['test', 'train']","['train:GV01rvh:010654', 'test:GV01rvh:000258']",['GV01rvh']
+dārādhigamanaṃ caiva vivāhānāṃ ca lakṣaṇam mahāyajñavidhānaṃ ca śrāddhakalpaṃ ca śāśvatam,"['train', 'validation']","['train:GSD36manubhau:000735', 'validation:GSD36manu:000101']","['GSD36manu', 'GSD36manubhau']"
+dāsa patnīḥ ahi gopāḥ atiṣṭhan ni ruddhāḥ āpaḥ paṇināiva gāvaḥ apām bilam api hitam yat āsīt vr̥tram jaghanvān apa tat vavāra,"['train', 'validation']","['train:GV01rvh:009572', 'validation:GV01rvh:000379']",['GV01rvh']
+dātavyam iti yat dānam dīyate anupakāriṇe deśe kāle ca pātre ca tat dānam sāttvikam smṛtam,"['test', 'train']","['train:GE07mbh-ganguly:034417', 'test:GE07bhg:000137']","['GE07bhg', 'GE07mbh-ganguly']"
+dūrād āvasathān mūtraṃ dūrāt pādāvasecanam ucchiṣṭānnaniṣekaṃ ca dūrād eva samācaret,"['test', 'train']","['train:GSD36manubhau:007569', 'test:GSD36manu:000249']","['GSD36manu', 'GSD36manubhau']"
+dṛḍhakārī mṛdur dāntaḥ krūrācārair asaṃvasan ahiṃsro damadānābhyāṃ jayet svargaṃ tathāvrataḥ,"['test', 'train']","['train:GSD36manubhau:008165', 'test:GSD36manu:000336']","['GSD36manu', 'GSD36manubhau']"
+ekadeśaṃ tu vedasya vedāṅgāny api vā punaḥ yo dhyāpayati vṛttyartham upādhyāyaḥ sa ucyate,"['train', 'validation']","['train:GSD36manubhau:002825', 'validation:GSD36manu:000243']","['GSD36manu', 'GSD36manubhau']"
+ekaḥ prajāyate jantur eka eva pralīyate eko nubhuṅkte sukṛtam eka eva ca duṣkṛtam,"['test', 'train']","['train:GSD36manubhau:008135', 'test:GSD36manu:000330']","['GSD36manu', 'GSD36manubhau']"
+ekaṃ gomithunaṃ dve vā varād ādāya dharmataḥ kanyāpradānaṃ vidhivad ārṣo dharmaḥ sa ucyate,"['train', 'validation']","['train:GSD36manubhau:004291', 'validation:GSD36manu:000372']","['GSD36manu', 'GSD36manubhau']"
+ekādaśaṃ mano jñeyaṃ svaguṇenobhayātmakam yasmin jite jitāv etau bhavataḥ pañcakau gaṇau,"['train', 'validation']","['train:GSD36manubhau:002303', 'validation:GSD36manu:000197']","['GSD36manu', 'GSD36manubhau']"
+etad akṣaram etāṃ ca japan vyāhṛtipūrvikām saṃdhyayor vedavid vipro vedapuṇyena yujyate,"['train', 'validation']","['train:GSD36manubhau:002138', 'train:GSD36visnu:001658', 'validation:GSD36manu:000183']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+etad vo bhihitaṃ sarvaṃ vidhānaṃ pāñcayajñikam dvijātimukhyavṛttīnāṃ vidhānaṃ śrūyatām iti,"['test', 'train']","['train:GSD36manubhau:006443', 'test:GSD36manu:000114']","['GSD36manu', 'GSD36manubhau']"
+etadantās tu gatayo brahmādyāḥ samudāhṛtāḥ ghore smin bhūtasaṃsāre nityaṃ satatayāyini,"['train', 'validation']","['train:GSD36manubhau:000424', 'validation:GSD36manu:000043']","['GSD36manu', 'GSD36manubhau']"
+etair vivādān saṃtyajya sarvapāpaiḥ pramucyate etair jitaiś ca jayati sarvāṃl lokān imān gṛhī,"['test', 'train']","['train:GSD36manubhau:007729', 'test:GSD36manu:000279']","['GSD36manu', 'GSD36manubhau']"
+etat trayaṃ hi puruṣaṃ nirdahed avamānitam tasmād etat trayaṃ nityaṃ nāvamanyeta buddhimān,"['test', 'train']","['train:GSD36manubhau:007474', 'test:GSD36manu:000235']","['GSD36manu', 'GSD36manubhau']"
+etena agne brahmaṇā vavr̥dhasva śaktī vā yat te cakr̥ma vidā vā uta pra neṣi abhi vasyaḥ asmān sam naḥ sr̥ja su matyā vāja vatyā,"['train', 'validation']","['train:GV01rvh:010577', 'validation:GV01rvh:000368']",['GV01rvh']
+etā cikitvaḥ bhūma ni pāhi devānām janma martān ca vidvān,"['test', 'train']","['train:GV01rvh:010696', 'test:GV01rvh:000301']",['GV01rvh']
+etā te agne ucathāni vedhaḥ juṣṭāni santu manase hr̥de ca śakema rāyaḥ su dhuraḥ yamam te adhi śravaḥ deva bhaktam dadhānāḥ,"['test', 'train']","['train:GV01rvh:010731', 'test:GV01rvh:000336']",['GV01rvh']
+etān eke mahāyajñān yajñaśāstravido janāḥ anīhamānāḥ satatam indriyeṣv eva juhvati,"['test', 'train']","['train:GSD36manubhau:006650', 'test:GSD36manu:000136']","['GSD36manu', 'GSD36manubhau']"
+etān vigarhitācārān apāṅkteyān dvijādhamān dvijātipravaro vidvān ubhayatra vivarjayet,"['test', 'train']","['train:GSD36manubhau:005510', 'test:GSD36manu:000005']","['GSD36manu', 'GSD36manubhau']"
+eva agniḥ gotamebhiḥ r̥ta vā viprebhiḥ astoṣṭa jāta vedāḥ saḥ eṣu dyumnam pīpayat saḥ vājam saḥ puṣṭim yāti joṣam ā cikitvān,"['test', 'train']","['train:GV01rvh:010755', 'test:GV01rvh:000360']",['GV01rvh']
+evam etair idaṃ sarvaṃ manniyogān mahātmabhiḥ yathākarma tapoyogāt sṛṣṭaṃ sthāvarajaṅgamam,"['train', 'validation']","['train:GSD36manubhau:000388', 'validation:GSD36manu:000038']","['GSD36manu', 'GSD36manubhau']"
+evaṃ carati yo vipro brahmacaryam aviplutaḥ sa gacchaty uttamasthānaṃ na ceha jāyate punaḥ,"['train', 'validation']","['train:GSD36manubhau:003824', 'validation:GSD36manu:000345']","['GSD36manu', 'GSD36manubhau']"
+evaṃ nirvapaṇaṃ kṛtvā piṇḍāṃs tāṃs tadanantaram gāṃ vipram ajam agniṃ vā prāśayed apsu vā kṣipet,"['test', 'train']","['train:GSD36manubhau:006280', 'test:GSD36manu:000090']","['GSD36manu', 'GSD36manubhau']"
+evaṃ sa jāgratsvapnābhyām idaṃ sarvaṃ carācaram saṃjīvayati cājasraṃ pramāpayati cāvyayaḥ,"['train', 'validation']","['train:GSD36manubhau:000469', 'validation:GSD36manu:000050']","['GSD36manu', 'GSD36manubhau']"
+evaṃ sarvaṃ sa sṛṣṭvedaṃ māṃ cācintyaparākramaḥ ātmany antardadhe bhūyaḥ kālaṃ kālena pīḍayan,"['train', 'validation']","['train:GSD36manubhau:000429', 'validation:GSD36manu:000044']","['GSD36manu', 'GSD36manubhau']"
+evaṃ yathoktaṃ viprāṇāṃ svadharmam anutiṣṭhatām kathaṃ mṛtyuḥ prabhavati vedaśāstravidāṃ prabho,"['test', 'train']","['train:GSD36manubhau:008273', 'test:GSD36manu:000351']","['GSD36manu', 'GSD36manubhau']"
+eṣa prokto dvijātīnām aupanāyaniko vidhiḥ utpattivyañjakaḥ puṇyaḥ karmayogaṃ nibodhata,"['train', 'validation']","['train:GSD36manubhau:002016', 'validation:GSD36manu:000173']","['GSD36manu', 'GSD36manubhau']"
+eṣoditā gṛhasthasya vṛttir viprasya śāśvatī snātakavratakalpaś ca sattvavṛddhikaraḥ śubhaḥ,"['test', 'train']","['train:GSD36manubhau:008249', 'test:GSD36manu:000348']","['GSD36manu', 'GSD36manubhau']"
+eṣā dharmasya vo yoniḥ samāsena prakīrtitā saṃbhavaś cāsya sarvasya varṇadharmān nibodhata,"['train', 'validation']","['train:GSD36manubhau:001373', 'validation:GSD36manu:000131']","['GSD36manu', 'GSD36manubhau']"
+garbhaḥ yaḥ apām garbhaḥ vanānām garbhaḥ ca sthātām garbhaḥ carathām,"['test', 'train']","['train:GV01rvh:010693', 'test:GV01rvh:000298']",['GV01rvh']
+ghanāiva viṣvak vi jahi arāvṇaḥ tapuḥ jambha yaḥ asma dhruk yaḥ martyaḥ śiśīte ati aktu bhiḥ mā naḥ saḥ ripuḥ īśata,"['train', 'validation']","['train:GV01rvh:010593', 'validation:GV01rvh:000437']",['GV01rvh']
+ghnantaḥ vr̥tram ataran rodasī iti apaḥ uru kṣayāya cakrire bhuvat kaṇve vr̥ṣā dyumnī āhutaḥ krandat aśvaḥ go iṣṭiṣu,"['train', 'validation']","['train:GV01rvh:010585', 'validation:GV01rvh:000429']",['GV01rvh']
+ghr̥ta āhavana dīdi vaḥ prati sma riṣataḥ daha agne tvam rakṣasvinaḥ,"['train', 'validation']","['train:GV01rvh:010517', 'validation:GV01rvh:000115']",['GV01rvh']
+ghr̥ta āhavana santya imāḥ oṁ iti su śrudhi giraḥ yābhiḥ kaṇvasya sūnavaḥ havante avase tvā,"['test', 'train']","['train:GV01rvh:010616', 'test:GV01rvh:000036']",['GV01rvh']
+ghr̥ṣum pāvakam vaninam vi carṣaṇim rudrasya sūnum havasā gr̥ṇīmas i rajaḥ turam tavasam mārutam gaṇam r̥jīṣiṇam vr̥ṣaṇam saścata śriye,"['test', 'train']","['train:GV01rvh:010057', 'test:GV01rvh:000242']",['GV01rvh']
+go mātaraḥ yat śubhayante añji bhiḥ tanūṣu śubhrāḥ dadhire virukmataḥ bādhante viśvam abhi mātinam apa vartmāni eṣām anu rīyate ghr̥tam,"['test', 'train']","['train:GV01rvh:010063', 'test:GV01rvh:000437']",['GV01rvh']
+goṣu pra śastim vaneṣu dhiṣe bharanta viśve balim svaḥ naḥ,"['test', 'train']","['train:GV01rvh:010699', 'test:GV01rvh:000304']",['GV01rvh']
+gurupatnī tu yuvatir nābhivādyeha pādayoḥ pūrṇaviṃśativarṣeṇa guṇadoṣau vijānatā,"['train', 'validation']","['train:GSD36manubhau:003543', 'train:GSD36visnu:001204', 'validation:GSD36manu:000308']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+guṇāṃś ca sūpaśākādyān payo dadhi ghṛtaṃ madhu vinyaset prayataḥ pūrvaṃ bhūmāv eva samāhitaḥ,"['test', 'train']","['train:GSD36manubhau:005996', 'test:GSD36manu:000058']","['GSD36manu', 'GSD36manubhau']"
+gātha patim medha patim rudram jalāṣa bheṣajam tat śam yoḥ sumnam īmahe,"['test', 'train']","['train:GV01rvh:010040', 'test:GV01rvh:000012']",['GV01rvh']
+gūhata guhyam tamaḥ vi yāta viśvam atriṇam jyotiḥ karta yat uśmas i,"['test', 'train']","['train:GV01rvh:010082', 'test:GV01rvh:000456']",['GV01rvh']
+haste dadhānaḥ nr̥mṇā viśvāni ame devān dhāt guhā ni sīdan,"['test', 'train']","['train:GV01rvh:010664', 'test:GV01rvh:000268']",['GV01rvh']
+hastigo śvoṣṭradamako nakṣatrair yaś ca jīvati pakṣiṇāṃ poṣako yaś ca yuddhācāryas tathaiva ca,"['test', 'train']","['train:GSD36manubhau:005475', 'test:GSD36manu:000002']","['GSD36manu', 'GSD36manubhau']"
+himavadvindhyayor madhyaṃ yat prāg vinaśanād api pratyag eva prayāgāc ca madhyadeśaḥ prakīrtitaḥ,"['train', 'validation']","['train:GSD36manubhau:001322', 'validation:GSD36manu:000127']","['GSD36manu', 'GSD36manubhau']"
+hiraṇya keśaḥ rajasaḥ vi sāre ahiḥ dhuniḥ vātaḥ iva dhrajīmān śuci bhrājāḥ uṣasaḥ navedāḥ yaśasvatīḥ apasyuvaḥ na satyāḥ,"['test', 'train']","['train:GV01rvh:010761', 'test:GV01rvh:000366']",['GV01rvh']
+hiraṇyayebhiḥ pavi bhiḥ payaḥ vr̥dhaḥ ut jighnante āpathyaḥ na parvatān makhāḥ ayāsaḥ sva sr̥taḥ dhruva cyutaḥ dudhra kr̥taḥ marutaḥ bhrājat r̥ṣṭayaḥ,"['test', 'train']","['train:GV01rvh:010056', 'test:GV01rvh:000241']",['GV01rvh']
+hiraṇyaṃ bhūmim aśvaṃ gām annaṃ vāsas tilān ghṛtam pratigṛhṇann avidvāṃs tu bhasmībhavati dāruvat,"['test', 'train']","['train:GSD36manubhau:007756', 'test:GSD36manu:000285']","['GSD36manu', 'GSD36manubhau']"
+hiṃsrāhiṃsre mṛdukrūre dharmādharmāv ṛtānṛte yad yasya so dadhāt sarge tat tasya svayam āviśat,"['train', 'validation']","['train:GSD36manubhau:000337', 'validation:GSD36manu:000029']","['GSD36manu', 'GSD36manubhau']"
+home pradāne bhojye ca yad ebhir abhivīkṣyate daive haviṣi pitrye vā tad gacchaty ayathātatham,"['test', 'train']","['train:GSD36manubhau:006090', 'test:GSD36manu:000072']","['GSD36manu', 'GSD36manubhau']"
+hotā ni sattaḥ manoḥ apatye saḥ cit nu āsām patiḥ rayīṇām,"['test', 'train']","['train:GV01rvh:010678', 'test:GV01rvh:000282']",['GV01rvh']
+hotāram sapta juhvaḥ yajiṣṭham yam vāghataḥ vr̥ṇate adhvareṣu agnim viśveṣām aratim vasūnām saparyāmi prayasā yāmi ratnam,"['test', 'train']","['train:GV01rvh:010627', 'test:GV01rvh:000178']",['GV01rvh']
+hotāram viśva vedasam sam hi tvā viśaḥ indhate saḥ ā vaha puru hūta pra cetasaḥ agne devān iha dravat,"['test', 'train']","['train:GV01rvh:010604', 'test:GV01rvh:000024']",['GV01rvh']
+hṛdgābhiḥ pūyate vipraḥ kaṇṭhagābhis tu bhūmipaḥ vaiśyo dbhiḥ prāśitābhis tu śūdraḥ spṛṣṭābhir antataḥ,"['train', 'validation']","['train:GSD36manubhau:001947', 'validation:GSD36manu:000167']","['GSD36manu', 'GSD36manubhau']"
+icchanta retaḥ mithaḥ tanūṣu sam jānata svaiḥ dakṣaiḥ amūrāḥ,"['test', 'train']","['train:GV01rvh:010679', 'test:GV01rvh:000283']",['GV01rvh']
+icchayānyonyasaṃyogaḥ kanyāyāś ca varasya ca gāndharvaḥ sa tu vijñeyo maithunyaḥ kāmasaṃbhavaḥ,"['train', 'validation']","['train:GSD36manubhau:004310', 'validation:GSD36manu:000375']","['GSD36manu', 'GSD36manubhau']"
+iha iva śr̥ṇva eṣām kaśāḥ hasteṣu yat vadān ni yāman citram r̥ñjate,"['train', 'validation']","['train:GV01rvh:009999', 'validation:GV01rvh:000444']",['GV01rvh']
+iha tvaṣṭāram agriyam viśva rūpam upa hvaye asmākam astu kevalaḥ,"['train', 'validation']","['train:GV01rvh:010534', 'validation:GV01rvh:000132']",['GV01rvh']
+il̥ā sarasvatī mahī tisraḥ devīḥ mayaḥ bhuvaḥ barhiḥ sīdantu asridhaḥ,"['train', 'validation']","['train:GV01rvh:010533', 'validation:GV01rvh:000131']",['GV01rvh']
+imam oṁ iti su tvam asmākam sanim gāyatram navyāṁsam agne deveṣu pra vocaḥ,"['train', 'validation']","['train:GV01rvh:010550', 'validation:GV01rvh:000303']",['GV01rvh']
+imaṃ lokaṃ mātṛbhaktyā pitṛbhaktyā tu madhyamam guruśuśrūṣayā tv evaṃ brahmalokaṃ samaśnute,"['train', 'validation']","['train:GSD36manubhau:003696', 'validation:GSD36manu:000329']","['GSD36manu', 'GSD36manubhau']"
+imām agne śaraṇim mīmr̥ṣaḥ naḥ imam adhvānam yam agāma dūrāt āpiḥ pitā pra matiḥ somyānām bhr̥miḥ asi r̥ṣi kr̥t martyānām,"['train', 'validation']","['train:GV01rvh:010575', 'validation:GV01rvh:000366']",['GV01rvh']
+indra jyeṣṭhāḥ marut gaṇāḥ devāsaḥ pūṣa rātayaḥ viśve mama śruta havam,"['train', 'validation']","['train:GV01rvh:001423', 'validation:GV01rvh:000237']",['GV01rvh']
+indrasya nu vīryāṇi pra vocam yāni cakāra prathamāni vajrī ahan ahim anu apaḥ tatarda pra vakṣaṇāāḥ abhinat parvatānām,"['train', 'validation']","['train:GV01rvh:009562', 'validation:GV01rvh:000369']",['GV01rvh']
+indravāyūiti ime sutāḥ upa prayaḥ bhiḥ ā gatam indavaḥ vām uśanti hi,"['train', 'validation']","['train:GV01rvh:009972', 'validation:GV01rvh:000013']",['GV01rvh']
+indraḥ dīrghāya cakṣase ā sūryam rohayat divi vi gobhiḥ adrim airayat,"['train', 'validation']","['train:GV00avs:002320', 'train:GV00avs:002345', 'validation:GV01rvh:000063']","['GV00avs', 'GV01rvh']"
+indraḥ yātaḥ ava sitasya rājā śamasya ca śr̥ṅgiṇaḥ vajra bāhuḥ saḥ it oṁ iti rājā kṣayati carṣaṇīnām arān na nemiḥ pari tā babhūva,"['train', 'validation']","['train:GV01rvh:009576', 'validation:GV01rvh:000383']",['GV01rvh']
+indreṇa sam hi dr̥kṣase sam jagmānaḥ abibhyuṣā mandū iti samāna varcasā,"['train', 'validation']","['train:GV01rvh:009984', 'validation:GV01rvh:000057']",['GV01rvh']
+indriyāṇāṃ prasaṅgena doṣam ṛcchaty asaṃśayam saṃniyamya tu tāny eva tataḥ siddhiṃ nigacchati,"['train', 'validation']","['train:GSD36manubhau:002309', 'validation:GSD36manu:000198']","['GSD36manu', 'GSD36manubhau']"
+indriyāṇāṃ tu sarveṣāṃ yady ekaṃ kṣaratīndriyam tenāsya kṣarati prajñā dṛteḥ pādād ivodakam,"['train', 'validation']","['train:GSD36manubhau:002356', 'validation:GSD36manu:000204']","['GSD36manu', 'GSD36manubhau']"
+indriyāṇāṃ vicaratāṃ viṣayeṣv apahāriṣu saṃyame yatnam ātiṣṭhed vidvān yanteva vājinām,"['train', 'validation']","['train:GSD36manubhau:002273', 'validation:GSD36manu:000193']","['GSD36manu', 'GSD36manubhau']"
+input text,"['train', 'validation']","['train:Kv:000001', 'train:Kv:001499', 'train:Kv:002531', 'train:Kv:004240', 'train:Kv:004330', 'train:Kv:004356', 'train:Ppdhp:000001', 'validation:GK19asvbc:000001']","['GK19asvbc', 'Kv', 'Ppdhp']"
+itareṣu sasaṃdhyeṣu sasaṃdhyāṃśeṣu ca triṣu ekāpāyena vartante sahasrāṇi śatāni ca,"['train', 'validation']","['train:GSD36manubhau:000529', 'validation:GSD36manu:000063']","['GSD36manu', 'GSD36manubhau']"
+itareṣu tu śiṣṭeṣu nṛśaṃsānṛtavādinaḥ jāyante durvivāheṣu brahmadharmadviṣaḥ sutāḥ,"['train', 'validation']","['train:GSD36manubhau:004408', 'validation:GSD36manu:000384']","['GSD36manu', 'GSD36manubhau']"
+itaḥ vā sātim īmahe diva vā pārthivāt adhi indram mahaḥ vā rajasaḥ,"['train', 'validation']","['train:GV01rvh:009987', 'validation:GV01rvh:000060']",['GV01rvh']
+iti,"['train', 'validation']","['train:GSD36manubhau:001160', 'train:GSD36manubhau:016871', 'train:GSP29nyamanu:000249', 'train:GSP29nyamanu:001690', 'train:GSP29nyamanu:005377', 'train:GSP33jimuvi:000255', 'train:GSP33jimuvi:000310', 'train:GSP33jimuvi:000747', 'train:GV01rvh:000153', 'train:GV01rvh:000154', 'train:T04tatpa:000012', 'train:T04tatpa:000021', 'train:T04tatpa:000153', 'train:T04tatpa:000569', 'train:T04tatpa:003260', 'train:T04tatpa:003275', 'train:T04tatpa:003350', 'train:T04tatpa:003974', 'train:T04tatpa:004624', 'train:T04tatpa:005294', 'train:T04tatpa:007795', 'train:T04tatpa:008060', 'train:T04tatpa:008099', 'train:T04tatpa:008757', 'train:T04tatpa:010748', 'train:T04tatpa:013208', 'train:T04tatpa:013215', 'train:T06sthmavt1:000401', 'train:T06sthmavt_u:000107', 'train:T06sthmavt_u:000264', 'train:T06sthmavt_u:000328', 'train:T06sthmavt_u:000337', 'train:T06sthmavt_u:000459', 'train:T06sthmavt_u:000461', 'train:T06sthmavt_u:000462', 'train:T06sthmavt_u:000603', 'train:T06sthmavt_u:000765', 'train:T06sthmavt_u:000924', 'train:T06sthmavt_u:001182', 'train:T06sthmavt_u:001220', 'train:T06sthmavt_u:001295', 'train:T06sthmavt_u:001383', 'train:T06sthmavt_u:001400', 'train:T06sthmavt_u:001416', 'train:T06sthmavt_u:001522', 'train:T06sthmavt_u:001562', 'train:T06sthmavt_u:001747', 'train:T06sthmavt_u:001842', 'train:T06sthmavt_u:001877', 'train:T06sthmavt_u:001926', 'train:T06sthmavt_u:002031', 'train:T06sthmavt_u:002038', 'train:T06sthmavt_u:002075', 'train:T06sthmavt_u:002137', 'train:T06sthmavt_u:002157', 'train:T06sthmavt_u:002167', 'train:T06sthmavt_u:002591', 'validation:GV01rvh:000404']","['GSD36manubhau', 'GSP29nyamanu', 'GSP33jimuvi', 'GV01rvh', 'T04tatpa', 'T06sthmavt1', 'T06sthmavt_u']"
+jagataś ca samutpattiṃ saṃskāravidhim eva ca vratacaryopacāraṃ ca snānasya ca paraṃ vidhim,"['train', 'validation']","['train:GSD36manubhau:000729', 'validation:GSD36manu:000100']","['GSD36manu', 'GSD36manubhau']"
+jane na śeva āhūryaḥ san madhye ni sattaḥ raṇvaḥ duroṇe,"['test', 'train']","['train:GV01rvh:010685', 'test:GV01rvh:000289']",['GV01rvh']
+janāsaḥ agnim dadhire sahaḥ vr̥dham haviṣmantaḥ vidhema te saḥ tvam naḥ adya su manāḥ iha avitā bhava vājeṣu santya,"['train', 'validation']","['train:GV01rvh:010579', 'validation:GV01rvh:000423']",['GV01rvh']
+jarābodha tat viviḍḍhi viśe viśe yajñiyāya stomam rudrāya dr̥śīkam,"['train', 'validation']","['train:GV01rvh:010556', 'validation:GV01rvh:000309']",['GV01rvh']
+jihmam nunudre avatam tayā diśā asiñcan utsam gotamāya tr̥ṣṇa je ā gacchanti īm avasā citra bhānavaḥ kāmam viprasya tarpayanta dhāma bhiḥ,"['test', 'train']","['train:GV01rvh:010071', 'test:GV01rvh:000445']",['GV01rvh']
+juṣasva saprathaḥ tamam vacaḥ devapsaraḥ tamam havyā juhvānaḥ āsani,"['test', 'train']","['train:GV01rvh:010741', 'test:GV01rvh:000346']",['GV01rvh']
+juṣṭaḥ hi dūtaḥ asi havya vāhanaḥ agne rathīḥ adhvarāṇām sa jūḥ aśvi bhyām uṣasā su vīryam asme iti dhehi śravaḥ br̥hat,"['test', 'train']","['train:GV01rvh:010599', 'test:GV01rvh:000019']",['GV01rvh']
+jyotiṣaś ca vikurvāṇād āpo rasaguṇāḥ smṛtāḥ adbhyo gandhaguṇā bhūmir ity eṣā sṛṣṭir āditaḥ,"['train', 'validation']","['train:GSD36manubhau:000561', 'validation:GSD36manu:000070']","['GSD36manu', 'GSD36manubhau']"
+jñānaniṣṭheṣu kavyāni pratiṣṭhāpyāni yatnataḥ havyāni tu yathānyāyaṃ sarveṣv eva caturṣv api,"['train', 'validation']","['train:GSD36manubhau:005227', 'validation:GSD36manu:000475']","['GSD36manu', 'GSD36manubhau']"
+jāmiḥ sindhūnām bhrātāiva svasrām ibhyān na rājā vanāni atti,"['test', 'train']","['train:GV01rvh:010648', 'test:GV01rvh:000252']",['GV01rvh']
+kadā martam arādhasam padā kṣumpam iva sphurat kadā naḥ śuśravat giraḥ indraḥ aṅga,"['test', 'train']","['train:GV00avs:002419', 'test:GV01rvh:000422']","['GV00avs', 'GV01rvh']"
+karmaṇāṃ ca vivekārthaṃ dharmādharmau vyavecayat dvandvair ayojayac cemāḥ sukhaduḥkhādibhiḥ prajāḥ,"['train', 'validation']","['train:GSD36manubhau:000301', 'validation:GSD36manu:000026']","['GSD36manu', 'GSD36manubhau']"
+karmātmanāṃ ca devānāṃ so sṛjat prāṇināṃ prabhuḥ sādhyānāṃ ca gaṇaṃ sūkṣmaṃ yajñaṃ caiva sanātanam,"['train', 'validation']","['train:GSD36manubhau:000258', 'validation:GSD36manu:000022']","['GSD36manu', 'GSD36manubhau']"
+kat ha nūnam kadha priyaḥ pitā putram na hastayoḥ dadhidhve vr̥kta barhiṣaḥ,"['train', 'validation']","['train:GV01rvh:010012', 'validation:GV01rvh:000457']",['GV01rvh']
+kat rudrāya pra cetase mīl̥huḥ tamāya tavyase vocema śam tamam hr̥de,"['test', 'train']","['train:GV01rvh:010037', 'test:GV01rvh:000009']",['GV01rvh']
+katame ṣṭau,"['test', 'train']","['train:Kv:000251', 'train:Kv:000261', 'test:K10vimkn_u:000431']","['K10vimkn_u', 'Kv']"
+kathā dāśema agnaye kā asmai deva juṣṭā ucyate bhāmine gīḥ yaḥ martyeṣu amr̥taḥ r̥ta vā hotā yajiṣṭhaḥ it kr̥ṇoti devān,"['test', 'train']","['train:GV01rvh:010751', 'test:GV01rvh:000356']",['GV01rvh']
+kavim agnim upa stuhi satya dharmāṇam adhvare devam amīva cātanam,"['train', 'validation']","['train:GV01rvh:010519', 'validation:GV01rvh:000117']",['GV01rvh']
+kavī iti naḥ mitrāvaruṇā tuvi jātau uru kṣayā dakṣam dadhāteiti apasam,"['train', 'validation']","['train:GV01rvh:009977', 'validation:GV01rvh:000018']",['GV01rvh']
+kaḥ te jāmiḥ janānām agne kaḥ dāśu adhvaraḥ kaḥ ha kasmin asi śritaḥ,"['test', 'train']","['train:GV01rvh:010743', 'test:GV01rvh:000348']",['GV01rvh']
+kaḥ vaḥ varṣiṣṭhaḥ ā naraḥ divaḥ ca gmaḥ ca dhūtayaḥ yat sīm antam na dhūnutha,"['train', 'validation']","['train:GV01rvh:010002', 'validation:GV01rvh:000447']",['GV01rvh']
+ketum kr̥ṇvan aketave peśaḥ maryāḥ apeśase sam uṣat bhiḥ ajāyathāḥ,"['train', 'validation']","['train:GV01rvh:009980', 'validation:GV01rvh:000053']",['GV01rvh']
+kroṇā rudrebhiḥ vasu bhiḥ puraḥ hitaḥ hotā ni sattaḥ rayiṣāṭ amatyarḥ rathaḥ na vikṣu r̥ñjasānaḥ āyuṣu vi ānuṣak vāryā devaḥ r̥ṇvati,"['test', 'train']","['train:GV01rvh:010623', 'test:GV01rvh:000174']",['GV01rvh']
+krīl̥am vaḥ śardhaḥ mārutam anarvāṇam rathe śubham kaṇvāḥ abhi pra gāyata,"['train', 'validation']","['train:GV01rvh:009997', 'validation:GV01rvh:000442']",['GV01rvh']
+kurukṣetraṃ ca matsyāś ca pañcālāḥ śūrasenakāḥ eṣa brahmarṣideśo vai brahmāvartād anantaraḥ,"['train', 'validation']","['train:GSD36manubhau:001310', 'validation:GSD36manu:000125']","['GSD36manu', 'GSD36manubhau']"
+kusūladhānyako vā syāt kumbhīdhānyaka eva vā tryahaihiko vāpi bhaved aśvastanika eva vā,"['test', 'train']","['train:GSD36manubhau:006510', 'test:GSD36manu:000121']","['GSD36manu', 'GSD36manubhau']"
+kva nūnam kat vaḥ artham gantā divaḥ na pr̥thivyāḥ kva vaḥ gāvaḥ na raṇyanti,"['train', 'validation']","['train:GV01rvh:010013', 'validation:GV01rvh:000458']",['GV01rvh']
+kva vaḥ sumnā navyāṁsi marutaḥ kva suvitā kva viśvāni saubhagā,"['train', 'validation']","['train:GV01rvh:010014', 'validation:GV01rvh:000459']",['GV01rvh']
+kā te upa itiḥ manasaḥ varāya bhuvat agne śam tamā kā manīṣā kaḥ vā yajñaiḥ pari dakṣam te āpa kena vā te manasā dāśema,"['test', 'train']","['train:GV01rvh:010746', 'test:GV01rvh:000351']",['GV01rvh']
+kāmaṃ tu gurupatnīnāṃ yuvatīnāṃ yuvā bhuvi vidhivad vandanaṃ kuryād asāv aham iti bruvan,"['train', 'validation']","['train:GSD36manubhau:003566', 'train:GSD36visnu:001205', 'validation:GSD36manu:000312']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+kāmān mātā pitā cainaṃ yad utpādayato mithaḥ saṃbhūtiṃ tasya tāṃ vidyād yad yonāv abhijāyate,"['train', 'validation']","['train:GSD36manubhau:002883', 'validation:GSD36manu:000249']","['GSD36manu', 'GSD36manubhau']"
+kāmātmatā na praśastā na caivehāsty akāmatā kāmyo hi vedādhigamaḥ karmayogaś ca vaidikaḥ,"['train', 'validation']","['train:GSD36manubhau:000816', 'validation:GSD36manu:000109']","['GSD36manu', 'GSD36manubhau']"
+kārpāsam upavītaṃ syād viprasyordhvavṛtaṃ trivṛt śaṇasūtramayaṃ rājño vaiśyasyāvikasautrikam,"['train', 'validation']","['train:GSD36manubhau:001722', 'validation:GSD36manu:000149']","['GSD36manu', 'GSD36manubhau']"
+kārukānnaṃ prajāṃ hanti balaṃ nirṇejakasya ca gaṇānnaṃ gaṇikānnaṃ ca lokebhyaḥ parikṛntati,"['test', 'train']","['train:GSD36manubhau:007981', 'test:GSD36manu:000312']","['GSD36manu', 'GSD36manubhau']"
+kārṣṇarauravabāstāni carmāṇi brahmacāriṇaḥ vasīrann ānupūrvyeṇa śāṇakṣaumāvikāni ca,"['train', 'validation']","['train:GSD36manubhau:001684', 'validation:GSD36manu:000146']","['GSD36manu', 'GSD36manubhau']"
+kṛtvaitad balikarmaivam atithiṃ pūrvam āśayet bhikṣāṃ ca bhikṣave dadyād vidhivad brahmacāriṇe,"['train', 'validation']","['train:GSD36manubhau:004822', 'validation:GSD36manu:000435']","['GSD36manu', 'GSD36manubhau']"
+kṛtvā mūtraṃ purīṣaṃ vā khāny ācānta upaspṛśet vedam adhyeṣyamāṇaś ca annam aśnaṃś ca sarvadā,"['test', 'train']","['train:GSD36manubhau:009596', 'test:GSD36manu:000477']","['GSD36manu', 'GSD36manubhau']"
+kṛṣṇasāras tu carati mṛgo yatra svabhāvataḥ sa jñeyo yajñiyo deśo mlecchadeśas tv ataḥ paraḥ,"['train', 'validation']","['train:GSD36manubhau:001334', 'validation:GSD36manu:000129']","['GSD36manu', 'GSD36manubhau']"
+kṣapaḥ rājan uta tmanā agne vastoḥ uta uṣasaḥ saḥ tigma jambha rakṣasaḥ daha prati,"['test', 'train']","['train:GV01rvh:010766', 'test:GV01rvh:000371']",['GV01rvh']
+kṣemaḥ na sādhuḥ kratuḥ na bhadraḥ bhuvat su ādhīḥ hotā havya vāṭ,"['test', 'train']","['train:GV01rvh:010663', 'test:GV01rvh:000267']",['GV01rvh']
+labhante brahma nirvāṇam ṛṣayaḥ kṣīṇa kalmaṣāḥ chinna dvaidhāḥ yata ātmānaḥ sarva bhūta hite ratāḥ,"['train', 'validation']","['train:GE07mbh-ganguly:034034', 'validation:GE07bhg:000001']","['GE07bhg', 'GE07mbh-ganguly']"
+laśunaṃ gṛñjanaṃ caiva palāṇḍuṃ kavakāni ca abhakṣyāṇi dvijātīnām amedhyaprabhavāni ca,"['test', 'train']","['train:GSD36manubhau:008284', 'test:GSD36manu:000354']","['GSD36manu', 'GSD36manubhau']"
+lobhaḥ pravṛttiḥ ārambhaḥ karmaṇām aśamaḥ spṛhā rajasi etāni jāyante vivṛddhe bharata ṛṣabha,"['test', 'train']","['train:GE07mbh-ganguly:034335', 'test:GE07bhg:000068']","['GE07bhg', 'GE07mbh-ganguly']"
+lokeśādhiṣṭhito rājā nāsyāśaucaṃ vidhīyate śaucāśaucaṃ hi martyānāṃ lokebhyaḥ prabhavāpyayau,"['test', 'train']","['train:GSD36manubhau:009237', 'test:GSD36manu:000439']","['GSD36manu', 'GSD36manubhau']"
+madhu mantam tanū napāt yajñam deveṣu naḥ kave adya kr̥ṇuhi vītaye,"['train', 'validation']","['train:GV01rvh:010526', 'validation:GV01rvh:000124']",['GV01rvh']
+madhuparke ca yajñe ca pitṛdaivatakarmaṇi atraiva paśavo hiṃsyā nānyatrety abravīn manuḥ,"['test', 'train']","['train:GSD36manubhau:008697', 'test:GSD36manu:000386']","['GSD36manu', 'GSD36manubhau']"
+mahe yat pitre īm rasam dive kaḥ ava tsarat pr̥śanyaḥ cikitvān sr̥jat astā dhr̥ṣatā didyum asmai svāyām devaḥ duhitari tviṣim dhāt,"['test', 'train']","['train:GV01rvh:010706', 'test:GV01rvh:000311']",['GV01rvh']
+mahi keravaḥ ūtaye priya medhāḥ ahūṣata rājantam adhvarāṇām agnim śukreṇa śociṣā,"['test', 'train']","['train:GV01rvh:010615', 'test:GV01rvh:000035']",['GV01rvh']
+mahiṣāsaḥ māyinaḥ citra bhānavaḥ girayaḥ na sva tavasaḥ raghu syadaḥ mr̥gāḥ iva hastinaḥ svādatha vanā yat āruṇīṣu taviṣīḥ ayugdhvam,"['test', 'train']","['train:GV01rvh:010052', 'test:GV01rvh:000237']",['GV01rvh']
+maitraṃ prasādhanaṃ snānaṃ dantadhāvanam añjanam pūrvāhṇa eva kurvīta devatānāṃ ca pūjanam,"['test', 'train']","['train:GSD36manubhau:007574', 'test:GSD36manu:000250']","['GSD36manu', 'GSD36manubhau']"
+makṣikā vipruṣaś chāyā gaur aśvaḥ sūryaraśmayaḥ rajo bhūr vāyur agniś ca sparśe medhyāni nirdiśet,"['test', 'train']","['train:GSD36manubhau:009562', 'test:GSD36manu:000472']","['GSD36manu', 'GSD36manubhau']"
+manaḥ na yaḥ adhvanaḥ sadyaḥ eti ekaḥ satrā sūraḥ vasvaḥ īśe rājānā mitrāvaruṇā supāṇī itisu pāṇī goṣu priyam amr̥tam rakṣamāṇā,"['test', 'train']","['train:GV01rvh:010710', 'test:GV01rvh:000315']",['GV01rvh']
+manaḥ sṛṣṭiṃ vikurute codyamānaṃ sisṛkṣayā ākāśaṃ jāyate tasmāt tasya śabdaṃ guṇaṃ viduḥ,"['train', 'validation']","['train:GSD36manubhau:000551', 'validation:GSD36manu:000067']","['GSD36manu', 'GSD36manubhau']"
+mandraḥ hotā gr̥ha patiḥ agne dūtaḥ viśām asi tve iti viśvā sam gatāni vratā dhruvā yāni devāḥ akr̥ṇvata,"['train', 'validation']","['train:GV01rvh:010582', 'validation:GV01rvh:000426']",['GV01rvh']
+manor hairaṇyagarbhasya ye marīcyādayaḥ sutāḥ teṣām ṛṣīṇāṃ sarveṣāṃ putrāḥ pitṛgaṇāḥ smṛtāḥ,"['test', 'train']","['train:GSD36manubhau:005717', 'test:GSD36manu:000029']","['GSD36manu', 'GSD36manubhau']"
+manuṣvat agne aṅgirasvat aṅgiraḥ yayāti vat sadane pūrva vat śuce accha yāhi ā vaha daivyam janam ā sādaya barhiṣi yakṣi ca priyam,"['train', 'validation']","['train:GV01rvh:010576', 'validation:GV01rvh:000367']",['GV01rvh']
+marudbhya iti tu dvāri kṣiped apsv adbhya ity api vanaspatibhya ity evaṃ musalolūkhale haret,"['train', 'validation']","['train:GSD36manubhau:004769', 'validation:GSD36manu:000429']","['GSD36manu', 'GSD36manubhau']"
+marutaḥ vīl̥upāṇi bhiḥ citrāḥ rodhasvatīḥ anu yāta īm akhidrayāma bhiḥ,"['train', 'validation']","['train:GV01rvh:010022', 'validation:GV01rvh:000467']",['GV01rvh']
+marutaḥ yasya hi kṣaye pātha divaḥ vi mahasaḥ saḥ su gopātamaḥ janaḥ,"['test', 'train']","['train:GV01rvh:010073', 'test:GV01rvh:000447']",['GV01rvh']
+marutaḥ yat ha vaḥ balam janān acucyavītana girīn acucyavītana,"['train', 'validation']","['train:GV01rvh:010008', 'validation:GV01rvh:000453']",['GV01rvh']
+mathīt yat īm vi bhr̥taḥ mātariśvā gr̥he gr̥he śyetaḥ jenyaḥ bhūt ādīm rājñe na sahīyase sacā san ā dūtyam bhr̥gavāṇaḥ vivāya,"['test', 'train']","['train:GV01rvh:010705', 'test:GV01rvh:000310']",['GV01rvh']
+maṅgalācārayuktānāṃ nityaṃ ca prayatātmanām japatāṃ juhvatāṃ caiva vinipāto na vidyate,"['test', 'train']","['train:GSD36manubhau:007534', 'test:GSD36manu:000244']","['GSD36manu', 'GSD36manubhau']"
+maṅgalārthaṃ svastyayanaṃ yajñaś cāsāṃ prajāpateḥ prayujyate vivāhe tu pradānaṃ svāmyakāraṇam,"['test', 'train']","['train:GSD36manubhau:009696', 'test:GSD36manu:000489']","['GSD36manu', 'GSD36manubhau']"
+mekhalām ajinaṃ daṇḍam upavītaṃ kamaṇḍalum apsu prāsya vinaṣṭāni gṛhṇītānyāni mantravat,"['train', 'validation']","['train:GSD36manubhau:001976', 'train:GSD36visnu:001071', 'validation:GSD36manu:000169']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+mimīhi ślokam āsye parjanyaḥ iva tatanaḥ gāya gāyatram ukthyam,"['train', 'validation']","['train:GV01rvh:010025', 'validation:GV01rvh:000470']",['GV01rvh']
+mitram huve pūta dakṣam varuṇam ca riśādasam dhiyam ghr̥tācīm sādhantā,"['train', 'validation']","['train:GV01rvh:009975', 'validation:GV01rvh:000016']",['GV01rvh']
+mo iti su ṇaḥ parāparā niḥ r̥tiḥ duḥ hanā vadhīt padīṣṭa tr̥ṣṇayā saha,"['train', 'validation']","['train:GV01rvh:010017', 'validation:GV01rvh:000462']",['GV01rvh']
+mā naḥ agne sakhyā pitryāṇi pra marṣiṣṭhāḥ abhi viduḥ kaviḥ san nabhaḥ na rūpam jarimā mināti purā tasyāḥ abhi śasteḥ adhi ihi,"['test', 'train']","['train:GV01rvh:010711', 'test:GV01rvh:000316']",['GV01rvh']
+mā naḥ martāḥ abhi druhan tanūnām indra girvaṇaḥ īśānaḥ yavaya vadham,"['train', 'validation']","['train:GV00avs:002451', 'validation:GV01rvh:000050']","['GV00avs', 'GV01rvh']"
+mā naḥ soma paribādhaḥ mā arātayaḥ juhuranta ā naḥ indo iti vāje bhaja,"['test', 'train']","['train:GV01rvh:010044', 'test:GV01rvh:000016']",['GV01rvh']
+mā vaḥ mr̥gaḥ na yavase jaritā bhūt ajoṣyaḥ pathā yamasya gāt upa,"['train', 'validation']","['train:GV01rvh:010016', 'validation:GV01rvh:000461']",['GV01rvh']
+mām hi pārtha vyapāśritya ye api syuḥ pāpa yonayaḥ striyaḥ vaiśyāḥ tathā śūdrāḥ te api yānti parām gatim,"['train', 'validation']","['train:GE07mbh-ganguly:034161', 'validation:GE07bhg:000136']","['GE07bhg', 'GE07mbh-ganguly']"
+mārjanaṃ yajñapātrāṇāṃ pāṇinā yajñakarmaṇi camasānāṃ grahāṇāṃ ca śuddhiḥ prakṣālanena tu,"['test', 'train']","['train:GSD36manubhau:009409', 'test:GSD36manu:000457']","['GSD36manu', 'GSD36manubhau']"
+mātaraṃ vā svasāraṃ vā mātur vā bhaginīṃ nijām bhikṣeta bhikṣāṃ prathamaṃ yā cainaṃ nāvamānayet,"['train', 'validation']","['train:GSD36manubhau:001780', 'validation:GSD36manu:000155']","['GSD36manu', 'GSD36manubhau']"
+mātulāṃś ca pitṛvyāṃś ca śvaśurān ṛtvijo gurūn asāv aham iti brūyāt pratyutthāya yavīyasaḥ,"['train', 'validation']","['train:GSD36manubhau:002670', 'validation:GSD36manu:000233']","['GSD36manu', 'GSD36manubhau']"
+mātur agre dhijananaṃ dvitīyaṃ mauñjibandhane tṛtīyaṃ yajñadīkṣāyāṃ dvijasya śruticodanāt,"['train', 'validation']","['train:GSD36manubhau:003082', 'validation:GSD36manu:000270']","['GSD36manu', 'GSD36manubhau']"
+māṃ sa bhakṣayitāmutra yasya māṃsam ihādmy aham etan māṃsasya māṃsatvaṃ pravadanti manīṣiṇaḥ,"['test', 'train']","['train:GSD36manubhau:008792', 'train:GSD36visnu:001588', 'test:GSD36manu:000400']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+mūrdhā divaḥ nābhiḥ agniḥ pr̥thivyāḥ atha abhavat aratiḥ rodasyoḥ tam tvā devāsaḥ ajanayanta devam vaiśvānara jyotiḥ it āryāya,"['test', 'train']","['train:GV01rvh:010631', 'test:GV01rvh:000182']",['GV01rvh']
+mūḍha grāheṇa ātmanaḥ yat pīḍayā kriyate tapaḥ parasya utsādana artham vā tat tāmasam udāhṛtam,"['test', 'train']","['train:GE07mbh-ganguly:034416', 'test:GE07bhg:000136']","['GE07bhg', 'GE07mbh-ganguly']"
+mṛdaṃ gāṃ daivataṃ vipraṃ ghṛtaṃ madhu catuṣpatham pradakṣiṇāni kurvīta prajñātāṃś ca vanaspatīn,"['test', 'train']","['train:GSD36manubhau:006821', 'test:GSD36manu:000150']","['GSD36manu', 'GSD36manubhau']"
+mṛttoyaiḥ śudhyate śodhyaṃ nadī vegena śudhyati rajasā strī manoduṣṭā saṃnyāsena dvijottamāḥ,"['test', 'train']","['train:GSD36manubhau:009291', 'test:GSD36manu:000450']","['GSD36manu', 'GSD36manubhau']"
+mṛṣyanti ye copapatiṃ strījitānāṃ ca sarvaśaḥ anirdaśaṃ ca pretānnam atuṣṭikaram eva ca,"['test', 'train']","['train:GSD36manubhau:007966', 'test:GSD36manu:000310']","['GSD36manu', 'GSD36manubhau']"
+na asmai vidyut na tanyatuḥ sisedha na yām miham akirat hrādunim ca indraḥ ca yat yuyudhāteiti ahiḥ ca uta aparībhyaḥ magha vā vi jigye,"['train', 'validation']","['train:GV01rvh:009574', 'validation:GV01rvh:000381']",['GV01rvh']
+na brāhmaṇasya tv atithir gṛhe rājanya ucyate vaiśyaśūdrau sakhā caiva jñātayo gurur eva ca,"['train', 'validation']","['train:GSD36manubhau:004955', 'validation:GSD36manu:000451']","['GSD36manu', 'GSD36manubhau']"
+na dharmasyāpadeśena pāpaṃ kṛtvā vrataṃ caret vratena pāpaṃ pracchādya kurvan strīśūdradambhanam,"['test', 'train']","['train:GSD36manubhau:007830', 'train:GSD36visnu:002557', 'test:GSD36manu:000295']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+na dravyāṇām avijñāya vidhiṃ dharmyaṃ pratigrahe prājñaḥ pratigrahaṃ kuryād avasīdann api kṣudhā,"['test', 'train']","['train:GSD36manubhau:007749', 'test:GSD36manu:000284']","['GSD36manu', 'GSD36manubhau']"
+na hāyanair na palitair na vittena na bandhubhiḥ ṛṣayaś cakrire dharmaṃ yo nūcānaḥ sa no mahān,"['train', 'validation']","['train:GSD36manubhau:002922', 'validation:GSD36manu:000256']","['GSD36manu', 'GSD36manubhau']"
+na laṅghayed vatsatantrīṃ na pradhāvec ca varṣati na codake nirīkṣeta svarūpam iti dhāraṇā,"['test', 'train']","['train:GSD36manubhau:006815', 'test:GSD36manu:000149']","['GSD36manu', 'GSD36manubhau']"
+na paitṛyajñiyo homo laukike gnau vidhīyate na darśena vinā śrāddham āhitāgner dvijanmanaḥ,"['test', 'train']","['train:GSD36manubhau:006404', 'test:GSD36manu:000110']","['GSD36manu', 'GSD36manubhau']"
+na pāṇipādacapalo na netracapalo nṛjuḥ na syād vākcapalaś caiva na paradrohakarmadhīḥ,"['test', 'train']","['train:GSD36manubhau:007704', 'test:GSD36manu:000275']","['GSD36manu', 'GSD36manubhau']"
+na pūṣaṇam methāmasi sūktaiḥ abhi gr̥ṇīmasi vasūni dasmam īmahe,"['test', 'train']","['train:GV01rvh:009585', 'test:GV01rvh:000008']",['GV01rvh']
+na rājñaḥ pratigṛhṇīyād arājanyaprasūtitaḥ sūnācakradhvajavatāṃ veśenaiva ca jīvatām,"['test', 'train']","['train:GSD36manubhau:007175', 'test:GSD36manu:000191']","['GSD36manu', 'GSD36manubhau']"
+na saṃvasec ca patitair na cāṇḍālair na pulkasaiḥ na mūrkhair nāvaliptaiś ca nāntyair nāntyāvasāyibhiḥ,"['test', 'train']","['train:GSD36manubhau:007087', 'test:GSD36manu:000187']","['GSD36manu', 'GSD36manubhau']"
+na snānam ācared bhuktvā nāturo na mahāniśi na vāsobhiḥ sahājasraṃ nāvijñāte jalāśaye,"['test', 'train']","['train:GSD36manubhau:007430', 'test:GSD36manu:000228']","['GSD36manu', 'GSD36manubhau']"
+na tena vṛddho bhavati yenāsya palitaṃ śiraḥ yo vai yuvāpy adhīyānas taṃ devāḥ sthaviraṃ viduḥ,"['train', 'validation']","['train:GSD36manubhau:002936', 'validation:GSD36manu:000258']","['GSD36manu', 'GSD36manubhau']"
+na tiṣṭhati tu yaḥ pūrvāṃ nopāste yaś ca paścimām sa śūdravad bahiṣkāryaḥ sarvasmād dvijakarmaṇaḥ,"['train', 'validation']","['train:GSD36manubhau:002426', 'validation:GSD36manu:000208']","['GSD36manu', 'GSD36manubhau']"
+na tādṛśaṃ bhavaty eno mṛgahantur dhanārthinaḥ yādṛśaṃ bhavati pretya vṛthāmāṃsāni khādataḥ,"['test', 'train']","['train:GSD36manubhau:008647', 'test:GSD36manu:000379']","['GSD36manu', 'GSD36manubhau']"
+na vāry api prayacchet tu baiḍālavratike dvije na bakavratike pāpe nāvedavidi dharmavit,"['test', 'train']","['train:GSD36manubhau:007771', 'test:GSD36manu:000289']","['GSD36manu', 'GSD36manubhau']"
+na yoḥ upabdiḥ aśvyaḥ śr̥ṇve rathasya kat cana yat agne yāsi dūtyam,"['test', 'train']","['train:GV01rvh:010738', 'test:GV01rvh:000343']",['GV01rvh']
+na śrāddhe bhojayen mitraṃ dhanaiḥ kāryo sya saṃgrahaḥ nāriṃ na mitraṃ yaṃ vidyāt taṃ śrāddhe bhojayed dvijam,"['train', 'validation']","['train:GSD36manubhau:005243', 'validation:GSD36manu:000478']","['GSD36manu', 'GSD36manubhau']"
+nadam na bhinnam amuyā śayānam manaḥ ruhāṇāḥ ati yanti āpaḥ yāḥ cit vr̥traḥ mahinā pari atiṣṭhat tāsām ahiḥ patsutaḥśīḥ babhūva,"['train', 'validation']","['train:GV01rvh:009569', 'validation:GV01rvh:000376']",['GV01rvh']
+nadīṣu devakhāteṣu taḍāgeṣu saraḥsu ca snānaṃ samācaren nityaṃ gartaprasravaṇeṣu ca,"['test', 'train']","['train:GSD36manubhau:007859', 'test:GSD36manu:000300']","['GSD36manu', 'GSD36manubhau']"
+nahi devaḥ na martyaḥ mahaḥ tava kratum paraḥ marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009989', 'validation:GV01rvh:000187']",['GV01rvh']
+nahi vaḥ śatruḥ vivide adhi dyavi na bhūmyām riśādasaḥ yuṣmākam astu taviṣī tanā yujā rudrāsaḥ nu cit ādhr̥ṣe,"['train', 'validation']","['train:GV01rvh:010030', 'validation:GV01rvh:000475']",['GV01rvh']
+nakiḥ asya sahantya pari etā kayasya cit vājaḥ asti śravāyyaḥ,"['train', 'validation']","['train:GV01rvh:010554', 'validation:GV01rvh:000307']",['GV01rvh']
+nakiḥ te etā vratā minanti nr̥ bhyaḥ yat ebhyaḥ śruṣṭim cakartha,"['test', 'train']","['train:GV01rvh:010688', 'test:GV01rvh:000292']",['GV01rvh']
+naktoṣāsā su peśasā asmin yajñe upa hvaye idam naḥ barhiḥ āsade,"['train', 'validation']","['train:GV01rvh:010531', 'validation:GV01rvh:000129']",['GV01rvh']
+namaḥ mahat bhyaḥ namaḥ arbhakebhyaḥ namaḥ yuvabhyaḥ namaḥ āśinebhyaḥ yajāma devān yadi śaknavāma mā jyāyasaḥ śaṁsam ā vr̥kṣi devāḥ,"['train', 'validation']","['train:GV01rvh:010559', 'validation:GV01rvh:000312']",['GV01rvh']
+narāśaṁsam iha priyam asmin yajñe upa hvaye madhu jihvam haviḥ kr̥tam,"['train', 'validation']","['train:GV01rvh:010527', 'validation:GV01rvh:000125']",['GV01rvh']
+navenānarcitā hy asya paśuhavyena cāgnayaḥ prāṇān evāttum icchanti navānnāmiṣagardhinaḥ,"['test', 'train']","['train:GSD36manubhau:006736', 'test:GSD36manu:000141']","['GSD36manu', 'GSD36manubhau']"
+ni kāvyā vedhasaḥ śaśvataḥ kaḥ haste dadhānaḥ naryā purūṇi agniḥ bhuvat rayi patiḥ rayīṇām satrā cakrāṇaḥ amr̥tāni viśvā,"['test', 'train']","['train:GV01rvh:010712', 'test:GV01rvh:000317']",['GV01rvh']
+ni naḥ hotā vareṇyaḥ sadā yaviṣṭha manma bhiḥ agne divitmatā vacaḥ,"['train', 'validation']","['train:GV01rvh:010538', 'validation:GV01rvh:000291']",['GV01rvh']
+ni tvā hotāram r̥tvijam dadhire vasuvit tamam śrut karṇam saprathaḥ tamam viprāḥ agne diviṣṭiṣu,"['test', 'train']","['train:GV01rvh:010618', 'test:GV01rvh:000038']",['GV01rvh']
+ni tvā yajñasya sādhanam agne hotāram r̥tvijam manuṣvat deva dhīmahi pra cetasam jīram dūtam amartyam,"['test', 'train']","['train:GV01rvh:010608', 'test:GV01rvh:000028']",['GV01rvh']
+ni tvām agne manuḥ dadhe jyotiḥ janāya śaśvate dīdetha kaṇve r̥ta jātaḥ ukṣitaḥ yam namasyanti kr̥ṣṭayaḥ,"['train', 'validation']","['train:GV01rvh:010596', 'validation:GV01rvh:000440']",['GV01rvh']
+ni vaḥ yāmāya mānuṣaḥ dadhre ugrāya manyave jihīta parvataḥ giriḥ,"['train', 'validation']","['train:GV01rvh:010003', 'validation:GV01rvh:000448']",['GV01rvh']
+nimantrito dvijaḥ pitrye niyatātmā bhavet sadā na ca chandāṃsy adhīyīta yasya śrāddhaṃ ca tad bhavet,"['test', 'train']","['train:GSD36manubhau:005679', 'test:GSD36manu:000024']","['GSD36manu', 'GSD36manubhau']"
+nimantritān hi pitara upatiṣṭhanti tān dvijān vāyuvac cānugacchanti tathāsīnān upāsate,"['test', 'train']","['train:GSD36manubhau:005684', 'test:GSD36manu:000025']","['GSD36manu', 'GSD36manubhau']"
+nindyāsv aṣṭāsu cānyāsu striyo rātriṣu varjayan brahmacāry eva bhavati yatra tatrāśrame vasan,"['train', 'validation']","['train:GSD36manubhau:004515', 'validation:GSD36manu:000393']","['GSD36manu', 'GSD36manubhau']"
+nirdaśaṃ jñātimaraṇaṃ śrutvā putrasya janma ca savāsā jalam āplutya śuddho bhavati mānavaḥ,"['test', 'train']","['train:GSD36manubhau:009006', 'test:GSD36manu:000421']","['GSD36manu', 'GSD36manubhau']"
+nityam āsyaṃ śuci strīṇāṃ śakuniḥ phalapātane prasrave ca śucir vatsaḥ śvā mṛgagrahaṇe śuciḥ,"['test', 'train']","['train:GSD36manubhau:009541', 'test:GSD36manu:000469']","['GSD36manu', 'GSD36manubhau']"
+nityaṃ snātvā śuciḥ kuryād devarṣipitṛtarpaṇam devatābhyarcanaṃ caiva samidādhānam eva ca,"['train', 'validation']","['train:GSD36manubhau:003147', 'validation:GSD36manu:000276']","['GSD36manu', 'GSD36manubhau']"
+nityaṃ śuddhaḥ kāruhastaḥ paṇye yac ca prasāritam brahmacārigataṃ bhaikṣyaṃ nityaṃ medhyam iti sthitiḥ,"['test', 'train']","['train:GSD36manubhau:009531', 'test:GSD36manu:000468']","['GSD36manu', 'GSD36manubhau']"
+niyuktas tu yathānyāyaṃ yo māṃsaṃ nātti mānavaḥ sa pretya paśutāṃ yāti saṃbhavān ekaviṃśatim,"['test', 'train']","['train:GSD36manubhau:008649', 'test:GSD36manu:000380']","['GSD36manu', 'GSD36manubhau']"
+niṣekādīni karmāṇi yaḥ karoti yathāvidhi saṃbhāvayati cānnena sa vipro gurur ucyate,"['train', 'validation']","['train:GSD36manubhau:002832', 'validation:GSD36manu:000244']","['GSD36manu', 'GSD36manubhau']"
+nopagacchet pramatto pi striyam ārtavadarśane samānaśayane caiva na śayīta tayā saha,"['test', 'train']","['train:GSD36manubhau:006830', 'test:GSD36manu:000151']","['GSD36manu', 'GSD36manubhau']"
+nu cit sahaḥ jāḥ amr̥taḥ ni tundate hotā yat dūtaḥ abhavat vivasvataḥ vi sādhiṣṭhebhiḥ pathi bhiḥ rajaḥ mame ā deva tātā haviṣā vivāsati,"['test', 'train']","['train:GV01rvh:010622', 'test:GV01rvh:000172']",['GV01rvh']
+nu sthiram marutaḥ vīra vantam r̥ti saham rayim asmāsu dhatta sahasriṇam śatinam śūśu vāṁsam prātaḥ makṣu dhiyāvasuḥ jagamyāt,"['test', 'train']","['train:GV01rvh:010060', 'test:GV01rvh:000245']",['GV01rvh']
+nāgniṃ mukhenopadhamen nagnāṃ nekṣeta ca striyam nāmedhyaṃ prakṣiped agnau na ca pādau pratāpayet,"['test', 'train']","['train:GSD36manubhau:006900', 'test:GSD36manu:000164']","['GSD36manu', 'GSD36manubhau']"
+nāmadheyaṃ daśamyāṃ tu dvādaśyāṃ vāsya kārayet puṇye tithau muhūrte vā nakṣatre vā guṇānvite,"['train', 'validation']","['train:GSD36manubhau:001550', 'validation:GSD36manu:000136']","['GSD36manu', 'GSD36manubhau']"
+nāmutra hi sahāyārthaṃ pitā mātā ca tiṣṭhataḥ na putradāraṃ na jñātir dharmas tiṣṭhati kevalaḥ,"['test', 'train']","['train:GSD36manubhau:008132', 'test:GSD36manu:000329']","['GSD36manu', 'GSD36manubhau']"
+nāniṣṭvā navasasyeṣṭyā paśunā cāgnimān dvijaḥ navānnam adyān māṃsaṃ vā dīrgham āyur jijīviṣuḥ,"['test', 'train']","['train:GSD36manubhau:006724', 'test:GSD36manu:000140']","['GSD36manu', 'GSD36manubhau']"
+nānnam adyād ekavāsā na nagnaḥ snānam ācaret na mūtraṃ pathi kurvīta na bhasmani na govraje,"['test', 'train']","['train:GSD36manubhau:006865', 'test:GSD36manu:000156']","['GSD36manu', 'GSD36manubhau']"
+nāpsu mūtraṃ purīṣaṃ vā ṣṭhīvanaṃ vā samutsṛjet amedhyaliptam anyad vā lohitaṃ vā viṣāṇi vā,"['test', 'train']","['train:GSD36manubhau:006921', 'test:GSD36manu:000166']","['GSD36manu', 'GSD36manubhau']"
+nāsram āpātayej jātu na kupyen nānṛtaṃ vadet na pādena spṛśed annaṃ na caitad avadhūnayet,"['test', 'train']","['train:GSD36manubhau:006006', 'test:GSD36manu:000061']","['GSD36manu', 'GSD36manubhau']"
+nātikalyaṃ nātisāyaṃ nātimadhyaṃdine sthite nājñātena samaṃ gacchen naiko na vṛṣalaiḥ saha,"['test', 'train']","['train:GSD36manubhau:007494', 'test:GSD36manu:000239']","['GSD36manu', 'GSD36manubhau']"
+nāśnanti pitaras tasya daśavarṣāṇi pañca ca na ca havyaṃ vahaty agnir yas tām abhyavamanyate,"['test', 'train']","['train:GSD36manubhau:008196', 'test:GSD36manu:000339']","['GSD36manu', 'GSD36manubhau']"
+nāśnīyād bhāryayā sārdhaṃ nainām īkṣeta cāśnatīm kṣuvatīṃ jṛmbhamāṇāṃ vā na cāsīnāṃ yathāsukham,"['test', 'train']","['train:GSD36manubhau:006842', 'test:GSD36manu:000154']","['GSD36manu', 'GSD36manubhau']"
+nīcāvayāḥ abhavat vr̥tra putrā indraḥ asyāḥ ava vadhaḥ jabhāra ut tarā sūḥ adharaḥ putraḥ āsīt dānuḥ śaye saha vatsā na dhenuḥ,"['train', 'validation']","['train:GV01rvh:009570', 'validation:GV01rvh:000377']",['GV01rvh']
+oṃkārapūrvikās tisro mahāvyāhṛtayo vyayāḥ tripadā caiva sāvitrī vijñeyaṃ brahmaṇo mukham,"['train', 'validation']","['train:GSD36manubhau:002212', 'validation:GSD36manu:000186']","['GSD36manu', 'GSD36manubhau']"
+pakṣijagdhaṃ gavā ghrātam avadhūtam avakṣutam dūṣitaṃ keśakīṭaiś ca mṛtprakṣepeṇa śudhyati,"['test', 'train']","['train:GSD36manubhau:009471', 'test:GSD36manu:000464']","['GSD36manu', 'GSD36manubhau']"
+paradāreṣu jāyete dvau sutau kuṇḍagolakau patyau jīvati kuṇḍaḥ syān mṛte bhartari golakaḥ,"['test', 'train']","['train:GSD36manubhau:005569', 'test:GSD36manu:000012']","['GSD36manu', 'GSD36manubhau']"
+pari pra jātaḥ kratvā babhūtha bhuvaḥ devānām pitā putraḥ san,"['test', 'train']","['train:GV01rvh:010683', 'test:GV01rvh:000287']",['GV01rvh']
+pari yat eṣām ekaḥ viśveṣām bhuvat devaḥ devānām mahi tvā,"['test', 'train']","['train:GV01rvh:010673', 'test:GV01rvh:000277']",['GV01rvh']
+parityajed arthakāmau yau syātāṃ dharmavarjitau dharmaṃ cāpy asukhodarkaṃ lokasaṃkruṣṭam eva ca,"['test', 'train']","['train:GSD36manubhau:007691', 'test:GSD36manu:000274']","['GSD36manu', 'GSD36manubhau']"
+parā ha yat sthiram hatha naraḥ vartayatha guru vi yāthana vaninaḥ pr̥thivyāḥ vi āśāḥ parvatānām,"['train', 'validation']","['train:GV01rvh:010029', 'validation:GV01rvh:000474']",['GV01rvh']
+parīvādāt kharo bhavati śvā vai bhavati nindakaḥ paribhoktā kṛmir bhavati kīṭo bhavati matsarī,"['train', 'validation']","['train:GSD36manubhau:003448', 'validation:GSD36manu:000297']","['GSD36manu', 'GSD36manubhau']"
+patiḥ hi adhvarāṇām agne dūtaḥ viśām asi uṣaḥ budhaḥ ā vaha soma pītaye devān adya svaḥ dr̥śaḥ,"['test', 'train']","['train:GV01rvh:010606', 'test:GV01rvh:000026']",['GV01rvh']
+pañcānāṃ triṣu varṇeṣu bhūyāṃsi guṇavanti ca yatra syuḥ so tra mānārhaḥ śūdro pi daśamīṃ gataḥ,"['train', 'validation']","['train:GSD36manubhau:002771', 'validation:GSD36manu:000239']","['GSD36manu', 'GSD36manubhau']"
+paśvā na tāyum guhā catantam namaḥ yujānam namaḥ vahantam,"['test', 'train']","['train:GV01rvh:010642', 'test:GV01rvh:000246']",['GV01rvh']
+paśūnāṃ rakṣaṇaṃ dānam ijyādhyayanam eva ca vaṇikpathaṃ kusīdaṃ ca vaiśyasya kṛṣim eva ca,"['train', 'validation']","['train:GSD36manubhau:000635', 'validation:GSD36manu:000081']","['GSD36manu', 'GSD36manubhau']"
+pinvanti apaḥ marutaḥ su dānavaḥ payaḥ ghr̥ta vat vidatheṣu ābhuvaḥ atyam na mihe vi nayanti vājinam utsam duhanti stanayantam akṣitam,"['test', 'train']","['train:GV01rvh:010051', 'test:GV01rvh:000236']",['GV01rvh']
+pitrye rātryahanī māsaḥ pravibhāgas tu pakṣayoḥ karmaceṣṭāsv ahaḥ kṛṣṇaḥ śuklaḥ svapnāya śarvarī,"['train', 'validation']","['train:GSD36manubhau:000516', 'validation:GSD36manu:000059']","['GSD36manu', 'GSD36manubhau']"
+pitrā vivadamānaś ca kitavo madyapas tathā pāparogy abhiśastaś ca dāmbhiko rasavikrayī,"['train', 'validation']","['train:GSD36manubhau:005435', 'validation:GSD36manu:000498']","['GSD36manu', 'GSD36manubhau']"
+pitur bhaginyāṃ mātuś ca jyāyasyāṃ ca svasary api mātṛvad vṛttim ātiṣṭhen mātā tābhyo garīyasī,"['train', 'validation']","['train:GSD36manubhau:002688', 'validation:GSD36manu:000235']","['GSD36manu', 'GSD36manubhau']"
+pituḥ na putrāḥ kratum juṣanta śroṣan ye asya śāsam turāsaḥ,"['test', 'train']","['train:GV01rvh:010680', 'test:GV01rvh:000284']",['GV01rvh']
+pituḥ pratnasya janmanā vadāmasi somasya jihvā pra jigāti cakṣasā yat īm indram śami r̥kvāṇaḥ āśata āt it nāmāni yajñiyāni dadhire,"['test', 'train']","['train:GV01rvh:010087', 'test:GV01rvh:000461']",['GV01rvh']
+pitā vai gārhapatyo gnir mātāgnir dakṣiṇaḥ smṛtaḥ gurur āhavanīyas tu sāgnitretā garīyasī,"['train', 'validation']","['train:GSD36manubhau:003687', 'validation:GSD36manu:000327']","['GSD36manu', 'GSD36manubhau']"
+pitāmaho vā tacchrāddhaṃ bhuñjītety abravīn manuḥ kāmaṃ vā samanujñātaḥ svayam eva samācaret,"['test', 'train']","['train:GSD36manubhau:005978', 'test:GSD36manu:000055']","['GSD36manu', 'GSD36manubhau']"
+pitṛyajñaṃ tu nirvartya vipraś candrakṣaye gnimān piṇḍānvāhāryakaṃ śrāddhaṃ kuryān māsānumāsikam,"['train', 'validation']","['train:GSD36manubhau:005097', 'validation:GSD36manu:000463']","['GSD36manu', 'GSD36manubhau']"
+pra eṣām ajmeṣu vithurāiva rejate bhūmiḥ yāmeṣu yat ha yuñjate śubhe te krīl̥ayaḥ dhunayaḥ bhrājat r̥ṣṭayaḥ svayam mahi tvam panayanta dhūtayaḥ,"['test', 'train']","['train:GV01rvh:010085', 'test:GV01rvh:000459']",['GV01rvh']
+pra nu mahi tvam vr̥ṣabhasya vocam yam pūravaḥ vr̥tra hanam sacante vaiśvānaraḥ dasyum agniḥ jaghanvān adhūnot kāṣṭhāḥ ava śambaram bhet,"['test', 'train']","['train:GV01rvh:010635', 'test:GV01rvh:000186']",['GV01rvh']
+pra nu saḥ martaḥ śavasā janān ati tasthau vaḥ ūtī marutaḥ yam āvata arvat bhiḥ vājam bharate dhanā nr̥ bhiḥ āpr̥cchyam kratum ā kṣeti puṣyati,"['test', 'train']","['train:GV01rvh:010058', 'test:GV01rvh:000243']",['GV01rvh']
+pra pūtāḥ tigma śociṣe vācaḥ gotama agnaye bharasva sumna yuḥ giraḥ,"['test', 'train']","['train:GV01rvh:010770', 'test:GV01rvh:000375']",['GV01rvh']
+pra su viśvān rakṣasaḥ dhakṣi agne bhava yajñānām abhiśasti pāvā atha ā vaha soma patim hari bhyām ātithyam asmai cakr̥ma su dāvne,"['test', 'train']","['train:GV01rvh:010748', 'test:GV01rvh:000353']",['GV01rvh']
+pra tvakṣasaḥ pra tavasaḥ vi rapśinaḥ anānatāḥ avithurāḥ r̥jīṣ iṇaḥ juṣṭa tamāsaḥ nr̥ tamāsaḥ añji bhiḥ vi ānajre ke cit usrāivastr̥bhiḥ,"['test', 'train']","['train:GV01rvh:010083', 'test:GV01rvh:000457']",['GV01rvh']
+pra tvā dūtam vr̥ṇīmahe hotāram viśva vedasam mahaḥ te sataḥ vi caranti arcayaḥ divi spr̥śanti bhānavaḥ,"['train', 'validation']","['train:GV01rvh:010580', 'validation:GV01rvh:000424']",['GV01rvh']
+pra vaḥ yahvam purūṇām viśām deva yatīnām agnim su uktebhiḥ vacaḥ bhiḥ īmahe yam sīm it anye īl̥ate,"['train', 'validation']","['train:GV01rvh:010578', 'validation:GV01rvh:000422']",['GV01rvh']
+pra vaḥ śardhāya ghr̥ṣvaye tveṣa dyumnāya śuṣmiṇe devattam brahma gāyata,"['train', 'validation']","['train:GV01rvh:010000', 'validation:GV01rvh:000445']",['GV01rvh']
+pra vepayanti parvatān vi viñcanti vanaspatīn pro iti ārata marutaḥ durmadāḥ iva devāsaḥ sarvayā viśā,"['train', 'validation']","['train:GV01rvh:010031', 'validation:GV01rvh:000476']",['GV01rvh']
+pra yat itthā parāvataḥ śociḥ na mānam asyatha kasya kratvā marutaḥ kasya varpasā kam yātha kam ha dhūtayaḥ,"['train', 'validation']","['train:GV01rvh:010027', 'validation:GV01rvh:000472']",['GV01rvh']
+pra yat ratheṣu pr̥ṣatīḥ ayugdhvam vāje adrim marutaḥ raṁhayantaḥ uta aruṣasya vi syanti dhārāḥ carma iva uda bhiḥ vi undanti bhūma,"['test', 'train']","['train:GV01rvh:010065', 'test:GV01rvh:000439']",['GV01rvh']
+pra ye śumbhante janayaḥ na saptayaḥ yāman rudrasya sūnavaḥ su daṁsasaḥ rodasī hi marutaḥ cakrire vr̥dhe madanti vīrāḥ vidatheṣu ghr̥ṣvayaḥ,"['test', 'train']","['train:GV01rvh:010061', 'test:GV01rvh:000435']",['GV01rvh']
+pra yāta śībham āśubhiḥ santi kaṇveṣu vaḥ duvaḥ tatro iti su mādayādhvai,"['train', 'validation']","['train:GV01rvh:010010', 'validation:GV01rvh:000455']",['GV01rvh']
+pra śaṁsa goṣu aghnyam krīl̥am yat śardhaḥ mārutam jambhe rasasya vavr̥dhe,"['train', 'validation']","['train:GV01rvh:010001', 'validation:GV01rvh:000446']",['GV01rvh']
+prajānāṃ rakṣaṇaṃ dānam ijyādhyayanam eva ca viṣayeṣv aprasaktiś ca kṣatriyasya samāsataḥ,"['train', 'validation']","['train:GSD36manubhau:000633', 'validation:GSD36manu:000080']","['GSD36manu', 'GSD36manubhau']"
+prajāvatā vacasā vahniḥ āsā ā ca huve ni ca satsi iha devaiḥ veṣi hotram uta potram yajatra bodhi pra yantaḥ janitaḥ vasūnām,"['test', 'train']","['train:GV01rvh:010749', 'test:GV01rvh:000354']",['GV01rvh']
+prati tyam cārum adhvaram go pīthāya pra hūyase marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009988', 'validation:GV01rvh:000186']",['GV01rvh']
+pratigrahasamartho pi prasaṅgaṃ tatra varjayet pratigraheṇa hy asyāśu brāhmaṃ tejaḥ praśāmyati,"['test', 'train']","['train:GSD36manubhau:007744', 'test:GSD36manu:000283']","['GSD36manu', 'GSD36manubhau']"
+pratigṛhyepsitaṃ daṇḍam upasthāya ca bhāskaram pradakṣiṇaṃ parītyāgniṃ cared bhaikṣaṃ yathāvidhi,"['train', 'validation']","['train:GSD36manubhau:001759', 'validation:GSD36manu:000153']","['GSD36manu', 'GSD36manubhau']"
+pratyaṅ devānām viśaḥ pratyaṅ ut eṣi mānuṣān pratyaṅ viśvam svaḥ dr̥śe,"['test', 'train']","['train:GV01rvh:009590', 'test:GV01rvh:000091']",['GV01rvh']
+pravṛttim ca nivṛttim ca kārya akārye bhaya abhaye bandham mokṣam ca yā vetti buddhiḥ sā pārtha sāttvikī,"['test', 'train']","['train:GE07mbh-ganguly:034453', 'test:GE07bhg:000174']","['GE07bhg', 'GE07mbh-ganguly']"
+praśānta manasam hi enam yoginam sukham uttamam upaiti śānta rajasam brahma bhūtam akalmaṣam,"['train', 'validation']","['train:GE07mbh-ganguly:034056', 'validation:GE07bhg:000026']","['GE07bhg', 'GE07mbh-ganguly']"
+pretaśuddhiṃ pravakṣyāmi dravyaśuddhiṃ tathaiva ca caturṇām api varṇānāṃ yathāvad anupūrvaśaḥ,"['test', 'train']","['train:GSD36manubhau:008808', 'test:GSD36manu:000402']","['GSD36manu', 'GSD36manubhau']"
+pretyeha cedṛśā viprā garhyante brahmavādibhiḥ chadmanā caritaṃ yac ca vrataṃ rakṣāṃsi gacchati,"['test', 'train']","['train:GSD36manubhau:007835', 'test:GSD36manu:000296']","['GSD36manu', 'GSD36manubhau']"
+priyamedha vat atri vat jāta vedaḥ virūpa vat aṅgirasvat mahi vrata praskaṇvasya śrudhi havam,"['test', 'train']","['train:GV01rvh:010614', 'test:GV01rvh:000034']",['GV01rvh']
+priyaḥ naḥ astu viśpatiḥ hotām mandraḥ vareṇyaḥ priyāḥ su agnayaḥ vayam,"['train', 'validation']","['train:GV01rvh:010543', 'validation:GV01rvh:000296']",['GV01rvh']
+priyā padāni paśvaḥ ni pāhi viśva āyuḥ agne guhā guham gāḥ,"['test', 'train']","['train:GV01rvh:010667', 'test:GV01rvh:000271']",['GV01rvh']
+prācīnāvītinā samyag apasavyam atandriṇā pitryam ā nidhanāt kāryaṃ vidhivad darbhapāṇinā,"['test', 'train']","['train:GSD36manubhau:006384', 'test:GSD36manu:000107']","['GSD36manu', 'GSD36manubhau']"
+prākkūlān paryupāsīnaḥ pavitraiś caiva pāvitaḥ prāṇāyāmais tribhiḥ pūtas tata oṃkāram arhati,"['train', 'validation']","['train:GSD36manubhau:002105', 'validation:GSD36manu:000180']","['GSD36manu', 'GSD36manubhau']"
+prātaḥ yāvnaḥ sahaḥ kr̥ta soma peyāya santya iha adya daivyam janam barhiḥ ā sādaya vaso iti,"['test', 'train']","['train:GV01rvh:010620', 'test:GV01rvh:000040']",['GV01rvh']
+prāṅ nābhivardhanāt puṃso jātakarma vidhīyate mantravat prāśanaṃ cāsya hiraṇyamadhusarpiṣām,"['train', 'validation']","['train:GSD36manubhau:001495', 'validation:GSD36manu:000135']","['GSD36manu', 'GSD36manubhau']"
+prāṇasyānnam idaṃ sarvaṃ prajāpatir akalpayat sthāvaraṃ jaṅgamaṃ caiva sarvaṃ prāṇasya bhojanam,"['test', 'train']","['train:GSD36manubhau:008603', 'test:GSD36manu:000373']","['GSD36manu', 'GSD36manubhau']"
+punarjanmāṅkuraṃ tyaktvā sthitā saṃbhṛṣṭabījavat dehārthaṃ dhriyate jñātajñeyā śuddheti cocyate,"['train', 'validation']","['train:GSP33jimuvi:000515', 'validation:GSP27yogva:000110']","['GSP27yogva', 'GSP33jimuvi']"
+putraḥ na jātaḥ raṇvaḥ duroṇe vājī na prītaḥ viśaḥ vi tārīt,"['test', 'train']","['train:GV01rvh:010686', 'test:GV01rvh:000290']",['GV01rvh']
+puṇyaḥ gandhaḥ pṛthivyām ca tejaḥ ca asmi vibhāvasau jīvanam sarva bhūteṣu tapaḥ ca asmi tapasviṣu,"['train', 'validation']","['train:GE07mbh-ganguly:034084', 'validation:GE07bhg:000055']","['GE07bhg', 'GE07mbh-ganguly']"
+puṣṭiḥ na raṇvā kṣitiḥ na pr̥thvī giriḥ na bhujma kṣodaḥ na śam bhu,"['test', 'train']","['train:GV01rvh:010646', 'test:GV01rvh:000250']",['GV01rvh']
+pāhi naḥ agne rakṣasaḥ pāhi dhūrteḥ arāvṇaḥ pāhi riṣataḥ uta vā jighāṁsataḥ br̥hadbhāno itibr̥hat bhāno yaviṣṭhya,"['train', 'validation']","['train:GV01rvh:010592', 'validation:GV01rvh:000436']",['GV01rvh']
+pūrvya hotaḥ asya naḥ mandasva sakhyasya ca imāḥ oṁ iti su śrudhī giraḥ,"['train', 'validation']","['train:GV01rvh:010541', 'validation:GV01rvh:000294']",['GV01rvh']
+pūrvāṃ saṃdhyāṃ japaṃs tiṣṭhan naiśam eno vyapohati paścimāṃ tu samāsīno malaṃ hanti divākṛtam,"['train', 'validation']","['train:GSD36manubhau:002415', 'validation:GSD36manu:000207']","['GSD36manu', 'GSD36manubhau']"
+pūrvībhiḥ hi dadāśima śarat bhiḥ marutaḥ vayam avaḥ bhiḥ carṣaṇīnām,"['test', 'train']","['train:GV01rvh:010078', 'test:GV01rvh:000452']",['GV01rvh']
+pṛthak pṛthag vā miśrau vā vivāhau pūrvacoditau gāndharvo rākṣasaś caiva dharmyau kṣatrasya tau smṛtau,"['train', 'validation']","['train:GSD36manubhau:004250', 'validation:GSD36manu:000369']","['GSD36manu', 'GSD36manubhau']"
+rajasābhiplutāṃ nārīṃ narasya hy upagacchataḥ prajñā tejo balaṃ cakṣur āyuś caiva prahīyate,"['test', 'train']","['train:GSD36manubhau:006836', 'test:GSD36manu:000152']","['GSD36manu', 'GSD36manubhau']"
+rasaḥ aham apsu kaunteya prabhā asmi śaśi sūryayoḥ praṇavaḥ sarva vedeṣu śabdaḥ khe pauruṣam nṛṣu,"['train', 'validation']","['train:GE07mbh-ganguly:034083', 'validation:GE07bhg:000054']","['GE07bhg', 'GE07mbh-ganguly']"
+rayiḥ na citrā sūraḥ na sam dr̥k āyuḥ na prāṇaḥ nityaḥ na sūnuḥ,"['test', 'train']","['train:GV01rvh:010652', 'test:GV01rvh:000256']",['GV01rvh']
+rayiḥ na yaḥ pitr̥ vittaḥ vayaḥ dhāḥ su pranītiḥ cikituṣaḥ na śāsuḥ syona śīḥ atithiḥ na prīṇānaḥ hotāiva sadma vidhataḥ vi tārīt,"['test', 'train']","['train:GV01rvh:010722', 'test:GV01rvh:000327']",['GV01rvh']
+rodasī iti ā vadata gaṇa śriyaḥ nr̥ sācaḥ śūrāḥ śavasā ahi manyavaḥ ā vandhureṣu amatiḥ na darśatā vidyut na tasthau marutaḥ ratheṣu vaḥ,"['test', 'train']","['train:GV01rvh:010054', 'test:GV01rvh:000239']",['GV01rvh']
+rāja vidyā rāja guhyam pavitram idam uttamam pratyakṣa avagamam dharmyam su sukham kartum avyayam,"['train', 'validation']","['train:GE07mbh-ganguly:034127', 'validation:GE07bhg:000106']","['GE07bhg', 'GE07mbh-ganguly']"
+rājantam adhvarāṇām gopām r̥tasya dīdivim vardhamānam sve dame,"['train', 'validation']","['train:GV01rvh:009560', 'train:GV01rvh:010511', 'validation:GV01rvh:000008']",['GV01rvh']
+rājānnaṃ teja ādatte śūdrānnaṃ brahmavarcasam āyuḥ suvarṇakārānnaṃ yaśaś carmāvakartinaḥ,"['test', 'train']","['train:GSD36manubhau:007974', 'test:GSD36manu:000311']","['GSD36manu', 'GSD36manubhau']"
+rātrau śrāddhaṃ na kurvīta rākṣasī kīrtitā hi sā saṃdhyayor ubhayoś caiva sūrye caivācirodite,"['test', 'train']","['train:GSD36manubhau:006390', 'test:GSD36manu:000108']","['GSD36manu', 'GSD36manubhau']"
+rātribhir māsatulyābhir garbhasrāve viśudhyati rajasy uparate sādhvī snānena strī rajasvalā,"['test', 'train']","['train:GSD36manubhau:008927', 'test:GSD36manu:000411']","['GSD36manu', 'GSD36manubhau']"
+rāyaḥ pūrdhi svadhā vaḥ asti hi te agne deveṣu āpyam tvam vājasya śrutyasya rājasi saḥ naḥ mr̥l̥ha mahān asi,"['train', 'validation']","['train:GV01rvh:010589', 'validation:GV01rvh:000433']",['GV01rvh']
+rūpasattvaguṇopetā dhanavanto yaśasvinaḥ paryāptabhogā dharmiṣṭhā jīvanti ca śataṃ samāḥ,"['train', 'validation']","['train:GSD36manubhau:004398', 'validation:GSD36manu:000383']","['GSD36manu', 'GSD36manubhau']"
+r̥tasya devāḥ anu vratā guḥ bhuvat pariṣṭiḥ dyauḥ na bhūma,"['test', 'train']","['train:GV01rvh:010644', 'test:GV01rvh:000248']",['GV01rvh']
+r̥tasya hi dhenavaḥ vāvaśānāḥ smat ūdhnīḥ pīpayanta dyu bhaktāḥ parāvataḥ su matim bhikṣamāṇāḥ vi sindhavaḥ samayā sasruḥ adrim,"['test', 'train']","['train:GV01rvh:010727', 'test:GV01rvh:000332']",['GV01rvh']
+r̥tasya preṣāḥ r̥tasya dhītiḥ viśva āyuḥ viśve apāṁsi cakruḥ,"['test', 'train']","['train:GV01rvh:010676', 'test:GV01rvh:000280']",['GV01rvh']
+r̥tena mitrāvaruṇau r̥tāvr̥dhau r̥ta spr̥śā kratum br̥hantam āśātheiti,"['train', 'validation']","['train:GV01rvh:009976', 'validation:GV01rvh:000017']",['GV01rvh']
+r̥ṣiḥ na stubhvā vikṣu pra śastaḥ vājī na prītaḥ vayaḥ dadhāti,"['test', 'train']","['train:GV01rvh:010655', 'test:GV01rvh:000259']",['GV01rvh']
+sa hovāca,"['test', 'train', 'validation']","['train:GV03sb:000105', 'train:GV05chupsau:004860', 'validation:GV03sb:000204', 'test:GV03sb:000140', 'test:GV03sb:000328']","['GV03sb', 'GV05chupsau']"
+sa saṃdhāryaḥ prayatnena svargam akṣayam icchatā sukhaṃ cehecchatātyantaṃ yo dhāryo durbalendriyaiḥ,"['train', 'validation']","['train:GSD36manubhau:004692', 'validation:GSD36manu:000421']","['GSD36manu', 'GSD36manubhau']"
+sa upadadhāti,"['train', 'validation']","['train:GV03sb:003858', 'train:GV03sb:004474', 'validation:GV03sb:000084']",['GV03sb']
+sa āśrāvyāha,"['test', 'train']","['train:GV03sb:000250', 'train:GV03sb:001612', 'test:GV03sb:000035']",['GV03sb']
+sabrahmacāriṇy ekāham atīte kṣapaṇaṃ smṛtam janmany ekodakānāṃ tu trirātrāc chuddhir iṣyate,"['test', 'train']","['train:GSD36manubhau:008964', 'test:GSD36manu:000415']","['GSD36manu', 'GSD36manubhau']"
+sadā prahṛṣṭayā bhāvyaṃ gṛhakārye ca dakṣayā susaṃskṛtopaskarayā vyaye cāmuktahastayā,"['test', 'train']","['train:GSD36manubhau:009674', 'test:GSD36manu:000487']","['GSD36manu', 'GSD36manubhau']"
+sahasra akṣaḥ vi carṣaṇiḥ agniḥ rakṣāṁsi sedhati hotā gr̥ṇīte ukthyaḥ,"['test', 'train']","['train:GV01rvh:010772', 'test:GV01rvh:000377']",['GV01rvh']
+sahasrakṛtvas tv abhyasya bahir etat trikaṃ dvijaḥ mahato py enaso māsāt tvacevāhir vimucyate,"['train', 'validation']","['train:GSD36manubhau:002182', 'train:GSD36visnu:001659', 'validation:GSD36manu:000184']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+sahasraṃ hi sahasrāṇām anṛcāṃ yatra bhuñjate ekas tān mantravit prītaḥ sarvān arhati dharmataḥ,"['train', 'validation']","['train:GSD36manubhau:005186', 'validation:GSD36manu:000472']","['GSD36manu', 'GSD36manubhau']"
+sajoṣāḥ dhīrāḥ padaiḥ anu gman upa tvā sīdan viśve yajatrāḥ,"['test', 'train']","['train:GV01rvh:010643', 'test:GV01rvh:000247']",['GV01rvh']
+sam jānānāḥ upa sīdan abhi jñu patnī vantaḥ namasyam namasyannitinamasyan ririkvāṁsaḥ tanvaḥ kr̥ṇvata svāḥ sakhā sakhyuḥ n i miṣi rakṣamāṇāḥ,"['test', 'train']","['train:GV01rvh:010716', 'test:GV01rvh:000321']",['GV01rvh']
+sam pūṣan adhvanaḥ tira vi aṁhaḥ vi mucaḥ napāt sakṣva deva pra naḥ puraḥ,"['train', 'validation']","['train:GV01rvh:009577', 'validation:GV01rvh:000499']",['GV01rvh']
+sam sīdasva mahān asi śocasva deva vītamaḥ vi dhūmam agne aruṣam miyedhya sr̥ja pra śasta darsatam,"['train', 'validation']","['train:GV01rvh:010586', 'validation:GV01rvh:000430']",['GV01rvh']
+samutpattiṃ ca māṃsasya vadhabandhau ca dehinām prasamīkṣya nivarteta sarvamāṃsasya bhakṣaṇāt,"['test', 'train']","['train:GSD36visnu:001582', 'test:GSD36manu:000394']","['GSD36manu', 'GSD36visnu']"
+sapiṇḍatā tu puruṣe saptame vinivartate samānodakabhāvas tu janmanāmnor avedane,"['test', 'train']","['train:GSD36manubhau:008857', 'test:GSD36manu:000405']","['GSD36manu', 'GSD36manubhau']"
+sapta tvā haritaḥ rathe vahanti deva sūrya śociḥ keśam vi cakṣaṇa,"['test', 'train']","['train:GV01rvh:009592', 'test:GV01rvh:000094']",['GV01rvh']
+sarva bhūta stham ātmānam sarva bhūtāni ca ātmani īkṣate yoga yukta ātmā sarvatra sama darśanaḥ,"['train', 'validation']","['train:GE07mbh-ganguly:034058', 'validation:GE07bhg:000028']","['GE07bhg', 'GE07mbh-ganguly']"
+sarva dvāreṣu dehe asmin prakāśaḥ upajāyate jñānam yadā tadā vidyāt vivṛddham sattvam iti uta,"['test', 'train']","['train:GE07mbh-ganguly:034334', 'test:GE07bhg:000067']","['GE07bhg', 'GE07mbh-ganguly']"
+sarvam etat ṛtam manye yat mām vadasi keśava na hi te bhagavan vyaktim viduḥ devāḥ na dānavāḥ,"['train', 'validation']","['train:GE07mbh-ganguly:034174', 'validation:GE07bhg:000150']","['GE07bhg', 'GE07mbh-ganguly']"
+sarvaṃ paravaśaṃ duḥkhaṃ sarvam ātmavaśaṃ sukham etad vidyāt samāsena lakṣaṇaṃ sukhaduḥkhayoḥ,"['test', 'train']","['train:GSD36manubhau:007598', 'test:GSD36manu:000258']","['GSD36manu', 'GSD36manubhau']"
+sarvaṃ tu samavekṣyedaṃ nikhilaṃ jñānacakṣuṣā śrutiprāmāṇyato vidvān svadharme niviśeta vai,"['train', 'validation']","['train:GSD36manubhau:001133', 'validation:GSD36manu:000115']","['GSD36manu', 'GSD36manubhau']"
+sarvaṃ vāpi cared grāmaṃ pūrvoktānām asaṃbhave niyamya prayato vācam abhiśastāṃs tu varjayet,"['train', 'validation']","['train:GSD36manubhau:003262', 'validation:GSD36manu:000283']","['GSD36manu', 'GSD36manubhau']"
+sarveṣāṃ tu sa nāmāni karmāṇi ca pṛthak pṛthak vedaśabdebhya evādau pṛthak saṃsthāś ca nirmame,"['train', 'validation']","['train:GSD36manubhau:000246', 'validation:GSD36manu:000021']","['GSD36manu', 'GSD36manubhau']"
+satyadharmāryavṛtteṣu śauce caivāramet sadā śiṣyāṃś ca śiṣyād dharmeṇa vāgbāhūdarasaṃyataḥ,"['test', 'train']","['train:GSD36manubhau:007678', 'test:GSD36manu:000273']","['GSD36manu', 'GSD36manubhau']"
+satyam tveṣāḥ ama vantaḥ dhanvam cit ā rudriyāsaḥ miham kr̥ṇvanti avātām,"['train', 'validation']","['train:GV01rvh:010018', 'validation:GV01rvh:000463']",['GV01rvh']
+savitāram uṣasam aśvinā bhagam agnim vi uṣṭiṣu kṣapaḥ kaṇvāsaḥ tvā suta somāsaḥ indhate havya vāham su adhvara,"['test', 'train']","['train:GV01rvh:010605', 'test:GV01rvh:000025']",['GV01rvh']
+saḥ gha naḥ sūnuḥ śavasā pr̥thu pragāmā su śevaḥ mīḍhavān asmākam babhūyāt,"['train', 'validation']","['train:GV01rvh:010548', 'validation:GV01rvh:000301']",['GV01rvh']
+saḥ hi kratuḥ saḥ maryaḥ saḥ sādhuḥ mitraḥ na bhūt adbhutasya rathīḥ tam medheṣu prathamam deva yantīḥ viśaḥ upa bruvate dasmam ārīḥ,"['test', 'train']","['train:GV01rvh:010753', 'test:GV01rvh:000358']",['GV01rvh']
+saḥ hi kṣapāvān agniḥ rayīṇām dāśat yaḥ asmai aram su uktaiḥ,"['test', 'train']","['train:GV01rvh:010695', 'test:GV01rvh:000300']",['GV01rvh']
+saḥ hi sva sr̥t pr̥ṣat aśvaḥ yuvā gaṇaḥ ayā īśānaḥ taviṣī bhiḥ āv r̥taḥ asi satyaḥ r̥ṇa yāvā anedyaḥ asyāḥ dhiyaḥ pra avitā atha vr̥ṣā gaṇaḥ,"['test', 'train']","['train:GV01rvh:010086', 'test:GV01rvh:000460']",['GV01rvh']
+saḥ idhānaḥ vasuḥ kaviḥ agniḥ īl̥enyaḥ girā revat asmabhyam puru aṇīka dīdihi,"['test', 'train']","['train:GV01rvh:010765', 'test:GV01rvh:000370']",['GV01rvh']
+saḥ naḥ dūrāt ca āsāt ca ni martyāt agha yoḥ pāhi sadam it viśva āyuḥ,"['train', 'validation']","['train:GV01rvh:010549', 'validation:GV01rvh:000302']",['GV01rvh']
+saḥ naḥ mahān ani mānaḥ dhūma ketuḥ puru candraḥ dhiye vājāya hinvatu,"['train', 'validation']","['train:GV01rvh:010557', 'validation:GV01rvh:000310']",['GV01rvh']
+saḥ naḥ nr̥ṇām nr̥ tamaḥ riśādāḥ agniḥ giraḥ avasā vetu dhītim tanā ca ye magha vānaḥ śaviṣṭhāḥ vāja prasūtāḥ iṣayanta manma,"['test', 'train']","['train:GV01rvh:010754', 'test:GV01rvh:000359']",['GV01rvh']
+saḥ naḥ pitāiva sūnave agne su upāyanaḥ bhava sacasva naḥ svastaye,"['train', 'validation']","['train:GV01rvh:009561', 'train:GV01rvh:010512', 'validation:GV01rvh:000009']",['GV01rvh']
+saḥ naḥ pāvaka dīdi vaḥ agne devān iha ā vaha upa yajñam haviḥ ca naḥ,"['train', 'validation']","['train:GV01rvh:010522', 'validation:GV01rvh:000120']",['GV01rvh']
+saḥ naḥ stavānaḥ ā bhara gāyatreṇa navīyasā rayim vīra vatīm iṣam,"['train', 'validation']","['train:GV01rvh:010523', 'validation:GV01rvh:000121']",['GV01rvh']
+saḥ revān iva viśpatiḥ daivyaḥ ketuḥ śr̥ṇotu naḥ ukthaiḥ agniḥ br̥hat bhānuḥ,"['train', 'validation']","['train:GV01rvh:010558', 'validation:GV01rvh:000311']",['GV01rvh']
+saḥ vājam viśva carṣaṇiḥ arvat bhiḥ astu tarutā viprebhiḥ astu sanitā,"['train', 'validation']","['train:GV01rvh:010555', 'validation:GV01rvh:000308']",['GV01rvh']
+saṃsāragamanaṃ caiva trividhaṃ karmasaṃbhavam niḥśreyasaṃ karmaṇāṃ ca guṇadoṣaparīkṣaṇam,"['train', 'validation']","['train:GSD36manubhau:000758', 'validation:GSD36manu:000105']","['GSD36manu', 'GSD36manubhau']"
+senāiva sr̥ṣṭā amam dadhāti astuḥ na didyut tveṣa pratīkā,"['test', 'train']","['train:GV01rvh:010658', 'test:GV01rvh:000262']",['GV01rvh']
+siddhim prāptaḥ yathā brahma tathā āpnoti nibodha me samāsena eva kaunteya niṣṭhā jñānasya yā parā,"['test', 'train']","['train:GE07mbh-ganguly:034474', 'test:GE07bhg:000194']","['GE07bhg', 'GE07mbh-ganguly']"
+sindhuḥ na kṣodaḥ pra nīcīḥ ainot navante gāvaḥ svaḥ dr̥śīke,"['test', 'train']","['train:GV01rvh:010661', 'test:GV01rvh:000265']",['GV01rvh']
+siṁhāḥ iva nānadati pra cetasaḥ piśāḥ iva su piśaḥ viśva vedasaḥ kṣapaḥ jinvantaḥ pr̥ṣatībhiḥ r̥ṣṭi bhiḥ sam it sa bādhaḥ śavasā ahi manyavaḥ,"['test', 'train']","['train:GV01rvh:010053', 'test:GV01rvh:000238']",['GV01rvh']
+somapā nāma viprāṇāṃ kṣatriyāṇāṃ havirbhujaḥ vaiśyānām ājyapā nāma śūdrāṇāṃ tu sukālinaḥ,"['test', 'train']","['train:GSD36manubhau:005770', 'test:GSD36manu:000032']","['GSD36manu', 'GSD36manubhau']"
+somaḥ na vedhāḥ r̥ta prajātaḥ paśuḥ na śiśvā vi bhuḥ dūre bhāḥ,"['test', 'train']","['train:GV01rvh:010651', 'test:GV01rvh:000255']",['GV01rvh']
+somāgnyarkānilendrāṇāṃ vittāppatyor yamasya ca aṣṭānāṃ lokapālānāṃ vapur dhārayate nṛpaḥ,"['test', 'train']","['train:GSD36manubhau:009233', 'test:GSD36manu:000438']","['GSD36manu', 'GSD36manubhau']"
+spṛṣṭvaitān aśucir nityam adbhiḥ prāṇān upaspṛśet gātrāṇi caiva sarvāṇi nābhiṃ pāṇitalena tu,"['test', 'train']","['train:GSD36manubhau:007513', 'test:GSD36manu:000242']","['GSD36manu', 'GSD36manubhau']"
+srotasāṃ bhedako yaś ca teṣāṃ cāvaraṇe rataḥ gṛhasaṃveśako dūto vṛkṣāropaka eva ca,"['test', 'train']","['train:GSD36manubhau:005480', 'test:GSD36manu:000003']","['GSD36manu', 'GSD36manubhau']"
+staviṣyāmi tvām aham viśvasya amr̥ta bhojana agne trātāram amr̥tam miyedhya yajiṣṭham havya vāhana,"['test', 'train']","['train:GV01rvh:010602', 'test:GV01rvh:000022']",['GV01rvh']
+stenagāyanayoś cānnaṃ takṣṇo vārdhuṣikasya ca dīkṣitasya kadaryasya baddhasya nigaḍasya ca,"['test', 'train']","['train:GSD36manubhau:007915', 'test:GSD36manu:000306']","['GSD36manu', 'GSD36manubhau']"
+sthiram hi jānam eṣām vayaḥ mātuḥ niḥ etave yat sīm anu dvitā śavaḥ,"['train', 'validation']","['train:GV01rvh:010005', 'validation:GV01rvh:000450']",['GV01rvh']
+sthirā vaḥ santu āyudhā parānude vīl̥u uta prati skabhe yuṣmākam astu taviṣī panīyasī mā martyasya māyinaḥ,"['train', 'validation']","['train:GV01rvh:010028', 'validation:GV01rvh:000473']",['GV01rvh']
+sthirāḥ vaḥ santu nemayaḥ rathāḥ aśvāsaḥ eṣām su saṁskr̥tāḥ abhīśavaḥ,"['train', 'validation']","['train:GV01rvh:010023', 'validation:GV01rvh:000468']",['GV01rvh']
+strīṇāṃ sukhodyam akrūraṃ vispaṣṭārthaṃ manoharam maṅgalyaṃ dīrghavarṇāntam āśīrvādābhidhānavat,"['train', 'validation']","['train:GSD36manubhau:001597', 'validation:GSD36manu:000138']","['GSD36manu', 'GSD36manubhau']"
+str̥ṇīta barhiḥ ānuṣak ghr̥ta pr̥ṣṭham manīṣiṇaḥ yatra amr̥tasya cakṣaṇam,"['train', 'validation']","['train:GV01rvh:010529', 'validation:GV01rvh:000127']",['GV01rvh']
+su agnayaḥ hi vāryam devāsaḥ dadhire ca naḥ su agnayaḥ manāmahe,"['train', 'validation']","['train:GV01rvh:010544', 'validation:GV01rvh:000297']",['GV01rvh']
+su bhagaḥ saḥ pra yajyavaḥ marutaḥ astu martyaḥ yasya prayāṁsi parṣatha,"['test', 'train']","['train:GV01rvh:010079', 'test:GV01rvh:000453']",['GV01rvh']
+su samiddhaḥ naḥ ā vaha devān agne haviṣmate hotariti pāvaka yakṣi ca,"['train', 'validation']","['train:GV01rvh:010525', 'validation:GV01rvh:000123']",['GV01rvh']
+sukhaṃ hy avamataḥ śete sukhaṃ ca pratibudhyate sukhaṃ carati loke sminn avamantā vinaśyati,"['train', 'validation']","['train:GSD36manubhau:002974', 'validation:GSD36manu:000265']","['GSD36manu', 'GSD36manubhau']"
+suta pāvne sutāḥ ime śucayaḥ yanti vītaye somāsaḥ dadhi āśiraḥ,"['train', 'validation']","['train:GV00avs:002447', 'validation:GV01rvh:000045']","['GV00avs', 'GV01rvh']"
+suśaṁsaḥ bodhi gr̥ṇate yaviṣṭhya madhu jihvaḥ su āhutaḥ praskaṇvasya pra tiran āyuḥ jīvase namasya daivyam janam,"['test', 'train']","['train:GV01rvh:010603', 'test:GV01rvh:000023']",['GV01rvh']
+svam eva brāhmaṇo bhuṅkte svaṃ vaste svaṃ dadāti ca ānṛśaṃsyād brāhmaṇasya bhuñjate hītare janāḥ,"['train', 'validation']","['train:GSD36manubhau:000680', 'validation:GSD36manu:000090']","['GSD36manu', 'GSD36manubhau']"
+svapne siktvā brahmacārī dvijaḥ śukram akāmataḥ snātvārkam arcayitvā triḥ punar mām ity ṛcaṃ japet,"['train', 'validation']","['train:GSD36manubhau:003233', 'train:GSD36visnu:001122', 'validation:GSD36manu:000280']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+sve ā yaḥ tubhyam dame ā vi bhāti namaḥ vā dāśāt uśataḥ anu dyūn vardhaḥ agne vayaḥ asya dvi barhāḥ yāsat rāyā sa ratham yam junāsi,"['test', 'train']","['train:GV01rvh:010707', 'test:GV01rvh:000312']",['GV01rvh']
+svu ādhyaḥ divaḥ ā sapta yahvīḥ rāyaḥ duraḥ vi r̥ta jñāḥ ajānan vidat gavyam saramā dr̥l̥ham ūrvam yena nu kam mānuṣī bhojate viṭ,"['test', 'train']","['train:GV01rvh:010719', 'test:GV01rvh:000324']",['GV01rvh']
+svādhyāyaṃ śrāvayet pitrye dharmaśāstrāṇi caiva hi ākhyānānītihāsāṃś ca purāṇāni khilāni ca,"['test', 'train']","['train:GSD36manubhau:006030', 'test:GSD36manu:000064']","['GSD36manu', 'GSD36manubhau']"
+svādhyāye nityayuktaḥ syād daive caiveha karmaṇi daivakarmaṇi yukto hi bibhartīdaṃ carācaram,"['train', 'validation']","['train:GSD36manubhau:004676', 'validation:GSD36manu:000417']","['GSD36manu', 'GSD36manubhau']"
+svādhyāyena vratair homais traividyenejyayā sutaiḥ mahāyajñaiś ca yajñaiś ca brāhmīyaṃ kriyate tanuḥ,"['train', 'validation']","['train:GSD36manubhau:001438', 'validation:GSD36manu:000134']","['GSD36manu', 'GSD36manubhau']"
+svāhā yajñam kr̥ṇotana indrāya yajvanaḥ gr̥he tatra devān upa hvaye,"['train', 'validation']","['train:GV01rvh:010536', 'validation:GV01rvh:000134']",['GV01rvh']
+svārociṣaś cottamaś ca tāmaso raivatas tathā cākṣuṣaś ca mahātejā vivasvatsuta eva ca,"['train', 'validation']","['train:GSD36manubhau:000495', 'validation:GSD36manu:000055']","['GSD36manu', 'GSD36manubhau']"
+svāyaṃbhuvasyāsya manoḥ ṣaḍvaṃśyā manavo pare sṛṣṭavantaḥ prajāḥ svāḥ svā mahātmāno mahaujasaḥ,"['train', 'validation']","['train:GSD36manubhau:000491', 'validation:GSD36manu:000054']","['GSD36manu', 'GSD36manubhau']"
+svāyaṃbhuvādyāḥ saptaite manavo bhūritejasaḥ sve sve ntare sarvam idam utpādyāpuś carācaram,"['train', 'validation']","['train:GSD36manubhau:000498', 'validation:GSD36manu:000056']","['GSD36manu', 'GSD36manubhau']"
+sādhuḥ na gr̥dhnuḥ astāiva śūraḥ yātāiva bhīmaḥ tveṣaḥ samat su,"['test', 'train']","['train:GV01rvh:010701', 'test:GV01rvh:000306']",['GV01rvh']
+sārvavarṇikam annādyaṃ saṃnīyāplāvya vāriṇā samutsṛjed bhuktavatām agrato vikiran bhuvi,"['test', 'train']","['train:GSD36manubhau:006114', 'train:GSD36visnu:002314', 'test:GSD36manu:000076']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+sāvitrīmātrasāro pi varaṃ vipraḥ suyantritaḥ nāyantritas trivedo pi sarvāśī sarvavikrayī,"['train', 'validation']","['train:GSD36manubhau:002564', 'validation:GSD36manu:000221']","['GSD36manu', 'GSD36manubhau']"
+ta eva hi trayo lokās ta eva traya āśramāḥ ta eva hi trayo vedās ta evoktās trayo gnayaḥ,"['train', 'validation']","['train:GSD36manubhau:003679', 'validation:GSD36manu:000326']","['GSD36manu', 'GSD36manubhau']"
+ta u haita ūcuḥ,"['train', 'validation']","['train:GV03sb:000860', 'validation:GV03sb:000129']",['GV03sb']
+tad aṇḍam abhavad dhaimaṃ sahasrāṃśusamaprabham tasmiñ jajñe svayaṃ brahmā sarvalokapitāmahaḥ,"['train', 'validation']","['train:GSD36manubhau:000169', 'validation:GSD36manu:000009']","['GSD36manu', 'GSD36manubhau']"
+tad āviśanti bhūtāni mahānti saha karmabhiḥ manaś cāvayavaiḥ sūkṣmaiḥ sarvabhūtakṛd avyayam,"['train', 'validation']","['train:GSD36manubhau:000216', 'validation:GSD36manu:000018']","['GSD36manu', 'GSD36manubhau']"
+tadvai devāḥ śuśruvuḥ,"['train', 'validation']","['train:GV03sb:000489', 'validation:GV03sb:000171']",['GV03sb']
+tadvā ṛṣīṇāmanuśrutamāsa,"['test', 'train']","['train:GV03sb:000896', 'train:GV03sb:000971', 'train:GV03sb:000985', 'train:GV03sb:001007', 'train:GV03sb:001245', 'test:GV03sb:000475']",['GV03sb']
+tadāhuḥ,"['test', 'train', 'validation']","['train:GV03sb:000703', 'train:GV03sb:002784', 'train:GV03sb:002899', 'train:GV03sb:002908', 'train:GV03sb:003659', 'train:GV03sb:004294', 'train:GV03sb:004366', 'train:GV03sb:004575', 'train:GV03sb:004668', 'validation:GV03sb:000239', 'test:GV03sb:000152']",['GV03sb']
+taijasānāṃ maṇīnāṃ ca sarvasyāśmamayasya ca bhasmanādbhir mṛdā caiva śuddhir uktā manīṣibhiḥ,"['test', 'train']","['train:GSD36manubhau:009316', 'test:GSD36manu:000453']","['GSD36manu', 'GSD36manubhau']"
+takvā na bhūrṇiḥ vanā saisakti payaḥ na dhenuḥ śuciḥ vibhāvā,"['test', 'train']","['train:GV01rvh:010653', 'test:GV01rvh:000257']",['GV01rvh']
+tam gha īm itthā namasvinaḥ upa sva rājam āsate hotrābhiḥ agnim manuṣaḥ sam indhate titirvāṁsaḥ ati sridhaḥ,"['train', 'validation']","['train:GV01rvh:010584', 'validation:GV01rvh:000428']",['GV01rvh']
+tam it su havyam aṅgiraḥ su devam sahasaḥ yaho iti janāḥ āhuḥ su barhiṣam,"['test', 'train']","['train:GV01rvh:010736', 'test:GV01rvh:000341']",['GV01rvh']
+tam navyasī hr̥daḥ ā jāyamānam asmat su kīrtiḥ madhu jihvam aśyāḥ yam r̥tvijaḥ vr̥jane mānuṣāsaḥ prayasvantaḥ āyavaḥ jījananta,"['test', 'train']","['train:GV01rvh:010639', 'test:GV01rvh:000190']",['GV01rvh']
+tam oṁ iti tvā gotamaḥ girā rāyaḥ kāmaḥ duvasyati dyumnaiḥ abhi pra nonumaḥ,"['test', 'train']","['train:GV01rvh:010757', 'test:GV01rvh:000362']",['GV01rvh']
+tam oṁ iti tvā vr̥trahan tamam yaḥ dasyūn ava dhūnuṣe dyumnaiḥ abhi pra nonumaḥ,"['test', 'train']","['train:GV01rvh:010759', 'test:GV01rvh:000364']",['GV01rvh']
+tam oṁ iti tvā vāja sātamam aṅgirasvat havāmahe dyumnaiḥ abhi pra nonumaḥ,"['test', 'train']","['train:GV01rvh:010758', 'test:GV01rvh:000363']",['GV01rvh']
+tam tvā naraḥ dame ā nityam iddham agne sacanta kṣitiṣu dhruvāsu adhi dyumnam ni dadhuḥ bhūri asmin bhava viśva āyuḥ dharuṇaḥ rayīṇām,"['test', 'train']","['train:GV01rvh:010725', 'test:GV01rvh:000330']",['GV01rvh']
+tam tvā vayam patim agne rayīṇām pra śaṁsāmaḥ mati bhiḥ gotamāsaḥ āśum na vājam bharam marjayantaḥ prātaḥ makṣu dhiyāvasuḥ jagamyāt,"['test', 'train']","['train:GV01rvh:010641', 'test:GV01rvh:000192']",['GV01rvh']
+tam vaḥ carāthā vayam vasatyā astam na gāvaḥ nakṣante iddham,"['test', 'train']","['train:GV01rvh:010660', 'test:GV01rvh:000264']",['GV01rvh']
+tamasā bahurūpeṇa veṣṭitāḥ karmahetunā antaḥsaṃjñā bhavanty ete sukhaduḥkhasamanvitāḥ,"['train', 'validation']","['train:GSD36manubhau:000418', 'validation:GSD36manu:000042']","['GSD36manu', 'GSD36manubhau']"
+tamo yaṃ tu samāśritya ciraṃ tiṣṭhati sendriyaḥ na ca svaṃ kurute karma tadotkrāmati mūrtitaḥ,"['train', 'validation']","['train:GSD36manubhau:000452', 'validation:GSD36manu:000048']","['GSD36manu', 'GSD36manubhau']"
+tan nāhaṃ bhagavan utsahe tasya satpuruṣasya glānaparipṛcchako gantum,"['test', 'validation']","['validation:K10vimkn_u:000278', 'validation:K10vimkn_u:000333', 'validation:K10vimkn_u:000393', 'validation:K10vimkn_u:000470', 'test:K10vimkn_u:000006', 'test:K10vimkn_u:000077']",['K10vimkn_u']
+tapuḥ jambhaḥ vane ā vāta coditaḥ yūthe na sāhvān ava vāti vaṁsagaḥ abhi vrajan akṣitam pājasā rajaḥ sthātuḥ caratham bhayate patatri ṇaḥ,"['test', 'train']","['train:GV01rvh:010625', 'test:GV01rvh:000176']",['GV01rvh']
+taraṇiḥ viśva darśataḥ jyotiḥ kr̥t asi sūrya viśvam ā bhāsi rocanam,"['test', 'train']","['train:GV01rvh:009589', 'test:GV01rvh:000090']",['GV01rvh']
+tasminn aṇḍe sa bhagavān uṣitvā parivatsaram svayam evātmano dhyānāt tad aṇḍam akarod dvidhā,"['train', 'validation']","['train:GSD36manubhau:000193', 'validation:GSD36manu:000012']","['GSD36manu', 'GSD36manubhau']"
+tasmād dharmaṃ sahāyārthaṃ nityaṃ saṃcinuyāc chanaiḥ dharmeṇa hi sahāyena tamas tarati dustaram,"['test', 'train']","['train:GSD36manubhau:008145', 'test:GSD36manu:000332']","['GSD36manu', 'GSD36manubhau']"
+tasmāt śāstram pramāṇam te kārya akārya vyavasthitau jñātvā śāstra vidhāna uktam karma kartum iha arhasi,"['test', 'train']","['train:GE07mbh-ganguly:034394', 'test:GE07bhg:000118']","['GE07bhg', 'GE07mbh-ganguly']"
+tasya karmavivekārthaṃ śeṣāṇām anupūrvaśaḥ svāyaṃbhuvo manur dhīmān idaṃ śāstram akalpayat,"['train', 'validation']","['train:GSD36manubhau:000683', 'validation:GSD36manu:000091']","['GSD36manu', 'GSD36manubhau']"
+tat tu te daṁsaḥ yat ahan samānaiḥ nr̥ bhiḥ yat yuktaḥ viveḥ rapāṁsi,"['test', 'train']","['train:GV01rvh:010689', 'test:GV01rvh:000293']",['GV01rvh']
+tat viṣṇoḥ paramam padam sadā paśyanti sūrayaḥ divi iva cakṣuḥ ātatam,"['train', 'validation']","['train:GV00avs:000475', 'validation:GV01rvh:000228']","['GV00avs', 'GV01rvh']"
+tato devāḥ,"['test', 'train']","['train:GV03sb:000209', 'train:GV03sb:002117', 'test:GV03sb:000026']",['GV03sb']
+tatra yad brahmajanmāsya mauñjībandhanacihnitam tatrāsya mātā sāvitrī pitā tv ācārya ucyate,"['train', 'validation']","['train:GSD36manubhau:003095', 'validation:GSD36manu:000271']","['GSD36manu', 'GSD36manubhau']"
+tayor nityaṃ priyaṃ kuryād ācāryasya ca sarvadā teṣv eva triṣu tuṣṭeṣu tapaḥ sarvaṃ samāpyate,"['train', 'validation']","['train:GSD36manubhau:003670', 'validation:GSD36manu:000324']","['GSD36manu', 'GSD36manubhau']"
+taṃ ced abhyudiyāt sūryaḥ śayānaṃ kāmacārataḥ nimloced vāpy avijñānāj japann upavased dinam,"['train', 'validation']","['train:GSD36manubhau:003593', 'validation:GSD36manu:000316']","['GSD36manu', 'GSD36manubhau']"
+te avardhanta sva tavasaḥ mahi tvanā ā nākam tasthuḥ uru cakrire sadaḥ viṣṇuḥ yat ha āvat vr̥ṣaṇam mada cyutam vayaḥ na sdan adhi barhiṣi priye,"['test', 'train']","['train:GV01rvh:010067', 'test:GV01rvh:000441']",['GV01rvh']
+te hocuḥ,"['test', 'train']","['train:GV03sb:001580', 'train:GV03sb:004692', 'test:GV03sb:000113', 'test:GV03sb:000300']",['GV03sb']
+te jajñire divaḥ r̥ṣvāsaḥ ukṣaṇaḥ rudrasya maryā asurāḥ arepasaḥ pāvakāsaḥ śucayaḥ sūryāḥ iva satvānaḥ na drapsinaḥ ghora varpasaḥ,"['test', 'train']","['train:GV01rvh:010047', 'test:GV01rvh:000232']",['GV01rvh']
+te tam artham apṛcchanta devān āgatamanyavaḥ devāś caitān sametyocur nyāyyaṃ vaḥ śiśur uktavān,"['train', 'validation']","['train:GSD36manubhau:002911', 'validation:GSD36manu:000254']","['GSD36manu', 'GSD36manubhau']"
+te ukṣitāsaḥ mahimānam āśata divi rudrāsaḥ adhi cakrire sadaḥ arcantaḥ arkam janayantaḥ indriyam adhi śriyaḥ dadhire pr̥śni mātaraḥ,"['test', 'train']","['train:GV01rvh:010062', 'test:GV01rvh:000436']",['GV01rvh']
+tenopāṃśu caranti,"['test', 'train']","['train:GV03sb:000710', 'test:GV03sb:000496']",['GV03sb']
+teṣām idaṃ tu saptānāṃ puruṣāṇāṃ mahaujasām sūkṣmābhyo mūrtimātrābhyaḥ saṃbhavaty avyayād vyayam,"['train', 'validation']","['train:GSD36manubhau:000223', 'validation:GSD36manu:000019']","['GSD36manu', 'GSD36manubhau']"
+teṣāṃ trayāṇāṃ śuśrūṣā paramaṃ tapa ucyate na tair anabhyanujñāto dharmam anyaṃ samācaret,"['train', 'validation']","['train:GSD36manubhau:003673', 'validation:GSD36manu:000325']","['GSD36manu', 'GSD36manubhau']"
+tisraḥ yat agne śaradaḥ tvām it śucim ghr̥tena śucayaḥ saparyān nāmāni cit dadhire yajñiyāni asūdayanta tanvaḥ su jātāḥ,"['test', 'train']","['train:GV01rvh:010714', 'test:GV01rvh:000319']",['GV01rvh']
+tmanā vahantaḥ duraḥ vi r̥ṇvan navanta viśve svaḥ dr̥śīke,"['test', 'train']","['train:GV01rvh:010690', 'test:GV01rvh:000295']",['GV01rvh']
+tribhiḥ guṇa mayaiḥ bhāvaiḥ ebhiḥ sarvam idam jagat mohitam na abhijānāti mām ebhyaḥ param avyayam,"['train', 'validation']","['train:GE07mbh-ganguly:034089', 'validation:GE07bhg:000059']","['GE07bhg', 'GE07mbh-ganguly']"
+tribhya eva tu vedebhyaḥ pādaṃ pādam adūduhat tad ity ṛco syāḥ sāvitryāḥ parameṣṭhī prajāpatiḥ,"['train', 'validation']","['train:GSD36manubhau:002130', 'train:GSD36visnu:001657', 'validation:GSD36manu:000182']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+trir ācāmed apaḥ pūrvaṃ dviḥ pramṛjyāt tato mukham khāni caiva spṛśed adbhir ātmānaṃ śira eva ca,"['train', 'validation']","['train:GSD36manubhau:001913', 'validation:GSD36manu:000165']","['GSD36manu', 'GSD36manubhau']"
+triḥ sapta yat guhyāni tveiti it padā avidan ni hitāḥ yajñiyāsaḥ tebhiḥ rakṣante amr̥tam sa joṣāḥ paśūn ca sthātr̥r̥n caratham ca pāhi,"['test', 'train']","['train:GV01rvh:010717', 'test:GV01rvh:000322']",['GV01rvh']
+triṣv apy eteṣu dattaṃ hi vidhināpy arjitaṃ dhanam dātur bhavaty anarthāya paratrādātur eva ca,"['test', 'train']","['train:GSD36manubhau:007789', 'test:GSD36manu:000290']","['GSD36manu', 'GSD36manubhau']"
+trīṃs tu tasmād dhaviḥśeṣāt piṇḍān kṛtvā samāhitaḥ audakenaiva vidhinā nirvaped dakṣiṇāmukhaḥ,"['test', 'train']","['train:GSD36manubhau:005933', 'test:GSD36manu:000048']","['GSD36manu', 'GSD36manubhau']"
+trīṇi devāḥ pavitrāṇi brāhmaṇānām akalpayan adṛṣṭam adbhir nirṇiktaṃ yac ca vācā praśasyate,"['test', 'train']","['train:GSD36manubhau:009506', 'test:GSD36manu:000466']","['GSD36manu', 'GSD36manubhau']"
+trīṇi śrāddhe pavitrāṇi dauhitraḥ kutapas tilāḥ trīṇi cātra praśaṃsanti śaucam akrodham atvarām,"['test', 'train']","['train:GSD36manubhau:006050', 'test:GSD36manu:000067']","['GSD36manu', 'GSD36manubhau']"
+tvam agne manave dyām avāśayaḥ purūravase su kr̥te sukr̥t taraḥ śvātreṇa yat pitroḥ mucyase pari ā tvā pūrvam anayan ā aparam punariti,"['train', 'validation']","['train:GV01rvh:010563', 'validation:GV01rvh:000354']",['GV01rvh']
+tvam agne pra matiḥ tvam pitā asi naḥ tvam vayaḥ kr̥t tavajāmayaḥ vayam sam tvā rāyaḥ śatinaḥ sam sahasriṇaḥ suvīram yanti vrata pām adābhya,"['train', 'validation']","['train:GV01rvh:010569', 'validation:GV01rvh:000360']",['GV01rvh']
+tvam agne prathamaḥ aṅgiraḥ tamaḥ kaviḥ devānām pari bhūṣasi vratam vi bhuḥ viśvasmai bhuvanāya medhiraḥ dvi mātā śayuḥ katidhā cit āyave,"['train', 'validation']","['train:GV01rvh:010561', 'validation:GV01rvh:000352']",['GV01rvh']
+tvam agne prathamaḥ mātariśvane āviḥ bhava sukratū yā vivasvate arejetām rodasī iti hotr̥ vūrye asaghnoḥ bhāram ayajaḥ mahaḥ vaso iti,"['train', 'validation']","['train:GV01rvh:010562', 'validation:GV01rvh:000353']",['GV01rvh']
+tvam agne prathamāḥ aṅgirā r̥ṣiḥ devaḥ devānām abhavaḥ śivaḥ sakhā tava vrate kavayaḥ vidmanāapasaḥ ajāyanta marutaḥ bhrājat r̥ṣṭayaḥ,"['train', 'validation']","['train:GV01rvh:010560', 'validation:GV01rvh:000351']",['GV01rvh']
+tvam agne prayata dakṣiṇam naram varma iva syūtam pari pāsi viśvataḥ svādu kṣadmā yaḥ vasatau syona kr̥t jīva yājam yajate saḥ upa mā divaḥ,"['train', 'validation']","['train:GV01rvh:010574', 'validation:GV01rvh:000365']",['GV01rvh']
+tvam agne uru śaṁsāya vāghate spārham yat rekṇaḥ paramam vanoṣi tat ādhrasya cit pra matiḥ ucyase pitā pra pākam śāssi pra diśaḥ viduḥ ṭaraḥ,"['train', 'validation']","['train:GV01rvh:010573', 'validation:GV01rvh:000364']",['GV01rvh']
+tvam agne vasūn iha rudrān ādityān uta yaja su adhvaram janam manu jātam ghr̥ta pruṣam,"['test', 'train']","['train:GV01rvh:010612', 'test:GV01rvh:000032']",['GV01rvh']
+tvam agne vr̥jina vartanim naram sakman piparṣi vidathe vi carṣaṇe yaḥ śūra sātā pari takmye dhane dabhrebhiḥ cit sam r̥tā haṁsi bhūyasaḥ,"['train', 'validation']","['train:GV01rvh:010565', 'validation:GV01rvh:000356']",['GV01rvh']
+tvam agne vr̥ṣabhaḥ puṣṭi vardhanaḥ udyata sruce bhavasi śravāyyaḥ yaḥ āhutim pari veda vaṣaṭ kr̥tim eka āyuḥ agne viśaḥ āvivāsasi,"['train', 'validation']","['train:GV01rvh:010564', 'validation:GV01rvh:000355']",['GV01rvh']
+tvam agne yajyave pāyuḥ antaraḥ aniṣaṅgāya catuḥ akṣaḥ idhyase yaḥ rāta havyaḥ avr̥kāya dhāyase kīreḥ cit mantram manasā vanoṣi tam,"['train', 'validation']","['train:GV01rvh:010572', 'validation:GV01rvh:000363']",['GV01rvh']
+tvam jāmiḥ janānām agne mitraḥ asi priyaḥ sakhā sakhi bhyaḥ īḍyaḥ,"['test', 'train']","['train:GV01rvh:010744', 'test:GV01rvh:000349']",['GV01rvh']
+tvam naḥ agne pitroḥ upa sthe ā devaḥ deveṣu anavadya jāgr̥viḥ tanū kr̥t bodhi pra matiḥ ca kārave tvam kalyāṇa vasu viśvam ā ūpiṣe,"['train', 'validation']","['train:GV01rvh:010568', 'validation:GV01rvh:000359']",['GV01rvh']
+tvam naḥ agne sanaye dhanānām yaśasam kārum kr̥ṇuhi stavānaḥ r̥dhyāma karma apasā navena devaiḥ dyāvāpr̥thivī iti pra avatam naḥ,"['train', 'validation']","['train:GV01rvh:010567', 'validation:GV01rvh:000358']",['GV01rvh']
+tvam naḥ agne tava deva pāyu bhiḥ maghonaḥ rakṣa tanvaḥ ca vandya trātā tokasya tanaye gavām asi ani meṣam rakṣamāṇaḥ tava vrate,"['train', 'validation']","['train:GV01rvh:010571', 'validation:GV01rvh:000362']",['GV01rvh']
+tvam tam agne amr̥ta tve ut tame martam dadhāsi śravase dive dive yaḥ tatr̥ṣāṇaḥ ubhayāya janmane mayaḥ kr̥ṇoṣi prayaḥ ā ca sūraye,"['train', 'validation']","['train:GV01rvh:010566', 'validation:GV01rvh:000357']",['GV01rvh']
+tvam tasya dvayāvinaḥ agha saṁsasya kasya cit padā abhi tiṣṭha tapuṣim,"['test', 'train']","['train:GV01rvh:009580', 'test:GV01rvh:000002']",['GV01rvh']
+tvaṣṭā yat vajram su kr̥tam hiraṇyayam sahasra bhr̥ṣṭim su apāḥ avartayat dhatte indraḥ nari apāṁsi kartave ahan vr̥tram niḥ apām aubjat arṇavam,"['test', 'train']","['train:GV01rvh:010069', 'test:GV01rvh:000443']",['GV01rvh']
+tve agne su matim bhikṣamāṇāḥ divi śravaḥ dadhire yajñiyāḥ naktā ca cakruḥ uṣasā virūpeitivi rūpe kr̥ṣṇam ca varṇam aruṇam ca sam dhurit idhuḥ,"['test', 'train']","['train:GV01rvh:010728', 'test:GV01rvh:000333']",['GV01rvh']
+tve it agne subhage yaviṣṭhya viśvam ā hūyate haviḥ saḥ tvam naḥ adya su manāḥ uta aparam yakṣi devān su vīryā,"['train', 'validation']","['train:GV01rvh:010583', 'validation:GV01rvh:000427']",['GV01rvh']
+tveṣāsaḥ agneḥ ama vantaḥ arcayaḥ bhīmāsaḥ na prati itaye rakṣasvinaḥ sadam it yātu māvataḥ viśvam sam atriṇam daha,"['train', 'validation']","['train:GV01rvh:010597', 'validation:GV01rvh:000441']",['GV01rvh']
+tvām agne prathamam āyum āyave devāḥ akr̥ṇvan nahuṣasya viśpatim il̥ām akr̥ṇvan manuṣasya śāsanīm pituḥ yat putraḥ mamakasya jāyate,"['train', 'validation']","['train:GV01rvh:010570', 'validation:GV01rvh:000361']",['GV01rvh']
+tvām citraśravaḥ tama havante vikṣu jantavaḥ śociḥ keśam puru priya agne havyāya vol̥have,"['test', 'train']","['train:GV01rvh:010617', 'test:GV01rvh:000037']",['GV01rvh']
+tvāūtaḥ vājī ahrayaḥ abhi pūrvasmāt aparaḥ pra dāśvān agne asthāt,"['test', 'train']","['train:GV01rvh:010739', 'test:GV01rvh:000344']",['GV01rvh']
+tyam cit gha dīrgham pr̥thum mihaḥ napātam amr̥dhram pra cyavayanti yāma bhiḥ,"['train', 'validation']","['train:GV01rvh:010007', 'validation:GV01rvh:000452']",['GV01rvh']
+tā su jihvau upa hvaye hotārā daivyā kavī iti yajñam naḥ yakṣatām imam,"['train', 'validation']","['train:GV01rvh:010532', 'validation:GV01rvh:000130']",['GV01rvh']
+tā vā etāḥ,"['test', 'train']","['train:GV03sb:004197', 'test:GV03sb:000017']",['GV03sb']
+tā vā ājyahaviṣo bhavanti,"['test', 'train']","['train:GV03sb:001263', 'test:GV03sb:000494']",['GV03sb']
+tān uśataḥ vi bodhaya yat agne yāsi dūtyam devaiḥ ā satsi barhiṣi,"['train', 'validation']","['train:GV01rvh:010516', 'validation:GV01rvh:000114']",['GV01rvh']
+tāni vā etāni,"['train', 'validation']","['train:GV03sb:002021', 'validation:GV03sb:000059', 'validation:GV03sb:000270']",['GV03sb']
+tāsām ādyāś catasras tu ninditaikādaśī ca yā trayodaśī ca śeṣās tu praśastā daśarātrayaḥ,"['train', 'validation']","['train:GSD36manubhau:004494', 'validation:GSD36manu:000390']","['GSD36manu', 'GSD36manubhau']"
+tāsāṃ krameṇa sarvāsāṃ niṣkṛtyarthaṃ maharṣibhiḥ pañca kḷptā mahāyajñāḥ pratyahaṃ gṛhamedhinām,"['train', 'validation']","['train:GSD36manubhau:004609', 'validation:GSD36manu:000411']","['GSD36manu', 'GSD36manubhau']"
+tāṃ vivarjayatas tasya rajasā samabhiplutām prajñā tejo balaṃ cakṣur āyuś caiva pravardhate,"['test', 'train']","['train:GSD36manubhau:006840', 'test:GSD36manu:000153']","['GSD36manu', 'GSD36manubhau']"
+ucchīrṣake śriyai kuryād bhadrakālyai ca pādataḥ brahmavāstoṣpatibhyāṃ tu vāstumadhye baliṃ haret,"['train', 'validation']","['train:GSD36manubhau:004774', 'validation:GSD36manu:000430']","['GSD36manu', 'GSD36manubhau']"
+udakaṃ ninayec cheṣaṃ śanaiḥ piṇḍāntike punaḥ avajighrec ca tān piṇḍān yathānyuptān samāhitaḥ,"['test', 'train']","['train:GSD36manubhau:005964', 'test:GSD36manu:000051']","['GSD36manu', 'GSD36manubhau']"
+udake madhyarātre ca viṇmūtrasya visarjane ucchiṣṭaḥ śrāddhabhuk caiva manasāpi na cintayet,"['test', 'train']","['train:GSD36manubhau:007311', 'test:GSD36manu:000211']","['GSD36manu', 'GSD36manubhau']"
+udbabarhātmanaś caiva manaḥ sadasadātmakam manasaś cāpy ahaṃkāram abhimantāram īśvaram,"['train', 'validation']","['train:GSD36manubhau:000198', 'validation:GSD36manu:000014']","['GSD36manu', 'GSD36manubhau']"
+upa hvareṣu yat acidhvam yayim vayaḥ iva marutaḥ kena cit pathā ścotanti kośāḥ upa vaḥ ratheṣu ā ghr̥tam ukṣata madhu varṇam arcate,"['test', 'train']","['train:GV01rvh:010084', 'test:GV01rvh:000458']",['GV01rvh']
+upa pra jinvan uśatīḥ uśantam patim na nityam janayaḥ sa nīl̥āḥ svasāraḥ śyāvīm aruṣīm ajuṣran citram ucchantīm uṣasam na gāvaḥ,"['test', 'train']","['train:GV01rvh:010702', 'test:GV01rvh:000307']",['GV01rvh']
+upa prayantaḥ adhvaram mantram vocema agnaye āre asme iti ca śr̥ṇvate,"['test', 'train']","['train:GV01rvh:010732', 'test:GV01rvh:000337']",['GV01rvh']
+upa tvā agne dive dive doṣāvastaḥ dhiyā vayam namaḥ bharantaḥ ā imasi,"['train', 'validation']","['train:GV01rvh:009559', 'train:GV01rvh:010510', 'validation:GV01rvh:000007']",['GV01rvh']
+upanīya guruḥ śiṣyaṃ śikṣayec chaucam āditaḥ ācāram agnikāryaṃ ca saṃdhyopāsanam eva ca,"['train', 'validation']","['train:GSD36manubhau:002028', 'validation:GSD36manu:000174']","['GSD36manu', 'GSD36manubhau']"
+upanīya tu yaḥ śiṣyaṃ vedam adhyāpayed dvijaḥ sakalpaṃ sarahasyaṃ ca tam ācāryaṃ pracakṣate,"['train', 'validation']","['train:GSD36manubhau:002810', 'validation:GSD36manu:000242']","['GSD36manu', 'GSD36manubhau']"
+upaspṛśya dvijo nityam annam adyāt samāhitaḥ bhuktvā copaspṛśet samyag adbhiḥ khāni ca saṃspṛśet,"['train', 'validation']","['train:GSD36manubhau:001820', 'validation:GSD36manu:000158']","['GSD36manu', 'GSD36manubhau']"
+upo iti ratheṣu pr̥ṣatīḥ ayugdhvam praṣṭiḥ vahati rohitaḥ ā vaḥ yāmāya pr̥thivī cit aśrot abībhayanta mānuṣāḥ,"['train', 'validation']","['train:GV01rvh:010032', 'validation:GV01rvh:000477']",['GV01rvh']
+upādhyāyān daśācārya ācāryāṇāṃ śataṃ pitā sahasraṃ tu pitṝn mātā gauraveṇātiricyate,"['train', 'validation']","['train:GSD36manubhau:002864', 'validation:GSD36manu:000247']","['GSD36manu', 'GSD36manubhau']"
+upākarmaṇi cotsarge trirātraṃ kṣepaṇaṃ smṛtam aṣṭakāsu tv ahorātram ṛtvantāsu ca rātriṣu,"['test', 'train']","['train:GSD36manubhau:007369', 'test:GSD36manu:000219']","['GSD36manu', 'GSD36manubhau']"
+ut oṁ iti tyam jāta vedasam devam vahanti ketavaḥ dr̥śe viśvāya sūryam,"['test', 'train']","['train:GV01rvh:009586', 'test:GV01rvh:000087']",['GV01rvh']
+ut oṁ iti tye sūnavaḥ giraḥ kāṣṭhāḥ ajmeṣu atnata vāśrāḥ abhi jñu yātave,"['train', 'validation']","['train:GV01rvh:010006', 'validation:GV01rvh:000451']",['GV01rvh']
+ut vayam tamasaḥ pari jyotiḥ paśyantaḥ ut taram devam deva trā sūryam aganma jyotiḥ ut tamam,"['test', 'train']","['train:GV01rvh:009594', 'test:GV01rvh:000096']",['GV01rvh']
+uta bruvantu jantavaḥ ut agniḥ vr̥tra hā ajani dhanam jayaḥ raṇe raṇe,"['test', 'train']","['train:GV01rvh:010734', 'test:GV01rvh:000339']",['GV01rvh']
+uta dyu mat su vīryam br̥hat agne vivāsasi devebhyaḥ deva dāśuṣe,"['test', 'train']","['train:GV01rvh:010740', 'test:GV01rvh:000345']",['GV01rvh']
+uta vā yasya vājinaḥ anu vipram atakṣata saḥ gantā go mati vraje,"['test', 'train']","['train:GV01rvh:010075', 'test:GV01rvh:000449']",['GV01rvh']
+utsādanaṃ ca gātrāṇāṃ snāpanocchiṣṭabhojane na kuryād guruputrasya pādayoś cāvanejanam,"['train', 'validation']","['train:GSD36manubhau:003528', 'validation:GSD36manu:000305']","['GSD36manu', 'GSD36manubhau']"
+uttamair uttamair nityaṃ saṃbandhān ācaret saha ninīṣuḥ kulam utkarṣam adhamān adhamāṃs tyajet,"['test', 'train']","['train:GSD36manubhau:008155', 'test:GSD36manu:000334']","['GSD36manu', 'GSD36manubhau']"
+uśik pāvakaḥ vasuḥ mānuṣeṣu vareṇyaḥ hotā adhāyi vikṣu damūnā gr̥ha patiḥ dame ā agniḥ bhuvat rayi patiḥ rayīṇām,"['test', 'train']","['train:GV01rvh:010640', 'test:GV01rvh:000191']",['GV01rvh']
+vahnim yaśasam vidathasya ketum supra avyam dūtam sadyaḥ artham dvi janmānam rayim iva pra śastam rātim bharat bhr̥gave mātariśvā,"['test', 'train']","['train:GV01rvh:010637', 'test:GV01rvh:000188']",['GV01rvh']
+vaidikaiḥ karmabhiḥ puṇyair niṣekādir dvijanmanām kāryaḥ śarīrasaṃskāraḥ pāvanaḥ pretya ceha ca,"['train', 'validation']","['train:GSD36manubhau:001389', 'validation:GSD36manu:000132']","['GSD36manu', 'GSD36manubhau']"
+vaivāhiko vidhiḥ strīṇāṃ saṃskāro vaidikaḥ smṛtaḥ patisevā gurau vāso gṛhārtho gniparikriyā,"['train', 'validation']","['train:GSD36manubhau:002004', 'validation:GSD36manu:000172']","['GSD36manu', 'GSD36manubhau']"
+vaiśvadevasya siddhasya gṛhye gnau vidhipūrvakam ābhyaḥ kuryād devatābhyo brāhmaṇo homam anvaham,"['train', 'validation']","['train:GSD36manubhau:004740', 'validation:GSD36manu:000425']","['GSD36manu', 'GSD36manubhau']"
+vaiśvadeve tu nirvṛtte yady anyo tithir āvrajet tasyāpy annaṃ yathāśakti pradadyān na baliṃ haret,"['train', 'validation']","['train:GSD36manubhau:004943', 'validation:GSD36manu:000449']","['GSD36manu', 'GSD36manubhau']"
+vaiśvānaraḥ mahimnā viśva kr̥ṣṭiḥ bharat vājeṣu yajataḥ vibhāvā śāta vaneye śatinībhiḥ agniḥ puru nīthe jarate sūnr̥tāvān,"['test', 'train']","['train:GV01rvh:010636', 'test:GV01rvh:000187']",['GV01rvh']
+vaiśyaśūdrāv api prāptau kuṭumbe tithidharmiṇau bhojayet saha bhṛtyais tāv ānṛśaṃsyaṃ prayojayan,"['train', 'validation']","['train:GSD36manubhau:004968', 'train:GSD36visnu:001964', 'validation:GSD36manu:000453']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+vandasva mārutam gaṇam tveṣam panasyum arkiṇam asme iti vr̥ddhāḥ asan iha,"['train', 'validation']","['train:GV01rvh:010026', 'validation:GV01rvh:000471']",['GV01rvh']
+vanema pūrvīḥ aryaḥ manīṣā agniḥ suśokaḥ viśvāni aśyāḥ,"['test', 'train']","['train:GV01rvh:010691', 'test:GV01rvh:000296']",['GV01rvh']
+vaneṣu jāyuḥ marteṣu mitraḥ vr̥ṇīte śruṣtim rājāiva ajuryam,"['test', 'train']","['train:GV01rvh:010662', 'test:GV01rvh:000266']",['GV01rvh']
+vardhanti īm āpaḥ panvā su śiśvim r̥tasya yonā garbhe su jātam,"['test', 'train']","['train:GV01rvh:010645', 'test:GV01rvh:000249']",['GV01rvh']
+vardhān yam pūrvīḥ kṣapaḥ vi rūpāḥ sthātuḥ ca ratham r̥ta pravītam,"['test', 'train']","['train:GV01rvh:010697', 'test:GV01rvh:000302']",['GV01rvh']
+varjayen madhu māṃsaṃ ca gandhaṃ mālyaṃ rasān striyaḥ śuktāni yāni sarvāṇi prāṇināṃ caiva hiṃsanam,"['train', 'validation']","['train:GSD36manubhau:003175', 'validation:GSD36manu:000277']","['GSD36manu', 'GSD36manubhau']"
+varṣe varṣe śvamedhena yo yajeta śataṃ samāḥ māṃsāni ca na khāded yas tayoḥ puṇyaphalaṃ samam,"['test', 'train']","['train:GSD36manubhau:008780', 'train:GSD36visnu:001586', 'test:GSD36manu:000398']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+vasiṣva hi miyedhya vastrāṇi ūrjām pate saḥ imam naḥ adhvaram yaja,"['train', 'validation']","['train:GV01rvh:010537', 'validation:GV01rvh:000290']",['GV01rvh']
+vayasaḥ karmaṇo rthasya śrutasyābhijanasya ca veṣavāgbuddhisārūpyam ācaran vicared iha,"['test', 'train']","['train:GSD36manubhau:006624', 'test:GSD36manu:000132']","['GSD36manu', 'GSD36manubhau']"
+vayāḥ it agne agnayaḥ te anye tve iti viśve amr̥tāḥ mādayante vaiśvānara nābhiḥ asi kṣitīnām sthūṇāiva janān upa mit yayantha,"['test', 'train']","['train:GV01rvh:010630', 'test:GV01rvh:000181']",['GV01rvh']
+vaśe kṛtvendriyagrāmaṃ saṃyamya ca manas tathā sarvān saṃsādhayed arthān akṣiṇvan yogatas tanum,"['train', 'validation']","['train:GSD36manubhau:002363', 'validation:GSD36manu:000205']","['GSD36manu', 'GSD36manubhau']"
+vedam eva sadābhyasyet tapas tapsyan dvijottamaḥ vedābhyāso hi viprasya tapaḥ param ihocyate,"['train', 'validation']","['train:GSD36manubhau:003055', 'validation:GSD36manu:000267']","['GSD36manu', 'GSD36manubhau']"
+vedaḥ smṛtiḥ sadācāraḥ svasya ca priyam ātmanaḥ etac caturvidhaṃ prāhuḥ sākṣād dharmasya lakṣaṇam,"['train', 'validation']","['train:GSD36manubhau:001188', 'validation:GSD36manu:000118']","['GSD36manu', 'GSD36manubhau']"
+vedhāḥ adr̥ptaḥ agniḥ vi janan ūdhaḥ na gonām svādma pitūnām,"['test', 'train']","['train:GV01rvh:010684', 'test:GV01rvh:000288']",['GV01rvh']
+vedo khilo dharmamūlaṃ smṛtiśīle ca tadvidām ācāraś caiva sādhūnām ātmanas tuṣṭir eva ca,"['train', 'validation']","['train:GSD36manubhau:000875', 'validation:GSD36manu:000113']","['GSD36manu', 'GSD36manubhau']"
+vedoktam āyur martyānām āśiṣaś caiva karmaṇām phalanty anuyugaṃ loke prabhāvaś ca śarīriṇām,"['train', 'validation']","['train:GSD36manubhau:000605', 'validation:GSD36manu:000075']","['GSD36manu', 'GSD36manubhau']"
+vedopakaraṇe caiva svādhyāye caiva naityake nānurodho sty anadhyāye homamantreṣu caiva hi,"['train', 'validation']","['train:GSD36manubhau:002443', 'validation:GSD36manu:000210']","['GSD36manu', 'GSD36manubhau']"
+vedābhyāsena satataṃ śaucena tapasaiva ca adroheṇa ca bhūtānāṃ jātiṃ smarati paurvikīm,"['test', 'train']","['train:GSD36manubhau:007547', 'test:GSD36manu:000246']","['GSD36manu', 'GSD36manubhau']"
+vedān adhītya vedau vā vedaṃ vāpi yathākramam aviplutabrahmacaryo gṛhasthāśramam āvaset,"['train', 'validation']","['train:GSD36manubhau:003918', 'validation:GSD36manu:000347']","['GSD36manu', 'GSD36manubhau']"
+vedārthavit pravaktā ca brahmacārī sahasradaḥ śatāyuś caiva vijñeyā brāhmaṇāḥ paṅktipāvanāḥ,"['test', 'train']","['train:GSD36manubhau:005655', 'test:GSD36manu:000022']","['GSD36manu', 'GSD36manubhau']"
+vi bhaktā asi citrabhāno iticitra bhāno sindhoḥ ūrmau upāke ā sadyaḥ dāśuṣe kṣarasi,"['train', 'validation']","['train:GV01rvh:010552', 'validation:GV01rvh:000305']",['GV01rvh']
+vi dyām eṣi rajaḥ pr̥thu ahā mimānaḥ aktu bhiḥ paśyan janmāni sūyar,"['test', 'train']","['train:GV01rvh:009591', 'test:GV01rvh:000093']",['GV01rvh']
+vi pr̥kṣaḥ agne magha vānaḥ aśyuḥ vi sūrayaḥ dadataḥ viśvam āyuḥ sanema vājam sam itheṣu aryaḥ bhāgam deveṣu śravase dadhānāḥ,"['test', 'train']","['train:GV01rvh:010726', 'test:GV01rvh:000331']",['GV01rvh']
+vi rāyaḥ aurṇot duraḥ puru kṣuḥ pipeśa nākam str̥ bhiḥ damūnāḥ,"['test', 'train']","['train:GV01rvh:010681', 'test:GV01rvh:000285']",['GV01rvh']
+vi tvā naraḥ puru trā saparyan pituḥ na jivreḥ vi vedī bharanta,"['test', 'train']","['train:GV01rvh:010700', 'test:GV01rvh:000305']",['GV01rvh']
+vi vāta jūtaḥ ataseṣu tiṣṭhate vr̥thā juhūbhiḥ sr̥ṇyā tuvi svaṇiḥ tr̥ṣu yat agne vaninaḥ vr̥ṣa yase kr̥ṣṇam te ema ruśat ūrme ajara,"['test', 'train']","['train:GV01rvh:010624', 'test:GV01rvh:000175']",['GV01rvh']
+vi yaḥ vīrut su rodhat mahi tvā uta pra jāḥ uta pra sūṣu antarit i,"['test', 'train']","['train:GV01rvh:010670', 'test:GV01rvh:000274']",['GV01rvh']
+vi ye bhrājante su makhāsaḥ r̥ṣṭi bhiḥ pra cyavayantaḥ acyutā cit ojasā manaḥ juvaḥ yat marutaḥ ratheṣu ā vr̥ṣa vrātāsaḥ pr̥ṣatīḥ ayugdhvam,"['test', 'train']","['train:GV01rvh:010064', 'test:GV01rvh:000438']",['GV01rvh']
+vi ye cr̥tanti r̥tā sapantaḥ āt it vasūni pra vavāca asmai,"['test', 'train']","['train:GV01rvh:010669', 'test:GV01rvh:000273']",['GV01rvh']
+vi śrayantām r̥ta vr̥dhaḥ dvāraḥ devīḥ asaścataḥ adya nūnam ca yaṣṭave,"['train', 'validation']","['train:GV01rvh:010530', 'validation:GV01rvh:000128']",['GV01rvh']
+vidanti īm atra naraḥ dhiyam dhāḥ hr̥dā yat taṣṭān mantrān aśaṁsan,"['test', 'train']","['train:GV01rvh:010665', 'test:GV01rvh:000269']",['GV01rvh']
+vidhiyajñāj japayajño viśiṣṭo daśabhir guṇaiḥ upāṃśuḥ syāc chataguṇaḥ sāhasro mānasaḥ smṛtaḥ,"['train', 'validation']","['train:GSD36manubhau:002261', 'validation:GSD36manu:000190']","['GSD36manu', 'GSD36manubhau']"
+vidvān agne vayunāni kṣitīnām vi ānuṣak śurudhaḥ jīvase dhāḥ antaḥ vidvān adhvanaḥ deva yānān atandraḥ dūtaḥ abhavaḥ haviḥ vāṭ,"['test', 'train']","['train:GV01rvh:010718', 'test:GV01rvh:000323']",['GV01rvh']
+vidyutstanitavarṣeṣu maholkānāṃ ca saṃplave ākālikam anadhyāyam eteṣu manur abravīt,"['test', 'train']","['train:GSD36manubhau:007272', 'test:GSD36manu:000207']","['GSD36manu', 'GSD36manubhau']"
+vidyātapaḥsamṛddheṣu hutaṃ vipramukhāgniṣu nistārayati durgāc ca mahataś caiva kilbiṣāt,"['train', 'validation']","['train:GSD36manubhau:004861', 'validation:GSD36manu:000439']","['GSD36manu', 'GSD36manubhau']"
+vigataṃ tu videśasthaṃ śṛṇuyād yo hy anirdaśam yac cheṣaṃ daśarātrasya tāvad evāśucir bhavet,"['test', 'train']","['train:GSD36manubhau:008994', 'test:GSD36manu:000419']","['GSD36manu', 'GSD36manubhau']"
+vighasāśī bhaven nityaṃ nityaṃ vāmṛtabhojanaḥ vighaso bhuktaśeṣaṃ tu yajñaśeṣaṃ tathāmṛtam,"['test', 'train']","['train:GSD36manubhau:006431', 'test:GSD36manu:000113']","['GSD36manu', 'GSD36manubhau']"
+vipraḥ śudhyaty apaḥ spṛṣṭvā kṣatriyo vāhanāyudham vaiśyaḥ pratodaṃ raśmīn vā yaṣṭiṃ śūdraḥ kṛtakriyaḥ,"['test', 'train']","['train:GSD36manubhau:009241', 'test:GSD36manu:000441']","['GSD36manu', 'GSD36manubhau']"
+viproṣya pādagrahaṇam anvahaṃ cābhivādanam gurudāreṣu kurvīta satāṃ dharmam anusmaran,"['train', 'validation']","['train:GSD36manubhau:003573', 'train:GSD36visnu:001206', 'validation:GSD36manu:000313']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+viprāṇāṃ jñānato jyaiṣṭhyaṃ kṣatriyāṇāṃ tu vīryataḥ vaiśyānāṃ dhānyadhanataḥ śūdrāṇām eva janmataḥ,"['train', 'validation']","['train:GSD36manubhau:002929', 'validation:GSD36manu:000257']","['GSD36manu', 'GSD36manubhau']"
+virāṭsutāḥ somasadaḥ sādhyānāṃ pitaraḥ smṛtāḥ agniṣvāttāś ca devānāṃ mārīcā lokaviśrutāḥ,"['test', 'train']","['train:GSD36manubhau:005754', 'test:GSD36manu:000030']","['GSD36manu', 'GSD36manubhau']"
+viśaḥ yat ahve nr̥ bhiḥ sa nīl̥āḥ agniḥ deva tvā viśvāni aśyāḥ,"['test', 'train']","['train:GV01rvh:010687', 'test:GV01rvh:000291']",['GV01rvh']
+viśva vedasaḥ rayi bhiḥ sam okasaḥ sam miślāsaḥ taviṣībhiḥ vi rapśinaḥ astāraḥ iṣum dadhire gabhastyoḥ ananta śuṣmāḥ vr̥ṣa khādayaḥ naraḥ,"['test', 'train']","['train:GV01rvh:010055', 'test:GV01rvh:000240']",['GV01rvh']
+viśvebhiḥ agne agni bhiḥ imam yajñam idam vacaḥ canaḥ dhāḥ sahasa yaho iti,"['train', 'validation']","['train:GV01rvh:010546', 'validation:GV01rvh:000299']",['GV01rvh']
+viśvebhyaś caiva devebhyo balim ākāśa utkṣipet divācarebhyo bhūtebhyo naktaṃcāribhya eva ca,"['train', 'validation']","['train:GSD36manubhau:004781', 'validation:GSD36manu:000431']","['GSD36manu', 'GSD36manubhau']"
+viśīlaḥ kāmavṛtto vā guṇair vā parivarjitaḥ upacāryaḥ striyā sādhvyā satataṃ devavat patiḥ,"['test', 'train']","['train:GSD36manubhau:009707', 'test:GSD36manu:000491']","['GSD36manu', 'GSD36manubhau']"
+viṇmūtrotsargaśuddhyarthaṃ mṛdvāry ādeyam arthavat daihikānāṃ malānāṃ ca śuddhiṣu dvādaśasv api,"['test', 'train']","['train:GSD36manubhau:009570', 'test:GSD36manu:000473']","['GSD36manu', 'GSD36manubhau']"
+viṣād apy amṛtaṃ grāhyaṃ bālād api subhāṣitam amitrād api sadvṛttam amedhyād api kāñcanam,"['train', 'validation']","['train:GSD36manubhau:003745', 'validation:GSD36manu:000335']","['GSD36manu', 'GSD36manubhau']"
+vr̥ṣa yamāṇaḥ avr̥ṇīta somam tri kadrukeṣu apibat sutasya ā sāyakam maghavā adatta vajram ahan enam prathama jām ahīnām,"['train', 'validation']","['train:GV01rvh:009564', 'validation:GV01rvh:000371']",['GV01rvh']
+vr̥ṣṇe śardhāya su makhāya vedhase nodhaḥ su vr̥ktim pra bhara marut bhyaḥ apaḥ na dhīraḥ manasā su hastyaḥ giraḥ sam añje vidatheṣu ābhuvaḥ,"['test', 'train']","['train:GV01rvh:010046', 'test:GV01rvh:000231']",['GV01rvh']
+vyatyastapāṇinā kāryam upasaṃgrahaṇaṃ guroḥ savyena savyaḥ spraṣṭavyo dakṣiṇena ca dakṣiṇaḥ,"['train', 'validation']","['train:GSD36manubhau:002073', 'validation:GSD36manu:000177']","['GSD36manu', 'GSD36manubhau']"
+vācy eke juhvati prāṇaṃ prāṇe vācaṃ ca sarvadā vāci prāṇe ca paśyanto yajñanirvṛttim akṣayām,"['test', 'train']","['train:GSD36manubhau:006663', 'test:GSD36manu:000137']","['GSD36manu', 'GSD36manubhau']"
+vāyo iti indraḥ ca cetathaḥ sutānām vājinīvasūitivājinī vasū tau ā yātam upa dravat,"['train', 'validation']","['train:GV01rvh:009973', 'validation:GV01rvh:000014']",['GV01rvh']
+vāyo iti indraḥ ca sunvataḥ ā yātam upa niḥ kr̥tam makṣu itthā dhiyā narā,"['train', 'validation']","['train:GV01rvh:009974', 'validation:GV01rvh:000015']",['GV01rvh']
+vāyo iti tava pra pr̥ñcatī dhenā jigāti dāśuṣe urūcī soma pītaye,"['train', 'validation']","['train:GV01rvh:009971', 'validation:GV01rvh:000012']",['GV01rvh']
+vāyo iti ukthebhiḥ jarante tvām accha jaritāraḥ suta somāḥ ahaḥ vidaḥ,"['train', 'validation']","['train:GV01rvh:009970', 'validation:GV01rvh:000011']",['GV01rvh']
+vāyo iti ā yāhi darśata ime somāḥ araṁ kr̥tāḥ teṣām pāhi śrudhi havam,"['train', 'validation']","['train:GV01rvh:009969', 'validation:GV01rvh:000010']",['GV01rvh']
+vāśrāiva vi dyut mimāti vatsam na mātā siṣakti yat eṣām vr̥ṣṭiḥ asarji,"['train', 'validation']","['train:GV01rvh:010019', 'validation:GV01rvh:000464']",['GV01rvh']
+vīl̥u cit dr̥l̥hā pitaraḥ naḥ ukthaiḥ adrim rujan aṅgirasaḥ raveṇa cakruḥ divaḥ br̥hataḥ gātum asme iti ahariti svaḥ vividuḥ ketum usrāḥ,"['test', 'train']","['train:GV01rvh:010703', 'test:GV01rvh:000308']",['GV01rvh']
+vīl̥u cit ārujatnu bhiḥ guhā cit indra vahni bhiḥ avindaḥ usriyāḥ anu,"['train', 'validation']","['train:GV01rvh:009982', 'validation:GV01rvh:000055']",['GV01rvh']
+vṛttīnāṃ lakṣaṇaṃ caiva snātakasya vratāni ca bhakṣyābhakṣyaṃ ca śaucaṃ ca dravyāṇāṃ śuddhim eva ca,"['train', 'validation']","['train:GSD36manubhau:000739', 'validation:GSD36manu:000102']","['GSD36manu', 'GSD36manubhau']"
+vṛṣalīphenapītasya niḥśvāsopahatasya ca tasyāṃ caiva prasūtasya niṣkṛtir na vidhīyate,"['train', 'validation']","['train:GSD36manubhau:004188', 'validation:GSD36manu:000362']","['GSD36manu', 'GSD36manubhau']"
+yad etat parisaṃkhyātam ādāv eva caturyugam etad dvādaśasāhasraṃ devānāṃ yugam ucyate,"['train', 'validation']","['train:GSD36manubhau:000535', 'validation:GSD36manu:000064']","['GSD36manu', 'GSD36manubhau']"
+yad eva tarpayaty adbhiḥ pitṝn snātvā dvijottamaḥ tenaiva kṛtsnam āpnoti pitṛyajñakriyāphalam,"['test', 'train']","['train:GSD36manubhau:006422', 'test:GSD36manu:000111']","['GSD36manu', 'GSD36manubhau']"
+yad veṣṭitaśirā bhuṅkte yad bhuṅkte dakṣiṇāmukhaḥ sopānatkaś ca yad bhuṅkte tad vai rakṣāṃsi bhuñjate,"['test', 'train']","['train:GSD36manubhau:006073', 'test:GSD36manu:000070']","['GSD36manu', 'GSD36manubhau']"
+yad yad dadāti vidhivat samyak śraddhāsamanvitaḥ tat tat pitṝṇāṃ bhavati paratrānantam akṣayam,"['test', 'train']","['train:GSD36manubhau:006362', 'test:GSD36manu:000103']","['GSD36manu', 'GSD36manubhau']"
+yad yat paravaśaṃ karma tat tad yatnena varjayet yad yad ātmavaśaṃ tu syāt tat tat seveta yatnataḥ,"['test', 'train']","['train:GSD36manubhau:007593', 'test:GSD36manu:000257']","['GSD36manu', 'GSD36manubhau']"
+yadi nātmani putreṣu na cet putreṣu naptṛṣu na tv eva tu kṛto dharmaḥ kartur bhavati niṣphalaḥ,"['test', 'train']","['train:GSD36manubhau:007662', 'test:GSD36manu:000271']","['GSD36manu', 'GSD36manubhau']"
+yadi tv atithidharmeṇa kṣatriyo gṛham āvrajet bhuktavatsu ca vipreṣu kāmaṃ tam api bhojayet,"['train', 'validation']","['train:GSD36manubhau:004960', 'validation:GSD36manu:000452']","['GSD36manu', 'GSD36manubhau']"
+yady asya vihitaṃ carma yat sūtraṃ yā ca mekhalā yo daṇḍo yac ca vasanaṃ tat tad asya vrateṣv api,"['train', 'validation']","['train:GSD36visnu:001070', 'validation:GSD36manu:000274']","['GSD36manu', 'GSD36visnu']"
+yadā sa devo jāgarti tad evaṃ ceṣṭate jagat yadā svapiti śāntātmā tadā sarvaṃ nimīlati,"['train', 'validation']","['train:GSD36manubhau:000434', 'validation:GSD36manu:000045']","['GSD36manu', 'GSD36manubhau']"
+yadāṇumātriko bhūtvā bījaṃ sthāsnu cariṣṇu ca samāviśati saṃsṛṣṭas tadā mūrtiṃ vimuñcati,"['train', 'validation']","['train:GSD36manubhau:000465', 'validation:GSD36manu:000049']","['GSD36manu', 'GSD36manubhau']"
+yaja naḥ mitrāvaruṇā yaja devān r̥tam br̥hat agne yakṣi svam damam,"['test', 'train']","['train:GV01rvh:010745', 'test:GV01rvh:000350']",['GV01rvh']
+yajñaiḥ vā yajña vāhasaḥ viprasya vā matīnām marutaḥ śr̥ṇuta havam,"['test', 'train']","['train:GV01rvh:010074', 'test:GV01rvh:000448']",['GV01rvh']
+yajñena vai devāḥ,"['test', 'train']","['train:GV03sb:000894', 'train:GV03sb:000969', 'train:GV03sb:000983', 'train:GV03sb:001005', 'train:GV03sb:001243', 'train:GV03sb:001559', 'test:GV03sb:000108', 'test:GV03sb:000258']",['GV03sb']
+yajño nṛtena kṣarati tapaḥ kṣarati vismayāt āyur viprāpavādena dānaṃ ca parikīrtanāt,"['test', 'train']","['train:GSD36manubhau:008124', 'test:GSD36manu:000327']","['GSD36manu', 'GSD36manubhau']"
+yajñārthaṃ paśavaḥ sṛṣṭāḥ svayam eva svayaṃbhuvā yajño sya bhūtyai sarvasya tasmād yajñe vadho vadhaḥ,"['test', 'train']","['train:GSD36manubhau:008668', 'test:GSD36manu:000384']","['GSD36manu', 'GSD36manubhau']"
+yam agne pr̥t su martyam avāḥ vājeṣu yam junāḥ saḥ yantā śaśvatīḥ iṣaḥ,"['train', 'validation']","['train:GV01rvh:010553', 'validation:GV01rvh:000306']",['GV01rvh']
+yam agnim medhya atithiḥ kaṇvaḥ īghe r̥tāt adhi tasya pra iṣaḥ dīdiyuḥ tam imāḥ r̥caḥ tam agnim vardhayāmasi,"['train', 'validation']","['train:GV01rvh:010588', 'validation:GV01rvh:000432']",['GV01rvh']
+yam tvā devāsaḥ manave dadhuḥ iha yajiṣṭham havya vāhana yam kaṇvaḥ medhya atithiḥ dhana spr̥tam yam vr̥ṣā yam upa stutaḥ,"['train', 'validation']","['train:GV01rvh:010587', 'validation:GV01rvh:000431']",['GV01rvh']
+yamaḥ ha jātaḥ yamaḥ jani tvam jāraḥ kanīnām patiḥ janīnām,"['test', 'train']","['train:GV01rvh:010659', 'test:GV01rvh:000263']",['GV01rvh']
+yan mūrtyavayavāḥ sūkṣmās tānīmāny āśrayanti ṣaṭ tasmāc charīram ity āhus tasya mūrtiṃ manīṣiṇaḥ,"['train', 'validation']","['train:GSD36manubhau:000210', 'validation:GSD36manu:000017']","['GSD36manu', 'GSD36manubhau']"
+yasmai dadyāt pitā tv enāṃ bhrātā vānumate pituḥ taṃ śuśrūṣeta jīvantaṃ saṃsthitaṃ ca na laṅghayet,"['test', 'train']","['train:GSD36manubhau:009685', 'test:GSD36manu:000488']","['GSD36manu', 'GSD36manubhau']"
+yasmād utpattir eteṣāṃ sarveṣām apy aśeṣataḥ ye ca yair upacaryāḥ syur niyamais tān nibodhata,"['test', 'train']","['train:GSD36manubhau:005714', 'test:GSD36manu:000028']","['GSD36manu', 'GSD36manubhau']"
+yasya dūtaḥ asi kṣaye veṣi havyāni vītaye dasmat kr̥ṇoṣi adhvaram,"['test', 'train']","['train:GV01rvh:010735', 'test:GV01rvh:000340']",['GV01rvh']
+yasya mitrapradhānāni śrāddhāni ca havīṃṣi ca tasya pretya phalaṃ nāsti śrāddheṣu ca haviḥṣu ca,"['train', 'validation']","['train:GSD36manubhau:005252', 'validation:GSD36manu:000479']","['GSD36manu', 'GSD36manubhau']"
+yat agre ca anubandhe ca sukham mohanam ātmanaḥ nidrā ālasya pramāda uttham tat tāmasam udāhṛtam,"['test', 'train']","['train:GE07mbh-ganguly:034460', 'test:GE07bhg:000183']","['GE07bhg', 'GE07mbh-ganguly']"
+yat aṅga dāśuṣe tvam agne bhadram kariṣyasi tava it tat satyam aṅgiraḥ,"['train', 'validation']","['train:GV01rvh:009558', 'train:GV01rvh:010509', 'validation:GV01rvh:000006']",['GV01rvh']
+yat cit hi śaśvatā tanā devam devam yajāmahe tve iti it hūyate haviḥ,"['train', 'validation']","['train:GV01rvh:010542', 'validation:GV01rvh:000295']",['GV01rvh']
+yat devānām mitra mahaḥ puraḥ hitaḥ antaraḥ yāsi dūtyam sindhoḥ iva pra svanitāsaḥ ūrmayaḥ agneḥ bhrājante arcayaḥ,"['test', 'train']","['train:GV01rvh:010609', 'test:GV01rvh:000029']",['GV01rvh']
+yat ha yānti marutaḥ sam ha bruvate adhvan ā śr̥ṇoti kaḥ cit eṣām,"['train', 'validation']","['train:GV01rvh:010009', 'validation:GV01rvh:000454']",['GV01rvh']
+yat indra ahan prathama jām ahīnām āt māyinām amināḥ pra uta māyāḥ āt sūryam janayan dyām uṣāsam tādītnā śatrum na kilā vivitse,"['train', 'validation']","['train:GV01rvh:009565', 'validation:GV01rvh:000372']",['GV01rvh']
+yat karma kurvato sya syāt paritoṣo ntarātmanaḥ tat prayatnena kurvīta viparītaṃ tu varjayet,"['test', 'train']","['train:GSD36manubhau:007603', 'test:GSD36manu:000259']","['GSD36manu', 'GSD36manubhau']"
+yat puṇyaphalam āpnoti gāṃ dattvā vidhivad guroḥ tat puṇyaphalam āpnoti bhikṣāṃ dattvā dvijo gṛhī,"['train', 'validation']","['train:GSD36manubhau:004831', 'validation:GSD36manu:000436']","['GSD36manu', 'GSD36manubhau']"
+yat vāta jūtaḥ vanā vi asthāt agniḥ ha dāti roma pr̥thivyāḥ,"['test', 'train']","['train:GV01rvh:010649', 'test:GV01rvh:000253']",['GV01rvh']
+yat yūyam pr̥śni mātaraḥ martāsaḥ syātana stotā vaḥ amr̥taḥ syāt,"['train', 'validation']","['train:GV01rvh:010015', 'validation:GV01rvh:000460']",['GV01rvh']
+yat īm r̥tasya payasā piyānaḥ nayan r̥tasya pathi bhiḥ rajiṣṭhaiḥ ayarmā mitraḥ varuṇaḥ pari jmā tvacam pr̥ñcanti uparasya yonau,"['test', 'train']","['train:GV01rvh:010763', 'test:GV01rvh:000368']",['GV01rvh']
+yathā caivāparaḥ pakṣaḥ pūrvapakṣād viśiṣyate tathā śrāddhasya pūrvāhṇād aparāhṇo viśiṣyate,"['test', 'train']","['train:GSD36manubhau:006377', 'test:GSD36manu:000106']","['GSD36manu', 'GSD36manubhau']"
+yathā khanan khanitreṇa naro vāry adhigacchati tathā gurugatāṃ vidyāṃ śuśrūṣur adhigacchati,"['train', 'validation']","['train:GSD36manubhau:003577', 'validation:GSD36manu:000314']","['GSD36manu', 'GSD36manubhau']"
+yathā kāṣṭhamayo hastī yathā carmamayo mṛgaḥ yaś ca vipro nadhīyānas trayas te nāma bibhrati,"['train', 'validation']","['train:GSD36manubhau:002939', 'validation:GSD36manu:000259']","['GSD36manu', 'GSD36manubhau']"
+yathā naḥ aditiḥ karat paśve nr̥ bhyaḥ yathā gave yathā tokāya rudriyam,"['test', 'train']","['train:GV01rvh:010038', 'test:GV01rvh:000010']",['GV01rvh']
+yathā naḥ mitraḥ varuṇaḥ yathā rudraḥ ciketati yathā viśve sa joṣasaḥ,"['test', 'train']","['train:GV01rvh:010039', 'test:GV01rvh:000011']",['GV01rvh']
+yathā viprasya manuṣaḥ haviḥ bhiḥ devān ayajaḥ kavi bhiḥ kaviḥ san eva hotariti satya tara tvam adya agne mandrayā juhvā yajasva,"['test', 'train']","['train:GV01rvh:010750', 'test:GV01rvh:000355']",['GV01rvh']
+yathā yathā hi puruṣaḥ śāstraṃ samadhigacchati tathā tathā vijānāti vijñānaṃ cāsya rocate,"['test', 'train']","['train:GSD36manubhau:006638', 'test:GSD36manu:000134']","['GSD36manu', 'GSD36manubhau']"
+yatnena bhojayec chrāddhe bahvṛcaṃ vedapāragam śākhāntagam athādhvaryuṃ chandogaṃ tu samāptikam,"['train', 'validation']","['train:GSD36manubhau:005289', 'validation:GSD36manu:000485']","['GSD36manu', 'GSD36manubhau']"
+yatra kāle tu anāvṛttim āvṛttim ca eva yoginaḥ prayātāḥ yānti tam kālam vakṣyāmi bharata ṛṣabha,"['train', 'validation']","['train:GE07mbh-ganguly:034120', 'validation:GE07bhg:000099']","['GE07bhg', 'GE07mbh-ganguly']"
+yaś caitān prāpnuyāt sarvān yaś caitān kevalāṃs tyajet prāpaṇāt sarvakāmānāṃ parityāgo viśiṣyate,"['train', 'validation']","['train:GSD36manubhau:002323', 'validation:GSD36manu:000200']","['GSD36manu', 'GSD36manubhau']"
+yaḥ adhvareṣu śam tamaḥ r̥ta vā hotā tam oṁ iti namaḥ bhiḥ ā kr̥ṇudhvam agniḥ yat veḥ martāya devān saḥ ca bodhāti manasā yajāti,"['test', 'train']","['train:GV01rvh:010752', 'test:GV01rvh:000357']",['GV01rvh']
+yaḥ agnim deva vītaye haviṣmān āvivāsati tasmai pāvaka mr̥l̥aya,"['train', 'validation']","['train:GV01rvh:010521', 'validation:GV01rvh:000119']",['GV01rvh']
+yaḥ ekaḥ carṣaṇīnām vasūnām irajyati indraḥ pañca kṣitīnām,"['train', 'validation']","['train:GV00avs:002464', 'validation:GV01rvh:000069']","['GV00avs', 'GV01rvh']"
+yaḥ naḥ agne abhi dāsati anti dūre padīṣṭa saḥ asmākam it vr̥dhe bhava,"['test', 'train']","['train:GV01rvh:010771', 'test:GV01rvh:000376']",['GV01rvh']
+yaḥ naḥ pūṣan aghaḥ vr̥kaḥ duḥśeva ādideśati apa sma tam pathaḥ jahi,"['train', 'validation']","['train:GV01rvh:009578', 'validation:GV01rvh:000500']",['GV01rvh']
+yaḥ saṃgatāni kurute mohāc chrāddhena mānavaḥ sa svargāc cyavate lokāc chrāddhamitro dvijādhamaḥ,"['train', 'validation']","['train:GSD36manubhau:005260', 'validation:GSD36manu:000480']","['GSD36manu', 'GSD36manubhau']"
+yaḥ snīhitīṣu pūrvyaḥ sam jagmānāsu kr̥ṣṭiṣu arakṣat dāśuṣe gayam,"['test', 'train']","['train:GV01rvh:010733', 'test:GV01rvh:000338']",['GV01rvh']
+yaḥ svādhyāyam adhīte bdaṃ vidhinā niyataḥ śuciḥ tasya nityaṃ kṣaraty eṣa payo dadhi ghṛtaṃ madhu,"['train', 'validation']","['train:GSD36manubhau:002465', 'validation:GSD36manu:000212']","['GSD36manu', 'GSD36manubhau']"
+yaḥ tubhyam dāśāt yaḥ vā te śikṣāt tasmai cikitvān rayim dayasva,"['test', 'train']","['train:GV01rvh:010677', 'test:GV01rvh:000281']",['GV01rvh']
+yaḥ tvām agne haviḥ patiḥ dūtam deva saparyati tasya sma pra avitā bhava,"['train', 'validation']","['train:GV01rvh:010520', 'validation:GV01rvh:000118']",['GV01rvh']
+yaḥ īm ciketa guhā bhavantam ā yaḥ sasāda dhārām r̥tasya,"['test', 'train']","['train:GV01rvh:010668', 'test:GV01rvh:000272']",['GV01rvh']
+yaḥ śukraḥ iva sūryaḥ hiraṇyam iva rocate śreṣṭhaḥ devānām vasuḥ,"['test', 'train']","['train:GV01rvh:010041', 'test:GV01rvh:000013']",['GV01rvh']
+yaṃ mātāpitarau kleśaṃ sahete saṃbhave nṛṇām na tasya niṣkṛtiḥ śakyā kartuṃ varṣaśatair api,"['train', 'validation']","['train:GSD36manubhau:003662', 'validation:GSD36manu:000323']","['GSD36manu', 'GSD36manubhau']"
+yaṃ tu karmaṇi yasmin sa nyayuṅkta prathamaṃ prabhuḥ sa tad eva svayaṃ bheje sṛjyamānaḥ punaḥ punaḥ,"['train', 'validation']","['train:GSD36manubhau:000318', 'validation:GSD36manu:000028']","['GSD36manu', 'GSD36manubhau']"
+ye bakavratino viprā ye ca mārjāraliṅginaḥ te patanty andhatāmisre tena pāpena karmaṇā,"['test', 'train']","['train:GSD36manubhau:007828', 'test:GSD36manu:000294']","['GSD36manu', 'GSD36manubhau']"
+ye mahaḥ rajasaḥ viduḥ viśve devāsaḥ adruhaḥ marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009990', 'validation:GV01rvh:000188']",['GV01rvh']
+ye nākasya adhi rocane divi devāsaḥ āsate marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009993', 'validation:GV01rvh:000191']",['GV01rvh']
+ye pr̥ṣatībhiḥ r̥ṣṭi bhiḥ sākam vāśībhiḥ añji bhiḥ ajāyanta sva bhānavaḥ,"['train', 'validation']","['train:GV01rvh:009998', 'validation:GV01rvh:000443']",['GV01rvh']
+ye stenapatitaklībā ye ca nāstikavṛttayaḥ tān havyakavyayor viprān anarhān manur abravīt,"['train', 'validation']","['train:GSD36manubhau:005334', 'validation:GSD36manu:000490']","['GSD36manu', 'GSD36manubhau']"
+ye ugrāḥ arkam ānr̥cuḥ anādhr̥ṣṭāsaḥ ojasā marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009991', 'validation:GV01rvh:000189']",['GV01rvh']
+ye īṅkhayanti parvatān tiraḥ samudram arṇavam marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009994', 'validation:GV01rvh:000192']",['GV01rvh']
+ye śubhrāḥ ghora varpasaḥ su kṣatrāsaḥ riśādasaḥ marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009992', 'validation:GV01rvh:000190']",['GV01rvh']
+yena yena tu bhāvena yad yad dānaṃ prayacchati tat tat tenaiva bhāvena prāpnoti pratipūjitaḥ,"['test', 'train']","['train:GSD36manubhau:008108', 'test:GSD36manu:000324']","['GSD36manu', 'GSD36manubhau']"
+yenāsya pitaro yātā yena yātāḥ pitāmahāḥ tena yāyāt satāṃ mārgaṃ tena gacchan na riṣyati,"['test', 'train']","['train:GSD36manubhau:007709', 'test:GSD36manu:000276']","['GSD36manu', 'GSD36manubhau']"
+yeṣām ajmeṣu pr̥thivī jujurvān iva viśpatiḥ bhiyā yāmeṣu rejate,"['train', 'validation']","['train:GV01rvh:010004', 'validation:GV01rvh:000449']",['GV01rvh']
+yo bandhanavadhakleśān prāṇināṃ na cikīrṣati sa sarvasya hitaprepsuḥ sukham atyantam aśnute,"['test', 'train']","['train:GSD36visnu:001579', 'test:GSD36manu:000391']","['GSD36manu', 'GSD36visnu']"
+yo dhīte hany ahany etāṃ trīṇi varṣāṇy atandritaḥ sa brahma param abhyeti vāyubhūtaḥ khamūrtimān,"['train', 'validation']","['train:GSD36manubhau:002218', 'train:GSD36visnu:001662', 'validation:GSD36manu:000187']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+yo hy asya dharmam ācaṣṭe yaś caivādiśati vratam so saṃvṛtaṃ nāma tamaḥ saha tenaiva majjati,"['test', 'train']","['train:GSD36manubhau:007153', 'test:GSD36manu:000189']","['GSD36manu', 'GSD36manubhau']"
+yo na vetty abhivādasya vipraḥ pratyabhivādanam nābhivādyaḥ sa viduṣā yathā śūdras tathaiva saḥ,"['train', 'validation']","['train:GSD36manubhau:002639', 'validation:GSD36manu:000229']","['GSD36manu', 'GSD36manubhau']"
+yo nadhītya dvijo vedam anyatra kurute śramam sa jīvann eva śūdratvam āśu gacchati sānvayaḥ,"['train', 'validation']","['train:GSD36manubhau:003072', 'validation:GSD36manu:000269']","['GSD36manu', 'GSD36manubhau']"
+yo rcitaṃ pratigṛhṇāti dadāty arcitam eva vā tāv ubhau gacchataḥ svargaṃ narakaṃ tu viparyaye,"['test', 'train']","['train:GSD36manubhau:008115', 'test:GSD36manu:000325']","['GSD36manu', 'GSD36manubhau']"
+yo yasya dharmyo varṇasya guṇadoṣau ca yasya yau tad vaḥ sarvaṃ pravakṣyāmi prasave ca guṇāguṇān,"['train', 'validation']","['train:GSD36manubhau:004209', 'validation:GSD36manu:000365']","['GSD36manu', 'GSD36manubhau']"
+yo yasya māṃsam aśnāti sa tanmāṃsāda ucyate matsyādaḥ sarvamāṃsādas tasmān matsyān vivarjayet,"['test', 'train']","['train:GSD36manubhau:008449', 'test:GSD36manu:000363']","['GSD36manu', 'GSD36manubhau']"
+yugapat tu pralīyante yadā tasmin mahātmani tadāyaṃ sarvabhūtātmā sukhaṃ svapiti nirvṛtaḥ,"['train', 'validation']","['train:GSD36manubhau:000445', 'validation:GSD36manu:000047']","['GSD36manu', 'GSD36manubhau']"
+yugmāsu putrā jāyante striyo yugmāsu rātriṣu tasmād yugmāsu putrārthī saṃviśed ārtave striyam,"['train', 'validation']","['train:GSD36manubhau:004501', 'validation:GSD36manu:000391']","['GSD36manu', 'GSD36manubhau']"
+yukṣu kurvan dinarkṣeṣu sarvān kāmān samaśnute ayukṣu tu pitṝn sarvān prajāṃ prāpnoti puṣkalām,"['test', 'train']","['train:GSD36manubhau:006371', 'test:GSD36manu:000105']","['GSD36manu', 'GSD36manubhau']"
+yuvānaḥ rudrāḥ ajarāḥ abhok hanaḥ vavakṣuḥ adhri gāvaḥ parvatāḥ iva dr̥l̥hā cit viśvā bhuvanāni pārthivā pra cyāvayanti divyāni majmanā,"['test', 'train']","['train:GV01rvh:010048', 'test:GV01rvh:000233']",['GV01rvh']
+yuñjanti asya kāmyā harī iti vipakṣasā rathe śoṇā dhr̥ṣṇū iti nr̥ vāhasā,"['train', 'validation']","['train:GV01rvh:009979', 'validation:GV01rvh:000052']",['GV01rvh']
+yuñjanti bradhnam aruṣam carantam pari tasthuṣaḥ rocante rocanā divi,"['train', 'validation']","['train:GV01rvh:009978', 'validation:GV01rvh:000051']",['GV01rvh']
+yuṣmāiṣitaḥ marutaḥ martya iṣitaḥ ā yaḥ naḥ abhvaḥ īṣate vi tam yuyota śavasā vi ojasā vi yuṣmākābhiḥ ūti bhiḥ,"['train', 'validation']","['train:GV01rvh:010034', 'validation:GV01rvh:000479']",['GV01rvh']
+yā vaḥ śarma śaśamānāya santi tri dhātūni dāśuṣe yacchata adhi asmabhyam tāni marutaḥ vi yanta rayim naḥ dhatta vr̥ṣaṇaḥ su vīram,"['test', 'train']","['train:GV01rvh:010072', 'test:GV01rvh:000446']",['GV01rvh']
+yādṛśo sya bhaved ātmā yādṛśaṃ ca cikīrṣitam yathā copacared enaṃ tathātmānaṃ nivedayet,"['test', 'train']","['train:GSD36manubhau:008222', 'test:GSD36manu:000343']","['GSD36manu', 'GSD36manubhau']"
+yān rāye martān susūdaḥ agne te syāma magha vānaḥ vayam ca chāyāiva viśvam bhuvanam sisakṣi āpapri vān rodasī iti antarikṣam,"['test', 'train']","['train:GV01rvh:010729', 'test:GV01rvh:000334']",['GV01rvh']
+yāsāṃ nādadate śulkaṃ jñātayo na sa vikrayaḥ arhaṇaṃ tat kumārīṇām ānṛśaṃsyaṃ ca kevalam,"['train', 'validation']","['train:GSD36manubhau:004547', 'validation:GSD36manu:000397']","['GSD36manu', 'GSD36manubhau']"
+yātrāmātraprasiddhyarthaṃ svaiḥ karmabhir agarhitaiḥ akleśena śarīrasya kurvīta dhanasaṃcayam,"['test', 'train']","['train:GSD36manubhau:006465', 'test:GSD36manu:000117']","['GSD36manu', 'GSD36manubhau']"
+yāvad ekānudiṣṭasya gandho lepaś ca tiṣṭhati viprasya viduṣo dehe tāvad brahma na kīrtayet,"['test', 'train']","['train:GSD36manubhau:007325', 'test:GSD36manu:000213']","['GSD36manu', 'GSD36manubhau']"
+yāvad uṣmā bhavaty annaṃ yāvad aśnanti vāgyatāḥ pitaras tāvad aśnanti yāvan noktā havirguṇāḥ,"['test', 'train']","['train:GSD36manubhau:006070', 'test:GSD36manu:000069']","['GSD36manu', 'GSD36manubhau']"
+yāvat trayas te jīveyus tāvan nānyaṃ samācaret teṣv eva nityaṃ śuśrūṣāṃ kuryāt priyahite rataḥ,"['train', 'validation']","['train:GSD36manubhau:003714', 'validation:GSD36manu:000331']","['GSD36manu', 'GSD36manubhau']"
+yāḥ te pra jāḥ amr̥tasya parasmin dhāman r̥tasya mūrdhā nābhā soma venaḥ ābhūṣantīḥ soma vedaḥ,"['test', 'train']","['train:GV01rvh:010045', 'test:GV01rvh:000017']",['GV01rvh']
+yūyam tat satya śavasaḥ āviḥ karta mahi tvanā vidhyata vi dyutā rakṣaḥ,"['test', 'train']","['train:GV01rvh:010081', 'test:GV01rvh:000455']",['GV01rvh']
+ā ca vahāsi tān iha devān upa pra śastaye havyā su candra vītaye,"['test', 'train']","['train:GV01rvh:010737', 'test:GV01rvh:000342']",['GV01rvh']
+ā daivyāni vratā cikitvān ā mānuṣasya janasya janma,"['test', 'train']","['train:GV01rvh:010692', 'test:GV01rvh:000297']",['GV01rvh']
+ā haiva sa nakhāgrebhyaḥ paramaṃ tapyate tapaḥ yaḥ sragvy api dvijo dhīte svādhyāyaṃ śaktito nvaham,"['train', 'validation']","['train:GSD36manubhau:003061', 'validation:GSD36manu:000268']","['GSD36manu', 'GSD36manubhau']"
+ā hi sma sūnave pitā āpiḥ yajati āpaye sakhā sakhye vareṇyaḥ,"['train', 'validation']","['train:GV01rvh:010539', 'validation:GV01rvh:000292']",['GV01rvh']
+ā ihi agne iha hotā ni sīda adabdhaḥ su puraḥ etā bhava naḥ avatām tvā rodasī iti viśvaminve itiviśvam inve yaja mahe saumanasāya devān,"['test', 'train']","['train:GV01rvh:010747', 'test:GV01rvh:000352']",['GV01rvh']
+ā indra sānasim rayim sa jitvānam sadāsaham varṣiṣṭham ūtaye bhara,"['train', 'validation']","['train:GV00avs:002466', 'validation:GV01rvh:000071']","['GV00avs', 'GV01rvh']"
+ā naḥ agne rayim bhara satrāsaham vareṇyam viśvāsu pr̥t su dustaram,"['test', 'train']","['train:GV01rvh:010768', 'test:GV01rvh:000373']",['GV01rvh']
+ā naḥ agne su cetunā rayim viśvāyu poṣasam mārḍīkam dhehi jīvase,"['test', 'train']","['train:GV01rvh:010769', 'test:GV01rvh:000374']",['GV01rvh']
+ā naḥ barhiḥ riśādasaḥ varuṇaḥ mitraḥ aryamā sīdantu manuṣaḥ yathā,"['train', 'validation']","['train:GV01rvh:010540', 'validation:GV01rvh:000293']",['GV01rvh']
+ā naḥ bhaja parameṣu ā vājeṣu madhyameṣu śikṣā vasvaḥ antamasya,"['train', 'validation']","['train:GV01rvh:010551', 'validation:GV01rvh:000304']",['GV01rvh']
+ā rodasī iti br̥hatī iti vevidānāḥ pra rudriyā jabhrire yajñiyāsaḥ vidat martaḥ nema dhitā cikitvān agnim pade parame tasthi vāṁsam,"['test', 'train']","['train:GV01rvh:010715', 'test:GV01rvh:000320']",['GV01rvh']
+ā sūrye na raśmayaḥ dhruvāsaḥ vaiśvānare dadhire agnā vasūni yā parvateṣu oṣadhīṣu ap su yā mānuṣeṣu asi tasya rājā,"['test', 'train']","['train:GV01rvh:010632', 'test:GV01rvh:000183']",['GV01rvh']
+ā tat te dasra mantu maḥ pūṣan avaḥ vr̥ṇīmahe yena pitr̥r̥n acodayaḥ,"['test', 'train']","['train:GV01rvh:009581', 'test:GV01rvh:000003']",['GV01rvh']
+ā te su parṇāḥ aminanta evaiḥ kr̥ṣṇaḥ nonāva vr̥ṣabhaḥ yadi idam śivābhiḥ na smayamānābhiḥ ā agāt patanti mihaḥ stanayanti abhr̥ā,"['test', 'train']","['train:GV01rvh:010762', 'test:GV01rvh:000367']",['GV01rvh']
+ā tvā viprāḥ acucyavuḥ suta somāḥ abhi prayaḥ br̥hat bhāḥ bibhrataḥ haviḥ agne martāya dāśuṣe,"['test', 'train']","['train:GV01rvh:010619', 'test:GV01rvh:000039']",['GV01rvh']
+ā vaḥ makṣu tanāya kam rudrāḥ avaḥ vr̥ṇīmahe ganta nūnam naḥ avas yathā purā itthā kaṇvāya bibhyuṣe,"['train', 'validation']","['train:GV01rvh:010033', 'validation:GV01rvh:000478']",['GV01rvh']
+ā vaḥ vahantu saptayaḥ raghu syadaḥ raghu patvānaḥ pra jigāta bāhu bhiḥ sīdatā barhiḥ uru vaḥ sadaḥ kr̥tam mādayadhvam marutaḥ madhvaḥ andhasaḥ,"['test', 'train']","['train:GV01rvh:010066', 'test:GV01rvh:000440']",['GV01rvh']
+ā yat iṣe nr̥ patim tejaḥ ānaṭ śuci retaḥ ni siktam dyauḥ abhīke agniḥ śardham anavadyam yuvānam su ādhyam janayat sūdayat ca,"['test', 'train']","['train:GV01rvh:010709', 'test:GV01rvh:000314']",['GV01rvh']
+ā ye tanvanti raśmi bhiḥ tiraḥ samudram ojasā marut bhiḥ agne ā gahi,"['train', 'validation']","['train:GV01rvh:009995', 'validation:GV01rvh:000193']",['GV01rvh']
+ā ye viśvā su apatyāni tasthuḥ kr̥ṇvānāsaḥ amr̥ta tvāya gātum mahnā mahat bhiḥ pr̥thivī vi tasthe mātā putraiḥ aditiḥ dhāyase veḥ,"['test', 'train']","['train:GV01rvh:010720', 'test:GV01rvh:000325']",['GV01rvh']
+ācamya prayato nityam ubhe saṃdhye samāhitaḥ śucau deśe japañ japyam upāsīta yathāvidhi,"['train', 'validation']","['train:GSD36manubhau:003612', 'validation:GSD36manu:000318']","['GSD36manu', 'GSD36manubhau']"
+ācāryaputraḥ śuśrūṣur jñānado dhārmikaḥ śuciḥ āptaḥ śakto rthadaḥ sādhuḥ svo dhyāpyā daśa dharmataḥ,"['train', 'validation']","['train:GSD36manubhau:002485', 'validation:GSD36manu:000214']","['GSD36manu', 'GSD36manubhau']"
+ācāryas tv asya yāṃ jātiṃ vidhivad vedapāragaḥ utpādayati sāvitryā sā satyā sājarāmarā,"['train', 'validation']","['train:GSD36manubhau:002888', 'train:GSD36visnu:001178', 'validation:GSD36manu:000250']","['GSD36manu', 'GSD36manubhau', 'GSD36visnu']"
+ācāryaṃ ca pravaktāraṃ pitaraṃ mātaraṃ gurum na hiṃsyād brāhmaṇān gāś ca sarvāṃś caiva tapasvinaḥ,"['test', 'train']","['train:GSD36manubhau:007606', 'test:GSD36manu:000260']","['GSD36manu', 'GSD36manubhau']"
+ācāryaṃ svam upādhyāyaṃ pitaraṃ mātaraṃ gurum nirhṛtya tu vratī pretān na vratena viyujyate,"['test', 'train']","['train:GSD36visnu:000908', 'test:GSD36manu:000433']","['GSD36manu', 'GSD36visnu']"
+ācārye tu khalu prete guruputre guṇānvite gurudāre sapiṇḍe vā guruvad vṛttim ācaret,"['train', 'validation']","['train:GSD36manubhau:003815', 'validation:GSD36manu:000343']","['GSD36manu', 'GSD36manubhau']"
+ācāryo brahmaṇo mūrtiḥ pitā mūrtiḥ prajāpateḥ mātā pṛthivyā mūrtis tu bhrātā svo mūrtir ātmanaḥ,"['train', 'validation']","['train:GSD36manubhau:003655', 'validation:GSD36manu:000322']","['GSD36manu', 'GSD36manubhau']"
+ācārāl labhate hy āyur ācārād īpsitāḥ prajāḥ ācārād dhanam akṣayyam ācāro hanty alakṣaṇam,"['test', 'train']","['train:GSD36manubhau:007584', 'test:GSD36manu:000254']","['GSD36manu', 'GSD36manubhau']"
+ādiṣṭī nodakaṃ kuryād ā vratasya samāpanāt samāpte tūdakaṃ kṛtvā trirātreṇaiva śudhyati,"['test', 'train']","['train:GSD36manubhau:009094', 'test:GSD36manu:000431']","['GSD36manu', 'GSD36manubhau']"
+āhṛtābhyudyatāṃ bhikṣāṃ purastād apracoditām mene prajāpatir grāhyām api duṣkṛtakarmaṇaḥ,"['test', 'train']","['train:GSD36manubhau:008187', 'test:GSD36manu:000338']","['GSD36manu', 'GSD36manubhau']"
+āpaḥ adya anu acāriṣam rasena sam agasmahi payasvān agne ā gahi tam mā sam sr̥ja varcasā,"['train', 'validation']","['train:GV01rvh:007864', 'validation:GV01rvh:000252']",['GV01rvh']
+āpaḥ pr̥ṇīta bheṣajam varūtham tanve mama jyok ca sūryam dr̥śe,"['train', 'validation']","['train:GV01rvh:007862', 'validation:GV01rvh:000250']",['GV01rvh']
+āpaḥ śuddhā bhūmigatā vaitṛṣṇyaṃ yāsu gor bhavet avyāptāś ced amedhyena gandhavarṇarasānvitāḥ,"['test', 'train']","['train:GSD36manubhau:009525', 'test:GSD36manu:000467']","['GSD36manu', 'GSD36manubhau']"
+āraṇyānāṃ ca sarveṣāṃ mṛgāṇāṃ māhiṣaṃ vinā strīkṣīraṃ caiva varjyāni sarvaśuktāni caiva hi,"['test', 'train']","['train:GSD36manubhau:008356', 'test:GSD36manu:000357']","['GSD36manu', 'GSD36manubhau']"
+āsīd idaṃ tamobhūtam aprajñātam alakṣaṇam apratarkyam avijñeyaṃ prasuptam iva sarvataḥ,"['train', 'validation']","['train:GSD36manubhau:000111', 'validation:GSD36manu:000005']","['GSD36manu', 'GSD36manubhau']"
+āt aha svadhām anu punaḥ garbha tvam āīrire dadhānāḥ nāma yajñiyam,"['train', 'validation']","['train:GV01rvh:009981', 'validation:GV01rvh:000054']",['GV01rvh']
+āt it te viśve kratum juṣanta śuṣkāt yat deva jīvaḥ janiṣṭhāḥ,"['test', 'train']","['train:GV01rvh:010674', 'test:GV01rvh:000278']",['GV01rvh']
+āyuḥ sattva bala ārogya sukha prīti vivardhanāḥ rasyāḥ snigdhāḥ sthirāḥ hṛdyāḥ āhārāḥ sāttvika priyāḥ,"['test', 'train']","['train:GE07mbh-ganguly:034405', 'test:GE07bhg:000125']","['GE07bhg', 'GE07mbh-ganguly']"
+āyuṣmān bhava saumyeti vācyo vipro bhivādane akāraś cāsya nāmno nte vācyaḥ pūrvākṣaraḥ plutaḥ,"['train', 'validation']","['train:GSD36manubhau:002627', 'validation:GSD36manu:000228']","['GSD36manu', 'GSD36manubhau']"
+āyuṣyaṃ prāṅmukho bhuṅkte yaśasyaṃ dakṣiṇāmukhaḥ śriyaṃ pratyaṅmukho bhuṅkte ṛtaṃ bhuṅkte hy udaṅmukhaḥ,"['train', 'validation']","['train:GSD36manubhau:001798', 'validation:GSD36manu:000157']","['GSD36manu', 'GSD36manubhau']"
+īśāna kr̥taḥ dhunayaḥ riśādasaḥ vātān vi dyutaḥ taviṣībhiḥ akrata duhanti ūdhaḥ divyāni dhūtayaḥ bhūmim pinvanti payasā pari jrayaḥ,"['test', 'train']","['train:GV01rvh:010050', 'test:GV01rvh:000235']",['GV01rvh']
+śaktito pacamānebhyo dātavyaṃ gṛhamedhinā saṃvibhāgaś ca bhūtebhyaḥ kartavyo nuparodhataḥ,"['test', 'train']","['train:GSD36manubhau:006756', 'test:GSD36manu:000144']","['GSD36manu', 'GSD36manubhau']"
+śamaḥ damaḥ tapaḥ śaucam kṣāntiḥ ārjavam eva ca jñānam vijñānam āstikyam brahma karma svabhāva jam,"['test', 'train']","['train:GE07mbh-ganguly:034463', 'test:GE07bhg:000186']","['GE07bhg', 'GE07mbh-ganguly']"
+śan naḥ karati arvate su gam meṣāya meṣye nr̥ bhyaḥ nāri bhyaḥ gave,"['test', 'train']","['train:GV01rvh:010042', 'test:GV01rvh:000014']",['GV01rvh']
+śaraḥ kṣatriyayā grāhyaḥ pratodo vaiśyakanyayā vasanasya daśā grāhyā śūdrayotkṛṣṭavedane,"['train', 'validation']","['train:GSD36manubhau:004419', 'validation:GSD36manu:000387']","['GSD36manu', 'GSD36manubhau']"
+śarīraṃ caiva vācaṃ ca buddhīndriyamanāṃsi ca niyamya prāñjalis tiṣṭhed vīkṣamāṇo guror mukham,"['train', 'validation']","['train:GSD36manubhau:003393', 'validation:GSD36manu:000290']","['GSD36manu', 'GSD36manubhau']"
+śayyāsane dhyācarite śreyasā na samāviśet śayyāsanasthaś caivainaṃ pratyutthāyābhivādayet,"['train', 'validation']","['train:GSD36manubhau:002574', 'validation:GSD36manu:000222']","['GSD36manu', 'GSD36manubhau']"
+śaśamānasya vā naraḥ svedasya satya śavasaḥ vida kāmasya venataḥ,"['test', 'train']","['train:GV01rvh:010080', 'test:GV01rvh:000454']",['GV01rvh']
+śilān apy uñchato nityaṃ pañcāgnīn api juhvataḥ sarvaṃ sukṛtam ādatte brāhmaṇo narcito vasan,"['train', 'validation']","['train:GSD36manubhau:004875', 'validation:GSD36manu:000441']","['GSD36manu', 'GSD36manubhau']"
+śreṣṭham yaviṣṭham atithim su āhutam juṣṭam janāya dāśuṣe devān accha yātave jāta vedasam agnim īl̥e vi uṣṭiṣu,"['test', 'train']","['train:GV01rvh:010601', 'test:GV01rvh:000021']",['GV01rvh']
+śriyase kam bhānu bhiḥ sam mimikṣire te raśmi bhiḥ te r̥kva bhiḥ su khādayaḥ te vāśī mantaḥ iṣmiṇaḥ abhīravaḥ vidre priyasya mārutasya dhāmnaḥ,"['test', 'train']","['train:GV01rvh:010088', 'test:GV01rvh:000462']",['GV01rvh']
+śrotram cakṣuḥ sparśanam ca rasanam ghrāṇam eva ca adhiṣṭhāya manaḥ ca ayam viṣayān upasevate,"['test', 'train']","['train:GE07mbh-ganguly:034362', 'test:GE07bhg:000088']","['GE07bhg', 'GE07mbh-ganguly']"
+śrotraṃ tvak cakṣuṣī jihvā nāsikā caiva pañcamī pāyūpasthaṃ hastapādaṃ vāk caiva daśamī smṛtā,"['train', 'validation']","['train:GSD36manubhau:002289', 'validation:GSD36manu:000195']","['GSD36manu', 'GSD36manubhau']"
+śrotriyasya kadaryasya vadānyasya ca vārdhuṣeḥ mīmāṃsitvobhayaṃ devāḥ samam annam akalpayan,"['test', 'train']","['train:GSD36manubhau:008016', 'test:GSD36manu:000317']","['GSD36manu', 'GSD36manubhau']"
+śrudhi śrut karṇa vahni bhiḥ devaiḥ agne sayāva bhiḥ ā sīdantu barhiṣi mitraḥ aryamā prātaḥ yāvānaḥ adhvaram,"['test', 'train']","['train:GV01rvh:010610', 'test:GV01rvh:000030']",['GV01rvh']
+śrutidvaidhaṃ tu yatra syāt tatra dharmāv ubhau smṛtau ubhāv api hi tau dharmau samyag uktau manīṣibhiḥ,"['train', 'validation']","['train:GSD36manubhau:001225', 'validation:GSD36manu:000120']","['GSD36manu', 'GSD36manubhau']"
+śrutismṛtyuditaṃ dharmam anutiṣṭhan hi mānavaḥ iha kīrtim avāpnoti pretya cānuttamaṃ sukham,"['train', 'validation']","['train:GSD36manubhau:001141', 'validation:GSD36manu:000116']","['GSD36manu', 'GSD36manubhau']"
+śrutismṛtyuditaṃ samyaṅ nibaddhaṃ sveṣu karmasu dharmamūlaṃ niṣeveta sadācāram atandritaḥ,"['test', 'train']","['train:GSD36manubhau:007583', 'test:GSD36manu:000253']","['GSD36manu', 'GSD36manubhau']"
+śrutvaitān ṛṣayo dharmān snātakasya yathoditān idam ūcur mahātmānam analaprabhavaṃ bhṛgum,"['test', 'train']","['train:GSD36manubhau:008260', 'test:GSD36manu:000350']","['GSD36manu', 'GSD36manubhau']"
+śrutvā spṛṣṭvā ca dṛṣṭvā ca bhuktvā ghrātvā ca yo naraḥ na hṛṣyati glāyati vā sa vijñeyo jitendriyaḥ,"['train', 'validation']","['train:GSD36manubhau:002346', 'validation:GSD36manu:000203']","['GSD36manu', 'GSD36manubhau']"
+śruṣṭī vānaḥ hi dāśuṣe devāḥ agne vicetasaḥ tān rohit aśva girvaṇaḥ trayaḥ triṁśatam ā vaha,"['test', 'train']","['train:GV01rvh:010613', 'test:GV01rvh:000033']",['GV01rvh']
+śrāddhaṃ bhuktvā ya ucchiṣṭaṃ vṛṣalāya prayacchati sa mūḍho narakaṃ yāti kālasūtram avākśirāḥ,"['test', 'train']","['train:GSD36manubhau:006213', 'test:GSD36manu:000080']","['GSD36manu', 'GSD36manubhau']"
+śrāvaṇyāṃ prauṣṭhapadyāṃ vāpy upākṛtya yathāvidhi yuktaś chandāṃsy adhīyīta māsān vipro rdhapañcamān,"['test', 'train']","['train:GSD36manubhau:007229', 'test:GSD36manu:000201']","['GSD36manu', 'GSD36manubhau']"
+śrīṇan upa sthāt divam bhuraṇyuḥ sthātuḥ caratham aktūn vi ūrṇot,"['test', 'train']","['train:GV01rvh:010672', 'test:GV01rvh:000276']",['GV01rvh']
+śr̥ṇvantu somam marutaḥ su dānavaḥ agni jihvāḥ r̥ta vr̥dhaḥ pibatu somam varuṇaḥ dhr̥ta vrataḥ aśvi bhyām uṣasā sa jūḥ,"['test', 'train']","['train:GV01rvh:010611', 'test:GV01rvh:000031']",['GV01rvh']
+śuddhyed vipro daśāhena dvādaśāhena bhūmipaḥ vaiśyaḥ pañcadaśāhena śūdro māsena śudhyati,"['test', 'train']","['train:GSD36manubhau:009032', 'test:GSD36manu:000426']","['GSD36manu', 'GSD36manubhau']"
+śukraḥ śuśukvān uṣaḥ na jāraḥ paprā samīcī itisam īcī divaḥ na jyotiḥ,"['test', 'train']","['train:GV01rvh:010682', 'test:GV01rvh:000286']",['GV01rvh']
+śvabhir hatasya yan māṃsaṃ śuci tan manur abravīt kravyādbhiś ca hatasyānyaiś caṇḍālādyaiś ca dasyubhiḥ,"['test', 'train']","['train:GSD36manubhau:009550', 'test:GSD36manu:000470']","['GSD36manu', 'GSD36manubhau']"
+śvasiti ap su haṁsaḥ na sīdan kratvā cetiṣṭhaḥ viśām uṣaḥ bhut,"['test', 'train']","['train:GV01rvh:010650', 'test:GV01rvh:000254']",['GV01rvh']
+śūdraiva bhāryā śūdrasya sā ca svā ca viśaḥ smṛte te ca svā caiva rājñaś ca tāś ca svā cāgrajanmanaḥ,"['train', 'validation']","['train:GSD36manubhau:004128', 'validation:GSD36manu:000356']","['GSD36manu', 'GSD36manubhau']"
+śūdrāvedī pataty atrer utathyatanayasya ca śaunakasya sutotpattyā tadapatyatayā bhṛgoḥ,"['train', 'validation']","['train:GSD36manubhau:004155', 'validation:GSD36manu:000359']","['GSD36manu', 'GSD36manubhau']"
+śūdrāṃ śayanam āropya brāhmaṇo yāty adhogatim janayitvā sutaṃ tasyāṃ brāhmaṇyād eva hīyate,"['train', 'validation']","['train:GSD36manubhau:004166', 'validation:GSD36manu:000360']","['GSD36manu', 'GSD36manubhau']"
+śūdrāṇāṃ māsikaṃ kāryaṃ vapanaṃ nyāyavartinām vaiśyavac chaucakalpaś ca dvijocchiṣṭaṃ ca bhojanam,"['test', 'train']","['train:GSD36manubhau:009611', 'test:GSD36manu:000479']","['GSD36manu', 'GSD36manubhau']"
+śūrāḥ iva it yuyudhayah na jagmayaḥ śravasyavaḥ na pr̥tanāsu yetire bhayante viśvā bhuvanā marut bhyaḥ rājānaḥ iva tveṣa sandr̥śaḥ naraḥ,"['test', 'train']","['train:GV01rvh:010068', 'test:GV01rvh:000442']",['GV01rvh']
+ūnadvivārṣikaṃ pretaṃ nidadhyur bāndhavā bahiḥ alaṃkṛtya śucau bhūmāv asthisaṃcayanād ṛte,"['test', 'train']","['train:GSD36manubhau:008945', 'test:GSD36manu:000413']","['GSD36manu', 'GSD36manubhau']"
+ūrdhvam nunudre avatam te ojasā dādr̥hāṇam cit bibhiduḥ vi parvatam dhamantaḥ vāṇam marutaḥ su dānavah made somasya raṇyāni cakrire,"['test', 'train']","['train:GV01rvh:010070', 'test:GV01rvh:000444']",['GV01rvh']
+ūrdhvaḥ naḥ pāhi aṁhasaḥ ni ketunā viśvam sam itriṇam daha kr̥dhi naḥ ūrdhvān carathāya jīvase vidāḥ deveṣu naḥ duvaḥ,"['train', 'validation']","['train:GV01rvh:010591', 'validation:GV01rvh:000435']",['GV01rvh']
+ūrdhvaḥ oṁ iti su naḥ ūtaye tiṣṭha devaḥ na savitā ūrdhvaḥ vājasya sanitā yat añji bhiḥ vāghat bhiḥ vi hvayāmahe,"['train', 'validation']","['train:GV01rvh:010590', 'validation:GV01rvh:000434']",['GV01rvh']
+ūrdhvaṃ prāṇā hy utkrāmanti yūnaḥ sthavira āyati pratyutthānābhivādābhyāṃ punas tān pratipadyate,"['train', 'validation']","['train:GSD36manubhau:002585', 'validation:GSD36manu:000223']","['GSD36manu', 'GSD36manubhau']"
+ṛgvedo devadaivatyo yajurvedas tu mānuṣaḥ sāmavedaḥ smṛtaḥ pitryas tasmāt tasyāśucir dhvaniḥ,"['test', 'train']","['train:GSD36manubhau:007399', 'test:GSD36manu:000223']","['GSD36manu', 'GSD36manubhau']"
+ṛjavas te tu sarve syur avraṇāḥ saumyadarśanāḥ anudvegakarā nṝṇāṃ satvaco nagnidūṣitāḥ,"['train', 'validation']","['train:GSD36manubhau:001751', 'validation:GSD36manu:000152']","['GSD36manu', 'GSD36manubhau']"
+ṛtam uñchaśilaṃ jñeyam amṛtaṃ syād ayācitam mṛtaṃ tu yācitaṃ bhaikṣaṃ pramṛtaṃ karṣaṇaṃ smṛtam,"['test', 'train']","['train:GSD36manubhau:006479', 'test:GSD36manu:000119']","['GSD36manu', 'GSD36manubhau']"
+ṛtuḥ svābhāvikaḥ strīṇāṃ rātrayaḥ ṣoḍaśa smṛtāḥ caturbhir itaraiḥ sārdham ahobhiḥ sadvigarhitaiḥ,"['train', 'validation']","['train:GSD36manubhau:004485', 'validation:GSD36manu:000389']","['GSD36manu', 'GSD36manubhau']"
+ṛṣayo dīrghasaṃdhyatvād dīrgham āyur avāpnuyuḥ prajñāṃ yaśaś ca kīrtiṃ ca brahmavarcasam eva ca,"['test', 'train']","['train:GSD36manubhau:007220', 'test:GSD36manu:000200']","['GSD36manu', 'GSD36manubhau']"
+ṛṣibhyaḥ pitaro jātāḥ pitṛbhyo devamānavāḥ devebhyas tu jagat sarvaṃ caraṃ sthāṇv anupūrvaśaḥ,"['test', 'train']","['train:GSD36manubhau:005798', 'test:GSD36manu:000036']","['GSD36manu', 'GSD36manubhau']"
+ṛṣiyajñaṃ devayajñaṃ bhūtayajñaṃ ca sarvadā nṛyajñaṃ pitṛyajñaṃ ca yathāśakti na hāpayet,"['test', 'train']","['train:GSD36manubhau:006643', 'test:GSD36manu:000135']","['GSD36manu', 'GSD36manubhau']"
+ṣaṭtriṃśadābdikaṃ caryaṃ gurau traivedikaṃ vratam tadardhikaṃ pādikaṃ vā grahaṇāntikam eva vā,"['train', 'validation']","['train:GSD36manubhau:003829', 'validation:GSD36manu:000346']","['GSD36manu', 'GSD36manubhau']"

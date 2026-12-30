@@ -1,0 +1,45 @@
+{
+  "run_id": "T01",
+  "run_stamp_utc": "20261221T053333Z",
+  "model_id": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "model_path": "/Users/julia/Downloads/Sanskrit new Rag/models/Qwen3-4B",
+  "device": "mps",
+  "runtime": {
+    "python": "3.12.0",
+    "macos": "26.6",
+    "architecture": "arm64",
+    "pytorch": "2.15.0",
+    "total_ram_bytes": 17179869184,
+    "mps_available": true,
+    "cuda_available": false,
+    "selected_device": "mps"
+  },
+  "prompt_version": "P0",
+  "prompt_template": "Translate the following Sanskrit text into English.\nProduce a faithful and complete translation that preserves the meaning and intent of the original text. Do not summarize, simplify, omit information, or add content that is not present in the source. Use natural, grammatically correct English while staying as close as possible to the original meaning. Preserve proper names and translate technical, philosophical, and culturally specific terms consistently, using established English equivalents where appropriate. Retain a Sanskrit term in transliteration only when no reliable English equivalent exists. If the source is ambiguous, translate it as faithfully as possible without inventing missing information.\nDo not provide explanations, interpretations, transliteration, notes, alternative translations, or commentary. Return only the English translation.\n\nSanskrit source:\n{source_text}",
+  "generation": {
+    "temperature": 0.0,
+    "do_sample": false,
+    "max_new_tokens": 256
+  },
+  "stratification": [
+    "genre",
+    "historical_period"
+  ],
+  "sample_seed": 42,
+  "sample_size": 100,
+  "sample_csv": "/Users/julia/Downloads/Sanskrit new Rag/baseline_eval_100.csv",
+  "metrics": {
+    "run_id": "T01",
+    "bleu": 3.2980835679125136,
+    "chrf": 25.341585307299862,
+    "metric_status": "calculated",
+    "sampled_sentences": 100,
+    "evaluated_sentences": 200,
+    "failed_or_empty": 0,
+    "failure_reasons": {},
+    "bleu_config": "SacreBLEU corpus BLEU; tokenizer=13a",
+    "chrf_config": "SacreBLEU chrF; char_order=6, word_order=0, beta=2"
+  },
+  "status": "partial"
+}

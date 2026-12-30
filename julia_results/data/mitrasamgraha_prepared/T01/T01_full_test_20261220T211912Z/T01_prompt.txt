@@ -1,0 +1,1 @@
+Translate the following Sanskrit text into English. Preserve the original meaning. Do not add explanations or commentary. Return only the English translation.\n\nSanskrit:\n{source_text}

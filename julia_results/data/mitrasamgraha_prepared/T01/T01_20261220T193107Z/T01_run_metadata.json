@@ -1,0 +1,46 @@
+{
+  "run_id": "T01",
+  "run_started_utc": "20261220T193107Z",
+  "run_recorded_utc": "2026-12-20T21:10:24.456535+00:00",
+  "model_id": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "model_snapshot": "/Users/julia/Downloads/Sanskrit new Rag/models/Qwen3-4B",
+  "inference_backend": "transformers_local",
+  "runtime": {
+    "python": "3.12.0",
+    "macos": "26.6",
+    "architecture": "arm64",
+    "pytorch": "2.15.0",
+    "total_ram_bytes": 17179869184,
+    "mps_available": true,
+    "cuda_available": false,
+    "selected_device": "mps"
+  },
+  "prompt_version": "P0",
+  "prompt_template": "Translate the following Sanskrit text into English. Preserve the original meaning. Do not add explanations or commentary. Return only the English translation.\\n\\nSanskrit:\\n{source_text}",
+  "generation": {
+    "temperature": 0.0,
+    "do_sample": false,
+    "top_p": 1.0,
+    "max_new_tokens": 256
+  },
+  "sample_seed": 42,
+  "sample_size": 10,
+  "sample_manifest": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/T01/T01_20261220T193107Z/T01_sample_manifest.csv",
+  "metrics": {
+    "run_id": "T01",
+    "bleu": 0.709620538700076,
+    "chrf": 20.231169528618633,
+    "metric_status": "calculated",
+    "n_sampled": 10,
+    "n_evaluated": 10,
+    "n_failed_or_empty": 0,
+    "excluded_examples": 0,
+    "exclusion_reasons": {},
+    "bleu_implementation": "SacreBLEU corpus_bleu; tokenizer=13a",
+    "chrf_implementation": "SacreBLEU corpus_chrf; char_order=6, word_order=0, beta=2"
+  },
+  "status": "completed",
+  "model_load_error": null,
+  "raw_output_file": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/T01/T01_20261220T193107Z/T01_raw_outputs.jsonl"
+}

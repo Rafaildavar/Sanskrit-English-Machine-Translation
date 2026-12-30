@@ -1,0 +1,58 @@
+split,dimension,category,documents,sentence_pairs,verified_records
+train,genre,Epic,2,98257,98257
+train,genre,Poetry,5,13947,13947
+train,genre,Purana,4,104093,104093
+train,genre,Religious,8,46652,46652
+train,genre,Treatise,22,96486,96486
+train,genre,Vedic,8,32105,32105
+train,historical_period,Classical,31,228092,228092
+train,historical_period,Epic,6,110881,110881
+train,historical_period,Medieval,4,20462,20462
+train,historical_period,Vedic,8,32105,32105
+train,genre_x_historical_period,Epic × Epic,2,98257,98257
+train,genre_x_historical_period,Poetry × Classical,4,1432,1432
+train,genre_x_historical_period,Poetry × Medieval,1,12515,12515
+train,genre_x_historical_period,Purana × Classical,4,104093,104093
+train,genre_x_historical_period,Religious × Classical,3,33182,33182
+train,genre_x_historical_period,Religious × Epic,3,7278,7278
+train,genre_x_historical_period,Religious × Medieval,2,6192,6192
+train,genre_x_historical_period,Treatise × Classical,20,89385,89385
+train,genre_x_historical_period,Treatise × Epic,1,5346,5346
+train,genre_x_historical_period,Treatise × Medieval,1,1755,1755
+train,genre_x_historical_period,Vedic × Vedic,8,32105,32105
+validation,genre,Poetry,1,500,500
+validation,genre,Purana,1,500,500
+validation,genre,Religious,2,1024,1024
+validation,genre,Treatise,1,500,500
+validation,genre,Unknown,5,2063,0
+validation,genre,Vedic,2,1000,1000
+validation,historical_period,Classical,3,1525,1525
+validation,historical_period,Epic,1,499,499
+validation,historical_period,Medieval,1,500,500
+validation,historical_period,Unknown,5,2063,0
+validation,historical_period,Vedic,2,1000,1000
+validation,genre_x_historical_period,Poetry × Medieval,1,500,500
+validation,genre_x_historical_period,Purana × Classical,1,500,500
+validation,genre_x_historical_period,Religious × Classical,1,525,525
+validation,genre_x_historical_period,Religious × Epic,1,499,499
+validation,genre_x_historical_period,Treatise × Classical,1,500,500
+validation,genre_x_historical_period,Unknown × Unknown,5,2063,0
+validation,genre_x_historical_period,Vedic × Vedic,2,1000,1000
+test,genre,Poetry,1,500,500
+test,genre,Purana,1,500,500
+test,genre,Religious,2,1000,1000
+test,genre,Treatise,1,500,500
+test,genre,Unknown,5,2052,0
+test,genre,Vedic,2,1000,1000
+test,historical_period,Classical,3,1500,1500
+test,historical_period,Epic,1,500,500
+test,historical_period,Medieval,1,500,500
+test,historical_period,Unknown,5,2052,0
+test,historical_period,Vedic,2,1000,1000
+test,genre_x_historical_period,Poetry × Medieval,1,500,500
+test,genre_x_historical_period,Purana × Classical,1,500,500
+test,genre_x_historical_period,Religious × Classical,1,500,500
+test,genre_x_historical_period,Religious × Epic,1,500,500
+test,genre_x_historical_period,Treatise × Classical,1,500,500
+test,genre_x_historical_period,Unknown × Unknown,5,2052,0
+test,genre_x_historical_period,Vedic × Vedic,2,1000,1000

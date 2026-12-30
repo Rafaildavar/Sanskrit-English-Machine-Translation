@@ -1,0 +1,4 @@
+split,sentence_pairs,documents,document_groups,missing_source_sentences,missing_translations,missing_document_ids,unknown_metadata_records,license_distribution
+train,391540,49,49,5,2,0,0,"{""cc0"": 372783, ""cc0 BY-NC-ND 3.0"": 14207, ""cc0 BY-NC-ND 4.0"": 4550}"
+validation,5587,12,12,0,0,0,2063,"{""cc0"": 3524, ""nan"": 2063}"
+test,5552,12,12,0,0,0,2052,"{""cc0"": 3500, ""nan"": 2052}"

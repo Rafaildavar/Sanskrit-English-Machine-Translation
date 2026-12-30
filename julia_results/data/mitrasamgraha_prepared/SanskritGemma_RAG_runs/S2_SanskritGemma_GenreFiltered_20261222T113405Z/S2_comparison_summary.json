@@ -1,0 +1,14 @@
+{
+  "S2_run_directory": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S2_SanskritGemma_GenreFiltered_20261222T113405Z",
+  "S1_reference_run": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z",
+  "E0_raw_outputs": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/T01_100_stratified_runs/T01_20261221T053333Z/T01_raw_outputs.csv",
+  "genre_filtering": "same genre for known non-Religious genres; General pool for Religious and Unknown/blank",
+  "genre_chart_metric_aggregation": "mean sentence-level BLEU and chrF, matching supplied comparison notebook",
+  "overall_chart_metric_aggregation": "corpus BLEU tokenize=13a and corpus chrF char_order=6 word_order=0 beta=2",
+  "k_values": [
+    5,
+    10
+  ],
+  "sample_size": 100,
+  "api_used": false
+}

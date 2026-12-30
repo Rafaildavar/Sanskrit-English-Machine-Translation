@@ -1,0 +1,2 @@
+Run ID,LLM exact model ID,Embedding,Direction,Pool,k,Prompt version,Temperature,Max output tokens,Test set,BLEU,chrF,COMET / semantic metric,Human adequacy,Human fluency,Δ BLEU vs no-RAG,Δ chrF vs no-RAG,API cost,Latency (s),N outputs,Status,Notes
+T01,Qwen/Qwen3-4B@1cfa9a7208912126459214e8b04321603b3df60c,None,None,No RAG,0,P0,0.0,256,Fixed held-out test; T01 10-sentence manifest,0.709620538700076,20.231169528618633,Not calculated,,,,,,4.517578991607297,10,completed,No RAG; references were not included in prompts. 

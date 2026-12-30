@@ -1,0 +1,5 @@
+configuration,BLEURT,n_scored,n_samples,checkpoint,scoring_level
+k=5,0.49584749788045884,100,100,BLEURT-20,sentence-level
+k=10,0.5037925603985787,100,100,BLEURT-20,sentence-level
+k=20,0.4976044023036957,100,100,BLEURT-20,sentence-level
+k=30,0.4999616918515186,98,100,BLEURT-20,sentence-level

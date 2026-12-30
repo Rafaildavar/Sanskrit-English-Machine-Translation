@@ -1,0 +1,37 @@
+{
+  "experiment_id": "S2",
+  "run_stamp_utc": "20261222T113405Z",
+  "s1_reference_run": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z",
+  "embedding_artifact_directory": "/Users/julia/Downloads/Sanskrit new Rag/artifacts/sanskritgemma/run_20261222T084238Z",
+  "embedding_model_id": "karthikrajgopal/sanskritgemma-256",
+  "embedding_matrix_reused": true,
+  "query_embeddings_reused_from_s1": true,
+  "query_embedding_file": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z/query_sanskritgemma_embeddings.npy",
+  "candidate_embedding_input": "training Sanskrit source only",
+  "query_embedding_input": "fixed test Sanskrit source only",
+  "pool_rule": {
+    "Religious": "General training pool (no genre filter)",
+    "Unknown_or_blank": "General training pool (no genre filter)",
+    "other_known_genres": "same genre only"
+  },
+  "k_values": [
+    5,
+    10
+  ],
+  "candidate_split": "train only",
+  "document_group_exclusion": true,
+  "model_id": "Qwen/Qwen3-4B",
+  "qwen_model_path": "/Users/julia/Downloads/Sanskrit new Rag/models/Qwen3-4B",
+  "prompt_version": "P0",
+  "prompt_instructions": "Translate the following Sanskrit text into English.\nProduce a faithful and complete translation that preserves the meaning and intent of the original text. Do not summarize, simplify, omit information, or add content that is not present in the source. Use natural, grammatically correct English while staying as close as possible to the original meaning. Preserve proper names and translate technical, philosophical, and culturally specific terms consistently, using established English equivalents where appropriate. Retain a Sanskrit term in transliteration only when no reliable English equivalent exists. If the source is ambiguous, translate it as faithfully as possible without inventing missing information.\nDo not provide explanations, interpretations, transliteration, notes, alternative translations, or commentary. Return only the English translation.",
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 256,
+  "fixed_sample": "/Users/julia/Downloads/Sanskrit new Rag/baseline_eval_100.csv",
+  "sample_size": 100,
+  "metrics": {
+    "BLEU": "SacreBLEU corpus BLEU tokenize=13a",
+    "chrF": "SacreBLEU corpus chrF char_order=6 word_order=0 beta=2"
+  },
+  "api_used": false
+}

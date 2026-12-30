@@ -1,0 +1,20 @@
+{
+  "model_id": "Qwen/Qwen3-4B",
+  "model_revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "model_snapshot": "/Users/julia/Downloads/Sanskrit new Rag/models/Qwen3-4B",
+  "inference_backend": "transformers_local",
+  "prompt_version": "P0",
+  "generation": {
+    "temperature": 0.0,
+    "do_sample": false,
+    "top_p": 1.0,
+    "max_new_tokens": 256
+  },
+  "model_download_state": "download_completed",
+  "model_load_state": "load_completed",
+  "model_load_error": null,
+  "runtime": {
+    "mps_available": true,
+    "total_ram_bytes": 17179869184
+  }
+}

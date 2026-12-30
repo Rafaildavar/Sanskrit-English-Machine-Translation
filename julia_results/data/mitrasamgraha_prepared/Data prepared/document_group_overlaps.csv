@@ -1,0 +1,12 @@
+document_group_id,splits,document_ids,sentence_pairs
+GE07bhg,"['test', 'validation']",['GE07bhg'],439
+GK21sokss,"['test', 'train', 'validation']",['GK21sokss'],13515
+GP10bhp,"['test', 'validation']",['GP10bhp'],1000
+GP12skp,"['test', 'train', 'validation']",['GP12skp'],68176
+GSD36manu,"['test', 'train', 'validation']",['GSD36manu'],2383
+GSP27yogva,"['test', 'train', 'validation']",['GSP27yogva'],26826
+GV01rvh,"['test', 'train', 'validation']",['GV01rvh'],12645
+GV03sb,"['test', 'train', 'validation']",['GV03sb'],7193
+K10vimkn_u,"['test', 'validation']",['K10vimkn_u'],988
+T04tat,"['test', 'train', 'validation']",['T04tat'],1981
+itihasa,"['test', 'validation']",['itihasa'],1000

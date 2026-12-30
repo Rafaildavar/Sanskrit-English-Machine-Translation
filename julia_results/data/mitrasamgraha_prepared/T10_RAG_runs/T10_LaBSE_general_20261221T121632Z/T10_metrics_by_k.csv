@@ -1,0 +1,5 @@
+run_id,model_id,embedding,direction,pool,k,prompt_version,test_set,BLEU,chrF,n_outputs,n_failed_or_empty,n_missing_records,mean_latency_seconds,status
+T10_LaBSE_General_k05,Qwen/Qwen3-4B,sentence-transformers/LaBSE,Source-to-Source,General,5,P0,fixed baseline_eval_100.csv,6.934732337435901,28.034685742456045,100,0,0,5.204860887883696,completed
+T10_LaBSE_General_k10,Qwen/Qwen3-4B,sentence-transformers/LaBSE,Source-to-Source,General,10,P0,fixed baseline_eval_100.csv,7.994312154858437,29.783762510286216,100,0,0,6.205346862922888,completed
+T10_LaBSE_General_k20,Qwen/Qwen3-4B,sentence-transformers/LaBSE,Source-to-Source,General,20,P0,fixed baseline_eval_100.csv,8.428390347739937,29.71552300407023,100,0,0,8.641056745883542,completed
+T10_LaBSE_General_k30,Qwen/Qwen3-4B,sentence-transformers/LaBSE,Source-to-Source,General,30,P0,fixed baseline_eval_100.csv,7.931932762840183,29.984009306713872,98,2,0,12.726126011041687,partial

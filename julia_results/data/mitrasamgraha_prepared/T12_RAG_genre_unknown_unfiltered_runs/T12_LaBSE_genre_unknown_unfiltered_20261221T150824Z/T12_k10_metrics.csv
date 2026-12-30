@@ -1,0 +1,2 @@
+run_id,model_id,embedding,direction,pool,k,prompt_version,test_set,BLEU,chrF,n_outputs,n_failed_or_empty,n_unavailable_genre,n_missing_records,mean_latency_seconds,status
+T12_LaBSE_Genre_k10,Qwen/Qwen3-4B,sentence-transformers/LaBSE,Source-to-Source,Genre,10,P0,fixed baseline_eval_100.csv,6.071728525175558,27.70716765105206,100,0,0,0,7.175727141178213,completed_for_eligible_queries

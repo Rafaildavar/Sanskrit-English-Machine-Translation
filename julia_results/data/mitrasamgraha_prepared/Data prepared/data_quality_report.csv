@@ -1,0 +1,27 @@
+split,metric,count,details
+train,missing_source_sentences,5,
+train,missing_translations,2,
+train,missing_document_ids,0,
+train,metadata_unverified_records,0,Unknown/unverified metadata remains unchanged
+train,unrecognized_genre_records,0,
+train,unrecognized_period_records,0,
+train,uncertain_document_group_records,0,
+validation,missing_source_sentences,0,
+validation,missing_translations,0,
+validation,missing_document_ids,0,
+validation,metadata_unverified_records,2063,Unknown/unverified metadata remains unchanged
+validation,unrecognized_genre_records,0,
+validation,unrecognized_period_records,0,
+validation,uncertain_document_group_records,344,
+test,missing_source_sentences,0,
+test,missing_translations,0,
+test,missing_document_ids,0,
+test,metadata_unverified_records,2052,Unknown/unverified metadata remains unchanged
+test,unrecognized_genre_records,0,
+test,unrecognized_period_records,0,
+test,uncertain_document_group_records,344,
+all,blank_source_lines_skipped,8,Blank lines contain no record and are listed in blank_lines.csv
+all,exact_pair_groups_cross_split,9,No records removed
+all,exact_source_groups_cross_split,918,No records removed
+all,logical_document_groups_cross_split,11,No records moved between splits
+all,GK19_group_relation_uncertain,688,No shared group assigned without provenance evidence

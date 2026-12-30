@@ -1,0 +1,30 @@
+{
+  "run_stamp_utc": "20261221T154910Z",
+  "translation_run_family": "Experiment 5 / T14 Qwen LaBSE historical-period RAG",
+  "tracker_reference": "Experiment 5: same historical period for known test periods; all training periods for Unknown; genre is ignored; k=5 and k=10",
+  "model_id": "Qwen/Qwen3-4B",
+  "model_path": "/Users/julia/Downloads/Sanskrit new Rag/models/Qwen3-4B",
+  "embedding_model_id": "sentence-transformers/LaBSE",
+  "embedding_artifact_directory": "/Users/julia/Downloads/Sanskrit new Rag/artifacts/labse/run_20261221T070210Z",
+  "query_embedding_input": "Sanskrit source only",
+  "candidate_embedding_input": "training Sanskrit source only",
+  "pool": "Known verified query period: same period; query period Unknown: all training periods",
+  "period_filtering": "Uses historical_period only; genre is ignored",
+  "unknown_period_behavior": "No period filter; cosine-ranked across train embeddings; document-group exclusion retained",
+  "direction": "Source-to-Source",
+  "k_values_run": [
+    5,
+    10
+  ],
+  "prompt_version": "P0",
+  "prompt_instructions": "Translate the following Sanskrit text into English.\nProduce a faithful and complete translation that preserves the meaning and intent of the original text. Do not summarize, simplify, omit information, or add content that is not present in the source. Use natural, grammatically correct English while staying as close as possible to the original meaning. Preserve proper names and translate technical, philosophical, and culturally specific terms consistently, using established English equivalents where appropriate. Retain a Sanskrit term in transliteration only when no reliable English equivalent exists. If the source is ambiguous, translate it as faithfully as possible without inventing missing information.\nDo not provide explanations, interpretations, transliteration, notes, alternative translations, or commentary. Return only the English translation.",
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 256,
+  "evaluation_sample": "/Users/julia/Downloads/Sanskrit new Rag/baseline_eval_100.csv",
+  "evaluation_sentence_count": 100,
+  "device": "mps",
+  "generation_uses_query_reference": false,
+  "candidate_split": "train only",
+  "document_group_exclusion": true
+}

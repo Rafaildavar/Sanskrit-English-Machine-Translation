@@ -1,0 +1,2 @@
+experiment,run_id,embedding,direction,pool_rule,k,prompt_version,test_set,BLEU,chrF,n_outputs,n_unavailable_period,n_failed_or_empty,n_missing_records,mean_latency_seconds,status
+S3,S3_SanskritGemma_HistoricalPeriod_k05,karthikrajgopal/sanskritgemma-256,Source-to-Source,Known verified period -> same period; Unknown -> General; missing/unverified non-Unknown -> unavailable,5,P0,fixed baseline_eval_100.csv,8.167583362092701,29.564514983816508,100,0,0,0,5.708730900415685,completed_for_eligible_queries

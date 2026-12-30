@@ -1,0 +1,2 @@
+run_id,model_id,embedding,direction,pool,k,prompt_version,test_set,BLEU,chrF,n_outputs,n_failed_or_empty,n_missing_records,mean_latency_seconds,status
+SG256_SanskritGemma-256_General_k05,Qwen/Qwen3-4B,karthikrajgopal/sanskritgemma-256,Source-to-Source,General,5,P0,fixed baseline_eval_100.csv,9.990315168530048,31.407062819696513,100,0,0,4.946934156250209,completed

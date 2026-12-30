@@ -1,0 +1,2 @@
+experiment,k,query_cohort,BLEU,chrF,n_queries,n_outputs,n_failed_or_empty,mean_latency_seconds
+S4b,5,Religious only,8.973835373734019,31.905372788210894,18,18,0,5.094027886749245

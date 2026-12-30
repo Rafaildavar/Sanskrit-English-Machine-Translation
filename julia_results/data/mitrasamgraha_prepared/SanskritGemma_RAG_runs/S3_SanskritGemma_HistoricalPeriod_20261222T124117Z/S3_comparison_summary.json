@@ -1,0 +1,15 @@
+{
+  "S3_run_directory": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S3_SanskritGemma_HistoricalPeriod_20261222T124117Z",
+  "S1_reference_run": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z",
+  "E0_raw_outputs": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/T01_100_stratified_runs/T01_20261221T053333Z/T01_raw_outputs.csv",
+  "filtering_rule": "Known verified historical period -> same verified recognized period; Unknown -> general; missing/unverified non-Unknown -> unavailable",
+  "genre_filtering": "not used",
+  "period_chart_metric_aggregation": "mean sentence-level BLEU and chrF",
+  "overall_chart_metric_aggregation": "corpus BLEU tokenize=13a and corpus chrF char_order=6 word_order=0 beta=2",
+  "k_values": [
+    5,
+    10
+  ],
+  "sample_size": 100,
+  "api_used": false
+}

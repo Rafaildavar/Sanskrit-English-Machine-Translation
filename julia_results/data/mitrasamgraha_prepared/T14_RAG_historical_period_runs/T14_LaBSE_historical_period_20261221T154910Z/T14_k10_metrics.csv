@@ -1,0 +1,2 @@
+run_id,model_id,embedding,direction,pool,k,prompt_version,test_set,BLEU,chrF,n_outputs,n_failed_or_empty,n_unavailable_period,n_missing_records,mean_latency_seconds,status
+T14_LaBSE_HistoricalPeriod_k10,Qwen/Qwen3-4B,sentence-transformers/LaBSE,Source-to-Source,Historical period; genre ignored,10,P0,fixed baseline_eval_100.csv,6.314844746674927,27.75941756718315,100,0,0,0,7.290515320876148,completed_for_eligible_queries

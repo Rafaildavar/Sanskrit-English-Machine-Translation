@@ -1,0 +1,2 @@
+experiment,k,query_cohort,BLEU,chrF,n_queries,n_outputs,n_failed_or_empty,mean_latency_seconds
+S4a,5,fixed 100,9.174415984932072,30.95452198375029,100,100,0,5.473988472168567

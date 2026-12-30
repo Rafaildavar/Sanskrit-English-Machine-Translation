@@ -1,0 +1,2 @@
+experiment,run_id,embedding,direction,pool_rule,k,prompt_version,test_set,BLEU,chrF,n_outputs,n_failed_or_empty,n_missing_records,mean_latency_seconds,status
+S2,S2_SanskritGemma_GenreFiltered_k10,karthikrajgopal/sanskritgemma-256,Source-to-Source,Religious and Unknown -> General; other known genres -> same genre,10,P0,fixed baseline_eval_100.csv,9.529787364463543,30.602854154098686,100,0,0,7.799911239153007,completed

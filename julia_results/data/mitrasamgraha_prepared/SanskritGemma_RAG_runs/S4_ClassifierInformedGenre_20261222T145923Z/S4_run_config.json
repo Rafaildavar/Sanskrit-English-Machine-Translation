@@ -1,0 +1,32 @@
+{
+  "experiment_id": "S4",
+  "S4a": "Unknown/blank genre test queries use classifier-predicted genre if confidence >=0.80; otherwise general pool. Known query rules retain S2.",
+  "S4b": "Religious test queries use the highest-probability non-Religious class if its renormalized probability >=0.80; otherwise general pool. k=5 only.",
+  "classifier_directory": "/Users/julia/Downloads/Sanskrit new Rag/genre_classification_sanskritgemma",
+  "classifier_selected_by_validation_macro_f1": "MLP",
+  "classifier_confidence_threshold": 0.8,
+  "classifier_predictions_file": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S4_ClassifierInformedGenre_20261222T145923Z/fixed100_classifier_predictions.csv",
+  "S1_reference_run": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/SanskritGemma_SourceToSource_20261222T084238Z",
+  "S2_reference_run": "/Users/julia/Downloads/Sanskrit new Rag/mitrasamgraha_prepared/SanskritGemma_RAG_runs/S2_SanskritGemma_GenreFiltered_20261222T113405Z",
+  "embedding_artifacts": "/Users/julia/Downloads/Sanskrit new Rag/artifacts/sanskritgemma/run_20261222T084238Z",
+  "query_embeddings_reused": true,
+  "candidate_split": "train only",
+  "document_group_exclusion": true,
+  "fixed_sample": "/Users/julia/Downloads/Sanskrit new Rag/baseline_eval_100.csv",
+  "sample_size": 100,
+  "k_values": {
+    "S4a": [
+      5,
+      10
+    ],
+    "S4b": [
+      5
+    ]
+  },
+  "model_id": "Qwen/Qwen3-4B",
+  "prompt_version": "P0",
+  "temperature": 0.0,
+  "do_sample": false,
+  "max_new_tokens": 256,
+  "api_used": false
+}

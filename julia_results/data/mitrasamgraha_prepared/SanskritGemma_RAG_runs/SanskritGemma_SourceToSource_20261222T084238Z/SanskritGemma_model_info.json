@@ -1,0 +1,25 @@
+{
+  "repo_id": "karthikrajgopal/sanskritgemma-256",
+  "revision": "2a365de6a8823b66cb25e1ce1b7261705fc3e86f",
+  "resolved_snapshot": "/Users/julia/Downloads/Sanskrit new Rag/models/SanskritGemma-256",
+  "local_directory": "/Users/julia/Downloads/Sanskrit new Rag/models/SanskritGemma-256",
+  "configuration": {
+    "model_type": "model2vec",
+    "architectures": [
+      "StaticModel"
+    ],
+    "tokenizer_name": "Ganaraj/rgveda-embedding-gemma",
+    "apply_pca": 256,
+    "sif_coefficient": 0.0001,
+    "hidden_dim": 256,
+    "seq_length": 1000000,
+    "normalize": true,
+    "pooling": "mean",
+    "embedding_dtype": "float16"
+  },
+  "embedding_dimension": 256,
+  "loading_method": "model2vec.StaticModel.from_pretrained(local directory)",
+  "encode_method": "StaticModel.encode(original source_text)",
+  "normalization": "repository-configured unit normalization; runtime checked",
+  "iast_note": "Model card evaluates IAST queries against Devanagari documents; IAST-to-IAST quality is not established."
+}
